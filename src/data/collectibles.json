@@ -1907,12 +1907,14 @@
       "name": "1010 Murals",
       "extra": true,
       "seoTitle": "GTA 6 1010 Murals: All 5 Locations and the Southside Storage Reward",
-      "description": "All 5 1010 Murals in GTA 6: where to stand for each photo in Downtown, Rockridge, Crosstown and Ocean Beach, and how to open the Southside Storage garage with the 1010 Cheetah inside.",
+      "description": "All 5 1010 Murals in GTA 6: the missable Chapter 3 Snapmatic post that starts them, where to stand for each photo in Downtown, Rockridge, Crosstown and Ocean Beach, and the Southside Storage garage with the 1010 Cheetah.",
       "desc": "Five pieces of street art in Vice City and Ocean Beach. Photograph them all for a hidden garage and a car.",
       "total": 5,
       "unit": "murals",
       "reward": "Southside Storage garage with the 1010 Cheetah inside (keypad code 1010)",
       "how": [
+        "**It starts from a Snapmatic post, and it's missable.** In Chapter 3 a post from the artist 1010 about a collaboration with Grotti shows up on the phone. Open it and read it to start the activity. It only stays up from early to mid Chapter 3, and it's gone once the build-up to The Cartel Heist begins with [Sinfrontera National Bank](/walkthrough/sinfrontera-national-bank/).",
+        "Photograph the murals while you are still in Chapter 3, before the bank job's build-up starts.",
         "There are **5 murals**: two in Downtown, one each in Rockridge, Crosstown and Ocean Beach. Find the spot where the whole artwork is in view and take a photo of it with the phone's camera.",
         "Three are seen from **rooftops**, so use the building's lift or land a helicopter on the roof.",
         "They are **not part of the 100% checklist**, and they don't count as WAiNK scans.",
@@ -1967,6 +1969,31 @@
           "label": "Output Lag: GTA 6 1010 Murals",
           "url": "https://outputlag.com/guides/gta-6-1010-murals-locations/",
           "note": "Modified Nov 22 05:27, read Nov 24. Same 5 names and districts, phone Camera app, three rooftops, not WAiNK, not 100%. Building names for the two Downtown spots differ from PowerPyx (Piker Financial Center / New Quay Plaza vs Compliance Theater / Extraction Service buildings) and the Crosstown station is 'elevated' vs PowerPyx 'subway', so building and station names are left out. It had not found the reward yet."
+        },
+        {
+          "label": "GameSpot: Where To Find All 1010 Murals In GTA 6",
+          "url": "https://www.gamespot.com/articles/gta-6-1010-murals-grotti-cheetah/",
+          "note": "Nov 27-28; trusted. Read via search extract (the page refuses fetches). Activity needs you to read a Snapmatic post from 1010 about a Grotti collaboration; post stays up from early to mid Chapter 3, about 55% story, just before the Cartel Heist arc; 'somewhat missable'."
+        },
+        {
+          "label": "Game Rant: GTA 6 secret supercar giveaway",
+          "url": "https://gamerant.com/gta-6-1010-murals-locations-grotti-cheetah-free-garage/",
+          "note": "Nov 27, search extract. Chapter 3 Snapmatic post 'New 1010 X Grotti Collab', only during a specific part of Chapter 3, missable. Agrees with GameSpot. Beebom (41% to 46-55%) and gta6.house ('gone after Chapter 4 starts') differ on the exact window, so the page uses GameSpot's cut-off. 'Like the post and read the comments' (visitor pointer, Tatchay) isn't in any source: the page says open and read it."
+        }
+      ],
+      "note": "Missable: the Snapmatic post that starts the murals is only up in the first half of Chapter 3. Look for it on the phone as soon as you reach Vice City.",
+      "faq": [
+        {
+          "q": "Are the 1010 murals missable in GTA 6?",
+          "a": "Yes. They start from a Snapmatic post by 1010 that is only up from early to mid Chapter 3. Read it and photograph the five murals before the build-up to The Cartel Heist starts with Sinfrontera National Bank."
+        },
+        {
+          "q": "How do you start the 1010 murals?",
+          "a": "Open the 1010 Snapmatic post about the Grotti collaboration on the phone during Chapter 3, then photograph the five murals in Vice City and Ocean Beach."
+        },
+        {
+          "q": "What is the reward for the 1010 murals?",
+          "a": "The Southside Storage garage at the south tip of Salton. Enter 1010 on the keypad; the 1010 Cheetah is inside."
         }
       ]
     },
@@ -2221,14 +2248,14 @@
         "Fifty meditations unlock the **Fast Forward** cheat.",
         "Track them under Progress, Collections, Exploration, Meditations."
       ],
-      "note": "Lucia offers a meditation at Jason's house in Chapter 1, after [Down to Earth](/walkthrough/down-to-earth/). It may count toward the trophy, and it can't be done once Chapter 2 starts. Accept it if she asks.",
+      "note": "Lucia offers a meditation at Jason's house in Chapter 1, after [Down to Earth](/walkthrough/down-to-earth/). It isn't needed for Positive Mental Attitude or for 100%. If you skip it, a make-up meditation for Jason and Lucia together, Learn to Meditate Together, is marked once you can play both in Chapter 2, and doing it opens the other spots. You need one of the two before the rest of the spots show up.",
       "items": [
         {
           "id": "jasons-house",
           "name": "Jason's House",
           "county": "mariana-county",
           "area": "Key Lento",
-          "where": "On the balcony of Jason's house, where the training gear is. Lucia offers it as an optional prompt. Whether it counts toward the trophy isn't settled yet.",
+          "where": "On the balcony of Jason's house, where the training gear is. Lucia offers it after Down to Earth. Not needed for the trophy: if you skip it, Learn to Meditate Together comes up in Chapter 2 instead.",
           "n": 1,
           "missable": "Chapter 1 only",
           "who": "Lucia"
@@ -2374,7 +2401,7 @@
         {
           "label": "PowerPyx",
           "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
-          "note": "All 10 spots / 18 meditations, modified Nov 19, 2026. Spot 1 Jason's House (Lucia, Chapter 1 only, trophy count unconfirmed); spot 2 Smooth Sand, sandbar off west Capri (meditations 2-3). Each spot counts for both characters, both available after Coffee Break."
+          "note": "All 10 spots / 18 meditations, modified Nov 19, 2026. Spot 1 Jason's House (Lucia, Chapter 1 only, trophy count unconfirmed); spot 2 Smooth Sand, sandbar off west Capri (meditations 2-3). Each spot counts for both characters, both available after Coffee Break. Re-read Nov 29 (modified Nov 25): spot 1 is missable but confirmed NOT needed for the trophy (not marked as a spot like the rest); skip it and 'Learn to Meditate Together' is marked during or after Chapter 2 once you can play both, and doing it unlocks the other spots. LibertyCity.net (meditation not working) agrees that accepting the Chapter 1 invite unlocks the spots and that a second invite comes in Chapter 2 after Coffee Break (text from Lucia, east of Port Gellhorn: that location and the text are LibertyCity only, left out). PowerPyx still lists Jason's House as meditation 1 of 18, so the 18/15 counts are unchanged. Pointer from a visitor (Tatchay, contact form)."
         },
         {
           "label": "PowerPyx + Push Square",
@@ -2393,7 +2420,7 @@
         },
         {
           "q": "Can you miss a meditation?",
-          "a": "Lucia offers one at Jason's house in Chapter 1, after [Down to Earth](/walkthrough/down-to-earth/). It can't be done once Chapter 2 starts, so accept it if she asks."
+          "a": "Only the first one, at Jason's house in Chapter 1, and it doesn't matter: it isn't needed for the trophy or for 100%. If you skip it, Learn to Meditate Together is marked in Chapter 2 once you can play both Jason and Lucia. Do it, because it opens the other spots."
         },
         {
           "q": "What do meditations unlock?",

@@ -221,8 +221,8 @@
       },
       {
        "k": "balcony",
-       "tag": "limited",
-       "t": "**The balcony meditation.** The morning after Down to Earth, talk to Lucia in the kitchen and follow her to the balcony. It may count toward Positive Mental Attitude, and it does not come back.",
+       "tag": "note",
+       "t": "**The balcony meditation.** The morning after Down to Earth, talk to Lucia in the kitchen and follow her to the balcony. It isn't needed for Positive Mental Attitude: skip it and Learn to Meditate Together comes up in Chapter 2 instead, which opens the other spots.",
        "track": "col:meditation-spots:jasons-house"
       },
       {
@@ -731,6 +731,11 @@
     {
      "h": "Around the city between missions",
      "items": [
+      {
+       "k": "1010-post",
+       "tag": "limited",
+       "t": "**The 1010 Snapmatic post.** Early in the chapter a post from the artist 1010 about a Grotti collab shows up on the phone. Open and read it to start the 1010 Murals, then photograph all five before Sinfrontera National Bank: the post is gone once the heist build-up starts. [Where the murals are](/collectibles/1010-murals/)."
+      },
       {
        "k": "laperle-mart",
        "tag": "collect",
@@ -1630,7 +1635,7 @@
       {
        "k": "fr-1010",
        "tag": "side",
-       "t": "**1010 Murals (not needed for 100%):** photograph the five murals in Vice City and Ocean Beach to open the Southside Storage garage and win the 1010 Cheetah. [1010 Murals](/collectibles/1010-murals/)."
+       "t": "**1010 Murals (not needed for 100%):** only if you started them in Chapter 3. Photograph the five murals in Vice City and Ocean Beach to open the Southside Storage garage and win the 1010 Cheetah. [1010 Murals](/collectibles/1010-murals/)."
       }
      ]
     },

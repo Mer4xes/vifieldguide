@@ -33,7 +33,7 @@
 {%- set kinds = {
   "magazines-books-comics": "Magazine", "collectible-cards": "Card", "meditation-spots": "Meditation",
   "shirley-rum": "Optional job", "shirley-scooter": "Optional job", "clock-out": "Optional job", "yago-3": "Optional job", "free-call": "Optional job", "bad-driver": "Optional job",
-  "donnie-38": "Weapon", "bank-ch1": "Cash", "motel": "Home", "halifax": "Choice"
+  "donnie-38": "Weapon", "bank-ch1": "Cash", "motel": "Home", "halifax": "Choice", "1010-post": "Activity"
 } %}
 {%- set faqAll = [{ q: "How many missions are in Chapter " + ch.n + " of GTA 6?", a: list.length + " story missions, numbers " + first.no + " to " + last.no + " in the order of the in-game story recap." + (" Every one has a step-by-step guide here." if nGuides == list.length else "") }] if not ch.spoiler else [] %}
 {%- set faqAll = faqAll.concat(ch.faq) %}

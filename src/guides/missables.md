@@ -3,12 +3,12 @@ title: Missables
 headline: Everything You Can Miss
 kicker: Completion
 seoTitle: "GTA 6 Missables: Every Missable Item, Job and Collectible by Chapter"
-description: "All GTA 6 missables in one checklist, chapter by chapter: the magazines, cards and meditation that vanish with each home, limited-time side jobs, Donnie's revolver, Boobie's bricks and the last safe save before each point of no return."
+description: "All GTA 6 missables in one checklist, chapter by chapter: the magazines and cards that vanish with each home, the 1010 Snapmatic post, limited-time side jobs, Donnie's revolver, Boobie's bricks and the last safe save before each point of no return."
 summary: The short list of things that disappear for good, sorted by the chapter you lose them in, with the last safe mission for each. Tick them off as you go; the ticks are shared with the 100% route and the collectible checklists.
 order: 2
 glow: pink
 spoilerFree: true
-updated: 2026-11-25
+updated: 2026-11-29
 facts:
   - { k: Missable for 100%, v: "Nothing", status: Reported }
   - { k: Mission replay, v: "None", status: Reported }
@@ -19,11 +19,11 @@ tldr:
   - "There is **no mission replay**. Make a manual save in a slot of its own before each chapter's last mission."
 faq:
   - q: "Are there missables in GTA 6?"
-    a: "Yes, but none of them block 100% completion. You can lose a handful of collectibles that sit inside homes you move out of, a few limited-time optional jobs, Donnie's unique revolver in Don Gone, Boobie's bricks in Bricked Up and the later parts of the Dubious Provenance job."
+    a: "Yes, but none of them block 100% completion. You can lose a handful of collectibles that sit inside homes you move out of, a few limited-time optional jobs, Donnie's unique revolver in Don Gone, Boobie's bricks in Bricked Up, the later parts of the Dubious Provenance job and the 1010 Snapmatic post that starts the 1010 Murals."
   - q: "What is missable in Chapter 1 of GTA 6?"
-    a: "The five magazines in Jason's house, the balcony meditation with Lucia, Shirley's two optional jobs, Clock Out (if you turn Lucia's call down or miss her 4 PM deadline), Donnie's H&L .38 and any cash you carry. Recalibration is the point of no return, so save and bank your money before it."
+    a: "The five magazines in Jason's house, Shirley's two optional jobs, Clock Out (if you turn Lucia's call down or miss her 4 PM deadline), Donnie's H&L .38 and any cash you carry. Recalibration is the point of no return, so save and bank your money before it."
   - q: "Which collectibles are missable in GTA 6?"
-    a: "The ones inside homes you leave: five magazines at Jason's house (Chapter 1), two magazines and two collectible cards at the Starlet Motel (Chapter 2) and two magazines at the Bayside apartment (Chapter 3). The balcony meditation at Jason's house may also be gone after Chapter 1."
+    a: "The ones inside homes you leave: five magazines at Jason's house (Chapter 1), two magazines and two collectible cards at the Starlet Motel (Chapter 2) and two magazines at the Bayside apartment (Chapter 3). The balcony meditation at Jason's house is gone after Chapter 1, but it isn't needed: Learn to Meditate Together replaces it in Chapter 2."
   - q: "Do you lose your money at the end of Chapter 1?"
     a: "You lose the cash you carry. Bank it before Recalibration, ideally at least $5,000 in Family Savings."
   - q: "What is missable in Chapter 4 of GTA 6?"
@@ -44,7 +44,7 @@ sources:
   "meditation-spots": "Meditation",
   "shirley-rum": "Optional job", "shirley-scooter": "Optional job", "clock-out": "Optional job", "yago-3": "Optional job", "free-call": "Optional job", "bad-driver": "Optional job",
   "donnie-38": "Weapon", "bank-ch1": "Cash", "bank-ch2": "Cash", "motel": "Home",
-  "pool-delights": "Activity", "halifax": "Choice"
+  "pool-delights": "Activity", "halifax": "Choice", "1010-post": "Activity"
 } %}
 These are the things in GTA 6 that are gone once you move past a certain point. Each chapter below lists them in the order you meet them, with the last mission you can safely play first. For the whole game in order, use the [100% route](/guides/100-percent-route/); this page is the same warnings with everything else taken out.
 

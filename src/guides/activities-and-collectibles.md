@@ -78,7 +78,7 @@ Jason and Lucia can meditate at set spots around Leonida. There are **18**. The 
 
 You can meditate more than once, and Jason and Lucia can both meditate at the same spot. The **Fast Forward** cheat unlocks after 50 meditations. Your count is under Progress, Collections, Exploration, Meditations.
 
-> **Watch out:** Lucia offers a meditation at Jason's house during Chapter 1, and it doesn't come back later. It may count toward the trophy, so accept it if she asks.
+> **Note:** Lucia offers a meditation at Jason's house in Chapter 1. It isn't needed for the trophy. If you skip it, Learn to Meditate Together is marked in Chapter 2 once you can play both Jason and Lucia; do it, because it opens the other spots.
 
 <h2 id="collectible-cards">Collectible cards</h2>
 

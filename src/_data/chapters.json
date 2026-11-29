@@ -15,7 +15,7 @@
       "before": [
         "Make a manual save in a slot of its own before Recalibration, and keep it.",
         "Bank the cash you carry; money in your pocket is lost. Family Savings is the safe place for it.",
-        "Read the five magazines in Jason's house and do the balcony meditation with Lucia while you still live there.",
+        "Read the five magazines in Jason's house while you still live there.",
         "Do Shirley's two jobs and, if Lucia calls, Clock Out before her 4 PM deadline."
       ],
       "faq": [
@@ -29,7 +29,7 @@
         },
         {
           "q": "What can you miss in Chapter 1?",
-          "a": "The five magazines in Jason's house, the balcony meditation, Shirley's two jobs, Clock Out, Donnie's revolver in Don Gone and any cash you haven't banked. [All Chapter 1 missables](/guides/missables/#chapter-1)."
+          "a": "The five magazines in Jason's house, Shirley's two jobs, Clock Out, Donnie's revolver in Don Gone and any cash you haven't banked. [All Chapter 1 missables](/guides/missables/#chapter-1)."
         }
       ]
     },
@@ -76,6 +76,7 @@
       "end": "The Cartel Heist is the last mission. The Bayside apartment is no longer home once the chapter ends.",
       "before": [
         "Read the two magazines in the Bayside apartment before the chapter ends.",
+        "Open the 1010 Snapmatic post and photograph the five 1010 murals before Sinfrontera National Bank.",
         "Keep the crates from Company Property and plant every charge you can in Hidden Charges: each one adds time to The Cartel Heist.",
         "Make a manual save in its own slot before The Cartel Heist."
       ],
@@ -90,7 +91,7 @@
         },
         {
           "q": "What can you miss in Chapter 3?",
-          "a": "The two magazines in the Bayside apartment. [All Chapter 3 missables](/guides/missables/#chapter-3)."
+          "a": "The two magazines in the Bayside apartment, and the 1010 Snapmatic post that starts the 1010 Murals (gone once the Cartel Heist build-up starts). [All Chapter 3 missables](/guides/missables/#chapter-3)."
         }
       ]
     },
