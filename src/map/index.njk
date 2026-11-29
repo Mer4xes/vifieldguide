@@ -10,12 +10,12 @@ updated: 2026-11-18
     <p class="kicker">The world</p>
     <h1>Leonida</h1>
     <p class="tagline">GTA 6 takes place across the state of Leonida, with Vice City at its centre. Rockstar has named six regions so far.</p>
-    <div class="chips"><span class="chip ok dot">Regions confirmed by Rockstar</span>{% if mapBase %}<a class="chip plain" href="#pin-map">Interactive map</a>{% endif %}<a class="chip plain" href="#tracker">Collection tracker</a><a class="chip plain" href="#regions">Region checklist</a></div>
+    <div class="chips"><span class="chip ok dot">Regions confirmed by Rockstar</span>{% if mapBase and site.mapLive %}<a class="chip plain" href="#pin-map">Interactive map</a>{% endif %}<a class="chip plain" href="#tracker">Collection tracker</a><a class="chip plain" href="#regions">Region checklist</a></div>
   </div>
 </header>
 
 {%- if mapBase %}
-<section class="sec" id="pin-map">
+<section class="sec" id="pin-map"{% if not site.mapLive %} hidden{% endif %}>
   <div class="wrap lmap-wrap">
     <p class="kicker">Interactive map</p>
     <h2 class="sec-h">Every pin in Leonida</h2>
@@ -47,8 +47,13 @@ updated: 2026-11-18
       </div>
       <p class="fig-credit">Map: the in-game map of GTA 6, Rockstar Games. Pins placed by the guide.</p>
     </div>
+    {%- if site.mapLive %}
     <script src="/assets/vendor/leaflet/leaflet.js?v=1.9.4" defer></script>
     <script src="/assets/map.js?v={{ site.buildId }}" defer></script>
+    {%- else %}
+    {#- Not live yet (site.mapLive): the section stays hidden and nothing is loaded unless the address has ?preview=1 or ?edit=1. #}
+    <script>(function(){if(!/[?&](preview|edit)=1/.test(location.search))return;document.getElementById("pin-map").hidden=false;["/assets/vendor/leaflet/leaflet.js?v=1.9.4","/assets/map.js?v={{ site.buildId }}"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})})()</script>
+    {%- endif %}
   </div>
 </section>
 {%- endif %}
@@ -148,7 +153,7 @@ updated: 2026-11-18
   </div>
 </section>
 
-{%- if not mapBase %}
+{%- if not (mapBase and site.mapLive) %}
 <section class="sec">
   <div class="wrap">
     <div class="empty">

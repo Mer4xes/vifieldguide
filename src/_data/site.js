@@ -65,5 +65,9 @@ export default {
   disclaimer:
     "Unofficial fan guide. Grand Theft Auto and GTA VI are trademarks of Rockstar Games / Take-Two Interactive. This site is not affiliated with or endorsed by them. Artwork and most screenshots are official Rockstar Games media; collectible location shots are captured in-game by the guide.",
 
+  // Interactive map on /map/: false keeps it hidden from visitors (Hauk still reaches it with /map/?preview=1
+  // or /map/?edit=1). Set to true when the map is ready to go live.
+  mapLive: false,
+
   buildId: Date.now().toString(36),
 };

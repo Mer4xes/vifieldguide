@@ -6,6 +6,6 @@
   {%- endfor %}
 </div>
 {%- endif %}
-{%- if mapBase and i.pin %}
+{%- if mapBase and site.mapLive and i.pin %}
 <a class="more onmap" href="/map/#pin={{ i.pin }}">Show on the map →</a>
 {%- endif %}
