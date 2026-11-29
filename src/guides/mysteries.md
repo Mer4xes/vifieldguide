@@ -8,7 +8,7 @@ summary: The alien secret from the roadside abduction to the rescue, step by ste
 order: 4
 glow: violet
 spoilerFree: true
-updated: 2026-11-25
+updated: 2026-11-30
 image: /assets/img/full/grassrivers-08.webp
 facts:
   - { k: Parts, v: "3", status: Reported }
@@ -36,7 +36,7 @@ faq:
   - q: "Which trophy do you get for the UFO in GTA 6?"
     a: "The Truth Is Out There, a hidden bronze trophy. It pops when you're abducted at the end of the first part, so you don't need the dream or the rescue for it."
   - q: "Is the Skunk Ape real in GTA 6?"
-    a: "It's a strand of night jobs for Kirk, a cryptid hunter in the Mariana County swamps. Look for his flyers around Hamlet in Chapter 1. The third job, from Chapter 2, is for Lucia only, and the strand counts toward Strangers & Freaks."
+    a: "It's a strand of night jobs for Kirk, a cryptid hunter in the Mariana County swamps. Look for his flyers around Hamlet in Chapter 1. The third job comes in Chapter 2, and the strand counts toward Strangers & Freaks."
 sources:
   - { label: "GamesRadar: How to get abducted and find aliens in GTA 6", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-alien-mission-abduction/", note: "Read Nov 25, 2026 (published Nov 25). Port Gellhorn, night; car with doors open and lights flashing; trail of clothes, Focus; return to the woman's car = abduction; same character sleeps for the dream (a day or two); egg room crouched; solar system, Earth shows the place; keypad code from the lines, random per player (author 3214); light panel, each button cycles the lights either side (author: green); left milk, right machine, middle kills; radio tower just above Shoeless Keys, ram the gate, door round the side, stairs, keypad, lift, tape on the table; full health before picking the alien up (poison gas), run to the lift; permanent health, stamina, focus; car impounded at the police station nearest home. Trusted source." }
   - { label: "Game Rant: abduction + alien rescue (two pages)", url: "https://gamerant.com/gta-6-aliens-mysterious-location-area-51-code/", note: "Read Nov 25, 2026 (Nov 19). Also /gta-6-ufo-aliens-location-truth-is-out-there-trophy/. East Port Gellhorn, Kelly County, ~2 AM; trophy The Truth Is Out There; wake 3 days later, partner calls; white room, black door; egg room crouch, stay left; count the lines; panel 'blue' and 4-3-4-3-1 (not used: GamesRadar says green and random); south of Hamlet; ram gate; gas, run to the lift; health/stamina/focus; soldiers, UFO destroys them, thanks; no sci-fi weapons. Playnews' page is a translation of the same text (not counted)." }
