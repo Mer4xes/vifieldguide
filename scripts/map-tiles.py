@@ -11,8 +11,8 @@ rockstargames.com/VI). Pins are stored in percent of this image, so if you ever 
 a new version with another --crop, every pin in src/_data/mapPins.json moves: keep
 the crop the same, or re-place the pins.
 """
-import argparse, json, math, os, shutil, time
-from PIL import Image
+import argparse, io, json, math, os, shutil, time
+from PIL import Image, ImageCms
 
 Image.MAX_IMAGE_PIXELS = None
 TILE = 512
@@ -25,7 +25,13 @@ ap.add_argument("--crop", help="left,top,right,bottom in pixels of the original,
 ap.add_argument("--quality", type=int, default=80)
 a = ap.parse_args()
 
-im = Image.open(a.image).convert("RGB")
+im = Image.open(a.image)
+if im.mode == "CMYK" and im.info.get("icc_profile"):
+    # Rockstar's print file is CMYK; a plain convert() gives neon colours, so go through its own profile.
+    im = ImageCms.profileToProfile(
+        im, ImageCms.ImageCmsProfile(io.BytesIO(im.info["icc_profile"])), ImageCms.createProfile("sRGB"),
+        outputMode="RGB", renderingIntent=ImageCms.Intent.RELATIVE_COLORIMETRIC, flags=ImageCms.Flags.BLACKPOINTCOMPENSATION)
+im = im.convert("RGB")
 if a.crop:
     im = im.crop(tuple(int(v) for v in a.crop.split(",")))
 if max(im.size) > a.max:

@@ -23,8 +23,8 @@
   /* ----- the map ----- */
   var Z = base.maxZoom;
   var map = L.map($(".lmap-canvas"), {
-    crs: L.CRS.Simple, attributionControl: false, zoomSnap: 0.25, zoomDelta: 0.5, wheelPxPerZoomLevel: 90,
-    maxZoom: Z + 1, renderer: L.canvas({ tolerance: 10, padding: 0.4 }), maxBoundsViscosity: 0.85,
+    crs: L.CRS.Simple, attributionControl: false, zoomSnap: 1, zoomDelta: 1, wheelPxPerZoomLevel: 90, // whole zoom levels only: in-between levels show seams between tiles
+    maxZoom: Z + 2, renderer: L.canvas({ tolerance: 10, padding: 0.4 }), maxBoundsViscosity: 0.85,
   });
   var at = function (xy) { return map.unproject([xy[0] / 100 * base.w, xy[1] / 100 * base.h], Z); };
   var toXY = function (ll) { var p = map.project(ll, Z); return [+(p.x / base.w * 100).toFixed(3), +(p.y / base.h * 100).toFixed(3)]; };
@@ -32,8 +32,11 @@
   L.tileLayer(base.path + "{z}/{x}/{y}.webp?v=" + base.v, {
     tileSize: base.tile, minNativeZoom: 0, maxNativeZoom: Z, bounds: bounds, noWrap: true, keepBuffer: 3,
   }).addTo(map);
-  map.fitBounds(bounds);
-  map.setMinZoom(map.getBoundsZoom(bounds) - 0.5);
+  // Open at the largest whole zoom level where most of the map's width still fits.
+  var z0 = 0;
+  while (z0 < Z && base.w / Math.pow(2, Z - z0 - 1) * 0.8 <= map.getSize().x) z0++;
+  map.setView(at([50, 50]), z0);
+  map.setMinZoom(0);
   map.setMaxBounds(bounds.pad(0.25));
 
   var cats = {}, items = [], byKey = {}, markers = {}, current = null, placing = null;
@@ -65,7 +68,7 @@
       }
       if (current === it.k) m.bringToFront();
     });
-    count.textContent = shown ? found + " of " + shown + " found" : "No pins in view";
+    count.textContent = shown ? found + " of " + shown + " found" : root.classList.contains("is-empty") ? "" : "No pins in view";
     all(".lmap-chip").forEach(function (b) { b.setAttribute("aria-pressed", view.off[b.getAttribute("data-cat")] ? "false" : "true"); });
     var hf = $("[data-hide-found]"); if (hf) hf.setAttribute("aria-pressed", view.hideFound ? "true" : "false");
   }

@@ -1444,7 +1444,7 @@ html.hide-ahead .mrow.chm:not(.is-done):not(.is-next) .chm-sum{filter:blur(6px)}
 .lmap-tool[aria-pressed="true"]{background:var(--fg);border-color:var(--fg);color:var(--ink)}
 .lmap.is-empty .lmap-tool{display:none}
 .lmap-stage{position:relative;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#06040a}
-.lmap .lmap-canvas{height:min(74vh,760px);min-height:420px;background:#06040a;font-family:var(--body);z-index:0}
+.lmap .lmap-canvas{height:min(82vh,860px);min-height:420px;background:#06040a;font-family:var(--body);z-index:0}
 .lmap.is-placing .lmap-canvas{cursor:crosshair}
 .lmap-canvas .leaflet-control-zoom{border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:none}
 .lmap-canvas .leaflet-control-zoom a{background:var(--surface);color:var(--fg);border-bottom-color:var(--line);width:36px;height:36px;line-height:36px}
