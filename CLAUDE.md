@@ -49,8 +49,9 @@ Besides adding facts, look for one or two concrete improvements per run and ship
 - New guide or section: link it from the matching row.
 - Challenges: 70 stay placed and 10 stay in `skip`. Move a row when we learn that what it needs opens earlier or later. Placement stays labelled as our suggestion.
 - Hidden trophies are not named on the route.
+- **Collectibles near where things start or end (Hauk, Nov 29; a habit for every run):** whenever a mission, optional job or strand step starts or ends at a place where we have mapped collectibles (cards, hoops, flamingos, WAiNK scans, magazines, styles, meditation spots and so on), give its route row a `"near": ["<type-slug>:<id>", ...]` list so they show under "While you're here" with shared ticks. Do this both when a new row or a new collectible comes in, and when a run learns where a mission starts or ends. Only pair items whose where-line (or a source, or Hauk's own words) ties them to that place, never a guess from the area name alone; if the place itself needs explaining, add a short line to the row's text too (as on Find the Lost Drugs). Mention the new pairings in the report.
 
-Before pushing, do a route pass: go through the run's diff and ask of each change "does the route say this?". Then rebuild and look at the route page. In the report to Hauk, list the route changes, or say that none were needed.
+Before pushing, do a route pass: go through the run's diff and ask of each change "does the route say this?" and "is there anything mapped where this starts or ends?". Then rebuild and look at the route page. In the report to Hauk, list the route changes, or say that none were needed.
 
 ## Editorial rules (non-negotiable)
 - No leaks, no datamined content before launch, no guessing. If a fact is not cross-checked, leave it out.
