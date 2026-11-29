@@ -1060,6 +1060,30 @@
           "area": "Key Lento",
           "where": "In the fenced basketball court behind the Crastenburg Hotel on Surfside Dr, on the ground in a corner.",
           "set": "Liberty City Penetrators"
+        },
+        {
+          "id": "pounders-goldbart-silver",
+          "name": "Maximus Goldbart (Silver)",
+          "county": "mariana-county",
+          "area": "Goose Key",
+          "where": "On the screened porch of the house across the street from the Cangrejo St dead-end hoop by the docks, on the TV table.",
+          "set": "Los Santos Pounders"
+        },
+        {
+          "id": "hooker-beverly-gold",
+          "name": "Beverly (Gold)",
+          "county": "mariana-county",
+          "area": "Riquezas Keys",
+          "where": "On a small island in the northern part of the Riquezas Keys, on the ground next to a sun lounger.",
+          "set": "America's Next Top Hooker"
+        },
+        {
+          "id": "hearts-pricilla-pace",
+          "name": "Pricilla Pace",
+          "county": "mariana-county",
+          "area": "Permit Keys",
+          "where": "Next to the little pier at the Beach Party Site on the central island.",
+          "set": "Jack of Hearts Dancers"
         }
       ],
       "sources": [
@@ -1101,6 +1125,11 @@
         {
           "label": "Hauk (in-game, Nov 29, 2026)",
           "note": "Primary source. Yellow boxes hold random cards: sometimes the same card, sometimes another, sometimes none. Only cards lying loose in the world are fixed for everyone. He believes this holds for all yellow boxes but can't fully confirm it. Applied to the rows whose where-line says yellow box (box: true): wrestling-11, hooker-1-alt, delights-5, delights-5-alt, delights-harley-kl, delights-nevaeh-kl. Plain 'phone box' rows (hooker-1, swingers-2) are unchanged. Next: report a fixed loose spot if one turns up for a box-only card, or whether some cards only come from the random box pool. Later the same day: in a second save file the Badger R&D Tower phone box gave Nevaeh instead of Harley, so the yellow phone boxes are random too. swingers-2 and hooker-1 now marked box: true."
+        },
+        {
+          "label": "Hauk's own in-game captures and notes (Nov 29, Keys round)",
+          "url": "",
+          "note": "Primary source: Hauk's captures (Google Drive folder 'bilder', 88 files) and his own location notes for Abismo Key, Maroon Key, Goose Key, Permit Keys, Shoeless Keys, Riquezas Keys and the sea around the Keys. Where-lines for new rows use his words. New rows: pounders-goldbart-silver, hooker-beverly-gold, hearts-pricilla-pace (colour not shown in his capture)."
         }
       ],
       "faq": [
@@ -1569,7 +1598,8 @@
           "county": "mariana-county",
           "area": "Mile Zero Air Station",
           "set": "Curiosities",
-          "n": 25
+          "n": 25,
+          "where": "A meteorite lies right next to the carcass, near the water."
         },
         {
           "id": "curiosity-26",
@@ -1918,6 +1948,11 @@
           "label": "Push Square: sculpture, curiosity and Peewees billboard pages",
           "url": "https://www.pushsquare.com/guides/gta-6-peewees-billboard-locations-and-grand-prize-puzzle-solution",
           "note": "Trusted. Read Nov 26, 2026 (sculptures and curiosities modified Nov 21, 12 each; Peewees published Nov 21). Where-lines added for sculpture 4 and curiosities 4, 6, 8, 16, 20, 23, 24, 30, 32; the four Peewees billboards are new rows. Hunt starts from Mr Enigma's sponsored Snapmatic post; reward is a Peewees T-shirt and cap. Push Square puts Dead Sharks and the Noflusher Homestead in Grassrivers, PowerPyx in Wetman Bay: area kept as PowerPyx."
+        },
+        {
+          "label": "Hauk's own in-game captures and notes (Nov 29, Keys round)",
+          "url": "",
+          "note": "Primary source: Hauk's captures (Google Drive folder 'bilder', 88 files) and his own location notes for Abismo Key, Maroon Key, Goose Key, Permit Keys, Shoeless Keys, Riquezas Keys and the sea around the Keys. Where-lines for new rows use his words. curiosity-25: meteorite next to the carcass (his words)."
         }
       ],
       "updated": "2026-11-26"
@@ -3072,6 +3107,27 @@
           "county": "mariana-county",
           "area": "Grassrivers",
           "where": "In the Burned Houses search zone of the optional job [Find the Lost Drugs](/guides/optional-jobs/#lost-drugs), at the spot where men turn up by boat and attack. Shoot it while you're there for Donnie's packages."
+        },
+        {
+          "id": "goose-key-shed",
+          "name": "Abandoned shed",
+          "county": "mariana-county",
+          "area": "Goose Key",
+          "where": "Inside a small abandoned shed down by the water."
+        },
+        {
+          "id": "goose-key-pool",
+          "name": "Pool by the shed",
+          "county": "mariana-county",
+          "area": "Goose Key",
+          "where": "Right outside the abandoned shed, in the small pool next to the excavators."
+        },
+        {
+          "id": "permit-keys-beach-party",
+          "name": "Beach Party Site house",
+          "county": "mariana-county",
+          "area": "Permit Keys",
+          "where": "Outside the house southwest of the Beach Party Site, on the central island."
         }
       ],
       "sources": [
@@ -3103,6 +3159,11 @@
         {
           "label": "Hauk (in-game, Nov 29, 2026)",
           "note": "Primary source, his own words: in Find the Lost Drugs (four swamp zones), Burned Houses zone, a Cocaine Flamingo at the spot where men arrive by boat and attack. Area set to Grassrivers (the Mariana County swamps)."
+        },
+        {
+          "label": "Hauk's own in-game captures and notes (Nov 29, Keys round)",
+          "url": "",
+          "note": "Primary source: Hauk's captures (Google Drive folder 'bilder', 88 files) and his own location notes for Abismo Key, Maroon Key, Goose Key, Permit Keys, Shoeless Keys, Riquezas Keys and the sea around the Keys. Where-lines for new rows use his words. New rows: goose-key-shed, goose-key-pool, permit-keys-beach-party."
         }
       ]
     },
@@ -3341,7 +3402,8 @@
           "name": "Downed Private Jet",
           "county": "mariana-county",
           "area": "Around the Keys",
-          "set": "Wrecks"
+          "set": "Wrecks",
+          "where": "A meteorite lies inside the back part of the plane."
         },
         {
           "id": "coral-farm",
@@ -3409,7 +3471,8 @@
           "name": "Burg Facility 5",
           "county": "mariana-county",
           "area": "Around the Keys",
-          "set": "Burg facilities"
+          "set": "Burg facilities",
+          "where": "East of the Wrecked Submarine. Swim in under the BURG sign through the small entrance. The computer inside gives you the safe code for Burg Facility 1 (**80085**), and a meteorite lies to the right of it, next to some mushrooms."
         },
         {
           "id": "passenger-jet",
@@ -3584,6 +3647,11 @@
           "label": "Tech4Gamers + Game-Checklists (cross-check)",
           "url": "https://game-checklists.com/gta6/underwater-discoveries-checklist/",
           "note": "Read Nov 26, 2026 (both updated Nov 25); also https://gta.tech4gamers.com/gta-6/collectibles/underwater-discoveries/. Agree on: Burg 2 east of Little Hardin Island, Burg 3 west of Wild Hog Point, Selfie Circle off Port Gellhorn, Kraken SE of Gloriana Key, three Mariana Burg spots (only T4G numbers them, so numbers not assigned), Ocio east of Key Lento, kind groups 6/5/13/9. Left out: safe code 80085 and meteorite (wording shared, gta6bugs derivative), T4G's Burg numbering for 1/4/5."
+        },
+        {
+          "label": "Hauk's own in-game captures and notes (Nov 29, Keys round)",
+          "url": "",
+          "note": "Primary source: Hauk's captures (Google Drive folder 'bilder', 88 files) and his own location notes for Abismo Key, Maroon Key, Goose Key, Permit Keys, Shoeless Keys, Riquezas Keys and the sea around the Keys. Where-lines for new rows use his words. burg-5 where-line (east of the Wrecked Submarine, safe code 80085, meteorite) and private-jet meteorite are his words. Meteorite shots use the extra '-meteorite.webp' slot."
         }
       ],
       "updated": "2026-11-26",
@@ -3902,6 +3970,13 @@
           "county": "mariana-county",
           "area": "Key Lento",
           "where": "In Brian's office at the marina."
+        },
+        {
+          "id": "remote-strike-goose",
+          "name": "Remote Strike (Goose Key)",
+          "county": "mariana-county",
+          "area": "Goose Key",
+          "where": "Outside the bar at the pier, on a table by the waterfront."
         }
       ],
       "sources": [
@@ -3934,6 +4009,11 @@
           "label": "PowerPyx + Push Square: titles have more than one location",
           "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
           "note": "Re-read Nov 27, 2026. Both say most titles can be read in several places and that missable spots can be bypassed elsewhere; neither lists the Key Lento spots Hauk captured for Dicked Down Deep in Space, Passion B.C. and The Cowboy's Prayer, so those where-lines describe his photos. Push Square puts The Cowboy's Prayer at the Grayson Motel reception (PowerPyx: building north of Taco Bomb): different spots for the same title."
+        },
+        {
+          "label": "Hauk's own in-game captures and notes (Nov 29, Keys round)",
+          "url": "",
+          "note": "Primary source: Hauk's captures (Google Drive folder 'bilder', 88 files) and his own location notes for Abismo Key, Maroon Key, Goose Key, Permit Keys, Shoeless Keys, Riquezas Keys and the sea around the Keys. Where-lines for new rows use his words. New row: remote-strike-goose (second spot for a title already listed)."
         }
       ]
     },
@@ -3998,6 +4078,13 @@
           "area": "North Kelly County",
           "who": "Lucia",
           "where": "Hoffman Observatory, the same magazine on the mattress as The Tower Tarot."
+        },
+        {
+          "id": "freedom-raft",
+          "name": "The Freedom Raft (tattoo)",
+          "county": "mariana-county",
+          "area": "Permit Keys",
+          "where": "Just north of the little pier at the Beach Party Site, on a raised wooden platform with magazines and chairs. Scan the magazine on the floor."
         }
       ],
       "sources": [
@@ -4010,6 +4097,11 @@
           "label": "Push Square: Magazine Style Locations (WIP)",
           "url": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations",
           "note": "Trusted. Read Nov 27, 2026 (published Nov 26 17:55 UTC). 13 Jason + 15 Lucia + 17 magazine tattoos = 45 magazine styles. Six entries: Red Braided Cornrows Top Knot, Square Goatee, Sunset Blush, Pop Star, The Tower Tarot, The High Priestess Tarot. Square Goatee and Sunset Blush match Hauk's captures; Game Rant agrees on the Square Goatee trailer. Prices left out."
+        },
+        {
+          "label": "Hauk's own in-game captures and notes (Nov 29, Keys round)",
+          "url": "",
+          "note": "Primary source: Hauk's captures (Google Drive folder 'bilder', 88 files) and his own location notes for Abismo Key, Maroon Key, Goose Key, Permit Keys, Shoeless Keys, Riquezas Keys and the sea around the Keys. Where-lines for new rows use his words. New row: freedom-raft (who can use it is not known yet)."
         }
       ]
     },
@@ -4209,10 +4301,17 @@
         },
         {
           "id": "mar-yellow-beach-house",
-          "name": "Yellow beach house",
+          "name": "Dockside dead end, yellow house",
           "county": "mariana-county",
-          "area": "Around Mariana County",
-          "where": "At the edge of the driveway of a small yellow beach house."
+          "area": "Goose Key",
+          "where": "At the edge of the driveway of the small yellow beach house, the first house on the right at the dead end by the docks."
+        },
+        {
+          "id": "goose-cangrejo",
+          "name": "Cangrejo St dead end",
+          "county": "mariana-county",
+          "area": "Goose Key",
+          "where": "At the other dead end by the same docks, on Cangrejo St, by the stilt house with the raised patio."
         },
         {
           "id": "mar-resort-pool",
@@ -4764,6 +4863,11 @@
           "label": "Hauk's own in-game captures (Nov 26-27)",
           "url": "",
           "note": "Primary source: Hauk photographed these himself in Key Lento (map, place, close-up in src/assets/img/shots/col/). New rows from them: kl-waterfront-court. Where-lines describe what the captures show; the maps carry no street names."
+        },
+        {
+          "label": "Hauk's own in-game captures and notes (Nov 29, Keys round)",
+          "url": "",
+          "note": "Primary source: Hauk's captures (Google Drive folder 'bilder', 88 files) and his own location notes for Abismo Key, Maroon Key, Goose Key, Permit Keys, Shoeless Keys, Riquezas Keys and the sea around the Keys. Where-lines for new rows use his words. mar-yellow-beach-house matched to his Goose Key hoop 1 (yellow house, hoop at the drive edge) and moved to Goose Key; goose-cangrejo is his hoop 2. Mariana now lists 19 against the game's 18, so one 'Around Mariana County' row is probably the same hoop as goose-cangrejo: ask Hauk which."
         }
       ],
       "updated": "2026-11-26"

@@ -30,7 +30,7 @@ export default function () {
   // Hauk's own in-game shots: src/assets/img/shots/col/<type>/<id>-map|place|close.webp.
   // An item gets `shots` (in that order) for the files that exist; nothing to edit in the data.
   const shotDir = new URL("../assets/img/shots/col/", import.meta.url);
-  const SHOTS = [["map", "Map"], ["place", "Where it is"], ["close", "Close-up"]];
+  const SHOTS = [["map", "Map"], ["place", "Where it is"], ["close", "Close-up"], ["meteorite", "Meteorite"]];
   // Items with a pin on the interactive map get `pin` (their tick key), for "Show on the map" links.
   const mapPins = JSON.parse(fs.readFileSync(new URL("./mapPins.json", import.meta.url), "utf8")).pins || {};
   const withShots = (type, it0) => {
