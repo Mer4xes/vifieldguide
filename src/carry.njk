@@ -1,0 +1,18 @@
+---
+permalink: /carry/index.html
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>VI Field Guide</title></head><body>
+{#- Bridge for progress saved on www.vifieldguide.com before www started redirecting (Nov 29).
+    vifieldguide.com loads this in a hidden iframe on www; it hands the old ticks to the parent page, which merges them.
+    The www redirect rule in Cloudflare skips /carry/ so this page can still run on www. -#}
+<script>
+(function () {
+  if (location.hostname !== "www.vifieldguide.com" || window.parent === window) return;
+  var keys = ["vfg.progress.v1", "vfg.counts.v1", "vfg.prefs.v1", "vfg.route.v1"], data = {};
+  try { keys.forEach(function (k) { var v = localStorage.getItem(k); if (v != null) data[k] = v; }); } catch (e) { data = null; }
+  parent.postMessage({ vfgCarry: 1, data: data }, "https://vifieldguide.com");
+})();
+</script>
+</body></html>

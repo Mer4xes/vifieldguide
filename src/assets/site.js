@@ -860,3 +860,43 @@ document.addEventListener("click", (e) => {
   });
   build();
 })();
+
+// Progress saved on www.vifieldguide.com before www began redirecting here (Nov 29): fetch it once
+// from the /carry/ bridge on www and merge it in. Same site, so the browser shares www's storage with the iframe.
+(() => {
+  if (location.hostname !== "vifieldguide.com") return;
+  const DONE = "vfg.carried.v1", WWW = "https://www.vifieldguide.com";
+  try { if (localStorage.getItem(DONE)) return; } catch (e) { return; }
+  const frame = document.createElement("iframe");
+  frame.src = WWW + "/carry/";
+  frame.hidden = true; frame.tabIndex = -1; frame.title = "";
+  frame.setAttribute("aria-hidden", "true");
+  const json = (s) => { try { const v = JSON.parse(s || "{}"); return v && typeof v === "object" ? v : {}; } catch (e) { return {}; } };
+  const stop = () => { window.removeEventListener("message", got); frame.remove(); };
+  const got = (e) => {
+    if (e.origin !== WWW || !e.data || e.data.vfgCarry !== 1) return;
+    stop();
+    const d = e.data.data;
+    if (!d) return; // www storage unreadable this time; try again on the next visit
+    let added = 0;
+    try {
+      const ticks = json(localStorage.getItem("vfg.progress.v1")), old = json(d["vfg.progress.v1"]);
+      Object.keys(old).forEach((k) => { if (old[k] && !ticks[k]) { ticks[k] = old[k]; added++; } });
+      const counts = json(localStorage.getItem("vfg.counts.v1")), oc = json(d["vfg.counts.v1"]);
+      Object.keys(oc).forEach((k) => { if ((oc[k] | 0) > (counts[k] | 0)) { counts[k] = oc[k] | 0; added++; } });
+      const prefs = json(localStorage.getItem("vfg.prefs.v1")), op = json(d["vfg.prefs.v1"]);
+      Object.keys(op).forEach((k) => { if (!(k in prefs)) prefs[k] = op[k]; });
+      if (added) {
+        localStorage.setItem("vfg.progress.v1", JSON.stringify(ticks));
+        localStorage.setItem("vfg.counts.v1", JSON.stringify(counts));
+      }
+      localStorage.setItem("vfg.prefs.v1", JSON.stringify(prefs));
+      if (d["vfg.route.v1"] != null && localStorage.getItem("vfg.route.v1") == null) localStorage.setItem("vfg.route.v1", d["vfg.route.v1"]);
+      localStorage.setItem(DONE, String(Date.now()));
+    } catch (e) { return; }
+    if (added) location.reload();
+  };
+  window.addEventListener("message", got);
+  const go = () => { document.body.appendChild(frame); setTimeout(stop, 15000); };
+  if (document.body) go(); else document.addEventListener("DOMContentLoaded", go);
+})();
