@@ -52,17 +52,21 @@ export default function () {
   }));
   // Checklists by in-game county: every mapped item of every set, in county order.
   const counties = JSON.parse(fs.readFileSync(new URL("./counties.json", import.meta.url), "utf8"));
-  collectibles.counties = counties.map((c, i) => {
-    const items = collectibles.types.flatMap((t) =>
+  const buildCounties = (types) => counties.map((c, i) => {
+    const items = types.flatMap((t) =>
       t.items.filter((it) => it.county === c.slug).map((it) => ({ ...it, type: t.slug, typeName: t.name })));
     const areas = [...new Set([...(c.areas || []), ...items.map((it) => it.area)])]
       .map((a) => ({ name: a, items: items.filter((it) => it.area === a) }))
       .filter((a) => a.items.length);
-    const byType = collectibles.types
+    const byType = types
       .map((t) => ({ slug: t.slug, name: t.name, count: items.filter((it) => it.type === t.slug).length }))
       .filter((t) => t.count);
     return { ...c, order: i + 1, items, areas, byType };
   });
+  collectibles.counties = buildCounties(collectibles.types);
+  // The 100% route folds in each county's list without types marked "route": false
+  // (big reward-only sets such as Ahol Street Art, which aren't part of 100%).
+  collectibles.routeCounties = buildCounties(collectibles.types.filter((t) => t.route !== false));
   // Type pages: items grouped by county, plus one last group for items with no county yet
   // (e.g. city hoops a source lists only as "Vice-Dale", which covers three of our counties).
   for (const t of collectibles.types) {

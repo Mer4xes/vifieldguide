@@ -1122,6 +1122,7 @@
         "Open WAiNK on your phone, point it at the spot and scan.",
         "There are **31 landmarks**, **35 curiosities**, **23 sculptures** and **4 Peewees billboards**, plus the **No Flusher tags** sprayed around town (utility markings). Any 100 count.",
         "The same app scans cars (for the vehicle count) and posters (for the [unique playlists](/collectibles/unique-playlists/)).",
+        "[Ahol Street Art](/collectibles/ahol-street-art/) is scanned with WAiNK too, but those 112 pieces don't count toward the 100 here.",
         "Track them under Progress, Collections, WAiNK Locations."
       ],
       "items": [
@@ -2013,6 +2014,850 @@
         {
           "q": "What is the reward for the 1010 murals?",
           "a": "The Southside Storage garage at the south tip of Salton. Enter 1010 on the keypad; the 1010 Cheetah is inside."
+        }
+      ]
+    },
+    {
+      "slug": "ahol-street-art",
+      "name": "Ahol Street Art",
+      "extra": true,
+      "route": false,
+      "seoTitle": "GTA 6 Ahol Street Art: All 112 Geographies of Trash Scans by Area",
+      "description": "All 112 Ahol Street Art pieces (Geographies of Trash) in GTA 6: the 11 sets of painted trash, how to find and WAiNK-scan them, every piece by area in Vice City and Vice Beach, and the Ahol Blista you get for the full set.",
+      "desc": "112 pieces of painted trash with eyes on them, in 11 sets around the city. Scan them all with WAiNK for a one-off Blista.",
+      "total": 112,
+      "unit": "pieces",
+      "reward": "The Ahol Blista, a one-of-a-kind '85 Dinka Blista with Ahol's artwork",
+      "how": [
+        "**What you're looking for:** dumped junk with **eyes painted on it**, the work of the artist Ahol Sniffs Glue: mattresses, tires, wheels, fridges, armchairs, TVs, containers, cones, buckets, pallets and chairs. They sit outside, mostly at street level by the sidewalk.",
+        "**They're all in the city.** Every piece is in Vice City, Vice Beach or the Vice-Dale districts around them. Ocean Beach alone has about a quarter of them, so start there.",
+        "**Listen and feel for them.** When you get close to one, the controller vibrates, a sound plays and a WAiNK notice pops up in the corner.",
+        "**Scan, don't photograph.** Hold **Up** on the d-pad to open WAiNK and scan the piece with **R1/RB**. They are **not** part of the 100 WAiNK scans the 100% checklist and the trophy want.",
+        "**Track them in the menu.** The pause menu shows how many you have under Progress, Collections, Ahol Street Art, but not which ones, and the map lists the category under Exploration, Points of Interest, Ahol Sniffs Glue. Tick them off here so you can see which areas still have pieces left.",
+        "**They aren't part of 100%** and no trophy asks for them. **The reward** for all 112 is the **Ahol Blista**, a one-of-a-kind '85 Dinka Blista with Ahol's artwork on it."
+      ],
+      "items": [
+        {
+          "id": "mattress-133",
+          "name": "Mattress 133",
+          "set": "Mattresses",
+          "county": "vice-dale-county",
+          "area": "Southside"
+        },
+        {
+          "id": "mattress-72",
+          "name": "Mattress 72",
+          "set": "Mattresses",
+          "county": "vice-city",
+          "area": "Tequesta"
+        },
+        {
+          "id": "mattress-433",
+          "name": "Mattress 433",
+          "set": "Mattresses",
+          "county": "vice-dale-county",
+          "area": "Balsero"
+        },
+        {
+          "id": "mattress-252",
+          "name": "Mattress 252",
+          "set": "Mattresses",
+          "county": "vice-city",
+          "area": "Salton"
+        },
+        {
+          "id": "mattress-292",
+          "name": "Mattress 292",
+          "set": "Mattresses",
+          "county": "vice-city",
+          "area": "Little Cuba"
+        },
+        {
+          "id": "mattress-181",
+          "name": "Mattress 181",
+          "set": "Mattresses",
+          "county": "vice-city",
+          "area": "La Perle"
+        },
+        {
+          "id": "mattress-318",
+          "name": "Mattress 318",
+          "set": "Mattresses",
+          "county": "vice-city",
+          "area": "La Perle"
+        },
+        {
+          "id": "mattress-168",
+          "name": "Mattress 168",
+          "set": "Mattresses",
+          "county": "vice-city",
+          "area": "Bayside"
+        },
+        {
+          "id": "mattress-62",
+          "name": "Mattress 62",
+          "set": "Mattresses",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "mattress-74",
+          "name": "Mattress 74",
+          "set": "Mattresses",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "tires-44",
+          "name": "Tires 44",
+          "set": "Tires",
+          "county": "vice-city",
+          "area": "Tequesta"
+        },
+        {
+          "id": "tires-140",
+          "name": "Tires 140",
+          "set": "Tires",
+          "area": "Vice City and Vice-Dale"
+        },
+        {
+          "id": "tires-311",
+          "name": "Tires 311",
+          "set": "Tires",
+          "county": "vice-city",
+          "area": "Downtown"
+        },
+        {
+          "id": "tires-186",
+          "name": "Tires 186",
+          "set": "Tires",
+          "county": "vice-city",
+          "area": "Rockridge"
+        },
+        {
+          "id": "tires-262",
+          "name": "Tires 262",
+          "set": "Tires",
+          "county": "vice-city",
+          "area": "Crosstown"
+        },
+        {
+          "id": "tires-460",
+          "name": "Tires 460",
+          "set": "Tires",
+          "county": "vice-city",
+          "area": "La Perle"
+        },
+        {
+          "id": "tires-51",
+          "name": "Tires 51",
+          "set": "Tires",
+          "county": "vice-city",
+          "area": "La Perle"
+        },
+        {
+          "id": "tires-188",
+          "name": "Tires 188",
+          "set": "Tires",
+          "county": "vice-beach",
+          "area": "Around Vice Beach"
+        },
+        {
+          "id": "wheel-379",
+          "name": "Wheel 379",
+          "set": "Wheels",
+          "county": "vice-city",
+          "area": "Downtown"
+        },
+        {
+          "id": "wheel-498",
+          "name": "Wheel 498",
+          "set": "Wheels",
+          "county": "vice-city",
+          "area": "Little Cuba"
+        },
+        {
+          "id": "wheel-468",
+          "name": "Wheel 468",
+          "set": "Wheels",
+          "county": "vice-city",
+          "area": "Little Cuba"
+        },
+        {
+          "id": "wheel-216",
+          "name": "Wheel 216",
+          "set": "Wheels",
+          "county": "vice-city",
+          "area": "Rockridge"
+        },
+        {
+          "id": "wheel-113",
+          "name": "Wheel 113",
+          "set": "Wheels",
+          "county": "vice-city",
+          "area": "Crosstown"
+        },
+        {
+          "id": "wheel-429",
+          "name": "Wheel 429",
+          "set": "Wheels",
+          "county": "vice-city",
+          "area": "Rockridge"
+        },
+        {
+          "id": "wheel-296",
+          "name": "Wheel 296",
+          "set": "Wheels",
+          "county": "vice-city",
+          "area": "La Perle"
+        },
+        {
+          "id": "wheel-78",
+          "name": "Wheel 78",
+          "set": "Wheels",
+          "county": "vice-city",
+          "area": "Crosstown"
+        },
+        {
+          "id": "wheel-71",
+          "name": "Wheel 71",
+          "set": "Wheels",
+          "county": "vice-city",
+          "area": "La Perle"
+        },
+        {
+          "id": "fridge-199",
+          "name": "Fridge 199",
+          "set": "Fridges",
+          "county": "vice-city",
+          "area": "Peacock Bay"
+        },
+        {
+          "id": "fridge-187",
+          "name": "Fridge 187",
+          "set": "Fridges",
+          "county": "vice-city",
+          "area": "Peacock Bay"
+        },
+        {
+          "id": "fridge-207",
+          "name": "Fridge 207",
+          "set": "Fridges",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "fridge-49",
+          "name": "Fridge 49",
+          "set": "Fridges",
+          "county": "vice-dale-county",
+          "area": "Balsero"
+        },
+        {
+          "id": "fridge-319",
+          "name": "Fridge 319",
+          "set": "Fridges",
+          "county": "vice-city",
+          "area": "Downtown"
+        },
+        {
+          "id": "fridge-442",
+          "name": "Fridge 442",
+          "set": "Fridges",
+          "county": "vice-city",
+          "area": "Crosstown"
+        },
+        {
+          "id": "fridge-136",
+          "name": "Fridge 136",
+          "set": "Fridges",
+          "county": "vice-city",
+          "area": "La Perle"
+        },
+        {
+          "id": "fridge-53",
+          "name": "Fridge 53",
+          "set": "Fridges",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "fridge-25",
+          "name": "Fridge 25",
+          "set": "Fridges",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "armchair-215",
+          "name": "Armchair 215",
+          "set": "Armchairs",
+          "county": "vice-city",
+          "area": "Little Cuba"
+        },
+        {
+          "id": "armchair-487",
+          "name": "Armchair 487",
+          "set": "Armchairs",
+          "county": "vice-city",
+          "area": "Rockridge"
+        },
+        {
+          "id": "armchair-295",
+          "name": "Armchair 295",
+          "set": "Armchairs",
+          "county": "vice-city",
+          "area": "Bayside"
+        },
+        {
+          "id": "armchair-489",
+          "name": "Armchair 489",
+          "set": "Armchairs",
+          "county": "vice-city",
+          "area": "Bayside"
+        },
+        {
+          "id": "armchair-11",
+          "name": "Armchair 11",
+          "set": "Armchairs",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "armchair-251",
+          "name": "Armchair 251",
+          "set": "Armchairs",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "armchair-205",
+          "name": "Armchair 205",
+          "set": "Armchairs",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "tv-422",
+          "name": "TV 422",
+          "set": "TVs",
+          "county": "vice-city",
+          "area": "Tequesta"
+        },
+        {
+          "id": "tv-355",
+          "name": "TV 355",
+          "set": "TVs",
+          "county": "vice-city",
+          "area": "Bayside"
+        },
+        {
+          "id": "tv-317",
+          "name": "TV 317",
+          "set": "TVs",
+          "county": "vice-city",
+          "area": "La Perle"
+        },
+        {
+          "id": "tv-367",
+          "name": "TV 367",
+          "set": "TVs",
+          "county": "vice-city",
+          "area": "Decor District"
+        },
+        {
+          "id": "tv-170",
+          "name": "TV 170",
+          "set": "TVs",
+          "county": "vice-beach",
+          "area": "Washington Beach",
+          "where": "This one may not be there early in the story."
+        },
+        {
+          "id": "tv-458",
+          "name": "TV 458",
+          "set": "TVs",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "tv-240",
+          "name": "TV 240",
+          "set": "TVs",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "tv-121",
+          "name": "TV 121",
+          "set": "TVs",
+          "county": "vice-beach",
+          "area": "Washington Beach"
+        },
+        {
+          "id": "container-54",
+          "name": "Container 54",
+          "set": "Containers",
+          "county": "vice-city",
+          "area": "Tequesta"
+        },
+        {
+          "id": "container-453",
+          "name": "Container 453",
+          "set": "Containers",
+          "county": "vice-city",
+          "area": "Downtown"
+        },
+        {
+          "id": "container-415",
+          "name": "Container 415",
+          "set": "Containers",
+          "county": "vice-city",
+          "area": "Little Cuba"
+        },
+        {
+          "id": "container-451",
+          "name": "Container 451",
+          "set": "Containers",
+          "county": "vice-city",
+          "area": "Downtown"
+        },
+        {
+          "id": "container-73",
+          "name": "Container 73",
+          "set": "Containers",
+          "county": "vice-city",
+          "area": "Bayside",
+          "where": "Once it's scanned, the map marker shows up in the wrong corner of the block."
+        },
+        {
+          "id": "container-97",
+          "name": "Container 97",
+          "set": "Containers",
+          "county": "vice-city",
+          "area": "La Perle"
+        },
+        {
+          "id": "container-338",
+          "name": "Container 338",
+          "set": "Containers",
+          "county": "vice-city",
+          "area": "Stockyard"
+        },
+        {
+          "id": "container-410",
+          "name": "Container 410",
+          "set": "Containers",
+          "county": "vice-city",
+          "area": "Decor District"
+        },
+        {
+          "id": "container-23",
+          "name": "Container 23",
+          "set": "Containers",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "container-290",
+          "name": "Container 290",
+          "set": "Containers",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "container-259",
+          "name": "Container 259",
+          "set": "Containers",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "container-313",
+          "name": "Container 313",
+          "set": "Containers",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "container-474",
+          "name": "Container 474",
+          "set": "Containers",
+          "county": "vice-beach",
+          "area": "Washington Beach"
+        },
+        {
+          "id": "container-211",
+          "name": "Container 211",
+          "set": "Containers",
+          "county": "vice-beach",
+          "area": "Washington Beach"
+        },
+        {
+          "id": "container-241",
+          "name": "Container 241",
+          "set": "Containers",
+          "county": "vice-beach",
+          "area": "Washington Beach"
+        },
+        {
+          "id": "cone-395",
+          "name": "Cone 395",
+          "set": "Cones",
+          "county": "vice-dale-county",
+          "area": "Southside"
+        },
+        {
+          "id": "cone-293",
+          "name": "Cone 293",
+          "set": "Cones",
+          "area": "Vice City and Vice-Dale",
+          "where": "On Starfish Island."
+        },
+        {
+          "id": "cone-163",
+          "name": "Cone 163",
+          "set": "Cones",
+          "county": "vice-city",
+          "area": "Salton"
+        },
+        {
+          "id": "cone-29",
+          "name": "Cone 29",
+          "set": "Cones",
+          "county": "vice-city",
+          "area": "Downtown"
+        },
+        {
+          "id": "cone-12",
+          "name": "Cone 12",
+          "set": "Cones",
+          "county": "vice-city",
+          "area": "Downtown"
+        },
+        {
+          "id": "cone-492",
+          "name": "Cone 492",
+          "set": "Cones",
+          "county": "vice-city",
+          "area": "Downtown"
+        },
+        {
+          "id": "cone-200",
+          "name": "Cone 200",
+          "set": "Cones",
+          "county": "vice-city",
+          "area": "Downtown"
+        },
+        {
+          "id": "cone-399",
+          "name": "Cone 399",
+          "set": "Cones",
+          "county": "vice-city",
+          "area": "Rockridge"
+        },
+        {
+          "id": "cone-246",
+          "name": "Cone 246",
+          "set": "Cones",
+          "county": "vice-city",
+          "area": "Crosstown"
+        },
+        {
+          "id": "cone-183",
+          "name": "Cone 183",
+          "set": "Cones",
+          "county": "vice-city",
+          "area": "La Perle"
+        },
+        {
+          "id": "cone-435",
+          "name": "Cone 435",
+          "set": "Cones",
+          "county": "vice-city",
+          "area": "Decor District"
+        },
+        {
+          "id": "cone-344",
+          "name": "Cone 344",
+          "set": "Cones",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "cone-162",
+          "name": "Cone 162",
+          "set": "Cones",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "buckets-129",
+          "name": "Buckets 129",
+          "set": "Buckets",
+          "county": "vice-city",
+          "area": "Peacock Bay"
+        },
+        {
+          "id": "buckets-304",
+          "name": "Buckets 304",
+          "set": "Buckets",
+          "county": "vice-city",
+          "area": "Salton"
+        },
+        {
+          "id": "buckets-171",
+          "name": "Buckets 171",
+          "set": "Buckets",
+          "county": "vice-city",
+          "area": "Salton"
+        },
+        {
+          "id": "buckets-394",
+          "name": "Buckets 394",
+          "set": "Buckets",
+          "county": "vice-city",
+          "area": "Tequesta"
+        },
+        {
+          "id": "buckets-314",
+          "name": "Buckets 314",
+          "set": "Buckets",
+          "county": "vice-city",
+          "area": "La Perle"
+        },
+        {
+          "id": "buckets-212",
+          "name": "Buckets 212",
+          "set": "Buckets",
+          "county": "vice-city",
+          "area": "Decor District"
+        },
+        {
+          "id": "buckets-195",
+          "name": "Buckets 195",
+          "set": "Buckets",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "buckets-271",
+          "name": "Buckets 271",
+          "set": "Buckets",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "buckets-310",
+          "name": "Buckets 310",
+          "set": "Buckets",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "buckets-274",
+          "name": "Buckets 274",
+          "set": "Buckets",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "buckets-437",
+          "name": "Buckets 437",
+          "set": "Buckets",
+          "county": "vice-beach",
+          "area": "Washington Beach"
+        },
+        {
+          "id": "pallet-50",
+          "name": "Pallet 50",
+          "set": "Pallets",
+          "county": "vice-dale-county",
+          "area": "Southside"
+        },
+        {
+          "id": "pallet-154",
+          "name": "Pallet 154",
+          "set": "Pallets",
+          "county": "vice-dale-county",
+          "area": "Southside"
+        },
+        {
+          "id": "pallet-432",
+          "name": "Pallet 432",
+          "set": "Pallets",
+          "county": "vice-city",
+          "area": "Peacock Bay"
+        },
+        {
+          "id": "pallet-108",
+          "name": "Pallet 108",
+          "set": "Pallets",
+          "county": "vice-city",
+          "area": "Salton"
+        },
+        {
+          "id": "pallet-353",
+          "name": "Pallet 353",
+          "set": "Pallets",
+          "county": "vice-city",
+          "area": "Downtown"
+        },
+        {
+          "id": "pallet-307",
+          "name": "Pallet 307",
+          "set": "Pallets",
+          "county": "vice-city",
+          "area": "Downtown"
+        },
+        {
+          "id": "pallet-346",
+          "name": "Pallet 346",
+          "set": "Pallets",
+          "county": "vice-city",
+          "area": "Crosstown"
+        },
+        {
+          "id": "pallet-434",
+          "name": "Pallet 434",
+          "set": "Pallets",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "pallet-113",
+          "name": "Pallet 113",
+          "set": "Pallets",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "pallet-253",
+          "name": "Pallet 253",
+          "set": "Pallets",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "pallet-134",
+          "name": "Pallet 134",
+          "set": "Pallets",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "pallet-234",
+          "name": "Pallet 234",
+          "set": "Pallets",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "pallet-328",
+          "name": "Pallet 328",
+          "set": "Pallets",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "chair-370",
+          "name": "Chair 370",
+          "set": "Chairs",
+          "county": "vice-city",
+          "area": "Peacock Bay"
+        },
+        {
+          "id": "chair-286",
+          "name": "Chair 286",
+          "set": "Chairs",
+          "county": "vice-city",
+          "area": "Tequesta"
+        },
+        {
+          "id": "chair-135",
+          "name": "Chair 135",
+          "set": "Chairs",
+          "county": "vice-city",
+          "area": "Downtown"
+        },
+        {
+          "id": "chair-169",
+          "name": "Chair 169",
+          "set": "Chairs",
+          "county": "vice-city",
+          "area": "Downtown"
+        },
+        {
+          "id": "chair-98",
+          "name": "Chair 98",
+          "set": "Chairs",
+          "county": "vice-city",
+          "area": "La Perle"
+        },
+        {
+          "id": "chair-436",
+          "name": "Chair 436",
+          "set": "Chairs",
+          "county": "vice-city",
+          "area": "Crosstown"
+        },
+        {
+          "id": "chair-337",
+          "name": "Chair 337",
+          "set": "Chairs",
+          "county": "vice-city",
+          "area": "Decor District"
+        },
+        {
+          "id": "chair-145",
+          "name": "Chair 145",
+          "set": "Chairs",
+          "county": "vice-beach",
+          "area": "Ocean Beach"
+        },
+        {
+          "id": "chair-99",
+          "name": "Chair 99",
+          "set": "Chairs",
+          "county": "vice-beach",
+          "area": "Washington Beach"
+        }
+      ],
+      "updated": "2026-11-29",
+      "note": "The list gives every piece's area; the exact spot of each one isn't written up yet, so check the area by sight or with the WAiNK notice.",
+      "faq": [
+        {
+          "q": "How many Ahol Street Art pieces are there in GTA 6?",
+          "a": "112, in 11 sets: 15 containers, 13 cones, 13 pallets, 11 buckets, 10 mattresses, 9 chairs, 9 wheels, 9 fridges, 8 tires, 8 TVs and 7 armchairs. All of them are in and around Vice City."
+        },
+        {
+          "q": "Does Ahol Street Art count for 100% in GTA 6?",
+          "a": "No. The 100% checklist and the trophies don't ask for it, and the scans don't count toward the 100 WAiNK locations. You do it for the reward."
+        },
+        {
+          "q": "What is the reward for all Ahol Street Art?",
+          "a": "The Ahol Blista: a one-of-a-kind '85 Dinka Blista covered in Ahol's artwork, for scanning all 112 pieces."
+        },
+        {
+          "q": "How do you scan Ahol Street Art?",
+          "a": "Get close until the controller vibrates and the WAiNK notice appears, hold Up on the d-pad to open WAiNK, then scan the painted piece with R1/RB."
+        }
+      ],
+      "sources": [
+        {
+          "label": "PowerPyx: GTA 6 All Ahol Street Art Locations (Geographies of Trash)",
+          "url": "https://www.powerpyx.com/gta-6-all-ahol-street-art-locations-geographies-of-trash",
+          "note": "Published Nov 28 23:29, modified Nov 29 00:01 UTC, read Nov 29, with its 11 per-set pages (published Nov 29 00:00-03:29 UTC). Trusted. 112 scans in 11 sets with counts; Vice City only, outside, ground level by sidewalks; Map > Exploration > Points of Interest > Ahol Sniffs Glue; Progress > Collections > Ahol Street Art (no per-location tracking); vibration, sound and notice when near; WAiNK (hold up, R1/RB); not needed for 100% or trophies, not part of the 100 WAiNK scans. Per piece: number, type + ID, area label only (locations image-only). Labels used as given; 'Perle' read as La Perle; Tires 140 labelled 'Vice-Dale County' and Cone 293 'Starfish Island' (no county of ours known) sit in the 'Vice City and Vice-Dale' group; Tires 188 labelled 'Vice Beach'. Notes used: Container 73 marker, TV 170 may not appear early. No start condition, reward or missability given."
+        },
+        {
+          "label": "Tech4Gamers: GTA 6 Ahol Street Art, all 112 and the Ahol Blista",
+          "url": "https://gta.tech4gamers.com/gta-6/collectibles/ahol-street-art/",
+          "note": "Updated Nov 25, read Nov 29. 112 in 11 sets (same counts), WAiNK scan, not for 100% or the WAiNK trophy; reward Ahol Blista, one-of-a-kind '85 Dinka Blista with Ahol design (stats single-source, not used). Only 7 spots listed."
+        },
+        {
+          "label": "All Things How: GTA 6 Ahol Street Art locations",
+          "url": "https://allthings.how/gta-6-ahol-street-art-locations/",
+          "note": "Updated Nov 27, read Nov 29. 112 in 11 sets, WAiNK (hold up, R1), counter Ahol Street Art x/112, Progress > Collections; reward Ahol Blista, one-of-a-kind '85 Dinka Blista. Says nothing on 100%. Agrees with Tech4Gamers on the reward, so the reward is used. Its per-piece spot descriptions are single-source next to PowerPyx's image-only list (not used)."
         }
       ]
     },

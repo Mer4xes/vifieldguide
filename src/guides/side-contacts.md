@@ -711,7 +711,7 @@ Eddie is a one-off. You first run into him at the Y Hotel pool in Chapter 4, in 
 
 <h2 id="bret">Bret and hunting</h2>
 
-Bret's hunting business hands out Target Decks, hunts for specific animals. The 100% checklist needs all 15, and **Fair Game** is for a unique animal he asks for. The first three decks, with every animal and where to look, are on [fishing and hunting](/guides/fishing-and-hunting/#target-decks).
+Bret's hunting business hands out Target Decks, hunts for specific animals. The 100% checklist needs all 15, and **Fair Game** is for a unique animal he asks for. All 15 decks, with every animal, where to look, the right rifle and what each pays, are on [fishing and hunting](/guides/fishing-and-hunting/#target-decks). The last one also gives Bret's Rebel, an off-road truck.
 
 Jason meets him in Chapter 2: after [Coffee Break](/walkthrough/coffee-break/) Bret texts Jason about a deer hunt in Lummox County, *Veteran Hunted*. Go alone. It pays $500 and a unique hunting rifle, the Killtelligence SM-69, and opens more hunting jobs.
 

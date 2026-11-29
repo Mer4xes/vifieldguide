@@ -1,13 +1,31 @@
 [
  {
   "date": "2026-11-29",
+  "tag": "Hunting",
+  "title": "All 15 of Bret's Target Decks",
+  "text": "Every animal in every deck, where to look, which rifle to bring, what each one pays and the truck you get at the end.",
+  "url": "/guides/fishing-and-hunting/#target-decks",
+  "img": "/assets/img/full/wl-gator.webp",
+  "pos": "50% 50%",
+  "cta": "See the decks"
+ },
+ {
+  "date": "2026-11-29",
+  "tag": "Collectibles",
+  "title": "Ahol Street Art: all 112 by area",
+  "text": "The painted-trash scans around the city in 11 sets, with a checklist by area and the one-off car for finishing them.",
+  "url": "/collectibles/ahol-street-art/",
+  "img": "/assets/img/full/vice-city-07.webp",
+  "pos": "50% 50%"
+ },
+ {
+  "date": "2026-11-29",
   "tag": "100% route",
   "title": "A smarter 100% route",
   "text": "Nearby collectibles listed right where jobs start and end, early challenges moved to your first home, what to spend your first cash on, and card boxes you can log as you open them.",
   "url": "/guides/100-percent-route/",
   "img": "/assets/img/full/leonida-keys-01.webp",
-  "pos": "50% 50%",
-  "cta": "Open the route"
+  "pos": "50% 50%"
  },
  {
   "date": "2026-11-28",
@@ -52,24 +70,6 @@
   "text": "Every vehicle class with its count, 269 base models to tick off by name, a page per class, where to find aircraft, boats and military vehicles, and the 25 Standout styles.",
   "url": "/vehicles/",
   "img": "/assets/img/full/act-carmeet.webp",
-  "pos": "50% 50%"
- },
- {
-  "date": "2026-11-26",
-  "tag": "Weapons",
-  "title": "All 66 weapons, with a checklist",
-  "text": "Every standard gun and explosive by class, which ones only the Expanded gun stores sell, and a tracker for the 50 that 100% needs.",
-  "url": "/weapons/",
-  "img": "/assets/img/full/ue-hawk-and-little-morgan-revolvers-01.webp",
-  "pos": "72% 50%"
- },
- {
-  "date": "2026-11-26",
-  "tag": "Walkthrough",
-  "title": "One page per chapter",
-  "text": "Each of the five chapters on one page: every mission in order, what opens up, what you can lose and what to do before it ends.",
-  "url": "/walkthrough/chapter-1/",
-  "img": "/assets/img/full/leonida-keys-03.webp",
   "pos": "50% 50%"
  }
 ]

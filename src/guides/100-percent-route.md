@@ -98,7 +98,7 @@ This is the whole game as one list. Missions are in story order, and around them
 {%- set mp = (collections.missions | where("data.slug", ms))[0] %}
 <li data-track-row><label><input class="cb" type="checkbox" data-track="mission:{{ ms }}"><span class="txt">{% if not it.hide %}<b>{{ it.m }}.</b> {% endif %}{% if it.hide %}<b>Mission {{ it.m }}</b>{% elif mp %}<a href="{{ mp.url }}">{{ m.t }}</a>{% else %}{{ m.t }}{% endif %}{% if m.optional %} <span class="need">optional</span>{% endif %}{% if it.n %}<small>{{ it.n | md | safe }}</small>{% endif %}</span><span class="goal rt rt-mission">Mission</span></label></li>
 {%- elif it.area %}
-{%- set k = (db.collectibles.counties | where("slug", it.area))[0] %}
+{%- set k = (db.collectibles.routeCounties | where("slug", it.area))[0] %}
 {%- if k and k.items.length %}
 {%- set kmiss = k.items | selectattr("missable") %}
 <li class="rarea"><details>
