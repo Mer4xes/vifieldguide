@@ -22,6 +22,7 @@
 
   /* ----- the map ----- */
   var Z = base.maxZoom;
+  if (base.bg) { $(".lmap-canvas").style.background = base.bg; $(".lmap-stage").style.background = base.bg; }
   var map = L.map($(".lmap-canvas"), {
     crs: L.CRS.Simple, attributionControl: false, zoomSnap: 1, zoomDelta: 1, wheelPxPerZoomLevel: 90, // whole zoom levels only: in-between levels show seams between tiles
     maxZoom: Z + 2, renderer: L.canvas({ tolerance: 10, padding: 0.4 }), maxBoundsViscosity: 0.85,
@@ -32,9 +33,9 @@
   L.tileLayer(base.path + "{z}/{x}/{y}.webp?v=" + base.v, {
     tileSize: base.tile, minNativeZoom: 0, maxNativeZoom: Z, bounds: bounds, noWrap: true, keepBuffer: 3,
   }).addTo(map);
-  // Open at the largest whole zoom level where most of the map's width still fits.
+  // Open at the largest whole zoom level where the land (about 60% of the image's width) still fits.
   var z0 = 0;
-  while (z0 < Z && base.w / Math.pow(2, Z - z0 - 1) * 0.8 <= map.getSize().x) z0++;
+  while (z0 < Z && base.w / Math.pow(2, Z - z0 - 1) * 0.6 <= map.getSize().x) z0++;
   map.setView(at([50, 50]), z0);
   map.setMinZoom(0);
   map.setMaxBounds(bounds.pad(0.25));
