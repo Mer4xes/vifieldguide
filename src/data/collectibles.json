@@ -1079,7 +1079,7 @@
         },
         {
           "id": "hearts-pricilla-pace",
-          "name": "Pricilla Pace",
+          "name": "Pricilla Pace (Silver)",
           "county": "mariana-county",
           "area": "Permit Keys",
           "where": "Next to the little pier at the Beach Party Site on the central island.",
@@ -1599,7 +1599,7 @@
           "area": "Mile Zero Air Station",
           "set": "Curiosities",
           "n": 25,
-          "where": "A meteorite lies right next to the carcass, near the water."
+          "where": "A [meteorite](/collectibles/meteorites/) lies right next to the carcass, near the water."
         },
         {
           "id": "curiosity-26",
@@ -3388,7 +3388,8 @@
           "name": "Burg Facility 1",
           "county": "mariana-county",
           "area": "Around the Keys",
-          "set": "Burg facilities"
+          "set": "Burg facilities",
+          "where": "West of Mile Zero Air Station, under a yellow platform in the water. The keypad safe inside opens with **80085** and holds a [meteorite](/collectibles/meteorites/)."
         },
         {
           "id": "wrecked-galleon",
@@ -3403,7 +3404,7 @@
           "county": "mariana-county",
           "area": "Around the Keys",
           "set": "Wrecks",
-          "where": "A meteorite lies inside the back part of the plane."
+          "where": "A [meteorite](/collectibles/meteorites/) lies inside the back part of the plane."
         },
         {
           "id": "coral-farm",
@@ -3472,7 +3473,7 @@
           "county": "mariana-county",
           "area": "Around the Keys",
           "set": "Burg facilities",
-          "where": "East of the Wrecked Submarine. Swim in under the BURG sign through the small entrance. The computer inside gives you the safe code for Burg Facility 1 (**80085**), and a meteorite lies to the right of it, next to some mushrooms."
+          "where": "East of Key Lento, not far from Kenton's shop and east of the Wrecked Submarine, under a yellow platform. It sits on the sea floor, so bring scuba gear. Swim in under the BURG sign through the small entrance. The computer inside gives you the safe code for Burg Facility 1 (**80085**), and a [meteorite](/collectibles/meteorites/) lies to the right of it."
         },
         {
           "id": "passenger-jet",
@@ -3564,7 +3565,8 @@
           "name": "Burg Facility 4",
           "county": "mariana-county",
           "area": "Around the Keys",
-          "set": "Burg facilities"
+          "set": "Burg facilities",
+          "where": "North of Mile Zero Air Station, under a yellow platform in the water. A [meteorite](/collectibles/meteorites/) lies on a table inside."
         },
         {
           "id": "leonida-bay-carcass",
@@ -3651,7 +3653,7 @@
         {
           "label": "Hauk's own in-game captures and notes (Nov 29, Keys round)",
           "url": "",
-          "note": "Primary source: Hauk's captures (Google Drive folder 'bilder', 88 files) and his own location notes for Abismo Key, Maroon Key, Goose Key, Permit Keys, Shoeless Keys, Riquezas Keys and the sea around the Keys. Where-lines for new rows use his words. burg-5 where-line (east of the Wrecked Submarine, safe code 80085, meteorite) and private-jet meteorite are his words. Meteorite shots use the extra '-meteorite.webp' slot."
+          "note": "Primary source: Hauk's captures (Google Drive folder 'bilder', 88 files) and his own location notes for Abismo Key, Maroon Key, Goose Key, Permit Keys, Shoeless Keys, Riquezas Keys and the sea around the Keys. Where-lines for new rows use his words. burg-5 where-line (east of the Wrecked Submarine, safe code 80085, meteorite) and private-jet meteorite are his words. Meteorite shots use the extra '-meteorite.webp' slot. Nov 30: Push Square's underwater page (WIP, read Nov 30) numbers the Burg facilities: 1 west of Mile Zero Air Station (safe 80085), 4 north of Mile Zero Air Station, 5 east of Key Lento near Kenton's shop; used for those where-lines."
         }
       ],
       "updated": "2026-11-26",
@@ -3679,6 +3681,123 @@
         {
           "q": "Where do you track underwater discoveries?",
           "a": "Under Progress, Collections, Exploration, Points of Interest, Underwater Discoveries. The map's Exploration filter (the magnifying glass) shows them too."
+        }
+      ]
+    },
+    {
+      "slug": "meteorites",
+      "name": "Meteorites",
+      "extra": true,
+      "route": false,
+      "seoTitle": "GTA 6 Meteorites: Locations, the Burg Safe Code and Who Buys Them",
+      "description": "Where to find meteorites in GTA 6: one in each of the five Burg underwater facilities, the 80085 safe, loose ones around the Keys, how the Locate Underwater Meteorite entry starts and who buys them.",
+      "desc": "Chunks of space rock you pick up and sell to Kenton. Every Burg underwater facility has one, and more lie around the Keys.",
+      "unit": "meteorites",
+      "updated": "2026-11-30",
+      "note": "This list is still growing: there are more meteorites out on the islands and wrecks than the ones written up here.",
+      "how": [
+        "A meteorite is a pick-up, like a doubloon: walk or swim up to it and take it. **Kenton buys them** at Island Dreams in Key Lento, the same place you sell his treasure.",
+        "**Burg and the meteorites go together.** Burg's five research stations on the sea floor each have a meteorite inside, and Burg Facility 1 has a second one in the water beneath it.",
+        "A Burg facility sits under a **yellow platform** out in the water. Dive under the platform and swim up through the hatch beside the Do Not Enter sign. Some are deep, so put scuba gear on first.",
+        "Reading the computer in the facility east of Key Lento (Burg Facility 5) puts **Locate Underwater Meteorite** in your Exploration log and gives you the code for the safe in Burg Facility 1: **80085**. Taking the meteorite from that safe finishes the entry.",
+        "Each Burg facility is also an [underwater discovery](/collectibles/underwater-discoveries/), so you tick those off on the same dives.",
+        "Meteorites aren't on the 100% checklist."
+      ],
+      "faq": [
+        {
+          "q": "What is the Burg safe code in GTA 6?",
+          "a": "80085. It opens the keypad safe in Burg Facility 1, west of Mile Zero Air Station. The safe holds a meteorite."
+        },
+        {
+          "q": "Who buys meteorites in GTA 6?",
+          "a": "Kenton, at Island Dreams in Key Lento. He takes them the same way he takes treasure from his dive sites."
+        },
+        {
+          "q": "How do you start Locate Underwater Meteorite?",
+          "a": "Dive to the Burg facility east of Key Lento, under the yellow platform, and read the computer inside. The entry then shows up in your Exploration log. It is done once you take the meteorite from the safe in Burg Facility 1."
+        },
+        {
+          "q": "Do meteorites count toward 100% in GTA 6?",
+          "a": "No. They are for selling. The five Burg facilities you find them in do count, as underwater discoveries."
+        }
+      ],
+      "items": [
+        {
+          "id": "burg-5",
+          "name": "Burg Facility 5",
+          "county": "mariana-county",
+          "area": "Around the Keys",
+          "where": "East of Key Lento, not far from Kenton's shop. Inside the facility, to the right of the computer, next to some mushrooms."
+        },
+        {
+          "id": "burg-1-safe",
+          "name": "Burg Facility 1, in the safe",
+          "county": "mariana-county",
+          "area": "Around the Keys",
+          "where": "West of Mile Zero Air Station. Inside the facility, in the keypad safe on the counter. The code is **80085**."
+        },
+        {
+          "id": "burg-1-below",
+          "name": "Beneath Burg Facility 1",
+          "county": "mariana-county",
+          "area": "Around the Keys",
+          "where": "In the water underneath the same facility. Keep an eye on your air while you look."
+        },
+        {
+          "id": "burg-4",
+          "name": "Burg Facility 4",
+          "county": "mariana-county",
+          "area": "Around the Keys",
+          "where": "North of Mile Zero Air Station. On a table inside the facility."
+        },
+        {
+          "id": "private-jet",
+          "name": "Downed Private Jet",
+          "county": "mariana-county",
+          "area": "Around the Keys",
+          "where": "Inside the back part of the wrecked plane."
+        },
+        {
+          "id": "goose-key-carcass",
+          "name": "Goose Key Carcass",
+          "county": "mariana-county",
+          "area": "Goose Key",
+          "where": "Right next to the carcass, near the water."
+        },
+        {
+          "id": "burg-3",
+          "name": "Burg Facility 3",
+          "county": "kelly-county",
+          "area": "Wild Hog Point",
+          "where": "West of Wild Hog Point, a very deep dive. On the counter next to the action figures."
+        },
+        {
+          "id": "burg-2",
+          "name": "Burg Facility 2",
+          "county": "leonard-county",
+          "area": "Little Hardin Island",
+          "where": "East of Little Hardin Island. Inside the facility."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Push Square: Underwater Discoveries Locations & Kenton's Treasures (WIP)",
+          "url": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
+          "note": "Trusted. Read Nov 30, 2026. A meteorite in each of Burg 1-5 (1: safe on the counter, code 80085, plus one beneath the facility; 3: counter by the action figures; 4: table; 5: counter by the computer), sold to Kenton, yellow platforms, hatch by the Do Not Enter sign, Locate Underwater Meteorite in the Exploration log. No price, no total."
+        },
+        {
+          "label": "Magic Game World: Underwater Meteorite guide",
+          "url": "https://www.magicgameworld.com/gta-6-underwater-meteorite-guide/",
+          "note": "Cross-check, agrees: the computer in the station east of Key Lento starts Locate Underwater Meteorite; safe 80085 in Facility 1 west of Mile Zero Air Station; a fragment beneath it; Kenton buys."
+        },
+        {
+          "label": "Hauk's own in-game captures and notes (Nov 29)",
+          "note": "Primary: Burg 5 (right of the computer, next to some mushrooms), Downed Private Jet (back part of the plane), next to the Goose Key Carcass. Shots in src/assets/img/shots/col/meteorites/."
+        },
+        {
+          "label": "The Big Lead: collectibles guide",
+          "url": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
+          "note": "Single source, not used: about 30 more (yacht, helicopter and cargo ship wrecks, Belville garage, Selkie Hole x5, Sandbars, Leonida Bay, Zephyr, Featherstone, Saint Attaway, Hyde, Frampton, East Lummox, Sands of Time). It puts one next to the Abismo Key Carcass where Hauk found his next to the Goose Key Carcass; 'glow in the dark' is its claim only. Add rows when Hauk or a second source confirms. GTABase's map lists 6 (no text). No sale price anywhere."
         }
       ]
     },
@@ -4084,6 +4203,7 @@
           "name": "The Freedom Raft (tattoo)",
           "county": "mariana-county",
           "area": "Permit Keys",
+          "who": "Lucia",
           "where": "Just north of the little pier at the Beach Party Site, on a raised wooden platform with magazines and chairs. Scan the magazine on the floor."
         }
       ],
@@ -4294,10 +4414,10 @@
         },
         {
           "id": "mar-blue-beach-house",
-          "name": "Blue beach house",
+          "name": "Cangrejo St dead end",
           "county": "mariana-county",
-          "area": "Around Mariana County",
-          "where": "At the edge of the driveway of a small blue beach house."
+          "area": "Goose Key",
+          "where": "At the edge of the driveway of a small beach house at the other dead end by the same docks, on Cangrejo St. The hoop stands by the patio at the front door."
         },
         {
           "id": "mar-yellow-beach-house",
@@ -4305,13 +4425,6 @@
           "county": "mariana-county",
           "area": "Goose Key",
           "where": "At the edge of the driveway of the small yellow beach house, the first house on the right at the dead end by the docks."
-        },
-        {
-          "id": "goose-cangrejo",
-          "name": "Cangrejo St dead end",
-          "county": "mariana-county",
-          "area": "Goose Key",
-          "where": "At the other dead end by the same docks, on Cangrejo St, by the stilt house with the raised patio."
         },
         {
           "id": "mar-resort-pool",
@@ -4867,7 +4980,7 @@
         {
           "label": "Hauk's own in-game captures and notes (Nov 29, Keys round)",
           "url": "",
-          "note": "Primary source: Hauk's captures (Google Drive folder 'bilder', 88 files) and his own location notes for Abismo Key, Maroon Key, Goose Key, Permit Keys, Shoeless Keys, Riquezas Keys and the sea around the Keys. Where-lines for new rows use his words. mar-yellow-beach-house matched to his Goose Key hoop 1 (yellow house, hoop at the drive edge) and moved to Goose Key; goose-cangrejo is his hoop 2. Mariana now lists 19 against the game's 18, so one 'Around Mariana County' row is probably the same hoop as goose-cangrejo: ask Hauk which."
+          "note": "Primary source: Hauk's captures (Google Drive folder 'bilder', 88 files) and his own location notes for Abismo Key, Maroon Key, Goose Key, Permit Keys, Shoeless Keys, Riquezas Keys and the sea around the Keys. Where-lines for new rows use his words. His two Goose Key hoops stand at neighbouring dead ends by the docks; they are the two beach-house rows that sit next to each other in the source list (mar-yellow-beach-house = his hoop 1, mar-blue-beach-house = his hoop 2), both moved to area Goose Key. Mariana stays 18 (Hauk, Nov 30)."
         }
       ],
       "updated": "2026-11-26"

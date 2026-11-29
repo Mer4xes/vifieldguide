@@ -1,13 +1,22 @@
 [
  {
+  "date": "2026-11-30",
+  "tag": "Collectibles",
+  "title": "Meteorites and the Burg safe",
+  "text": "Where the space rocks are, how the underwater labs tie in, the safe code and who pays for them. Plus our own photos for the Keys.",
+  "url": "/collectibles/meteorites/",
+  "img": "/assets/img/full/act-scuba.webp",
+  "pos": "50% 50%",
+  "cta": "Find the meteorites"
+ },
+ {
   "date": "2026-11-29",
   "tag": "Hunting",
   "title": "All 15 of Bret's Target Decks",
   "text": "Every animal in every deck, where to look, which rifle to bring, what each one pays and the truck you get at the end.",
   "url": "/guides/fishing-and-hunting/#target-decks",
   "img": "/assets/img/full/wl-gator.webp",
-  "pos": "50% 50%",
-  "cta": "See the decks"
+  "pos": "50% 50%"
  },
  {
   "date": "2026-11-29",

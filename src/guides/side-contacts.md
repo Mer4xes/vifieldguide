@@ -273,7 +273,7 @@ sources:
 |---|---|---|---|
 | **Cal Hampton** | Jason's friend, fishing | Chapter 1, [Gone Fishing](/walkthrough/gone-fishing/) ([his challenge](#cal)) | Baited My Tackle: beat him in a fishing challenge |
 | **Kirk** | Hunts the Skunk Ape in the Mariana County swamps, at night | Chapter 1, his flyers around Hamlet ([his jobs](#kirk)) | Counts toward Strangers & Freaks |
-| **Kenton Rees** | Deep-water treasure diving; buys doubloons and meteorites | Chapter 1, [Island Dreams](/walkthrough/island-dreams/) | This Was No Boat Accident (hidden) |
+| **Kenton Rees** | Deep-water treasure diving; buys doubloons and [meteorites](/collectibles/meteorites/) | Chapter 1, [Island Dreams](/walkthrough/island-dreams/) | This Was No Boat Accident (hidden) |
 | **Moses Watkins** | Car fence, Port Gellhorn | Chapter 2, [Moses](/walkthrough/moses/) ([his car jobs](#moses)) | |
 | **Bret Vogel** | Killtelligence, a hunting business; Target Decks | Chapter 2, *Veteran Hunted* after [Coffee Break](/walkthrough/coffee-break/) (Jason only) | Fair Game (hidden): hunt a unique animal for him |
 | **Tyrone Russo** | Drug fence; wants a Kitty Litter operation shut down | Chapter 3, the missions [Tyrone](/walkthrough/tyrone/) and [Here, Kitty Kitty](/walkthrough/here-kitty-kitty/) ([labs and last job](#tyrone)) | Spin On This! (hidden) |
