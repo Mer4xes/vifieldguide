@@ -1423,3 +1423,5 @@ html.hide-ahead .mrow.chm:not(.is-done):not(.is-next) .chm-sum{filter:blur(6px)}
 .cmt-status{font-size:14.5px;color:var(--gold)}
 .cmt-status.is-ok{color:var(--cyan);font-weight:700}
 .cmt-status:empty{display:none}
+/* "Hide done": drop a "While you're here" list once everything in it is ticked or its box is opened */
+.route-hide-done .pnr.route li.rnear:not(:has([data-track-row]:not(.is-done):not(.is-boxed))){display:none}
