@@ -92,6 +92,19 @@
        "track": "col:magazines-books-comics:body-copy"
       },
       {
+       "c": "sports:basketball-streak",
+       "n": "Do it the day you move into Jason's house: the hoop at the bottom of his stairs is right there, so stand still and keep shooting. Save first.",
+       "near": [
+        "basketball-hoops:kl-jason",
+        "collectible-cards:panic-lopez",
+        "collectible-cards:educated-woman"
+       ]
+      },
+      {
+       "c": "sports:basketball-rookie",
+       "n": "Key Lento has nine hoops. Score at Jason's and any two others on the same day; each one also counts toward the 90 hoops for 100%. [Key Lento hoops](/collectibles/basketball-hoops/)."
+      },
+      {
        "k": "read-rx",
        "tag": "collect",
        "t": "**RX Men:** on the magazine rack in the 247 store in Key Lento.",
@@ -100,7 +113,11 @@
       {
        "k": "pool-rusty",
        "tag": "collect",
-       "t": "**Pool at The Rusty Anchor,** Key Lento: the bar from the story has a regular opponent too. If nobody's there, come back later. [All seven opponents](/guides/races-and-ranges/#pool)."
+       "t": "**Pool at The Rusty Anchor,** Key Lento: the bar from the story has a regular opponent too. If nobody's there, come back later. [All seven opponents](/guides/races-and-ranges/#pool).",
+       "near": [
+        "collectible-cards:futbol-juarez",
+        "discovered-styles:square-goatee"
+       ]
       },
       {
        "c": "vehicle:vehicle-discovery",
@@ -150,7 +167,10 @@
       {
        "k": "kenton-start",
        "tag": "side",
-       "t": "**Start Kenton's dives.** After Island Dreams he calls, then shows up under a green KR icon in Key Lento. All seven of his treasure sets are in Mariana County, so this is the time to dive. Three open first; clear them and he calls you to check in, which opens three more. The seventh waits until his Chapter 3 job. [The sets and their pieces](/guides/side-contacts/#kenton-treasure). He drops off the map after Chapter 1 and returns later."
+       "t": "**Start Kenton's dives.** After Island Dreams he calls, then shows up under a green KR icon in Key Lento. All seven of his treasure sets are in Mariana County, so this is the time to dive. Three open first; clear them and he calls you to check in, which opens three more. The seventh waits until his Chapter 3 job. [The sets and their pieces](/guides/side-contacts/#kenton-treasure). He drops off the map after Chapter 1 and returns later.",
+       "near": [
+        "collectible-cards:panic-3"
+       ]
       },
       {
        "c": "fitness:pro-swimmer",
@@ -217,7 +237,13 @@
       {
        "k": "lost-drugs",
        "tag": "side",
-       "t": "**Find the Lost Drugs.** Optional, Jason. A call after Down to Earth: four search zones in the Mariana County swamps, then drop the packages at Donnie's trailer. [Step by step](/guides/optional-jobs/#lost-drugs)."
+       "t": "**Find the Lost Drugs.** Optional, Jason. A call after Down to Earth: four search zones in the Mariana County swamps, then drop the packages at Donnie's trailer. In the Burned Houses zone, shoot the Cocaine Flamingo where the boat crew turns up. [Step by step](/guides/optional-jobs/#lost-drugs).",
+       "near": [
+        "cocaine-flamingos:grassrivers-burned-houses",
+        "collectible-cards:delights-thelma",
+        "waink-locations:landmark-badger",
+        "collectible-cards:delights-harley-kl"
+       ]
       },
       {
        "k": "balcony",
@@ -263,7 +289,11 @@
       },
       {
        "c": "shopping:well-armed",
-       "n": "A use for cash you would otherwise lose in mission 20."
+       "n": "Chapter 1 pays well, and cash you carry is lost in mission 20. Spend it on guns and gun upgrades at the five gun stores in Mariana County. [Gun stores](/guides/shops/#ammu-nation)."
+      },
+      {
+       "c": "shopping:vehicle-modder",
+       "n": "Another good use for Chapter 1 cash: five mods at one of the two mod shops in Mariana County: Coastal Auto Care for retro cars, Capri Classic for muscle cars. Bring a car that fits the shop. Bank what's left before mission 20. [Mod shops](/guides/shops/#mod-shops)."
       },
       {
        "m": 19
@@ -414,12 +444,6 @@
        "t": "**Collect Chemicals for Kyle.** He texts about a day after the first job."
       },
       {
-       "c": "sports:basketball-rookie"
-      },
-      {
-       "c": "sports:basketball-streak"
-      },
-      {
        "c": "criminal:mugging-spree"
       },
       {
@@ -461,7 +485,10 @@
       {
        "k": "bret-1",
        "tag": "side",
-       "t": "**Veteran Hunted.** Jason only, in Lummox County; go alone. Opens Bret's hunts and his Target Decks. [Bret](/guides/side-contacts/#bret)."
+       "t": "**Veteran Hunted.** Jason only, in Lummox County; go alone. Opens Bret's hunts and his Target Decks. [Bret](/guides/side-contacts/#bret).",
+       "near": [
+        "waink-locations:sculpture-trex"
+       ]
       },
       {
        "m": 32
@@ -697,12 +724,21 @@
       {
        "k": "andy-start",
        "tag": "side",
-       "t": "**Andy's strand.** Lucia only. During the chapter Andy calls her, then texts an address in Belville. Five jobs: Climbing the Cellerichain, Pay the Cellerica Fee ($5,000, paid back at the end), Peach!, Read the Label, Puff Puff Pass. [Andy's jobs](/guides/side-contacts/#andy)."
+       "t": "**Andy's strand.** Lucia only. During the chapter Andy calls her, then texts an address in Belville. Five jobs: Climbing the Cellerichain, Pay the Cellerica Fee ($5,000, paid back at the end), Peach!, Read the Label, Puff Puff Pass. [Andy's jobs](/guides/side-contacts/#andy).",
+       "near": [
+        "collectible-cards:swingers-2"
+       ]
       },
       {
        "k": "belville",
        "tag": "collect",
-       "t": "**While you are in Belville:** the magazine Foiled is on a bed in a break-in garage on the northern row of houses, west of Andy's house, and The Thirsty Wolf has a pool opponent."
+       "t": "**While you are in Belville:** the magazine Foiled is on a bed in a break-in garage on the northern row of houses, west of Andy's house, and The Thirsty Wolf has a pool opponent.",
+       "near": [
+        "magazines-books-comics:foiled",
+        "collectible-cards:corkers-16",
+        "collectible-cards:hearts-13",
+        "collectible-cards:ratface-10"
+       ]
       },
       {
        "m": 41
@@ -716,7 +752,12 @@
       {
        "k": "tyrone-labs",
        "tag": "side",
-       "t": "**Take Out Kitty Litter.** Jason only. Destroy the labs at the purple markers in Vice City until Tyrone gives you his last job. [Lab tracker](/guides/side-contacts/#kitty-litter-labs)."
+       "t": "**Take Out Kitty Litter.** Jason only. Destroy the labs at the purple markers in Vice City until Tyrone gives you his last job. [Lab tracker](/guides/side-contacts/#kitty-litter-labs).",
+       "near": [
+        "collectible-cards:penetrators-7",
+        "collectible-cards:hearts-7",
+        "cocaine-flamingos:laperle-c-building"
+       ]
       },
       {
        "m": 44
@@ -790,7 +831,10 @@
       {
        "k": "yasmani-1",
        "tag": "side",
-       "t": "**Yasmani, first store: Casa de Empeno.** Hand the piece in straight away to get the [Snap Gun](/guides/equipment/#snap-gun). [Yasmani's jobs](/guides/side-contacts/#yasmani)."
+       "t": "**Yasmani, first store: Casa de Empeno.** Hand the piece in straight away to get the [Snap Gun](/guides/equipment/#snap-gun). [Yasmani's jobs](/guides/side-contacts/#yasmani).",
+       "near": [
+        "collectible-cards:flamingos-18"
+       ]
       },
       {
        "k": "yasmani-2",
@@ -873,7 +917,12 @@
       {
        "k": "randy-list",
        "tag": "side",
-       "t": "**Randy's wish list.** High-end sports cars: scan a car with WAiNK to see if it is on the list, then deliver it to his garage (green RK icon, west Vice City). Vice Beach and Ocean Beach are good hunting grounds, and Randy points you to the next car after each delivery. The Vitello (Waning Sands) and Infernus (Crosstown police car park) have fixed spots. [Wish-list checklist](/guides/side-contacts/#randy-list)."
+       "t": "**Randy's wish list.** High-end sports cars: scan a car with WAiNK to see if it is on the list, then deliver it to his garage (green RK icon, west Vice City). Vice Beach and Ocean Beach are good hunting grounds, and Randy points you to the next car after each delivery. The Vitello (Waning Sands) and Infernus (Crosstown police car park) have fixed spots. [Wish-list checklist](/guides/side-contacts/#randy-list).",
+       "near": [
+        "collectible-cards:pounders-15",
+        "collectible-cards:nine-30",
+        "basketball-hoops:peacock-mansion"
+       ]
       },
       {
        "k": "randy-mamba",
@@ -935,9 +984,6 @@
     {
      "h": "With the bank money",
      "items": [
-      {
-       "c": "shopping:vehicle-modder"
-      },
       {
        "c": "shopping:custom-ride"
       },

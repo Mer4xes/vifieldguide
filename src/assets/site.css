@@ -1367,3 +1367,12 @@ html.hide-ahead .mrow.chm:not(.is-done):not(.is-next) .chm-sum{filter:blur(6px)}
 .count-reveal:hover,.count-reveal:focus-visible{border-color:var(--cyan)}
 .fact .v .count-reveal{margin-top:6px}
 .fact .v .count-shown{color:var(--cyan)}
+/* ---------- collectibles: card in a random yellow box ---------- */
+.item-meta .boxtag,.boxtag{font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;color:var(--violet);border:1px solid rgba(168,119,255,.5);border-radius:999px;padding:2px 8px;white-space:nowrap}
+/* ---------- 100% route: collectibles next to a job ("While you're here") ---------- */
+.track li.rnear{background:none;border:0;border-left:2px solid rgba(39,226,212,.45);border-radius:0;margin:-2px 0 4px 18px;padding:2px 0 2px 12px}
+.rnear-h{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);margin:4px 0 6px}
+.rnear .track{gap:6px}
+.rnear .track li{background:var(--surface)}
+.rnear .track label{grid-template-columns:22px minmax(0,1fr);padding:9px 12px}
+@media (max-width:520px){.track li.rnear{margin-left:8px;padding-left:9px}.rnear .rarea-kind{white-space:normal}}

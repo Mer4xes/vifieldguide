@@ -8,7 +8,7 @@ summary: What pays in each chapter, when it opens, and how to keep the cash once
 order: 3
 glow: gold
 spoilerFree: true
-updated: 2026-11-28
+updated: 2026-11-29
 facts:
   - { k: Best early earner, v: "Cars for Moses", status: Reported }
   - { k: Small bank jobs, v: "14, from Credit Check", status: Reported }
@@ -82,7 +82,7 @@ The first rule matters more than any method: **cash in your pocket is not safe.*
 
 - **BuckMe** arrives in [Buck Me](/walkthrough/buck-me/) in Chapter 1. Deposit cash at any ATM; the app's ATM Finder points you to the nearest one.
 - **Family Savings** in the same app can never be lost, but it can't be taken out again either. Only put in what you won't need.
-- **End of Chapter 1:** the cash Jason carries is lost in the run-up to the end of the chapter. Bank it before [Recalibration](/walkthrough/recalibration/#before-you-start).
+- **End of Chapter 1:** the cash Jason carries is lost in the run-up to the end of the chapter. Bank it before [Recalibration](/walkthrough/recalibration/#before-you-start). Or spend it first: guns and gun upgrades at the Mariana County gun stores, or five car mods at Coastal Auto Care (retro cars) or Capri Classic (muscle cars), which also ticks off the Vehicle Modder challenge ([shops](/guides/shops/#mod-shops)).
 - **End of Chapter 2:** [Checking Out](/walkthrough/checking-out/#before-you-start) won't start until you have **$15,000**, and it should be in BuckMe rather than your pocket.
 - **Chapter 4:** straight after [Party Hard](/walkthrough/party-hard/#step-14), Abe's law firm asks for **$75,000** (Pay Abe's Fee). You pay it through BuckMe, and the story waits until you do.
 - **Chapter 5:** Abe's office asks again, this time for **$150,000** through BuckMe. The [second-to-last mission](/walkthrough/protective-custody/#before-you-start) doesn't open until it's paid. [Mission 91](/walkthrough/operation-savage-glory/) pays **$50,000** towards it.

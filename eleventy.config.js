@@ -120,6 +120,14 @@ export default function (eleventyConfig) {
       return { id: p.id, title: p.title, dl, items, n: items.length };
     });
   });
+  // 100% route "While you're here": collectibles by "<type-slug>:<id>" key, with their type name and county.
+  eleventyConfig.addFilter("routeNear", (collectibles, keys) => (keys || []).map((key) => {
+    const [type, id] = String(key).split(":");
+    const t = ((collectibles && collectibles.types) || []).find((x) => x.slug === type);
+    const i = t && t.items.find((x) => x.id === id);
+    if (!i) throw new Error(`route100 near: no collectible ${key}`);
+    return { ...i, type: t.slug, typeName: t.name };
+  }));
   eleventyConfig.addFilter("routeChallenge", (challenges, key) => {
     const [cat, id] = String(key).split(":");
     const c = ((challenges && challenges.categories) || []).find((x) => x.id === cat);

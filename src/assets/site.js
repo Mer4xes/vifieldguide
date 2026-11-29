@@ -768,7 +768,7 @@ document.addEventListener("click", (e) => {
   const K = "vfg.route.v1";
   const chips = [...bar.querySelectorAll("a[href^='#']")];
   const ids = chips.map((c) => c.getAttribute("href").slice(1));
-  const nodes = [...document.querySelectorAll("h2[id], input[data-track]")];
+  const nodes = [...document.querySelectorAll("h2[id], input[data-track]:not([data-route-dup])")];
   const parts = {};
   let cur = null;
   nodes.forEach((n) => {
