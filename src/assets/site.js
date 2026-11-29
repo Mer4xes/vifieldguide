@@ -994,3 +994,86 @@ document.addEventListener("click", (e) => {
   const go = () => { document.body.appendChild(frame); setTimeout(stop, 15000); };
   if (document.body) go(); else document.addEventListener("DOMContentLoaded", go);
 })();
+
+/* ----- Visitor comments (partials/comments.njk, backend functions/api/comments/) -----
+   The list is fetched when the section comes near the screen. Nothing shows until /api/comments
+   answers. A new comment is held for approval, so the form only confirms that it was sent.
+   The name is remembered in this browser (vfg.cname); it is not progress, so it is not in /progress/. */
+(() => {
+  const box = document.querySelector("[data-comments]");
+  if (!box || !window.fetch) return;
+  const page = box.dataset.page || location.pathname;
+  const API = "/api/comments";
+  const list = box.querySelector("[data-cmt-list]");
+  const count = box.querySelector("[data-cmt-n]");
+  const empty = box.querySelector("[data-cmt-empty]");
+  const form = box.querySelector("[data-cmt-form]");
+  const status = box.querySelector("[data-cmt-status]");
+  const btn = form.querySelector('button[type="submit"]');
+  let shownAt = 0, busy = false;
+
+  const day = (ts) => {
+    try { return new Date(ts).toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" }); } catch (e) { return ""; }
+  };
+  const draw = (items) => {
+    list.textContent = "";
+    items.forEach((c) => {
+      const li = document.createElement("li"); li.className = "cmt"; li.id = "comment-" + c.id;
+      const meta = document.createElement("p"); meta.className = "cmt-meta";
+      const who = document.createElement("b"); who.textContent = c.name;
+      const t = document.createElement("time"); t.dateTime = new Date(c.ts).toISOString(); t.textContent = day(c.ts);
+      meta.append(who, t);
+      const text = document.createElement("p"); text.className = "cmt-text"; text.textContent = c.body;
+      li.append(meta, text); list.append(li);
+    });
+    count.textContent = items.length ? String(items.length) : "";
+    empty.hidden = items.length > 0;
+  };
+  const say = (msg, ok) => { status.textContent = msg; status.classList.toggle("is-ok", !!ok); };
+
+  const load = () =>
+    fetch(API + "?page=" + encodeURIComponent(page))
+      .then((r) => (r.ok ? r.json() : Promise.reject()))
+      .then((d) => {
+        draw(Array.isArray(d.items) ? d.items : []);
+        try { form.elements.name.value = localStorage.getItem("vfg.cname") || ""; } catch (e) {}
+        box.hidden = false; shownAt = Date.now();
+        if (location.hash === "#comments" || /^#comment-\d+$/.test(location.hash)) {
+          const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView();
+        }
+      })
+      .catch(() => {});
+
+  // The section is hidden (no size) until loaded, so watch the element just before it.
+  const mark = box.previousElementSibling;
+  if (location.hash.indexOf("#comment") === 0 || !("IntersectionObserver" in window) || !mark) load();
+  else {
+    const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); load(); } }, { rootMargin: "900px 0px" });
+    io.observe(mark);
+  }
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    if (busy) return;
+    const body = form.elements.body.value.trim();
+    const name = form.elements.name.value.trim();
+    if (body.length < 2) { say("Write a comment first."); form.elements.body.focus(); return; }
+    let cid = ""; try { cid = localStorage.getItem("vfg.cid") || ""; } catch (err) {}
+    busy = true; btn.disabled = true; say("Sending…");
+    fetch(API, {
+      method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ page, cid, name, body, website: form.elements.website.value, t: Date.now() - shownAt }),
+    })
+      .then((r) => r.json().catch(() => ({})).then((d) => ({ r, d })))
+      .then(({ r, d }) => {
+        if (r.ok && d.ok) {
+          try { if (name) localStorage.setItem("vfg.cname", name); else localStorage.removeItem("vfg.cname"); } catch (err) {}
+          form.elements.body.value = "";
+          say("Thanks! Your comment is waiting for approval and will show up here soon.", true);
+        } else if (r.status === 429) say("That's the limit for today. Come back tomorrow.");
+        else say("That didn't go through. Try again in a moment.");
+      })
+      .catch(() => say("That didn't go through. Check your connection and try again."))
+      .then(() => { busy = false; btn.disabled = false; });
+  });
+})();

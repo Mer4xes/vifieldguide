@@ -1,0 +1,29 @@
+{#- Visitor comments. Hidden until /api/comments answers, so it never shows when the backend is off.
+    Nothing is shown before Hauk approves it (/api/comments/admin). Logic at the end of site.js
+    (data-comments), backend in functions/api/comments/. Hide on a page with `hideComments: true`. -#}
+<section class="cmt-band" id="comments" data-comments data-page="{{ page.url }}" aria-labelledby="cmt-h" hidden>
+  <div class="wrap">
+    <div class="cmt-head">
+      <h2 class="cmt-h" id="cmt-h">Comments</h2>
+      <p class="cmt-n" data-cmt-n></p>
+    </div>
+    <ol class="cmt-list" data-cmt-list></ol>
+    <p class="cmt-empty" data-cmt-empty hidden>No comments yet. Got a tip or a correction for this page? Be the first.</p>
+    <form class="cmt-form" data-cmt-form novalidate>
+      <div class="cmt-row">
+        <label for="cmt-name">Name <span>optional</span></label>
+        <input id="cmt-name" name="name" maxlength="40" autocomplete="nickname" placeholder="Anonymous">
+      </div>
+      <div class="cmt-row">
+        <label for="cmt-body">Comment</label>
+        <textarea id="cmt-body" name="body" rows="4" maxlength="1500" required placeholder="A tip, a correction or a question about this page"></textarea>
+      </div>
+      <div class="cf-hp" aria-hidden="true"><label for="cmt-w">Leave this empty</label><input id="cmt-w" name="website" tabindex="-1" autocomplete="off"></div>
+      <div class="cmt-send">
+        <button type="submit" class="btn primary">Post comment</button>
+        <p class="cmt-fine">Comments show up once we've approved them. Keep story spoilers out, and don't share personal details.</p>
+      </div>
+      <p class="cmt-status" data-cmt-status role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>

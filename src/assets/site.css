@@ -1393,3 +1393,33 @@ html.hide-ahead .mrow.chm:not(.is-done):not(.is-next) .chm-sum{filter:blur(6px)}
 .item.is-boxed .item-name,.track li.is-boxed .txt>b{color:var(--faint)}
 .route-hide-done .pnr.route [data-track-row].is-boxed{display:none}
 @media (max-width:520px){.track li>.boxpick{padding:0 10px 10px 12px}}
+
+/* Visitor comments (partials/comments.njk) */
+.cmt-band{border-top:1px solid var(--line);scroll-margin-top:72px}
+.cmt-band .wrap{padding-top:28px;padding-bottom:32px}
+.cmt-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin-bottom:14px}
+.cmt-h{font-family:var(--display);font-size:24px;font-weight:400;text-transform:uppercase;letter-spacing:.02em}
+.cmt-n{color:var(--muted);font-family:var(--mono);font-size:13px}
+.cmt-n:empty{display:none}
+.cmt-list{list-style:none;display:grid;gap:12px;margin:0 0 22px;max-width:720px}
+.cmt-list:empty{display:none}
+.cmt{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-width:0}
+.cmt-meta{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;margin-bottom:6px}
+.cmt-meta b{font-weight:700;overflow-wrap:anywhere}
+.cmt-meta time{color:var(--faint);font-family:var(--mono);font-size:12px}
+.cmt-text{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15.5px;line-height:1.55}
+.cmt-empty{color:var(--muted);margin-bottom:18px}
+.cmt-form{display:grid;gap:14px;max-width:720px}
+.cmt-row{display:grid;gap:6px;min-width:0}
+.cmt-row label{font-weight:700;font-size:14px}
+.cmt-row label span{font-weight:400;color:var(--faint);font-size:12.5px;margin-left:4px}
+.cmt-form input,.cmt-form textarea{width:100%;font:inherit;font-size:16px;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:11px 13px}
+.cmt-form input{max-width:320px}
+.cmt-form textarea{resize:vertical;min-height:110px;line-height:1.5}
+.cmt-form input:focus,.cmt-form textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(39,226,212,.18)}
+.cmt-send{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px}
+.cmt-send .btn:disabled{opacity:.6;cursor:wait}
+.cmt-fine{color:var(--faint);font-size:13px;flex:1 1 260px}
+.cmt-status{font-size:14.5px;color:var(--gold)}
+.cmt-status.is-ok{color:var(--cyan);font-weight:700}
+.cmt-status:empty{display:none}

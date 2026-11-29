@@ -43,3 +43,19 @@ browser per day, a second click changes it) and a daily hash of the IP (caps one
 - No `AggregateRating` / review schema: Google treats a site rating its own pages as self-serving
   review markup, so the numbers are for visitors only.
 - Notes are anonymous visitor text: treat them as pointers to check, never as sources.
+
+# Comments
+
+Every page with the rating band, except the home page, also ends with a comment box
+(`src/_includes/partials/comments.njk`, last block of `site.js`, CSS at the end of `site.css`;
+`hideComments: true` in front matter hides it). The section stays hidden until `/api/comments` answers.
+
+- Backend: `functions/api/comments/index.js` (list + post) and `admin.js` (moderation), shared code in `lib.js`.
+- Storage: table `comments` in the same D1 database (`FEEDBACK_DB`): page, name, body, status
+  (0 = waiting, 1 = shown), the same browser and daily IP codes as the votes, day, time. No email, no raw IP.
+- **Moderation:** `https://vifieldguide.com/api/comments/admin?key=<FEEDBACK_ADMIN_KEY>`.
+  Waiting comments have Approve and Delete; shown ones have Delete. An approved comment is on its page within a minute.
+  Add `&format=json` for raw data.
+- Spam guards: nothing is public before approval, hidden honeypot field, forms sent within 3 seconds are dropped,
+  5 comments a day per connection, 1,500 characters, same-origin only. Comments render as plain text (no HTML, no links).
+- Comments are visitor text: pointers to check, never sources.

@@ -23,6 +23,12 @@ export async function db(env) {
       ),
       d.prepare("CREATE INDEX IF NOT EXISTS votes_page ON votes(page)"),
       d.prepare("CREATE INDEX IF NOT EXISTS votes_iph_day ON votes(iph, day)"),
+      // Visitor comments (functions/api/comments/). status: 0 = waiting for approval, 1 = shown.
+      d.prepare(
+        "CREATE TABLE IF NOT EXISTS comments (id INTEGER PRIMARY KEY AUTOINCREMENT, page TEXT NOT NULL, name TEXT NOT NULL, body TEXT NOT NULL, status INTEGER NOT NULL DEFAULT 0, vid TEXT NOT NULL, iph TEXT NOT NULL, day TEXT NOT NULL, ts INTEGER NOT NULL)"
+      ),
+      d.prepare("CREATE INDEX IF NOT EXISTS comments_page ON comments(page, status)"),
+      d.prepare("CREATE INDEX IF NOT EXISTS comments_iph_day ON comments(iph, day)"),
     ]);
     ready = true;
   }
@@ -98,3 +104,37 @@ export function cleanComment(c) {
 }
 
 export { MAX_VOTES_PER_DAY };
+
+/* ----- Visitor comments ----- */
+export const MAX_COMMENTS_PER_DAY = 5; // per IP code, across all pages
+export const MAX_PENDING = 2000; // stop taking new ones if this many are waiting (flood guard)
+const MAX_BODY = 1500;
+const MAX_NAME = 40;
+
+const strip = (s) => s.replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f\u200b-\u200f\u202a-\u202e\u2066-\u2069]/g, "");
+
+export function cleanName(n) {
+  if (typeof n !== "string") return "Anonymous";
+  n = strip(n).replace(/\s+/g, " ").trim().slice(0, MAX_NAME);
+  return n || "Anonymous";
+}
+
+export function cleanBody(b) {
+  if (typeof b !== "string") return null;
+  b = strip(b).replace(/\r\n?/g, "\n").replace(/\n{3,}/g, "\n\n").trim();
+  if (b.length < 2) return null;
+  return b.slice(0, MAX_BODY);
+}
+
+// Constant-time compare for the admin key.
+export function sameKey(a, b) {
+  if (typeof a !== "string" || typeof b !== "string" || !b || a.length !== b.length) return false;
+  let x = 0;
+  for (let i = 0; i < a.length; i++) x |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return x === 0;
+}
+
+export async function shownComments(d, page) {
+  const r = await d.prepare("SELECT id, name, body, ts FROM comments WHERE page = ? AND status = 1 ORDER BY ts ASC LIMIT 200").bind(page).all();
+  return (r.results || []).map((c) => ({ id: c.id, name: c.name, body: c.body, ts: c.ts }));
+}

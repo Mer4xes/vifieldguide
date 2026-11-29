@@ -85,6 +85,7 @@
 {{ content | safe }}
 </main>
 {%- if not hideRating %}{% include "partials/rate.njk" %}{% endif %}
+{%- if not hideRating and not hideComments and not isHome and not sample %}{% include "partials/comments.njk" %}{% endif %}
 {%- if site.donate and site.donate.url and not hideSupport %}
 <aside class="support-band" aria-label="Support the guide">
   <div class="wrap support-row">

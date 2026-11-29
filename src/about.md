@@ -33,6 +33,10 @@ Ticked steps, missions, trophies and collectibles are stored in your browser. Th
 
 Most pages end with **Was this page helpful?** When you vote, we store the page, your yes or no, and any reason or note you add. Your browser keeps a random number so it gets one vote per page per day, and we keep a scrambled code made from your IP address and the date to stop floods of votes. That code can't be turned back into the address and changes every day. There are no cookies and no account, and nothing is shared. The votes tell us which pages to check and fix first.
 
+## Comments
+
+Most pages end with a comment box. When you post, we store the page, the name you typed (or "Anonymous"), your comment and the time, plus the same scrambled browser and IP codes as the ratings, which cap how many comments one connection can send in a day. We read every comment before it shows, so yours appears after a short wait. We don't ask for an email address, there is no account, and you can ask us to remove your comment through the [contact form](/contact/). Comments are tips from other players: treat them as pointers, not as part of the guide.
+
 ## Who makes this
 
 The VI Field Guide is an independent fan project. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
