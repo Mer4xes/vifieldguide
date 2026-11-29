@@ -14,7 +14,7 @@
       "how": [
         "There are **480 cards** split over **18 sets**, from sports teams to dancers and comics.",
         "Cards are lying around indoors and out. Pick one up and it goes into your collection.",
-        "**Yellow boxes hold a random card.** Only cards lying loose in the world are in the same place for everyone. A yellow box can give you the card listed here, a different one, or nothing at all, so rows marked **Random box** are worth a look but aren't a sure thing. Where the same card also lies loose somewhere, that copy is the one to count on.",
+        "**Yellow boxes (the small phone boxes) hold a random card.** Only cards lying loose in the world are in the same place for everyone. A yellow box can give you the card listed here, a different one, or nothing at all, so rows marked **Random box** are worth a look but aren't a sure thing. Where the same card also lies loose somewhere, that copy is the one to count on.",
         "Finishing the **Vice City Flamingos** set (24 cards) unlocks the **Bubblegum** cheat.",
         "Track them under Progress, Collections, Collectible Cards."
       ],
@@ -424,7 +424,8 @@
           "name": "Garth Buxton",
           "county": "leonard-county",
           "area": "Belville",
-          "where": "In a phone box at the back of the Cellerica warehouse, the big building east of the Brilliant Cuts jewelry store. You can also grab it during Andy's job Puff Puff Pass.",
+          "where": "In a yellow phone box at the back of the Cellerica warehouse, the big building east of the Brilliant Cuts jewelry store. You can also grab it during Andy's job Puff Puff Pass. The card in a yellow box is random: you may find a different card here, or none.",
+          "box": true,
           "set": "Liberty City Swingers",
           "n": 2
         },
@@ -606,7 +607,8 @@
           "name": "Kalvyn",
           "county": "vice-city",
           "area": "Crosstown",
-          "where": "On the roof of Big House Storage Inc, in a small phone box beside the stairwell door. Either copy counts. You only need one.",
+          "where": "On the roof of Big House Storage Inc, in a small yellow phone box beside the stairwell door. Either copy counts. You only need one. The card in a yellow box is random: you may find a different card here, or none.",
+          "box": true,
           "set": "America's Next Top Hooker",
           "n": 1
         },
@@ -997,7 +999,7 @@
           "name": "Harley (Key Lento)",
           "county": "mariana-county",
           "area": "Key Lento",
-          "where": "At the top of the Badger R&D Tower on Sunset Dr, out on the open landing, in the yellow box on the wall. Harley has turned up here. The card in a yellow box is random: you may find a different card here, or none.",
+          "where": "At the top of the Badger R&D Tower on Sunset Dr, out on the open landing, in the yellow phone box on the wall. Harley has turned up here, and Nevaeh in another game. The card in a yellow box is random: you may find a different card here, or none.",
           "box": true,
           "set": "Delights Dancers"
         },
@@ -1098,13 +1100,13 @@
         },
         {
           "label": "Hauk (in-game, Nov 29, 2026)",
-          "note": "Primary source. Yellow boxes hold random cards: sometimes the same card, sometimes another, sometimes none. Only cards lying loose in the world are fixed for everyone. He believes this holds for all yellow boxes but can't fully confirm it. Applied to the rows whose where-line says yellow box (box: true): wrestling-11, hooker-1-alt, delights-5, delights-5-alt, delights-harley-kl, delights-nevaeh-kl. Plain 'phone box' rows (hooker-1, swingers-2) are unchanged. Next: report a fixed loose spot if one turns up for a box-only card, or whether some cards only come from the random box pool."
+          "note": "Primary source. Yellow boxes hold random cards: sometimes the same card, sometimes another, sometimes none. Only cards lying loose in the world are fixed for everyone. He believes this holds for all yellow boxes but can't fully confirm it. Applied to the rows whose where-line says yellow box (box: true): wrestling-11, hooker-1-alt, delights-5, delights-5-alt, delights-harley-kl, delights-nevaeh-kl. Plain 'phone box' rows (hooker-1, swingers-2) are unchanged. Next: report a fixed loose spot if one turns up for a box-only card, or whether some cards only come from the random box pool. Later the same day: in a second save file the Badger R&D Tower phone box gave Nevaeh instead of Harley, so the yellow phone boxes are random too. swingers-2 and hooker-1 now marked box: true."
         }
       ],
       "faq": [
         {
           "q": "Are GTA 6 card locations the same for everyone?",
-          "a": "Cards lying loose in the world are. Cards in yellow boxes aren't: each box holds a random card, so you may get the one other players found, a different card or nothing. Spots marked Random box on this page are where a card has turned up in a box."
+          "a": "Cards lying loose in the world are. Cards in the yellow phone boxes aren't: each box holds a random card, so you may get the one other players found, a different card or nothing. The same box can even give different cards in two save files. Spots marked Random box on this page are where a card has turned up in a box."
         }
       ]
     },
