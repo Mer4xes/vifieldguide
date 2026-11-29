@@ -1,13 +1,22 @@
 [
  {
+  "date": "2026-11-29",
+  "tag": "100% route",
+  "title": "A smarter 100% route",
+  "text": "Nearby collectibles listed right where jobs start and end, early challenges moved to your first home, what to spend your first cash on, and card boxes you can log as you open them.",
+  "url": "/guides/100-percent-route/",
+  "img": "/assets/img/full/leonida-keys-01.webp",
+  "pos": "50% 50%",
+  "cta": "Open the route"
+ },
+ {
   "date": "2026-11-28",
   "tag": "Side jobs",
   "title": "Yasmani's robbery tips, start to finish",
   "text": "All six of Yasmani's jobs in order, from payday loans and the Gold Blammer to bank safes and the security van, with payouts, a tracker and the one ordering trap.",
   "url": "/guides/side-contacts/#yasmani-jobs",
   "img": "/assets/img/full/art-jl-robbery.webp",
-  "pos": "50% 50%",
-  "cta": "Open Yasmani's tips"
+  "pos": "50% 50%"
  },
  {
   "date": "2026-11-26",
@@ -61,15 +70,6 @@
   "text": "Each of the five chapters on one page: every mission in order, what opens up, what you can lose and what to do before it ends.",
   "url": "/walkthrough/chapter-1/",
   "img": "/assets/img/full/leonida-keys-03.webp",
-  "pos": "50% 50%"
- },
- {
-  "date": "2026-11-26",
-  "tag": "Beginners",
-  "title": "Beginner tips: saving, travel and the police",
-  "text": "How saving works with no mission replay, every paid way to get around, auto drive, the map index and how to shake the police.",
-  "url": "/guides/beginner-tips/",
-  "img": "/assets/img/full/feat-heat.webp",
   "pos": "50% 50%"
  }
 ]
