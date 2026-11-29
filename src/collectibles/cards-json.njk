@@ -1,0 +1,8 @@
+---
+permalink: /collectibles/collectible-cards/cards.json
+eleventyExcludeFromCollections: true
+---
+{#- Card names for the "Got a different card from this box?" picker on yellow box rows (site.js, boxPick).
+    One entry per card: the copy to tick (a loose copy before a box copy), its set, and every row id for that card. -#}
+{%- set t = (db.collectibles.types | where("slug", "collectible-cards"))[0] -%}
+{{ t.items | cardPicker | dump | safe }}

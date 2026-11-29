@@ -50,6 +50,8 @@
   for (var old in MOVED) if (state[old]) { state[MOVED[old]] = 1; delete state[old]; moved = true; }
   if (moved) write(KEY, state);
   var prefs = read(PREFS);
+  // Lets other blocks (the yellow box picker) tick a key through the same state, so it is never overwritten.
+  window.vfgTick = function (key) { state[key] = 1; write(KEY, state); refresh(); };
 
   function countPrefix(prefix) {
     var n = 0;
@@ -777,7 +779,7 @@ document.addEventListener("click", (e) => {
   });
   const paint = () => chips.forEach((c) => {
     const boxes = parts[c.getAttribute("href").slice(1)] || [];
-    const done = boxes.filter((b) => b.checked).length;
+    const done = boxes.filter((b) => b.checked || b.closest(".is-boxed")).length;
     c.querySelector("i").textContent = done + "/" + boxes.length;
     c.classList.toggle("is-full", boxes.length > 0 && done === boxes.length);
   });
@@ -795,7 +797,7 @@ document.addEventListener("click", (e) => {
     try { localStorage.setItem(K, on ? "1" : "0"); } catch (e) {}
   });
   bar.querySelector("[data-route-next]").addEventListener("click", () => {
-    const box = ids.flatMap((id) => parts[id] || []).find((b) => !b.checked);
+    const box = ids.flatMap((id) => parts[id] || []).find((b) => !b.checked && !b.closest(".is-boxed"));
     if (!box) return;
     const closed = box.closest("details:not([open])");
     const row = closed ? closed.closest("li") : box.closest("[data-track-row]");
@@ -810,11 +812,98 @@ document.addEventListener("click", (e) => {
   paint();
 })();
 
+// Random yellow boxes (cards with data-box): the player says which card the box really held. That card gets ticked
+// (its loose copy if there is one), and the box row is shown as opened. Stored per box in vfg.boxes.v1.
+(() => {
+  const rows = [...document.querySelectorAll("[data-box]")];
+  if (!rows.length) return;
+  const K = "vfg.boxes.v1";
+  const load = () => { try { const v = JSON.parse(localStorage.getItem(K) || "{}"); return v && typeof v === "object" ? v : {}; } catch (e) { return {}; } };
+  const save = (v) => { try { localStorage.setItem(K, JSON.stringify(v)); } catch (e) {} };
+  let picks = load(), cards = null, loading = null;
+  const getCards = () => loading || (loading = fetch("/collectibles/collectible-cards/cards.json")
+    .then((r) => r.json()).then((list) => {
+      cards = list;
+      const dl = document.createElement("datalist");
+      dl.id = "vfg-cards";
+      list.forEach((c) => { const o = document.createElement("option"); o.value = c.n + (c.set ? " · " + c.set : ""); dl.appendChild(o); });
+      document.body.appendChild(dl);
+      return list;
+    }).catch(() => { loading = null; return []; }));
+  const esc = (t) => String(t).replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
+  const find = (v) => {
+    const q = v.trim().toLowerCase();
+    if (!q || !cards) return null;
+    return cards.find((c) => (c.n + (c.set ? " · " + c.set : "")).toLowerCase() === q) ||
+      cards.find((c) => c.n.toLowerCase() === q) || null;
+  };
+  const paint = (row) => {
+    const id = row.getAttribute("data-box"), p = picks[id], ui = row.querySelector(".boxpick");
+    const got = ui.querySelector(".boxpick-got");
+    row.classList.toggle("is-boxed", !!p);
+    ui.querySelector(".boxpick-open").hidden = !!p;
+    got.hidden = !p;
+    if (p) {
+      const what = p.empty ? "The box was empty for you." : "You got <b>" + esc(p.n) + "</b> from this box." +
+        (p.id ? "" : ' It isn’t on our checklist yet, so nothing was ticked. <a href="/contact/">Tell us where you found it</a>.');
+      got.querySelector("span").innerHTML = what;
+    }
+  };
+  rows.forEach((row) => {
+    const id = row.getAttribute("data-box");
+    const ui = document.createElement("div");
+    ui.className = "boxpick";
+    ui.innerHTML =
+      '<p class="boxpick-got" hidden><span></span> <button type="button" class="boxpick-link" data-bp="edit">Change</button></p>' +
+      '<button type="button" class="boxpick-link boxpick-open" data-bp="open">Got a different card from this box?</button>' +
+      '<div class="boxpick-form" hidden>' +
+      '<label class="boxpick-lab" for="bp-' + id + '">Which card was in the box?</label>' +
+      '<input class="boxpick-in" id="bp-' + id + '" type="text" list="vfg-cards" placeholder="Start typing a card name" autocomplete="off">' +
+      '<div class="boxpick-acts"><button type="button" class="fchip is-on" data-bp="save">Save</button>' +
+      '<button type="button" class="fchip" data-bp="empty">It was empty</button>' +
+      '<button type="button" class="fchip" data-bp="cancel">Cancel</button></div>' +
+      '<p class="boxpick-msg" role="status"></p></div>';
+    (row.querySelector(".item-body") || row).appendChild(ui);
+    paint(row);
+    const form = ui.querySelector(".boxpick-form"), input = ui.querySelector(".boxpick-in"), msg = ui.querySelector(".boxpick-msg");
+    const close = () => { form.hidden = true; paint(row); };
+    const commit = (p) => { picks = load(); picks[id] = p; save(picks); close(); };
+    ui.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-bp]");
+      if (!b) return;
+      e.preventDefault();
+      const act = b.getAttribute("data-bp");
+      if (act === "open" || act === "edit") {
+        form.hidden = false; msg.textContent = "";
+        ui.querySelector(".boxpick-open").hidden = true; ui.querySelector(".boxpick-got").hidden = true;
+        input.value = picks[id] && !picks[id].empty ? picks[id].n : "";
+        getCards().then(() => input.focus());
+      } else if (act === "cancel") {
+        close();
+      } else if (act === "empty") {
+        commit({ empty: true });
+      } else if (act === "save") {
+        const v = input.value.trim();
+        if (!v) { msg.textContent = "Type the name on the card first."; return; }
+        getCards().then(() => {
+          const c = find(v);
+          if (!c) return commit({ n: v.replace(/ · .*$/, ""), id: "" });
+          const key = c.ids.indexOf(id) !== -1 ? id : c.tick;
+          if (window.vfgTick) window.vfgTick("col:collectible-cards:" + key);
+          commit({ n: c.n, id: key });
+        });
+      }
+    });
+    input.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); ui.querySelector('[data-bp="save"]').click(); } });
+  });
+  window.addEventListener("storage", (e) => { if (e.key === K) { picks = load(); rows.forEach(paint); } });
+})();
+
 // /progress/: move ticks and counters to another device with a code (nothing is sent anywhere).
 (() => {
   const box = document.querySelector("[data-xfer]");
   if (!box) return;
-  const KEYS = ["vfg.progress.v1", "vfg.counts.v1", "vfg.prefs.v1", "vfg.route.v1"];
+  const KEYS = ["vfg.progress.v1", "vfg.counts.v1", "vfg.prefs.v1", "vfg.route.v1", "vfg.boxes.v1"];
   const out = box.querySelector("[data-xfer-out]"), inp = box.querySelector("[data-xfer-in]");
   const msg = box.querySelector("[data-xfer-msg]"), sum = box.querySelector("[data-xfer-sum]");
   const get = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
@@ -853,6 +942,10 @@ document.addEventListener("click", (e) => {
       const counts = obj(KEYS[1]), tc = JSON.parse(data[KEYS[1]] || "{}");
       Object.keys(tc).forEach((k) => { counts[k] = Math.max(counts[k] | 0, tc[k] | 0); });
       localStorage.setItem(KEYS[1], JSON.stringify(counts));
+      // Yellow box picks: keep this device's pick for a box, add the other device's for boxes not set here.
+      const picks = obj(KEYS[4]), tp = JSON.parse(data[KEYS[4]] || "{}");
+      Object.keys(tp).forEach((k) => { if (!picks[k]) picks[k] = tp[k]; });
+      localStorage.setItem(KEYS[4], JSON.stringify(picks));
       inp.value = "";
       build();
       say("Done. " + added + " new tick" + (added === 1 ? "" : "s") + " added to this device.");
@@ -892,6 +985,7 @@ document.addEventListener("click", (e) => {
       }
       localStorage.setItem("vfg.prefs.v1", JSON.stringify(prefs));
       if (d["vfg.route.v1"] != null && localStorage.getItem("vfg.route.v1") == null) localStorage.setItem("vfg.route.v1", d["vfg.route.v1"]);
+      if (d["vfg.boxes.v1"] != null && localStorage.getItem("vfg.boxes.v1") == null) localStorage.setItem("vfg.boxes.v1", d["vfg.boxes.v1"]);
       localStorage.setItem(DONE, String(Date.now()));
     } catch (e) { return; }
     if (added) location.reload();

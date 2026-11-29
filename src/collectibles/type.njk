@@ -87,7 +87,7 @@
         {%- for i in here %}
         {%- set key = "col:" + t.slug + ":" + i.id %}
         {%- set sslug = "" %}{% for s in t.itemSets %}{% if s.name == i.set %}{% set sslug = s.slug %}{% endif %}{% endfor %}
-        <li class="item" data-track-row id="{{ i.id }}"{% if multi %} data-tags="{{ sslug or 'set-none' }}"{% endif %}>
+        <li class="item" data-track-row id="{{ i.id }}"{% if i.box %} data-box="{{ i.id }}"{% endif %}{% if multi %} data-tags="{{ sslug or 'set-none' }}"{% endif %}>
           <input class="cb" type="checkbox" id="c-{{ t.slug }}-{{ i.id }}" data-track="{{ key }}" aria-label="Mark {{ i.name }} found">
           <span class="item-no">{% if i.n %}{{ i.n | pad }}{% else %}·{% endif %}</span>
           <div class="item-body">

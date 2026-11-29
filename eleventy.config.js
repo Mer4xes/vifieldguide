@@ -128,6 +128,22 @@ export default function (eleventyConfig) {
     if (!i) throw new Error(`route100 near: no collectible ${key}`);
     return { ...i, type: t.slug, typeName: t.name };
   }));
+  // Card picker for random yellow boxes: one entry per card name ("Harley (Key Lento)" and "X, second copy" fold into
+  // their card), ticking a loose copy first, so a player who got another card from a box can mark the right one.
+  eleventyConfig.addFilter("cardPicker", (items) => {
+    const base = (i) => String(i.name).replace(/, second copy$/, "").replace(i.area ? ` (${i.area})` : /$^/, "");
+    const by = new Map();
+    for (const i of items || []) {
+      const n = base(i);
+      if (!by.has(n)) by.set(n, { n, set: i.set || "", ids: [] });
+      by.get(n).ids.push({ id: i.id, box: !!i.box });
+    }
+    return [...by.values()].map((c) => ({
+      n: c.n, set: c.set,
+      tick: (c.ids.find((x) => !x.box) || c.ids[0]).id,
+      ids: c.ids.map((x) => x.id),
+    })).sort((a, b) => a.n.localeCompare(b.n));
+  });
   eleventyConfig.addFilter("routeChallenge", (challenges, key) => {
     const [cat, id] = String(key).split(":");
     const c = ((challenges && challenges.categories) || []).find((x) => x.id === cat);

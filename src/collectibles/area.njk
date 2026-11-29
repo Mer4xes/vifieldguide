@@ -52,7 +52,7 @@
         <h2 class="chapter-h">{{ a.name }}<span>{{ a.items.length }}</span></h2>
         <ul class="items">
           {%- for i in a.items %}
-          <li class="item" data-track-row data-tags="{{ i.type }}{% if i.missable %} missable{% endif %}" id="{{ i.type }}-{{ i.id }}">
+          <li class="item" data-track-row{% if i.box %} data-box="{{ i.id }}"{% endif %} data-tags="{{ i.type }}{% if i.missable %} missable{% endif %}" id="{{ i.type }}-{{ i.id }}">
             <input class="cb" type="checkbox" id="a-{{ i.type }}-{{ i.id }}" data-track="col:{{ i.type }}:{{ i.id }}" aria-label="Mark {{ i.name }} found">
             <span class="item-no">{% if i.n %}{{ i.n | pad }}{% else %}·{% endif %}</span>
             <div class="item-body">

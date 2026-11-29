@@ -68,7 +68,7 @@
     <ul class="items" id="set-list" data-filter-list="set">
       {%- for i in s.items %}
       {%- set key = "col:" + s.type + ":" + i.id %}
-      <li class="item" data-track-row id="{{ i.id }}" data-tags="{{ i.county }}">
+      <li class="item" data-track-row id="{{ i.id }}"{% if i.box %} data-box="{{ i.id }}"{% endif %} data-tags="{{ i.county }}">
         <input class="cb" type="checkbox" id="s-{{ i.id }}" data-track="{{ key }}" aria-label="Mark {{ i.name }} found">
         <span class="item-no">{{ i.n | pad }}</span>
         <div class="item-body">

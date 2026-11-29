@@ -108,7 +108,7 @@ This is the whole game as one list. Missions are in story order, and around them
 <p class="rarea-h">{{ a.name }} <span>{{ a.items.length }}</span></p>
 <ul class="track">
 {%- for i in a.items %}
-<li data-track-row><label><input class="cb" type="checkbox" data-track="col:{{ i.type }}:{{ i.id }}" aria-label="Mark {{ i.name }} found"><span class="txt"><b>{{ i.name }}</b> <span class="rarea-kind">{{ i.typeName }}{% if i.set and i.set != i.typeName %} · {{ i.set }}{% endif %}</span>{% if i.missable %} <span class="miss">Missable · {{ i.missable }}</span>{% endif %}{% if i.box %} <span class="boxtag">Random box</span>{% endif %}<small>{{ i.where | md | safe }}</small></span></label></li>
+<li data-track-row{% if i.box %} data-box="{{ i.id }}"{% endif %}><label><input class="cb" type="checkbox" data-track="col:{{ i.type }}:{{ i.id }}" aria-label="Mark {{ i.name }} found"><span class="txt"><b>{{ i.name }}</b> <span class="rarea-kind">{{ i.typeName }}{% if i.set and i.set != i.typeName %} · {{ i.set }}{% endif %}</span>{% if i.missable %} <span class="miss">Missable · {{ i.missable }}</span>{% endif %}{% if i.box %} <span class="boxtag">Random box</span>{% endif %}<small>{{ i.where | md | safe }}</small></span></label></li>
 {%- endfor %}
 </ul>
 {%- endfor %}
@@ -126,7 +126,7 @@ This is the whole game as one list. Missions are in story order, and around them
 <li class="rnear"><p class="rnear-h">While you're here</p>
 <ul class="track">
 {%- for i in db.collectibles | routeNear(it.near) %}
-<li data-track-row><label><input class="cb" type="checkbox" data-track="col:{{ i.type }}:{{ i.id }}" data-route-dup aria-label="Mark {{ i.name }} found"><span class="txt"><b>{{ i.name }}</b> <span class="rarea-kind">{{ i.typeName }}{% if i.set and i.set != i.typeName %} · {{ i.set }}{% endif %} · {{ i.area }}</span>{% if i.box %} <span class="boxtag">Random box</span>{% endif %}<small>{{ i.where | md | safe }}</small></span></label></li>
+<li data-track-row{% if i.box %} data-box="{{ i.id }}"{% endif %}><label><input class="cb" type="checkbox" data-track="col:{{ i.type }}:{{ i.id }}" data-route-dup aria-label="Mark {{ i.name }} found"><span class="txt"><b>{{ i.name }}</b> <span class="rarea-kind">{{ i.typeName }}{% if i.set and i.set != i.typeName %} · {{ i.set }}{% endif %} · {{ i.area }}</span>{% if i.box %} <span class="boxtag">Random box</span>{% endif %}<small>{{ i.where | md | safe }}</small></span></label></li>
 {%- endfor %}
 </ul></li>
 {%- endif %}
