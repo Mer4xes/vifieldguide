@@ -1,0 +1,6 @@
+---
+permalink: /map/pins.json
+eleventyExcludeFromCollections: true
+---
+{#- Data for the interactive map (src/assets/map.js): categories and items, built in src/_data/mapData.js. -#}
+{{ { cats: mapData.cats, items: mapData.items } | dump | safe }}

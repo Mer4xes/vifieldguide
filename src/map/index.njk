@@ -10,9 +10,48 @@ updated: 2026-11-18
     <p class="kicker">The world</p>
     <h1>Leonida</h1>
     <p class="tagline">GTA 6 takes place across the state of Leonida, with Vice City at its centre. Rockstar has named six regions so far.</p>
-    <div class="chips"><span class="chip ok dot">Regions confirmed by Rockstar</span><a class="chip plain" href="#tracker">Collection tracker</a><a class="chip plain" href="#regions">Region checklist</a></div>
+    <div class="chips"><span class="chip ok dot">Regions confirmed by Rockstar</span>{% if mapBase %}<a class="chip plain" href="#pin-map">Interactive map</a>{% endif %}<a class="chip plain" href="#tracker">Collection tracker</a><a class="chip plain" href="#regions">Region checklist</a></div>
   </div>
 </header>
+
+{%- if mapBase %}
+<section class="sec" id="pin-map">
+  <div class="wrap lmap-wrap">
+    <p class="kicker">Interactive map</p>
+    <h2 class="sec-h">Every pin in Leonida</h2>
+    <p class="lede">Drag and zoom the map, tap a pin to see what is there and tick it off when you have it. Ticks are shared with every checklist on the site and saved in this browser.</p>
+    <link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css?v=1.9.4">
+    <div class="lmap" data-map='{{ mapBase | dump }}' data-pins="/map/pins.json?v={{ site.buildId }}">
+      <div class="lmap-bar">
+        <div class="lmap-chips" role="group" aria-label="Show or hide a kind of pin"></div>
+        <div class="lmap-tools">
+          <span class="lmap-count" aria-live="polite">Loading pins…</span>
+          <button type="button" class="lmap-tool" data-cats-all>Show all</button>
+          <button type="button" class="lmap-tool" data-cats-none>Hide all</button>
+          <button type="button" class="lmap-tool" data-hide-found aria-pressed="false">Hide found</button>
+        </div>
+      </div>
+      <div class="lmap-stage">
+        <div class="lmap-canvas" role="application" aria-label="Map of Leonida with pins"></div>
+        <aside class="lmap-card" aria-live="polite" hidden></aside>
+        <p class="lmap-none">The first pins are being placed. Until they are here, the <a href="/collectibles/">checklists by area</a> cover every spot we have.</p>
+      </div>
+      <div class="lmap-editor" hidden>
+        <h3>Pin editor</h3>
+        <p data-ed-status>Pick an item, then click the map.</p>
+        <div class="lmap-ed-row"><input type="search" data-ed-q placeholder="Search items" aria-label="Search items"><label><input type="checkbox" data-ed-todo checked> Only without a pin</label></div>
+        <ul data-ed-list></ul>
+        <div class="lmap-ed-row"><input type="text" data-ed-name placeholder="New place: name" aria-label="New place name"><input type="text" data-ed-cat placeholder="Kind (Shops, Garages…)" aria-label="Kind"><input type="text" data-ed-text placeholder="Note (optional)" aria-label="Note"><button type="button" class="reset" data-ed-add>Add and place</button></div>
+        <div class="lmap-ed-row"><span data-ed-n>No changes yet</span><button type="button" class="btn" data-ed-copy>Copy my pins</button><button type="button" class="reset" data-ed-clear>Drop my changes</button></div>
+        <textarea data-ed-out rows="3" readonly hidden aria-label="Your pins as text"></textarea>
+      </div>
+      <p class="fig-credit">Map: Rockstar Games. Pins placed by the guide.</p>
+    </div>
+    <script src="/assets/vendor/leaflet/leaflet.js?v=1.9.4" defer></script>
+    <script src="/assets/map.js?v={{ site.buildId }}" defer></script>
+  </div>
+</section>
+{%- endif %}
 
 <section class="sec" id="tracker">
   <div class="wrap">
@@ -109,13 +148,14 @@ updated: 2026-11-18
   </div>
 </section>
 
+{%- if not mapBase %}
 <section class="sec">
   <div class="wrap">
     <div class="empty">
       <p class="kicker">Coming next</p>
       <h2 class="sec-h sm">An interactive map with pins</h2>
-      <p>Rockstar has not put an official map online yet, and we only use official Rockstar images. As soon as there is one we can use, the tracker above gets a clickable map with a pin for every confirmed location.</p>
-      <p style="margin-top:12px">For now, the fan-made <a href="https://map.stateofleonida.net/" rel="noopener">State of Leonida map</a> is a community project, not official.</p>
+      <p>A clickable map of Leonida is on its way, with a pin for every collectible on the site and the same ticks as the checklists. Until it is here, the <a href="/collectibles/">checklists by area</a> cover every spot we have.</p>
     </div>
   </div>
 </section>
+{%- endif %}

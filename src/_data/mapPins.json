@@ -1,0 +1,5 @@
+{
+  "note": "Pins for the interactive map on /map/. `pins`: tick key -> [x, y] in percent of the map image (0-100 from the left, 0-100 from the top). `places`: pins that are not collectibles: { id, cat, name, text?, url?, track?, xy }. Add pins with /map/?edit=1 (see CLAUDE.md).",
+  "pins": {},
+  "places": []
+}

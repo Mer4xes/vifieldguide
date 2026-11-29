@@ -31,7 +31,10 @@ export default function () {
   // An item gets `shots` (in that order) for the files that exist; nothing to edit in the data.
   const shotDir = new URL("../assets/img/shots/col/", import.meta.url);
   const SHOTS = [["map", "Map"], ["place", "Where it is"], ["close", "Close-up"]];
-  const withShots = (type, it) => {
+  // Items with a pin on the interactive map get `pin` (their tick key), for "Show on the map" links.
+  const mapPins = JSON.parse(fs.readFileSync(new URL("./mapPins.json", import.meta.url), "utf8")).pins || {};
+  const withShots = (type, it0) => {
+    const it = mapPins[`col:${type}:${it0.id}`] ? { ...it0, pin: `col:${type}:${it0.id}` } : it0;
     const shots = SHOTS.filter(([k]) => fs.existsSync(new URL(`${type}/${it.id}-${k}.webp`, shotDir)))
       .map(([k, label]) => ({ k, label, src: `/assets/img/shots/col/${type}/${it.id}-${k}.webp` }));
     return shots.length ? { ...it, shots } : it;
