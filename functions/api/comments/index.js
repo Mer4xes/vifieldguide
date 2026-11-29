@@ -5,7 +5,7 @@
    Shared code lives in workers/feedback/lib.js; same D1 database as the page ratings. */
 import {
   db, json, cleanPage, today, ipCode, voterCode, sameOrigin,
-  cleanName, cleanBody, shownComments, MAX_COMMENTS_PER_DAY, MAX_PENDING,
+  cleanName, cleanBody, shownComments, MAX_COMMENTS_PER_DAY, MAX_PENDING, MAX_NOTICES_PER_DAY,
 } from "../../../workers/feedback/lib.js";
 
 export const cacheKey = (origin, page) => new Request(`${origin}/api/comments?page=${encodeURIComponent(page)}`);
@@ -26,7 +26,7 @@ export async function onRequestGet({ request, env, waitUntil }) {
   return res;
 }
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost({ request, env, waitUntil }) {
   if (!sameOrigin(request)) return json({ error: "origin" }, 403);
   let body;
   try {
@@ -59,6 +59,20 @@ export async function onRequestPost({ request, env }) {
       .prepare("INSERT INTO comments (page, name, body, status, vid, iph, day, ts) VALUES (?, ?, ?, 0, ?, ?, ?, ?)")
       .bind(page, name, text, vid, iph, day, Date.now())
       .run();
+    // Email notice to Hauk through the contact Worker (service binding NOTIFY; see workers/contact/README.md).
+    // Without the binding nothing is sent. At most 30 mails a day, so a flood can't fill the inbox.
+    if (env.NOTIFY) {
+      const sent = await d.prepare("SELECT COUNT(*) AS n FROM comments WHERE day = ?").bind(day).first();
+      if (Number(sent?.n || 0) <= MAX_NOTICES_PER_DAY) {
+        waitUntil(
+          env.NOTIFY.fetch("https://notify.internal/__notify/comment", {
+            method: "POST",
+            headers: { "content-type": "application/json" },
+            body: JSON.stringify({ page, name, body: text, waiting: Number(waiting?.n || 0) + 1 }),
+          }).catch(() => {})
+        );
+      }
+    }
   }
   return json({ ok: true, held: true });
 }

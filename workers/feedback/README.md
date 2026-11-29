@@ -58,4 +58,7 @@ Every page with the rating band, except the home page, also ends with a comment 
   Add `&format=json` for raw data.
 - Spam guards: nothing is public before approval, hidden honeypot field, forms sent within 3 seconds are dropped,
   5 comments a day per connection, 1,500 characters, same-origin only. Comments render as plain text (no HTML, no links).
+- Email notice: each new comment mails vifieldguide@gmail.com through the contact Worker
+  (Pages service binding `NOTIFY` → `vifieldguide-contact`, path `/__notify/comment`; max 30 a day).
+  Setup in `workers/contact/README.md`. Without the binding nothing is mailed.
 - Comments are visitor text: pointers to check, never sources.

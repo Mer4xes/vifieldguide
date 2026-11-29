@@ -107,6 +107,7 @@ export { MAX_VOTES_PER_DAY };
 
 /* ----- Visitor comments ----- */
 export const MAX_COMMENTS_PER_DAY = 5; // per IP code, across all pages
+export const MAX_NOTICES_PER_DAY = 30; // email notices to Hauk per day
 export const MAX_PENDING = 2000; // stop taking new ones if this many are waiting (flood guard)
 const MAX_BODY = 1500;
 const MAX_NAME = 40;

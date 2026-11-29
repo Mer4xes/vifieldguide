@@ -19,9 +19,58 @@ const b64 = (s) => { const bytes = new TextEncoder().encode(s); let bin = ""; fo
 const wrap76 = (s) => s.replace(/.{1,76}/g, "$&\r\n");
 const encWord = (s) => "=?UTF-8?B?" + b64(s) + "?=";
 
+// Builds a plain-text mail and sends it to the guide's inbox.
+async function sendMail(env, { fromName, subject, body, replyTo }) {
+  const id = `<${crypto.randomUUID()}@vifieldguide.com>`;
+  const headers = [
+    `From: ${encWord(fromName)} <${FROM}>`,
+    `To: <${TO}>`,
+    replyTo || null,
+    `Subject: ${encWord(subject)}`,
+    `Message-ID: ${id}`,
+    `Date: ${new Date().toUTCString()}`,
+    "MIME-Version: 1.0",
+    "Content-Type: text/plain; charset=UTF-8",
+    "Content-Transfer-Encoding: base64",
+  ].filter(Boolean).join("\r\n");
+  await env.MAIL.send(new EmailMessage(FROM, TO, headers + "\r\n\r\n" + wrap76(b64(body))));
+}
+
+// "A comment is waiting" mail. Only the site's own Pages Functions can get here: they call this
+// Worker through the service binding NOTIFY (functions/api/comments/index.js). The public route is
+// /api/contact only and workers.dev is off, so this path is not reachable from the internet.
+async function commentNotice(request, env) {
+  if (request.method !== "POST") return json({ ok: false, error: "method" }, 405);
+  let data;
+  try { data = await request.json(); } catch { return json({ ok: false, error: "bad_request" }, 400); }
+  const page = oneLine(data.page, 200);
+  const name = oneLine(data.name, 60) || "Anonymous";
+  const text = clean(data.body, 2000);
+  const waiting = Number(data.waiting) || 0;
+  if (!page.startsWith("/") || !text) return json({ ok: false, error: "bad_request" }, 400);
+  const body = [
+    `Page: https://vifieldguide.com${page}`,
+    `Name: ${name}`,
+    "",
+    text,
+    "",
+    "--",
+    `${waiting} waiting for approval. Approve or delete: https://vifieldguide.com/api/comments/admin?key=YOUR-KEY`,
+    "(same key as the page ratings; open your bookmark)",
+  ].join("\n");
+  try {
+    await sendMail(env, { fromName: "VI Field Guide comments", subject: `[VI Field Guide] New comment – ${page}`.slice(0, 180), body });
+  } catch (e) {
+    console.error("notice failed", e && e.message);
+    return json({ ok: false, error: "send" }, 502);
+  }
+  return json({ ok: true });
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === "/__notify/comment") return commentNotice(request, env);
     if (url.pathname !== "/api/contact") return fetch(request);
     if (request.method !== "POST") return json({ ok: false, error: "method" }, 405);
 
@@ -68,22 +117,13 @@ export default {
       "Sent from the contact form on vifieldguide.com. Reply goes to the visitor's email if they gave one.",
     ].join("\n");
 
-    const id = `<${crypto.randomUUID()}@vifieldguide.com>`;
-    const headers = [
-      `From: ${encWord("VI Field Guide contact form")} <${FROM}>`,
-      `To: <${TO}>`,
-      emailOk ? `Reply-To: ${name ? encWord(name) + " " : ""}<${email}>` : null,
-      `Subject: ${encWord(subject)}`,
-      `Message-ID: ${id}`,
-      `Date: ${new Date().toUTCString()}`,
-      "MIME-Version: 1.0",
-      "Content-Type: text/plain; charset=UTF-8",
-      "Content-Transfer-Encoding: base64",
-    ].filter(Boolean).join("\r\n");
-    const raw = headers + "\r\n\r\n" + wrap76(b64(body));
-
     try {
-      await env.MAIL.send(new EmailMessage(FROM, TO, raw));
+      await sendMail(env, {
+        fromName: "VI Field Guide contact form",
+        subject,
+        body,
+        replyTo: emailOk ? `Reply-To: ${name ? encWord(name) + " " : ""}<${email}>` : null,
+      });
     } catch (e) {
       console.error("send failed", e && e.message);
       return json({ ok: false, error: "send" }, 502);
