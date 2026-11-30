@@ -6,7 +6,9 @@ region: leonida-keys
 giver: Brian
 difficulty: 2
 summary: Brian takes Jason out to the Kingfishers' camp to make peace. It does not go to plan, and the second half is a chase by helicopter and boat.
-updated: 2026-11-18
+updated: 2026-11-30
+missables:
+  - "**Ring the Bell!** Cal texts Jason on the drive to the marina. Go to The Rusty Anchor before you meet Brian, or the job and its Rusty Anchor T-shirt and cap are gone for good."
 objectives:
   - Ride with Brian to the Kingfishers' camp
   - Escape the camp with Brian
@@ -15,9 +17,12 @@ objectives:
 sources:
   - { label: "VGC", url: "https://www.videogameschronicle.com/guide/gta-6-swamped-mission-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-swamped-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
+  - { label: "GTABase + Leonida Hub + Screen Rant: Ring the Bell!", url: "https://www.gtabase.com/gta-6/missions/ring-the-bell", note: "Read Nov 30, 2026. Cal's text comes on the drive to the marina for Swamped; go before meeting Brian; lost when Swamped starts (GTABase, Leonida Hub, Screen Rant mission table, Vice City Times). Screen Rant's merch row says 'before Tourist Trap', which contradicts its own mission row, so the page uses the earlier, safe cut-off." }
 ---
 
-Brian calls Jason in, and the two of them head out into the swamp to sort things out with the Kingfishers face to face. Expect a big fight and a long chase. Nothing in this mission can be missed.
+Brian calls Jason in, and the two of them head out into the swamp to sort things out with the Kingfishers face to face. Expect a big fight and a long chase.
+
+> **Missable:** On the drive to the marina, Cal texts Jason that he's heading to The Rusty Anchor. Go there **before** you meet Brian: that's [Ring the Bell!](/guides/optional-jobs/#ring-the-bell), and once Swamped starts it is gone, along with the Rusty Anchor T-shirt and cap it unlocks.
 
 ## Ride out with Brian
 

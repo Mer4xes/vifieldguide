@@ -4,7 +4,9 @@ chapter: Chapter 1
 protagonist: both
 region: vice-city
 summary: Jason and Lucia take a day off with Mattia and Kat. A yacht, a jet ski race and the first night out in Vice City.
-updated: 2026-11-18
+updated: 2026-11-30
+missables:
+  - "**Lucia's sunglasses.** A couple at the railing by the stairs down on the yacht's middle deck gives them to her for free. They are only there while you look for Mattia."
 objectives:
   - Meet up at the bar in Key Lento
   - Take the boat out to the yacht
@@ -16,6 +18,9 @@ objectives:
 sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "nettoge (Japanese)", url: "https://nettoge.com/gta6-mission-day-release/", note: "Mission notes from launch-day streams. Nov 18, 2026." }
+  - { label: "Screen Rant: All Missables In Chapter 1", url: "https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/", note: "Read Nov 30, 2026 (published Nov 26). Lucia's sunglasses: speak to the couple by the staircase on the yacht's middle deck; deadline Day Release. Prompted by a visitor comment (Blue, Nov 30), which says the same." }
+  - { label: "GTA Boom / Leonida Hub / gta6-news.net: Day Release", url: "https://www.gtaboom.com/gta-6-day-release-walkthrough-2211", note: "Read Nov 30, 2026 (search extracts). All three: two guests by the railing near the stairs leading down, middle deck, towards the bow, before finding Mattia; free sunglasses for Lucia; can't be had later (Leonida Hub, retrobroker). Independent of Screen Rant." }
+  - { label: "VGC + GTABase: Day Release dress", url: "https://www.videogameschronicle.com/guide/gta-6-day-release-mission-walkthrough/", note: "Read Nov 30, 2026. Kat lets Lucia pick a dress; VGC: the one you pick is permanently unlocked, the others can be bought later. GTABase agrees on the dress pick." }
 ---
 
 Mostly a fun one, and the first time the story takes you up to Vice City. You play both Jason and Lucia.
@@ -36,7 +41,11 @@ There is a jet ski race, then a bit of fun shooting champagne bottles.
 
 ## Find Mattia
 
-Look around the yacht for Mattia to move the day along.
+Kat lets Lucia pick one of her dresses for the night. Whichever one you choose stays unlocked for Lucia for good; the others can be bought in shops later.
+
+Then look around the yacht for Mattia to move the day along. Before you go down to him, take a detour: on the **middle deck**, head towards the bow. Two guests stand at the railing at the top of the stairs going down. Talk to them and they give Lucia a pair of expensive sunglasses for free.
+
+> **Missable:** The couple is only there while you look for Mattia. Once you find him, the sunglasses are gone for good.
 
 ## Vice City at night
 

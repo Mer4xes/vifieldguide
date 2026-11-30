@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-11-30",
   "chapters": [
     {
       "id": "ch1",
@@ -75,6 +75,17 @@
       "u": "#clock-out",
       "pay": "Timed",
       "tags": "missable timed"
+    },
+    {
+      "id": "ring-the-bell",
+      "ch": "ch1",
+      "track": "route:ring-the-bell",
+      "name": "Ring the Bell!",
+      "when": "On the way to Swamped · Jason",
+      "d": "Drinks with Cal at The Rusty Anchor, then drive him home.",
+      "u": "#ring-the-bell",
+      "pay": "Rusty Anchor merch",
+      "tags": "missable"
     },
     {
       "id": "donnie-drugs",

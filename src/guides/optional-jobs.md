@@ -8,23 +8,25 @@ summary: The optional jobs that open between story missions, in chapter order, w
 order: 4
 glow: pink
 spoilerFree: true
-updated: 2026-11-29
+updated: 2026-11-30
 image: /assets/img/full/leonida-keys-02.webp
 facts:
-  - { k: Optional jobs listed, v: "28", status: Reported }
-  - { k: Can be missed, v: "6", status: Reported }
+  - { k: Optional jobs listed, v: "29", status: Reported }
+  - { k: Can be missed, v: "7", status: Reported }
   - { k: Map icon, v: "Black with pink text", status: Reported }
   - { k: Timed jobs, v: "Hourglass icon", status: Reported }
 tldr:
   - "**Optional missions sit on the map next to the story.** Story missions have a pink icon with black text; optional ones are the reverse, black with pink text. Smaller side tasks use a purple icon."
-  - "**An hourglass on the icon means time is short.** Clock Out, Race Against Yago and This Is a Free Call From… only wait for so long, and Shirley's two jobs and Bad Driver! close when the story moves past them. Those six are the ones you can lose."
+  - "**An hourglass on the icon means time is short.** Clock Out, Race Against Yago and This Is a Free Call From… only wait for so long, and Shirley's two jobs, Ring the Bell! and Bad Driver! close when the story moves past them. Those seven are the ones you can lose."
   - "**The game doesn't keep a list of the ones you've done.** Once finished, an optional mission vanishes from the map and doesn't appear anywhere in the menus, so tick them off below as you go."
   - "**Order varies a little from game to game.** If a job isn't on the map yet, do another story mission or sleep, and it usually turns up."
 faq:
   - q: "How many optional missions are there in GTA 6?"
-    a: "This page lists 28 optional jobs that open between the story missions in Chapters 1 to 4, from Shirley's errands in Key Lento to That's Where The Money Is… at the end of Chapter 4. On top of those come the side strands of the contacts and strangers, which have their own guide."
+    a: "This page lists 29 optional jobs that open between the story missions in Chapters 1 to 4, from Shirley's errands in Key Lento to That's Where The Money Is… at the end of Chapter 4. On top of those come the side strands of the contacts and strangers, which have their own guide."
   - q: "Which optional missions can you miss in GTA 6?"
-    a: "Six: Get Shirley's Rum and Steal the Scooter, which only exist in Chapter 1; Clock Out, which fails if you turn Lucia down or reach her after 4 PM; Race Against Yago and This Is a Free Call From…, which are timed; and Bad Driver!, which goes for good once Power Play starts."
+    a: "Seven: Get Shirley's Rum and Steal the Scooter, which only exist in Chapter 1; Ring the Bell!, which is gone once you meet Brian for Swamped; Clock Out, which fails if you turn Lucia down or reach her after 4 PM; Race Against Yago and This Is a Free Call From…, which are timed; and Bad Driver!, which goes for good once Power Play starts."
+  - q: "How do you get the Rusty Anchor shirt in GTA 6?"
+    a: "Do Ring the Bell!. After Day Release, Cal texts Jason on the way to the marina for Swamped: go to The Rusty Anchor before you meet Brian, have a drink with him, choose Give Ride Home and help him up the stairs at his house. The White Rusty Anchor T-Shirt and the Rusty Anchor Cap then go on sale at the bar. Skip it and they never do."
   - q: "How do you find the lost drugs in GTA 6?"
     a: "After Down to Earth, Jason gets a call about drugs lost in the Mariana County swamps. Search the four marked zones (Recreation Area, Burned Houses, Pelican Valley and Thorpe Adventures) for beeping packages with a flashing yellow light, then drop the haul at Donnie's trailer. The packages at Thorpe Adventures have been taken: kill the two men in the shed for the half brick instead."
   - q: "Where is Donnie's sunken boat in GTA 6?"
@@ -41,6 +43,7 @@ sources:
   - { label: "PowerPyx: GTA 6 Full Walkthrough - All Missions", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", note: "Read Nov 25, 2026 (modified Nov 25 02:33 UTC). Optional entries and order per chapter; icon colours; hourglass = time-sensitive; finished optional missions aren't listed in-game; order can vary. Trusted source." }
   - { label: "PowerPyx: Find the Lost Drugs", url: "https://www.powerpyx.com/gta-6-find-the-lost-drugs-walkthrough/", note: "Read Nov 25, 2026 (modified Nov 22). Ch1, call after Down to Earth, Jason; 4 zones south to north: Recreation Area 2 (tree at the beach with 3 enemies, end of the docks in the water), Burned Houses 3 (south shore in front of the second house, single house on the north shore, blue kids' pool by a slide in the south-west), Pelican Valley 2 (alligators), Thorpe Adventures (looted, empty package outside a shed, 2 enemies inside, Half Brick of Cocaine); beeping, flashing yellow light; drop at Donnie's trailer; no direct reward, sold as fence goods. Trusted source." }
   - { label: "PowerPyx: Donnie's Lost Drugs", url: "https://www.powerpyx.com/gta-6-donnies-lost-drugs-walkthrough/", note: "Read Nov 25, 2026 (modified Nov 22). Ch1 after Swamped, Brian, Jason; boat Donnie sank off Corsair Key; marker in the ocean off Key Lento's north coast; steal a boat; pink search area, sunken boat in its south-east part, compartment at the back; Brian's Lockup $1,200. Trusted source." }
+  - { label: "GTABase + Leonida Hub + gta.guide + Nexzy + Screen Rant: Ring the Bell!", url: "https://www.gtabase.com/gta-6/missions/ring-the-bell", note: "Read Nov 30, 2026 (search extracts, Nov 22-28). Cal's text after Day Release on the drive to the marina for Swamped; go before meeting Brian; lost when Swamped starts; Jason; shot optional; Give Ride Home (Give It a Minute stalls once, second no = no reward: GTABase, Nexzy, gta.guide); help him to the car and up the stairs; reward White Rusty Anchor T-Shirt + Rusty Anchor Cap on sale at the bar, never if skipped (GTABase, Leonida Hub, gta6.house, Screen Rant). If you say no he texts again (Leonida Hub, GTABase). Drunk driving drift (thegameswiki, gta6.house). Left out: 'free' merch (visitor comment) vs 'to buy' (every source) -> to buy; Screen Rant's 'before Tourist Trap' merch deadline (contradicts its own table); Cal's later prize text and price (single sources). Prompted by a visitor comment (Blue, Nov 30)." }
   - { label: "PowerPyx: Clock Out", url: "https://www.powerpyx.com/gta-6-clock-out-walkthrough/", note: "Read Nov 25, 2026 (Nov 18). Ch1 after Day Release, Lucia calls Jason (shift ended early); accept; doesn't always trigger; before 4 PM or it fails, timer on minimap/phone/map; Key Lento Community Center; arrive in a vehicle (she won't walk), any stolen car works; drive her home; relationship. Relationship level requirement ('may need') left out. Trusted source." }
   - { label: "PowerPyx: Pick Up A Gun", url: "https://www.powerpyx.com/gta-6-pick-up-a-gun-walkthrough/", note: "Read Nov 25, 2026 (Nov 19). Ch2 after Girl's Trip, Lucia; Gellhorn Outfitters (Ammu-Nation), Port Gellhorn; buy a weapon or take one from the gun locker (green cabinet). Trusted source." }
   - { label: "PowerPyx: Impounded Vehicle", url: "https://www.powerpyx.com/gta-6-impounded-vehicle-walkthrough/", note: "Read Nov 25, 2026 (Nov 18). Ch2 after Coffee Break, one of 4 jobs; Lucia's car impounded after Breakfast Run; green car icon by the Port Gellhorn police station; drive through the fence, 2 cops, 2 stars; personal cars used in crimes and left in the search area get impounded, stolen ones don't; Scooter Bros retrieval for a fee; $12,500 premium with daily credits (one source, left out). Trusted source." }
@@ -51,7 +54,7 @@ sources:
   - { label: "PowerPyx: Take Care of Jason (Play Nurse)", url: "https://www.powerpyx.com/gta-6-take-care-of-jason-walkthrough/", note: "Read Nov 25, 2026 (Nov 18). Ch2 story entry after What's in the Bag?, no marker, Map > Story; check on Jason at the Starlet Motel each day; each visit helps the relationship; ends itself later in the chapter after Breakfast Run; can't be missed. The page's mission number and prerequisite list contradict its hub, so neither is used." }
 ---
 
-Between the story missions, Leonida keeps throwing small jobs at you: errands for the neighbours, a call from Lucia, a bag of drugs at the bottom of the sea. None of them are needed to finish the story, but several pay well, a few hand you a car or a bike, and six of them don't wait. This page lists every optional mission that opens between story missions, in the order they come up in each chapter. The side strands of the contacts and strangers (Kenton, Kirk, Moses, Andy and the rest) have their own guide: [side contacts](/guides/side-contacts/).
+Between the story missions, Leonida keeps throwing small jobs at you: errands for the neighbours, a call from Lucia, a bag of drugs at the bottom of the sea. None of them are needed to finish the story, but several pay well, a few hand you a car or a bike, and seven of them don't wait. This page lists every optional mission that opens between story missions, in the order they come up in each chapter. The side strands of the contacts and strangers (Kenton, Kirk, Moses, Andy and the rest) have their own guide: [side contacts](/guides/side-contacts/).
 
 > **Note:** Ticks are saved in this browser and shared with the [100% route](/guides/100-percent-route/), the [missables list](/guides/missables/) and the [side contacts](/guides/side-contacts/) trackers.
 
@@ -111,6 +114,20 @@ Some time after Day Release, during the day, Lucia calls to say her shift ended 
 <li><b>Bring a car.</b> Lucia is at the <b>Key Lento Community Center</b>, where she works. Turn up on foot and she won't walk home, so arrive in a vehicle; any car you take off the street is fine.</li>
 <li><b>Drive her home.</b> Take her back to the house. She gets out on her own, and things between the two of them improve.</li>
 </ol>
+
+<h3 id="ring-the-bell">Ring the Bell!</h3>
+
+**Jason · Key Lento · after [Day Release](/walkthrough/day-release/) · missable**
+
+On the drive to the marina to meet Brian for [Swamped](/walkthrough/swamped/), Cal texts Jason that he's heading to **The Rusty Anchor**, the dive bar on the Key Lento seafront. Say yes and go there **before you meet Brian**: once Swamped starts, the job is gone for good. If you turn him down, he asks once more.
+
+<ol class="cheat-steps">
+<li><b>Have a drink with Cal.</b> He's at the back of the bar and offers Jason a shot. Taking it or not makes no difference to the reward, but with drinks in him Jason's car pulls to the side on the drive home.</li>
+<li><b>Say yes to the ride.</b> When Cal asks, pick <b>Give Ride Home</b>. Give It a Minute stalls him once; turn him down a second time and the job ends with no reward.</li>
+<li><b>Get him home.</b> Follow him outside, help him into the car, drive to his house and help him up the stairs. That finishes it.</li>
+</ol>
+
+The reward is clothing rather than cash: the **White Rusty Anchor T-Shirt** and the **Rusty Anchor Cap** go on sale at the bar. Skip the job and they can never be bought.
 
 <h3 id="donnie-drugs">Donnie's Lost Drugs</h3>
 

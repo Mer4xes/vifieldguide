@@ -255,9 +255,23 @@
        "m": 16
       },
       {
+       "k": "lucia-sunglasses",
+       "tag": "limited",
+       "t": "**Lucia's sunglasses**, during Day Release: on the yacht's middle deck, before you go down to Mattia, talk to the two guests at the railing at the top of the stairs. They give her the sunglasses for free; once you find Mattia they're gone. [Where exactly](/walkthrough/day-release/#step-4)."
+      },
+      {
        "k": "clock-out",
        "tag": "limited",
        "t": "**Clock Out.** Optional, Jason. Lucia calls after Day Release, during the day: accept, and get to the Key Lento Community Center in a car before 4 PM, or it fails. The call doesn't come in every game. [Step by step](/guides/optional-jobs/#clock-out)."
+      },
+      {
+       "k": "ring-the-bell",
+       "tag": "limited",
+       "t": "**Ring the Bell!** Optional, Jason. On the drive to the marina for Swamped, Cal texts that he's going to The Rusty Anchor: go there before you meet Brian, drink with him, choose Give Ride Home and help him up his stairs. It unlocks the White Rusty Anchor T-Shirt and Cap for sale at the bar; once Swamped starts, both are gone for good. [Step by step](/guides/optional-jobs/#ring-the-bell).",
+       "near": [
+        "collectible-cards:futbol-juarez",
+        "discovered-styles:square-goatee"
+       ]
       },
       {
        "m": 17
@@ -470,6 +484,11 @@
      "items": [
       {
        "m": 31
+      },
+      {
+       "k": "alvan-glasses",
+       "tag": "limited",
+       "t": "**Alvan's glasses**, a unique accessory from Missing Person. Go to the trophy room meeting as Jason with Lucia along, and when it's over, search the body as Jason: Lucia can't pick them up. [The case](/guides/side-contacts/#alvan)."
       },
       {
        "k": "missing-person",
