@@ -12,7 +12,7 @@ updated: 2026-11-26
 image: /assets/img/full/ue-weapon-variants-01.webp
 facts:
   - { k: Variants in the menu, v: "127", status: Reported }
-  - { k: On this page, v: "33", status: Reported }
+  - { k: On this page, v: "34", status: Reported }
   - { k: Can be missed, v: "2", status: Reported }
   - { k: Can be modified, v: "No", status: Reported }
 tldr:
@@ -22,6 +22,8 @@ tldr:
   - "**Two can be missed:** [Donnie's H&L .38](#donnies-hl-38) in Don Gone and [Francisco's LMG-6](#franciscos-lmg-6) in VCIA Takedown. Everything else can wait."
   - "**Best early grabs:** the [Assassin Nipper .38](#assassin-nipper-38), a silenced pistol you can pick up without a fight, and the three in the Pelican Valley swamp ([Crabshack VF5](#crabshack-vf5), [Swamp Bait Akulus](#swamp-bait-akulus), [Cruel Huntsman's SM-69](#cruel-huntsmans-sm-69))."
 faq:
+  - q: "How do you get the CPD Moreland 850 in GTA 6?"
+    a: "It comes from the secret Capri mission By Invitation Only. Get a 1- or 2-star wanted level from the Capri police in the middle of town and surrender instead of running. You wake up in a cage; break out and take your gear and the shotgun from the open trunk of a police car. The mission doesn't give it to you at the end, so grab it before you leave."
   - q: "How many unique weapons are there in GTA 6?"
     a: "The pause menu has 127 weapon variants to unlock, under Progress › Weapons › Variants. The Ultimate Edition adds a few of its own on top. This page lists the ones whose locations we can give you so far."
   - q: "How do you find unique weapons in GTA 6?"

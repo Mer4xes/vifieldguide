@@ -1793,6 +1793,10 @@
        "track": "trophy:a-long-road",
        "tag": "trophy",
        "t": "**A Long Road:** 100% completion."
+      },
+      {
+       "k": "by-invitation-only",
+       "t": "**By Invitation Only**, a secret mission in Capri with no marker. Get a 1- or 2-star wanted level from the Capri police in the middle of town and **surrender**. Break out of the cage, then take the **CPD Moreland 850** from the open police car trunk before you leave: the mission won't hand it to you afterwards. [How it works](/guides/unique-weapons/#cpd-moreland-850)."
       }
      ]
     }

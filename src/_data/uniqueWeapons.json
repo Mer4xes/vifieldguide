@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-11-30",
   "total": 127,
   "regions": [
     { "id": "mariana", "n": "Mariana County" },
@@ -48,6 +48,7 @@
     { "id": "petes-kz-59", "name": "Pete's KZ-59", "type": "Assault rifle", "group": "side", "region": "leonard", "area": "Sundown Private Airfield", "who": "Jason", "u": "/guides/side-contacts/#pete", "where": "On the table behind the red door in the hangar at the Sundown Private Airfield, during Pilot Pete's first job, **Passing the Torch** (Chapter 4)." },
     { "id": "mister-mangrove-laird-350", "name": "Mister Mangrove Laird 350", "type": "Rifle", "group": "side", "region": "mariana", "area": "Cottonmouth Lake", "who": "Lucia", "u": "/guides/side-contacts/#kirk", "where": "A tranquilizer rifle Kirk hands you when you board his helicopter in his last job, **Help Kirk Find Mr. Mangrove** (Chapter 2, at night)." },
     { "id": "killtelligence-sm-69", "name": "Killtelligence SM-69", "type": "Sniper rifle", "group": "side", "region": "lummox", "who": "Jason", "u": "/guides/side-contacts/#bret", "where": "Bret's reward for **Veteran Hunted**, Jason's first hunt in Lummox County (Chapter 2, after Coffee Break), together with $500." },
+    {"id": "cpd-moreland-850", "name": "CPD Moreland 850", "type": "Shotgun", "group": "side", "region": "mariana", "area": "Capri", "where": "From the secret Capri mission **By Invitation Only** (no marker, either character). In the middle of Capri, get a 1- or 2-star wanted level from the local police, or let an officer who comes up to you start the trouble, and **surrender** instead of running. You wake up in a cage: break out, then look for the police car with its trunk open. Your gear and the shotgun are inside. The mission doesn't hand it to you at the end, so **take it before you leave**, or it may be gone for good.", "src": "GTABase + GTA Boom + gta6.house + gta6zoom + VGC (via The LA Globe), read Nov 30, 2026. Prompted by a visitor comment (Blue, Nov 30)."},
 
     { "id": "mahi-nipper-38", "name": "Mahi Nipper .38", "type": "Pistol", "group": "shop", "region": "mariana", "area": "Key Lento", "store": "Chuck's Tackle & Shot", "u": "/guides/shops/#ammu-nation", "where": "Sold at **Chuck's Tackle & Shot** in Key Lento." },
     { "id": "iron-oak-wcr-1", "name": "Iron & Oak WCR-1", "type": "Revolver", "group": "shop", "region": "vicedale", "store": "Iron & Oak", "price": 1260, "u": "/guides/shops/#ammu-nation", "where": "Sold at **Iron & Oak** in Vice City." },
