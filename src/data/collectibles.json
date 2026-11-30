@@ -14,7 +14,6 @@
       "how": [
         "There are **480 cards** split over **18 sets**, from sports teams to dancers and comics.",
         "Cards are lying around indoors and out. Pick one up and it goes into your collection.",
-        "**Yellow boxes (the small phone boxes) hold a random card.** Only cards lying loose in the world are in the same place for everyone. A yellow box can give you the card listed here, a different one, or nothing at all, so rows marked **Random box** are worth a look but aren't a sure thing. Where the same card also lies loose somewhere, that copy is the one to count on. Got something else? Tap **Got a different card from this box?** under the row and pick the card you found: that card is ticked off instead, and the box shows as opened.",
         "Finishing the **Vice City Flamingos** set (24 cards) unlocks the **Bubblegum** cheat.",
         "Track them under Progress, Collections, Collectible Cards."
       ],
@@ -451,16 +450,6 @@
           "n": 27
         },
         {
-          "id": "swingers-2",
-          "name": "Garth Buxton",
-          "county": "leonard-county",
-          "area": "Belville",
-          "where": "In a yellow phone box at the back of the Cellerica warehouse, the big building east of the Brilliant Cuts jewelry store. You can also grab it during Andy's job Puff Puff Pass. The card in a yellow box is random: you may find a different card here, or none.",
-          "box": true,
-          "set": "Liberty City Swingers",
-          "n": 2
-        },
-        {
           "id": "swingers-4",
           "name": "Seo-Jun Kim",
           "county": "vice-beach",
@@ -615,43 +604,13 @@
           "n": 15
         },
         {
-          "id": "wrestling-11",
-          "name": "J.D. Wild",
-          "county": "lummox-county",
-          "area": "Grayson",
-          "where": "Among the houses just north of the Grayson Pay 'n' Spray, in a yellow box on a back deck. Either copy counts. You only need one, and the loose copy in Grassrivers is the sure one. The card in a yellow box is random: you may find a different card here, or none.",
-          "box": true,
-          "set": "Backyard Wrestling",
-          "n": 11
-        },
-        {
           "id": "wrestling-11-alt",
-          "name": "J.D. Wild, second copy",
+          "name": "J.D. Wild",
           "county": "mariana-county",
           "area": "Grassrivers",
-          "where": "Northeast of the Manatee Motel Kingfishers spot, south of Hamlet, a small settlement has a shack with a severed gator head. The card is in its mouth. Either copy counts. You only need one. This one lies loose, so it's the same for everyone.",
+          "where": "Northeast of the Manatee Motel Kingfishers spot, south of Hamlet, a small settlement has a shack with a severed gator head. The card is in its mouth.",
           "set": "Backyard Wrestling",
           "n": 11
-        },
-        {
-          "id": "hooker-1",
-          "name": "Kalvyn",
-          "county": "vice-city",
-          "area": "Crosstown",
-          "where": "On the roof of Big House Storage Inc, in a small yellow phone box beside the stairwell door. Either copy counts. You only need one. The card in a yellow box is random: you may find a different card here, or none.",
-          "box": true,
-          "set": "America's Next Top Hooker",
-          "n": 1
-        },
-        {
-          "id": "hooker-1-alt",
-          "name": "Kalvyn, second copy",
-          "county": "vice-city",
-          "area": "Decor District",
-          "where": "In a yellow box on the north side of the building you can enter, right west of Roval Jewelry. Either copy counts. You only need one. The card in a yellow box is random: you may find a different card here, or none.",
-          "box": true,
-          "set": "America's Next Top Hooker",
-          "n": 1
         },
         {
           "id": "hooker-2",
@@ -689,26 +648,6 @@
           "where": "Inside Delights, on the seat of a small booth along the east wall. If you miss it in Chapter 2, the club opens again later.",
           "set": "Delights Dancers",
           "n": 3
-        },
-        {
-          "id": "delights-5",
-          "name": "Amber",
-          "county": "kelly-county",
-          "area": "Draper Island",
-          "where": "On the south edge of the island, by the guard posts: a yellow phone box on the north side of a building. Either copy counts. You only need one. The card in a yellow box is random: you may find a different card here, or none.",
-          "box": true,
-          "set": "Delights Dancers",
-          "n": 5
-        },
-        {
-          "id": "delights-5-alt",
-          "name": "Amber, second copy",
-          "county": "vice-beach",
-          "area": "Ocean Beach",
-          "where": "In a yellow box on the roof of the building right west of Cafe Orquidea. Either copy counts. You only need one. The card in a yellow box is random: you may find a different card here, or none.",
-          "box": true,
-          "set": "Delights Dancers",
-          "n": 5
         },
         {
           "id": "delights-8",
@@ -1027,24 +966,6 @@
           "county": "kelly-county",
           "area": "Gellhorn",
           "where": "Starlet Motel laundry room, on top of a washing machine. Pick it up while you live at the motel."
-        },
-        {
-          "id": "delights-harley-kl",
-          "name": "Harley (Key Lento)",
-          "county": "mariana-county",
-          "area": "Key Lento",
-          "where": "At the top of the Badger R&D Tower on Sunset Dr, out on the open landing, in the yellow phone box on the wall. Harley has turned up here, and Nevaeh in another game. The card in a yellow box is random: you may find a different card here, or none.",
-          "box": true,
-          "set": "Delights Dancers"
-        },
-        {
-          "id": "delights-nevaeh-kl",
-          "name": "Nevaeh (Key Lento)",
-          "county": "mariana-county",
-          "area": "Key Lento",
-          "where": "In the storeroom of the paint shop marked on the map, in the yellow box on the pallets. Nevaeh has turned up here. The card in a yellow box is random: you may find a different card here, or none.",
-          "box": true,
-          "set": "Delights Dancers"
         },
         {
           "id": "ed-rightwing-bronze",
@@ -1440,12 +1361,20 @@
           "label": "PowerPyx: Right Wing: America's Hero",
           "url": "https://www.powerpyx.com/gta-6-right-wing-americas-hero-collectible-card-set-locations/",
           "note": "Published and modified Nov 29, 2026, read Nov 30. All 36 cards with in-game card number, colour, County > Area and spot. City areas follow counties.json (Little Cuba, La Perle, Peacock Bay, Crosstown, Stockyard = Vice City; Washington Beach = Vice Beach; Hamlet, Balsero, Catalan Key = Vice-Dale); new areas filed as PowerPyx does (Pelican River, Tortoise Lake, Bluegrass, North Leonard County, Dawson Dam). Card 24 Immigrantasma has no colour on the page, so none is shown. Changed: rightwing-2 area Watson Bay to Pelican River (same campsite board); rightwing-4 Right Wing (Red) moved from the Bayside Apartments lobby (older source) to the Grassrivers Xero Gas storeroom; rightwing-kalaga is card 5 Right Wing (White) at Redshaw's (Dawson Dam); Immigrantasma on Abismo Key is card 22 (Red) of this set; Hauk's Educated Woman (White) is card 14."
+        },
+        {
+          "label": "Hauk, in-game (Nov 30, 2026)",
+          "note": "Yellow boxes give random loot from a pool of collectible cards, jewelry and cash; more than 600 in the game. Only loose cards are listed; the box rows swingers-2, wrestling-11, hooker-1, hooker-1-alt, delights-5, delights-5-alt, delights-harley-kl, delights-nevaeh-kl were removed. Primary source (own play)."
         }
       ],
       "faq": [
         {
           "q": "Are GTA 6 card locations the same for everyone?",
-          "a": "Cards lying loose in the world are. Cards in the yellow phone boxes aren't: each box holds a random card, so you may get the one other players found, a different card or nothing. The same box can even give different cards in two save files. Spots marked Random box on this page are where a card has turned up in a box."
+          "a": "Cards lying loose in the world are, and those are the only ones listed here. The small yellow boxes aren't: each one hands out random loot from a pool of cards, jewelry and cash, so you may get a card, something else or nothing, and the same box can give different things in two save files."
+        },
+        {
+          "q": "Do yellow boxes in GTA 6 always have a card?",
+          "a": "No. There are more than 600 yellow boxes, and each gives a random item from a pool of cards, jewelry and cash. They're worth opening as you pass, but you can't plan a card set around them."
         }
       ],
       "updated": "2026-11-30"

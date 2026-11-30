@@ -238,8 +238,7 @@
        "near": [
         "cocaine-flamingos:grassrivers-burned-houses",
         "collectible-cards:delights-thelma",
-        "waink-locations:landmark-badger",
-        "collectible-cards:delights-harley-kl"
+        "waink-locations:landmark-badger"
        ]
       },
       {
@@ -753,10 +752,7 @@
       {
        "k": "andy-start",
        "tag": "side",
-       "t": "**Andy's strand.** Lucia only. During the chapter Andy calls her, then texts an address in Belville. Five jobs: Climbing the Cellerichain, Pay the Cellerica Fee ($5,000, paid back at the end), Peach!, Read the Label, Puff Puff Pass. [Andy's jobs](/guides/side-contacts/#andy).",
-       "near": [
-        "collectible-cards:swingers-2"
-       ]
+       "t": "**Andy's strand.** Lucia only. During the chapter Andy calls her, then texts an address in Belville. Five jobs: Climbing the Cellerichain, Pay the Cellerica Fee ($5,000, paid back at the end), Peach!, Read the Label, Puff Puff Pass. [Andy's jobs](/guides/side-contacts/#andy)."
       },
       {
        "k": "belville",

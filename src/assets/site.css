@@ -1523,3 +1523,7 @@ html.hide-ahead .mrow.chm:not(.is-done):not(.is-next) .chm-sum{filter:blur(6px)}
 .hero-notice .hn-text{min-width:0}
 .hero-notice .hn-arrow{flex:none;color:var(--cyan)}
 @media (max-width:520px){.hero-notice{font-size:14px;border-radius:16px}}
+/* Yellow box note at the top of the collectibles pages (partials/box-note.njk) */
+.box-note-sec{padding-block:18px 0;border-bottom:0}
+.box-note-sec+.sec{padding-top:28px}
+.box-note{margin-top:0;max-width:860px}
