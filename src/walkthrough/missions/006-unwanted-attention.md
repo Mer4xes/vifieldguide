@@ -5,7 +5,7 @@ protagonist: jason
 giver: Cal (for Brian)
 unlocks: Police scanner app
 summary: Cal has a job for Brian. Get a car out of the police impound in Hamlet without anyone noticing.
-updated: 2026-11-18
+updated: 2026-11-30
 objectives:
   - Ride with Cal to Hamlet
   - Get into the impound unseen
@@ -21,6 +21,7 @@ rewards:
 sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "VGC", url: "https://www.videogameschronicle.com/guide/gta-6-unwanted-attention-mission-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
+  - { label: "Alcast HQ + Alucare + gta6.house", url: "https://alcasthq.com/gta-6-unwanted-attention/", note: "Nov 30, 2026: release switch on the rear left of the tow truck by the hook (all three agree; alucare.fr/en/gta-6-soluce-mission-unwanted-attention/, gta6.house/library/vehicles/tow-truck). Visitor comment said you can reverse the Phoenix off the truck: no source supports it (TheDroidGuy says it stays hooked until released), left out." }
   - { label: "nettoge (Japanese)", url: "https://nettoge.com/gta6-mission-unwanted-attention/", note: "Mission notes from launch-day streams. Nov 18, 2026." }
 ---
 
@@ -43,6 +44,8 @@ Use the photo on your phone to pick out the right car: a red Imponte Phoenix hoo
 ## Unhook it
 
 Get in the tow truck and press R3 to release the car, then climb into the Phoenix.
+
+> **Tip:** You don't have to get in the truck. The release switch is on the rear left side of the tow truck, next to the hook. Use it on foot and the Phoenix drops to the ground.
 
 > **Tip:** If a guard drags you out of a car, mash Square/X to fight free.
 
