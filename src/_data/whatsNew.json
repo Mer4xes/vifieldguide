@@ -1,13 +1,22 @@
 [
  {
   "date": "2026-11-30",
+  "tag": "Update",
+  "title": "Update 01.003.000 is out",
+  "text": "The biggest GTA 6 patch so far: progress blockers, stuck weather, crashes, stunt jumps that didn't count and well over a hundred other fixes, in plain words.",
+  "url": "/guides/patch-notes/",
+  "img": "/assets/img/full/feat-storm.webp",
+  "pos": "50% 50%",
+  "cta": "See what it fixes"
+ },
+ {
+  "date": "2026-11-30",
   "tag": "Collectibles",
   "title": "All 36 Right Wing cards",
   "text": "The whole Right Wing: America's Hero set in list order with a county plan, plus every magazine title and where to read the ones you missed.",
   "url": "/collectibles/collectible-cards/right-wing/",
   "img": "/assets/img/full/port-gellhorn-03.webp",
-  "pos": "50% 50%",
-  "cta": "Find the cards"
+  "pos": "50% 50%"
  },
  {
   "date": "2026-11-30",
@@ -70,15 +79,6 @@
   "text": "Every bridge to fly under, by county, in the stunt checklist next to the jumps, knife flights and base jumps. Ticks count toward the 300 for 100%.",
   "url": "/guides/stunts/#bridge",
   "img": "/assets/img/full/act-heli.webp",
-  "pos": "50% 50%"
- },
- {
-  "date": "2026-11-26",
-  "tag": "Guide",
-  "title": "Stats, workouts and all nine gyms",
-  "text": "How to raise Strength, Cardio and Focus, the workout controls, every gym with its membership price, and the ten fitness challenges to tick off.",
-  "url": "/guides/fitness/",
-  "img": "/assets/img/full/act-gym.webp",
   "pos": "50% 50%"
  }
 ]

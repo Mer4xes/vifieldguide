@@ -3,7 +3,7 @@ layout: layouts/base.njk
 title: The VI Field Guide
 seoTitle: "GTA 6 Walkthrough and Guide: Missions, Trophies, Collectibles | The VI Field Guide"
 description: "Unofficial GTA 6 walkthrough and 100% guide. Story missions step by step, trophies, collectibles, vehicles and weapons. Spoiler-safe, with progress tracking."
-updated: 2026-11-27
+updated: 2026-11-30
 ---
 {%- set vehicles = db.kinds[0] %}
 {%- set weapons = db.kinds[1] %}
@@ -25,6 +25,9 @@ updated: 2026-11-27
     <div class="sun"></div>
   </div>
   <div class="wrap hero-inner">
+    {%- if patchNotice %}
+    <a class="hero-notice" href="/guides/patch-notes/#v{{ patchNotice.id }}"><span class="hn-tag">New update</span><span class="hn-text"><b>{{ patchNotice.v }}</b> is out ({{ patchNotice.when }}). See what it fixes</span><span class="hn-arrow" aria-hidden="true">→</span></a>
+    {%- endif %}
     <p class="eyebrow">Unofficial GTA 6 walkthrough and 100% guide</p>
     <h1>The&nbsp;<span class="vi">VI</span><br>Field Guide</h1>
     <p class="hero-sub">Grand Theft Auto VI is out. {% if collections.missions.length >= storyMissions.total %}Every story mission is{% else %}The story missions are being{% endif %} written up step by step, with a 100% route, every trophy and tick lists that keep your place.</p>

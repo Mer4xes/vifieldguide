@@ -1507,3 +1507,19 @@ html.hide-ahead .mrow.chm:not(.is-done):not(.is-next) .chm-sum{filter:blur(6px)}
 .update-x{flex:none;background:none;border:0;color:var(--muted);font-size:22px;line-height:1;padding:4px 6px;cursor:pointer}
 @keyframes update-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.update-bar{animation:none}}
+
+/* Patch notes: grouped fix lists */
+.patch-groups{display:grid;gap:8px;margin:10px 0 0}
+.patch-group{border:1px solid var(--line);border-radius:12px;padding:0 14px}
+.patch-group summary{cursor:pointer;padding:11px 0;font-weight:700;display:flex;justify-content:space-between;gap:12px}
+.patch-group summary span{font-family:var(--mono);font-size:13px;color:var(--faint);font-weight:400}
+.patch-group ul{margin:0 0 12px;padding-left:18px;color:var(--muted);font-size:15px}
+.patch-group li{padding:3px 0}
+
+/* Home: notice for a fresh game update (patchNotice.js) */
+.hero-notice{display:inline-flex;align-items:center;gap:10px;max-width:100%;margin:0 0 18px;padding:7px 14px 7px 7px;border:1px solid rgba(39,226,212,.45);border-radius:999px;background:rgba(10,8,20,.72);backdrop-filter:blur(6px);color:var(--fg);text-decoration:none;font-size:15px;line-height:1.3}
+.hero-notice:hover{border-color:var(--cyan)}
+.hero-notice .hn-tag{flex:none;font-family:var(--mono);font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;background:var(--cyan);color:#06121a;border-radius:999px;padding:4px 10px;font-weight:700}
+.hero-notice .hn-text{min-width:0}
+.hero-notice .hn-arrow{flex:none;color:var(--cyan)}
+@media (max-width:520px){.hero-notice{font-size:14px;border-radius:16px}}

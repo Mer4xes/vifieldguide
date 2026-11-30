@@ -2,33 +2,404 @@
  "note": "GTA 6 updates, newest first. Versions use the PS5 form (01.002.002). `notes` = what Rockstar's notes list, in our words. `status`: Reported unless read on Rockstar's own page. `src` is our record only and is never shown.",
  "items": [
   {
+   "id": "01-003-000",
+   "v": "01.003.000",
+   "tu": "930.087.001",
+   "date": "2026-11-30",
+   "when": "Mon, Nov 30, 2026",
+   "kind": "Second update after launch, and the biggest so far",
+   "sizes": [
+    {
+     "p": "PS5",
+     "s": "About 1.2 GB"
+    },
+    {
+     "p": "Xbox Series X|S",
+     "s": "About 2.3 GB"
+    }
+   ],
+   "rollout": "In stages through the day. On PS5 about a third of players get it first, the next third around three hours later and the rest after about six hours. Rockstar calls it Title Update 930.087.001.",
+   "status": "Reported",
+   "hasNotes": true,
+   "notes": [
+    {
+     "t": "Progress blockers",
+     "d": "Many spots in every chapter where the story or an optional job got stuck are fixed, as are story missions that wouldn't show up.",
+     "links": [
+      {
+       "u": "/walkthrough/",
+       "l": "Walkthrough"
+      },
+      {
+       "u": "/guides/optional-jobs/",
+       "l": "Optional jobs"
+      }
+     ]
+    },
+    {
+     "t": "Catering truck job listed twice",
+     "d": "The catering truck mission could appear twice. Restarting the game now clears it.",
+     "links": [
+      {
+       "u": "/walkthrough/fully-catered/",
+       "l": "Fully Catered"
+      }
+     ]
+    },
+    {
+     "t": "Switching stuck after the missing tourists",
+     "d": "In Chapter 3 you sometimes couldn't switch characters after the missing tourists job.",
+     "links": [
+      {
+       "u": "/guides/side-contacts/#alvan",
+       "l": "Missing tourists"
+      }
+     ]
+    },
+    {
+     "t": "It's A Date! marker",
+     "d": "The map marker for It's A Date! could disappear.",
+     "links": [
+      {
+       "u": "/guides/optional-jobs/#its-a-date",
+       "l": "It's A Date!"
+      }
+     ]
+    },
+    {
+     "t": "Lucia's bag of clothes",
+     "d": "Jason could lose the bag of Lucia's clothes he was carrying.",
+     "links": []
+    },
+    {
+     "t": "Weather and time of day",
+     "d": "Weather that got stuck or changed far too fast is fixed in several places, and so is the clock not moving on in Chapter 2.",
+     "links": [
+      {
+       "u": "#weather",
+       "l": "Weather still stuck?"
+      }
+     ]
+    },
+    {
+     "t": "Crashes and black screens",
+     "d": "More crashes and several black screens that froze the game are fixed.",
+     "links": []
+    },
+    {
+     "t": "Sound",
+     "d": "Missing sound and sound out of sync with the picture.",
+     "links": []
+    },
+    {
+     "t": "Autosave warning",
+     "d": "The \"unable to autosave\" warning no longer shows up when nothing is wrong.",
+     "links": []
+    },
+    {
+     "t": "Xbox frame rate after resume",
+     "d": "On Xbox Series X|S the frame rate could be wrong after resuming the game.",
+     "links": []
+    },
+    {
+     "t": "Stuck in first person",
+     "d": "Using the phone could leave you stuck in first-person view.",
+     "links": []
+    },
+    {
+     "t": "GPS",
+     "d": "Turn-by-turn voice coming too early, routes to the wrong place and the route line missing from the mini-map.",
+     "links": []
+    },
+    {
+     "t": "Ultimate Edition items",
+     "d": "Some Ultimate Edition items were missing from shops and businesses.",
+     "links": [
+      {
+       "u": "/guides/shops/",
+       "l": "Shops"
+      }
+     ]
+    },
+    {
+     "t": "Store menu tiles",
+     "d": "Some tiles in the store menu looked wrong.",
+     "links": []
+    },
+    {
+     "t": "Reduced vehicle damage",
+     "d": "With the reduced vehicle damage setting on, cars could still take unrealistic damage.",
+     "links": [
+      {
+       "u": "/guides/cars/",
+       "l": "Cars"
+      }
+     ]
+    },
+    {
+     "t": "BuckMe interest",
+     "d": "Interest wasn't being paid on BuckMe balances.",
+     "links": [
+      {
+       "u": "/guides/money/",
+       "l": "Money"
+      }
+     ]
+    },
+    {
+     "t": "Stunt jumps",
+     "d": "Some stunt jumps didn't count, so the reward for doing them all never unlocked.",
+     "links": [
+      {
+       "u": "/guides/stunts/",
+       "l": "Stunts checklist"
+      }
+     ]
+    },
+    {
+     "t": "Progress menu",
+     "d": "Some entries in the Progress menu were wrong.",
+     "links": [
+      {
+       "u": "/guides/100-percent-checklist/",
+       "l": "100% checklist"
+      }
+     ]
+    },
+    {
+     "t": "Collisions and map edges",
+     "d": "Problems with collisions and the edges of the map.",
+     "links": []
+    }
+   ],
+   "groups": [
+    {
+     "h": "You and your character",
+     "items": [
+      "Being thrown across the map, sinking into the ground or floating",
+      "Staying sweaty for good, or losing control for a moment",
+      "Getting stuck in shops, garages and lifts, or kicked out of the car in a Pay 'n' Spray",
+      "Attacks doing no damage from far away, and paired takedowns not working in fist fights",
+      "Stash bags you couldn't pick up after a dye pack went off",
+      "Odd or jittery animations for arms, legs, weapons and two-handed actions",
+      "Weapons and held items that were invisible, floating or stuck in your hands",
+      "Some weapons you couldn't equip or use, and custom weapons you couldn't take on missions",
+      "Wrong throwing arcs from cover, and throwing knives misbehaving",
+      "You or your partner turning invisible",
+      "The phone not coming out, phone camera animations, and a camera that turned or clipped badly"
+     ]
+    },
+    {
+     "h": "Partner and switching",
+     "items": [
+      "Handing weapons to your partner, and the swap animations",
+      "Your partner warping around",
+      "Switches forced at the wrong time, switches that were blocked, and dying when you switch",
+      "Your partner getting stuck walking, crashing the car, repeating lines or animations, acting oddly in shops, and not fighting or taking cover"
+     ]
+    },
+    {
+     "h": "People and animals",
+     "items": [
+      "People standing still forever or appearing right in front of you",
+      "People not reacting to you, including during robberies",
+      "Kayakers fleeing far too fast, and unarmed people acting as if they're drawing a gun",
+      "People shown as dead when alive or the other way round",
+      "Bad pathing for passers-by, enemies, mission characters and partners",
+      "An enemy helicopter that didn't attack, and whistling that didn't draw enemies",
+      "Friendly mission characters attacking you, warping, falling through the ground or running off",
+      "Bars and clubs you couldn't enter, or that were empty",
+      "Cranes misbehaving",
+      "Knocked-out people clipping through boats",
+      "Animals standing still, and fish floating or vanishing"
+     ]
+    },
+    {
+     "h": "Police and wanted level",
+     "items": [
+      "Odd police behaviour and lines",
+      "Wanted levels given by mistake, changing wrongly, or given with no witnesses",
+      "No alarm after breaking into an impound lot",
+      "Alarms and destroyed CCTV cameras not working as they should"
+     ]
+    },
+    {
+     "h": "Shops and clothes",
+     "items": [
+      "Shop clerks missing",
+      "Robbed shops closing for too long, or not closing at all",
+      "Pay 'n' Sprays you couldn't use",
+      "Some weapons you couldn't buy, and some wrong prices",
+      "Clothes you own vanishing from the wardrobe, and temporary outfits lasting too long"
+     ]
+    },
+    {
+     "h": "Activities",
+     "items": [
+      "Shooting range targets coming back",
+      "Aiming in pool and mini golf",
+      "Falling off the boat while fishing",
+      "The games on the JoySystem console",
+      "Running out of air while wearing scuba gear",
+      "Endless Zombix during a mission"
+     ]
+    },
+    {
+     "h": "Graphics",
+     "items": [
+      "Textures, reflections, shadows, anti-aliasing and lighting",
+      "Ghosting and jagged edges around people",
+      "Grass, water, lighting and distant cars popping in",
+      "Focus mode, binoculars and aiming down sights",
+      "HDR freezing the sound direction markers, and the threat marker breaking up",
+      "Blurry road textures and a brief flash in the WAiNK app",
+      "Glitches when previewing weapons, and inflatables deflating wrongly"
+     ]
+    },
+    {
+     "h": "Vehicles",
+     "items": [
+      "Cars popping in, vanishing in front of you or falling through the road",
+      "Wrong vehicle weight",
+      "Bumpers coming off too easily, trailers swinging about, and traffic at the wrong speed",
+      "Mounted machine guns moving erratically, and planes acting oddly after a crash"
+     ]
+    },
+    {
+     "h": "Menus and phone",
+     "items": [
+      "Button prompts missing after a switch",
+      "Every mission marker vanishing from the map",
+      "The region name not showing properly",
+      "The hot tub sit prompt missing",
+      "Every phone app shown as unavailable, and the camera saying the gallery was full"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "label": "Push Square: GTA 6 PS5 patch 1.003 out now",
+     "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
+     "note": "Nov 30, 2026 10:35 UTC, read Nov 30. Trusted. 1.003.000 on PS5, 1.178 GB PS5, 2.34 GB Xbox, three PS5 waves (now / ~3 h / ~6 h). Notes reproduced from Rockstar Support 'GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)'."
+    },
+    {
+     "label": "Game Rant: New GTA 6 update patch notes for November 30",
+     "url": "https://gamerant.com/new-gta-6-update-patch-notes-november-30-2026/",
+     "note": "Nov 30, 2026 11:20 UTC. 01.003.000 on PS5 and Xbox, same sizes and the same notes, citing Rockstar's support page."
+    },
+    {
+     "label": "Shacknews: GTA 6 Title Update 930.087.001 patch notes",
+     "url": "https://www.shacknews.com/article/151506/gta-6-title-update-patch-notes-11-30-26",
+     "note": "Nov 30, 2026. Same notes under Rockstar's Title Update 930.087.001 heading; no sizes. Insider Gaming and GameWatcher refused fetches."
+    }
+   ]
+  },
+  {
    "id": "01-002-002",
    "v": "01.002.002",
    "date": "2026-11-23",
    "when": "Mon, Nov 23, 2026",
    "kind": "First update after launch",
    "sizes": [
-    { "p": "PS5", "s": "About 604 MB" },
-    { "p": "Xbox Series X|S", "s": "About 1.6 GB" }
+    {
+     "p": "PS5",
+     "s": "About 604 MB"
+    },
+    {
+     "p": "Xbox Series X|S",
+     "s": "About 1.6 GB"
+    }
    ],
    "rollout": "In stages through the day, so not everyone gets it at once. On PS5 it went out in waves over about six hours.",
    "status": "Reported",
    "hasNotes": true,
    "notes": [
-    { "t": "Fewer crashes", "d": "Several causes of the game crashing are fixed.", "links": [] },
-    { "t": "Phone calls come through again", "d": "Some calls didn't trigger, among them the ones that move the story on or unlock new missions.", "links": [ { "u": "/guides/side-contacts/", "l": "Side contacts" }, { "u": "/walkthrough/", "l": "Walkthrough" } ] },
-    { "t": "Autosave works properly", "d": "The game sometimes didn't autosave when it should have.", "links": [ { "u": "/guides/100-percent-route/", "l": "100% route" } ] },
-    { "t": "Wanted level can be lost", "d": "In some cases a wanted level couldn't be shaken off at all.", "links": [] },
-    { "t": "Partners hand over the bags", "d": "Your partner sometimes didn't hand over a bag you meant to sell at a fence.", "links": [ { "u": "/guides/fences/", "l": "Fences" } ] },
-    { "t": "Gym deadlift bar", "d": "The deadlift bar at the gym sometimes couldn't be used.", "links": [ { "u": "/walkthrough/making-gainz/", "l": "Making Gainz" } ] },
-    { "t": "Weather changes again", "d": "The weather could stay the same for a long stretch.", "links": [] }
+    {
+     "t": "Fewer crashes",
+     "d": "Several causes of the game crashing are fixed.",
+     "links": []
+    },
+    {
+     "t": "Phone calls come through again",
+     "d": "Some calls didn't trigger, among them the ones that move the story on or unlock new missions.",
+     "links": [
+      {
+       "u": "/guides/side-contacts/",
+       "l": "Side contacts"
+      },
+      {
+       "u": "/walkthrough/",
+       "l": "Walkthrough"
+      }
+     ]
+    },
+    {
+     "t": "Autosave works properly",
+     "d": "The game sometimes didn't autosave when it should have.",
+     "links": [
+      {
+       "u": "/guides/100-percent-route/",
+       "l": "100% route"
+      }
+     ]
+    },
+    {
+     "t": "Wanted level can be lost",
+     "d": "In some cases a wanted level couldn't be shaken off at all.",
+     "links": []
+    },
+    {
+     "t": "Partners hand over the bags",
+     "d": "Your partner sometimes didn't hand over a bag you meant to sell at a fence.",
+     "links": [
+      {
+       "u": "/guides/fences/",
+       "l": "Fences"
+      }
+     ]
+    },
+    {
+     "t": "Gym deadlift bar",
+     "d": "The deadlift bar at the gym sometimes couldn't be used.",
+     "links": [
+      {
+       "u": "/walkthrough/making-gainz/",
+       "l": "Making Gainz"
+      }
+     ]
+    },
+    {
+     "t": "Weather changes again",
+     "d": "The weather could stay the same for a long stretch.",
+     "links": []
+    }
    ],
    "src": [
-    { "label": "Push Square: First GTA 6 PS5 patch live now", "url": "https://www.pushsquare.com/news/2026/11/first-gta-6-ps5-patch-live-now-get-all-the-details-here", "note": "Nov 23, 2026 12:30 UTC. Version 01.002.002, PS5 603.8 MB, Xbox 1.6 GB, staged PS5 rollout (33/66/100% over ~6 h, via Tex2). No notes yet when written. Trusted." },
-    { "label": "Vice: GTA 6 patch update 01.002.002", "url": "https://www.vice.com/en/article/gta-6-update-01-002-002-patch-notes/", "note": "Nov 23, 2026 11:18 UTC. Same version, sizes and waves. No notes yet when written." },
-    { "label": "Game Rant: New GTA 6 update patch notes for November 23", "url": "https://gamerant.com/new-gta-6-update-patch-notes-november-23-2026/", "note": "Nov 23, 2026 15:08 UTC. Seven fixes, attributed to Rockstar's support page 'Grand Theft Auto VI Launch Updates' (support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ), which we could not fetch from a cloud run. 603.7 MB / 1.6 GB, rolled out over the day." },
-    { "label": "ComicBook.com: GTA 6 gets first update following release", "url": "https://comicbook.com/gaming/news/gta-6-grand-theft-auto-vi-update-patch-notes-ps5-xbox-november-23/", "note": "Nov 23, 2026 15:00 UTC. Same seven fixes, independent write-up. Second source for the list." },
-    { "label": "PlayStation LifeStyle: GTA 6 PS5 update 1.002.002", "url": "https://www.playstationlifestyle.net/2026/11/23/gta-6-update-1002002-november-23-2026-patch-notes", "note": "Nov 23, 2026 11:33 UTC. ~600 MB PS5, staggered by region. Written before the notes appeared. Its money glitch / smoother play remarks left out (player reports)." }
+    {
+     "label": "Push Square: First GTA 6 PS5 patch live now",
+     "url": "https://www.pushsquare.com/news/2026/11/first-gta-6-ps5-patch-live-now-get-all-the-details-here",
+     "note": "Nov 23, 2026 12:30 UTC. Version 01.002.002, PS5 603.8 MB, Xbox 1.6 GB, staged PS5 rollout (33/66/100% over ~6 h, via Tex2). No notes yet when written. Trusted."
+    },
+    {
+     "label": "Vice: GTA 6 patch update 01.002.002",
+     "url": "https://www.vice.com/en/article/gta-6-update-01-002-002-patch-notes/",
+     "note": "Nov 23, 2026 11:18 UTC. Same version, sizes and waves. No notes yet when written."
+    },
+    {
+     "label": "Game Rant: New GTA 6 update patch notes for November 23",
+     "url": "https://gamerant.com/new-gta-6-update-patch-notes-november-23-2026/",
+     "note": "Nov 23, 2026 15:08 UTC. Seven fixes, attributed to Rockstar's support page 'Grand Theft Auto VI Launch Updates' (support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ), which we could not fetch from a cloud run. 603.7 MB / 1.6 GB, rolled out over the day."
+    },
+    {
+     "label": "ComicBook.com: GTA 6 gets first update following release",
+     "url": "https://comicbook.com/gaming/news/gta-6-grand-theft-auto-vi-update-patch-notes-ps5-xbox-november-23/",
+     "note": "Nov 23, 2026 15:00 UTC. Same seven fixes, independent write-up. Second source for the list."
+    },
+    {
+     "label": "PlayStation LifeStyle: GTA 6 PS5 update 1.002.002",
+     "url": "https://www.playstationlifestyle.net/2026/11/23/gta-6-update-1002002-november-23-2026-patch-notes",
+     "note": "Nov 23, 2026 11:33 UTC. ~600 MB PS5, staggered by region. Written before the notes appeared. Its money glitch / smoother play remarks left out (player reports)."
+    }
    ]
   },
   {
@@ -38,15 +409,29 @@
    "when": "From Mon, Nov 16, 2026",
    "kind": "Second update before launch",
    "sizes": [
-    { "p": "PS5", "s": "About 600 MB" },
-    { "p": "Xbox Series X|S", "s": "About 1.6 GB" }
+    {
+     "p": "PS5",
+     "s": "About 600 MB"
+    },
+    {
+     "p": "Xbox Series X|S",
+     "s": "About 1.6 GB"
+    }
    ],
    "rollout": "On PS5 it went out in waves and had reached everyone by the morning of November 17, US time.",
    "status": "Reported",
    "hasNotes": false,
    "src": [
-    { "label": "Vice: GTA 6 gets a second day one patch on PS5 and Xbox", "url": "https://www.vice.com/en/article/gta-6-second-day-one-patch-ps5-xbox/", "note": "Nov 16, 2026. Sizes and rollout." },
-    { "label": "Tech Times: second pre-launch update, still no patch notes", "url": "https://www.techtimes.com/articles/330886/20261117/gta-6-gets-second-pre-launch-update-602-mb-ps5-16-gb-xbox-still-no-patch-notes.htm", "note": "Nov 17, 2026. 602 MB PS5, 1.6 GB Xbox, no notes." }
+    {
+     "label": "Vice: GTA 6 gets a second day one patch on PS5 and Xbox",
+     "url": "https://www.vice.com/en/article/gta-6-second-day-one-patch-ps5-xbox/",
+     "note": "Nov 16, 2026. Sizes and rollout."
+    },
+    {
+     "label": "Tech Times: second pre-launch update, still no patch notes",
+     "url": "https://www.techtimes.com/articles/330886/20261117/gta-6-gets-second-pre-launch-update-602-mb-ps5-16-gb-xbox-still-no-patch-notes.htm",
+     "note": "Nov 17, 2026. 602 MB PS5, 1.6 GB Xbox, no notes."
+    }
    ]
   },
   {
@@ -56,14 +441,25 @@
    "when": "Fri, Nov 13, 2026",
    "kind": "First update before launch",
    "sizes": [
-    { "p": "PS5", "s": "About 1 GB" }
+    {
+     "p": "PS5",
+     "s": "About 1 GB"
+    }
    ],
    "rollout": "Went out to preloaded copies a week before release.",
    "status": "Reported",
    "hasNotes": false,
    "src": [
-    { "label": "Vice: GTA 6 day one patch is already rolling out on PS5", "url": "https://www.vice.com/en/article/gta-6-day-one-patch-ps5-version-1002/", "note": "Nov 13, 2026. Version 1.002, ~1 GB PS5." },
-    { "label": "RockstarINTEL: New GTA VI update released", "url": "https://rockstarintel.com/new-gta-vi-update-released-and-heres-what-you-need-to-know/", "note": "Nov 13-14, 2026. 01.002.000, ~1 GB PS5 (Xbox 2.2 GB only here, left out)." }
+    {
+     "label": "Vice: GTA 6 day one patch is already rolling out on PS5",
+     "url": "https://www.vice.com/en/article/gta-6-day-one-patch-ps5-version-1002/",
+     "note": "Nov 13, 2026. Version 1.002, ~1 GB PS5."
+    },
+    {
+     "label": "RockstarINTEL: New GTA VI update released",
+     "url": "https://rockstarintel.com/new-gta-vi-update-released-and-heres-what-you-need-to-know/",
+     "note": "Nov 13-14, 2026. 01.002.000, ~1 GB PS5 (Xbox 2.2 GB only here, left out)."
+    }
    ]
   }
  ]

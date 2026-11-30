@@ -33,11 +33,11 @@ faq:
   - q: "Does GTA 6 have online multiplayer?"
     a: "Rockstar describes GTA VI as a single player experience. Nothing about an online mode has been announced."
   - q: "Is there a GTA 6 day one patch?"
-    a: "Two updates went out to preloaded copies before launch, reportedly about 1 GB on November 13 and about 600 MB on PS5 (1.6 GB on Xbox) from November 16, with no patch notes. The first update after launch, 01.002.002, came on November 23. Every update is on our [patch notes page](/guides/patch-notes/)."
+    a: "Two updates went out to preloaded copies before launch, reportedly about 1 GB on November 13 and about 600 MB on PS5 (1.6 GB on Xbox) from November 16, with no patch notes. The first update after launch, 01.002.002, came on November 23, and the second, 01.003.000, on November 30. Every update is on our [patch notes page](/guides/patch-notes/)."
   - q: "Does the boxed version have a disc?"
     a: "No. The box holds a download code, so you need the full download either way."
 spoilerFree: true
-updated: 2026-11-23
+updated: 2026-11-30
 facts:
   - { k: Release, v: "Thu, Nov 19, 2026", status: Confirmed }
   - { k: Unlocks, v: "Midnight, local time", status: Confirmed }
@@ -46,7 +46,7 @@ facts:
   - { k: Download, v: "Up to 212 GB", status: Confirmed }
   - { k: Standard Edition, v: "$79.99", status: Confirmed }
   - { k: Ultimate Edition, v: "$99.99", status: Confirmed }
-  - { k: Latest update, v: "01.002.002", status: Reported }
+  - { k: Latest update, v: "01.003.000", status: Reported }
   - { k: Reviews, v: "99 average", status: Reported }
 tldr:
   - "GTA 6 unlocks at **midnight local time on Thursday, November 19, 2026**, on PS5 and Xbox Series X|S. **New Zealand went first**, at 11:00 UTC on November 18."
@@ -163,6 +163,7 @@ Preloaded copies have already received two updates, according to press reports b
 On PS5 you can force a check: highlight the game, press Options and choose **Check for Update**. On Xbox, open **My games & apps** and look under **Updates**.
 
 - **November 23 (after launch):** version 01.002.002, the first patch since release, with fixes for crashes, phone calls, autosave and more. See [patch notes](/guides/patch-notes/).
+- **November 30:** version 01.003.000 (Title Update 930.087.001), the biggest update so far: progress blockers, weather, crashes, stunt jumps and well over a hundred other fixes. See [patch notes](/guides/patch-notes/#v01-003-000).
 
 > **Note:** Version numbers and sizes above are reported, not confirmed by Rockstar. Every update and what it fixes is on the [patch notes page](/guides/patch-notes/).
 

@@ -2,27 +2,30 @@
 title: Patch notes and updates
 headline: Every Update and What It Fixed
 kicker: Updates
-seoTitle: "GTA 6 Patch Notes: Update 01.002.002 and Every Update So Far"
-description: "All GTA 6 updates in one place: version 01.002.002 from November 23 and what it fixes (crashes, phone calls, autosave, wanted level, fences, the gym deadlift bar, weather), download sizes on PS5 and Xbox, and how to check your version."
+seoTitle: "GTA 6 Patch Notes: Update 01.003.000 (Nov 30) and Every Update So Far"
+description: "All GTA 6 updates in one place: version 01.003.000 (Title Update 930.087.001) from November 30 and its long list of fixes (progress blockers, weather, crashes, stunt jumps, BuckMe interest), 01.002.002 from November 23, download sizes on PS5 and Xbox, and how to check your version."
 summary: The latest GTA 6 version, what each update changed, how big it is on PS5 and Xbox, and which parts of this guide it touches.
 order: 1
 glow: cyan
 spoilerFree: true
-updated: 2026-11-27
+updated: 2026-11-30
 facts:
-  - { k: Latest version, v: "01.002.002", status: Reported }
-  - { k: Released, v: "Nov 23, 2026", status: Reported }
-  - { k: PS5 download, v: "About 604 MB", status: Reported }
-  - { k: Xbox download, v: "About 1.6 GB", status: Reported }
+  - { k: Latest version, v: "01.003.000", status: Reported }
+  - { k: Released, v: "Nov 30, 2026", status: Reported }
+  - { k: PS5 download, v: "About 1.2 GB", status: Reported }
+  - { k: Xbox download, v: "About 2.3 GB", status: Reported }
 tldr:
-  - "**Version 01.002.002** is the first update since launch. It started rolling out on **Monday, November 23**, on PS5 and Xbox Series X|S."
-  - "It fixes **crashes**, **phone calls that didn't come through** (including ones that unlock missions), **autosave**, a **wanted level you couldn't lose**, **partners not handing over bags for fences**, the **gym deadlift bar** and **weather that didn't change**."
-  - "Stuck waiting for a call to start the next mission? **Install the update first.**"
-  - "It rolls out in stages, so you may get it a few hours later than others."
-  - "Weather still stuck on PS5 after updating? Clearing the console's system cache from Safe Mode has helped players; [steps below](#weather)."
+  - "**Version 01.003.000** (Rockstar calls it Title Update 930.087.001) started rolling out on **Monday, November 30**, on PS5 and Xbox Series X|S. It is the biggest update since launch: well over a hundred fixes."
+  - "The big ones: **progress blockers** in every chapter and in optional jobs, story missions that didn't appear, **weather and the clock getting stuck**, more **crashes and black screens**, **stunt jumps that didn't count**, wrong **Progress menu** entries and **no interest on BuckMe**."
+  - "Stuck on a mission or a side job that won't start? **Install the update first**, then restart the game."
+  - "It rolls out in three waves on PS5, a few hours apart, so you may get it later than others."
 faq:
   - q: "What is the latest GTA 6 update?"
-    a: "Version 01.002.002, which started rolling out on November 23, 2026. It is about 604 MB on PS5 and about 1.6 GB on Xbox Series X|S, and it is the first update since the game came out."
+    a: "Version 01.003.000, which Rockstar calls Title Update 930.087.001. It started rolling out on November 30, 2026, and is about 1.2 GB on PS5 and about 2.3 GB on Xbox Series X|S. It is the second update since the game came out and the biggest so far."
+  - q: "What does GTA 6 update 01.003.000 fix?"
+    a: "Well over a hundred things. The headline fixes are progress blockers in every chapter and in optional jobs, story missions that didn't show up, the catering truck job appearing twice, weather and the time of day getting stuck, crashes and black screens, sound problems, the Xbox frame rate after resuming, GPS routes, missing Ultimate Edition items in shops, stunt jumps that didn't count, wrong Progress menu entries and BuckMe balances not earning interest. The rest cover animations, partners, people in the world, police, shops, activities, graphics, vehicles and menus."
+  - q: "Does the November 30 update fix stunt jumps not counting?"
+    a: "Yes. Some stunt jumps didn't register, so the reward for doing every one never unlocked. That is fixed in 01.003.000. Our [stunts checklist](/guides/stunts/) keeps your own tally."
   - q: "What does GTA 6 update 01.002.002 fix?"
     a: "Seven things: several crashes, phone calls that didn't trigger (including calls that move the story on or unlock missions), autosave not working properly, a wanted level that couldn't be lost, partners not handing over bags to sell at fences, the gym deadlift bar, and weather that stayed the same for too long."
   - q: "Why haven't I got the GTA 6 update yet?"
@@ -32,7 +35,7 @@ faq:
   - q: "My next mission won't start because a call never came. What do I do?"
     a: "Install update 01.002.002. It fixes calls that didn't trigger, among them the ones that progress the story and unlock missions. Our walkthrough says on each mission page who contacts you and when."
   - q: "Why is the weather always sunny in GTA 6?"
-    a: "Weather that never changes was one of the bugs update 01.002.002 set out to fix, but some PS5 players still get the same sunny skies for days. Players report that clearing the PS5 system cache from Safe Mode gets the weather moving again: turn the console off, hold the power button until the second beep, connect the controller by USB, press PS and choose Clear Cache and Rebuild Database, then Clear System Software Cache. Your saves stay where they are."
+    a: "Weather that never changes was fixed in update 01.002.002 and again, in several more places, in 01.003.000 on November 30. Install the latest update first. If the weather is still stuck on PS5 afterwards, players report that clearing the PS5 system cache from Safe Mode gets the weather moving again: turn the console off, hold the power button until the second beep, connect the controller by USB, press PS and choose Clear Cache and Rebuild Database, then Clear System Software Cache. Your saves stay where they are."
   - q: "Did GTA 6 have a day one patch?"
     a: "Two updates went out to preloaded copies before launch: 01.002.000 on November 13 and 01.002.001 from November 16. No notes were published for either of them."
 sources:
@@ -42,7 +45,7 @@ sources:
     note: "Per-update sources are in src/_data/patches.json (Push Square, Vice, Game Rant, ComicBook.com, PlayStation LifeStyle, Tech Times, RockstarINTEL). The seven 01.002.002 fixes come from Game Rant and ComicBook.com, which agree; Game Rant attributes them to Rockstar's support page 'Grand Theft Auto VI Launch Updates', which a cloud run could not fetch. Nov 23, 2026."
 ---
 
-> **Note:** The version numbers, sizes and fixes on this page are reported, not read on Rockstar's own page yet. The fixes are in our own words.
+> **Note:** The fixes are listed in our own words. Sizes are rounded and differ slightly from console to console.
 
 <h2 id="latest">Latest: {{ patches.items[0].v }}</h2>
 
@@ -67,6 +70,14 @@ sources:
     <li><b>{{ n.t }}</b><span>{{ n.d }}</span>{% if n.links.length %}<span class="patch-links">{% for l in n.links %}<a href="{{ l.u }}">{{ l.l }}</a>{% endfor %}</span>{% endif %}</li>
     {%- endfor %}
   </ul>
+  {%- if u.groups %}
+  <h3>Everything else it fixes</h3>
+  <div class="patch-groups">
+    {%- for grp in u.groups %}
+    <details class="patch-group"><summary>{{ grp.h }} <span>{{ grp.items.length }}</span></summary><ul>{% for it in grp.items %}<li>{{ it }}</li>{% endfor %}</ul></details>
+    {%- endfor %}
+  </div>
+  {%- endif %}
   {%- else %}
   <p class="patch-none">No patch notes were published for this update.</p>
   {%- endif %}
@@ -76,7 +87,7 @@ sources:
 
 <h2 id="weather">Weather still stuck after updating (PS5)</h2>
 
-Update 01.002.002 lists a fix for weather that stays the same for too long, yet some PS5 players still see nothing but sun for days on end: no rain, fog or storms. The fix players have had luck with is clearing the console's system cache. It doesn't touch your saves.
+Update 01.002.002 fixed weather that stayed the same for too long, and 01.003.000 (November 30) fixes weather that got stuck or changed far too fast in several more places, plus the clock not moving on in Chapter 2. Install the latest update first. If some PS5 players still see nothing but sun for days afterwards, the fix players have had luck with is clearing the console's system cache. It doesn't touch your saves.
 
 <ol class="cheat-steps">
 <li><b>Turn the PS5 off fully</b>, not into rest mode.</li>
@@ -86,7 +97,7 @@ Update 01.002.002 lists a fix for weather that stays the same for too long, yet 
 <li><b>Start GTA 6</b> and play for a while out in the world; the weather can take some time to turn.</li>
 </ol>
 
-Rockstar hasn't said anything about this workaround yet, and there's no word on Xbox. When a later update deals with it, it goes at the top of this page. Hurricane weather is a separate unlock from [Freddie's strand](/guides/side-contacts/#freddie).
+Rockstar hasn't said anything about this workaround, and there's no word on Xbox. Hurricane weather is a separate unlock from [Freddie's strand](/guides/side-contacts/#freddie).
 
 <h2 id="check">How to check your version</h2>
 
@@ -99,6 +110,11 @@ Rockstar hasn't said anything about this workaround yet, and there's no word on 
 <h2 id="guide">What this means for the guide</h2>
 
 If you got stuck before, these are worth another try after updating:
+
+- **A mission or an optional job wouldn't start or got stuck.** 01.003.000 fixes progress blockers in every chapter. Restart the game after updating, then check the [walkthrough](/walkthrough/) and the [optional jobs](/guides/optional-jobs/) for what should come next.
+- **A stunt jump didn't count.** Try it again after updating; the [stunts checklist](/guides/stunts/) lists every one.
+- **The Progress menu looked wrong**, so a count on the [100% checklist](/guides/100-percent-checklist/) didn't match. Look again after updating.
+- **Your BuckMe balance earned no interest.** It does now; the [money guide](/guides/money/) explains the accounts.
 
 - **A mission didn't unlock** because the call that starts it never came. Each [mission page](/walkthrough/) says who gets in touch and after which mission, and the [side contacts](/guides/side-contacts/) page does the same for the optional strands.
 - **A fence wouldn't take your bag** after a job with your partner. How fencing works is in the [fences guide](/guides/fences/).

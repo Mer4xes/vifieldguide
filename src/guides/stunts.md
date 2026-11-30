@@ -8,7 +8,7 @@ summary: "The four kinds of stunt, how many of each there are, what the trophy a
 order: 4
 glow: cyan
 spoilerFree: true
-updated: 2026-11-26
+updated: 2026-11-30
 facts:
   - { k: Stunts in the game, v: "397", status: Reported }
   - { k: Cunning Stunts, v: "250", status: Confirmed }
@@ -19,6 +19,7 @@ tldr:
   - "**There are 397 stunts of four kinds:** 130 stunt jumps, 202 under the bridge, 40 knife flights and 25 base jumps."
   - "**Any mix counts.** Cunning Stunts pops at 250 and the 100% checklist stops at 300, so you can skip the 97 you like least."
   - "**Knife flights** are all in Vice City and Vice Beach: fly a plane on its side between two towers. **Base jumps** are parachute courses through rings, and finishing in any time counts."
+  - "**Update first.** Before update 01.003.000 (November 30) some stunt jumps didn't count, so the reward for doing them all never unlocked. Redo any that didn't tick in the game after updating. [Patch notes](/guides/patch-notes/)."
   - "**You can't skip under the bridge.** The other three kinds add up to 195, so you need at least 55 under the bridge stunts for the trophy and 105 for 100%. Vice-Dale County alone has 67 and Kelly County 51."
   - "**Track them** under Progress › Activities › Stunts, or on the map under Exploration › Stunt Spots once you've found the first of a kind."
 faq:
