@@ -1077,3 +1077,43 @@ document.addEventListener("click", (e) => {
       .then(() => { busy = false; btn.disabled = false; });
   });
 })();
+
+/* "This page has been updated" notice. Every build writes its id to <html data-build> and /version.json.
+   A tab that stays open checks /version.json when it comes back into view and every 10 minutes while visible;
+   if a newer build is live, a small bar offers a reload. Dismissing hides it for that build in this tab.
+   Ticks and preferences live in localStorage, so reloading never loses progress. */
+(function () {
+  "use strict";
+  var mine = document.documentElement.getAttribute("data-build");
+  if (!mine || !window.fetch) return;
+  var last = Date.now(), shown = false, bar = null;
+  function dismissed(b) { try { return sessionStorage.getItem("vfg.update.dismissed") === b; } catch (e) { return false; } }
+  function show(b) {
+    if (shown || dismissed(b)) return;
+    shown = true;
+    bar = document.createElement("div");
+    bar.className = "update-bar";
+    bar.setAttribute("role", "status");
+    bar.innerHTML = '<span>This guide has been updated since you opened the page.</span>' +
+      '<button type="button" class="update-go">Refresh</button>' +
+      '<button type="button" class="update-x" aria-label="Dismiss">&times;</button>';
+    bar.querySelector(".update-go").addEventListener("click", function () { location.reload(); });
+    bar.querySelector(".update-x").addEventListener("click", function () {
+      try { sessionStorage.setItem("vfg.update.dismissed", b); } catch (e) {}
+      bar.remove();
+    });
+    document.body.appendChild(bar);
+  }
+  function check() {
+    if (shown || document.visibilityState === "hidden") return;
+    last = Date.now();
+    fetch("/version.json?t=" + last, { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { if (d && d.build && d.build !== mine) show(d.build); })
+      .catch(function () {});
+  }
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "visible" && Date.now() - last > 60000) check();
+  });
+  setInterval(check, 10 * 60 * 1000);
+})();

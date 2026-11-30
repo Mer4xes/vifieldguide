@@ -1497,3 +1497,13 @@ html.hide-ahead .mrow.chm:not(.is-done):not(.is-next) .chm-sum{filter:blur(6px)}
   .lmap-chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
   .lmap-chip{flex:none}
 }
+
+/* ---------- "page updated" bar (end of site.js) ---------- */
+.update-bar{position:fixed;left:12px;right:12px;bottom:16px;margin:0 auto;width:fit-content;max-width:640px;z-index:150;display:flex;align-items:center;gap:12px;
+  padding:10px 10px 10px 16px;background:var(--surface-2);border:1px solid var(--pink);border-radius:10px;
+  box-shadow:0 10px 30px rgba(0,0,0,.5);font-size:15px;line-height:1.35;animation:update-in .25s ease-out}
+.update-bar span{flex:1}
+.update-go{flex:none;background:var(--pink);color:#fff;border:0;border-radius:6px;padding:8px 14px;font-weight:700;cursor:pointer}
+.update-x{flex:none;background:none;border:0;color:var(--muted);font-size:22px;line-height:1;padding:4px 6px;cursor:pointer}
+@keyframes update-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.update-bar{animation:none}}
