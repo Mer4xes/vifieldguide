@@ -64,31 +64,31 @@
       {
        "k": "read-ashes",
        "tag": "limited",
-       "t": "**Ashes of Glory:** on the table next to Jason's bed. The house is gone after Chapter 1.",
+       "t": "**Ashes of Glory:** on the table next to Jason's bed. The house is gone after Chapter 1. Missed it? It is also on a kitchen table in La Perle, north of Tyrone's apartment.",
        "track": "col:magazines-books-comics:ashes-of-glory"
       },
       {
        "k": "read-lethal",
        "tag": "limited",
-       "t": "**Lethal By Design:** on the living room table in Jason's house.",
+       "t": "**Lethal By Design:** on the living room table in Jason's house. Missed it? Another copy is in an Ocean Beach apartment block north of the park.",
        "track": "col:magazines-books-comics:lethal-by-design"
       },
       {
        "k": "read-orca",
        "tag": "limited",
-       "t": "**Orca: A Whole Different Animal:** on the living room table by the east window.",
+       "t": "**Orca: A Whole Different Animal:** on the living room table by the east window. Missed it? Another copy is in Chicky's Tiki Bar in Southwind.",
        "track": "col:magazines-books-comics:orca"
       },
       {
        "k": "read-hook",
        "tag": "limited",
-       "t": "**Off the Hook:** in the tool shed under Jason's house.",
+       "t": "**Off the Hook:** in the tool shed under Jason's house. Missed it? It is also on the rack in the 247 store in Key Lento.",
        "track": "col:magazines-books-comics:off-the-hook"
       },
       {
        "k": "read-body",
        "tag": "limited",
-       "t": "**Body Copy:** on the back deck of the house, by the weights.",
+       "t": "**Body Copy:** on the back deck of the house, by the weights. Missed it? It is also on the rack in the 247 store in Hamlet.",
        "track": "col:magazines-books-comics:body-copy"
       },
       {
@@ -190,9 +190,6 @@
        "t": "**Cal's fishing challenge.** Cal texts Jason after Feng Shui: take a boat to his spot in Gambit Bay and land a stoplight parrotfish over 2 lbs for Baited My Tackle and a Focus boost. [Cal's challenge](/guides/side-contacts/#cal)."
       },
       {
-       "c": "survival:big-fish"
-      },
-      {
        "c": "survival:angler"
       },
       {
@@ -279,6 +276,16 @@
        "t": "**Take Donnie's H&L .38** from the trunk before you get rid of his car. It is a unique revolver, one of the two [unique weapons](/guides/unique-weapons/) you can miss."
       },
       {
+       "k": "donnie-aviators",
+       "tag": "limited",
+       "t": "**Donnie's Aviator sunglasses**, on the shelf by the bedroom door in his trailer. Put them on and keep them in your outfit until you can save them at a wardrobe. [Don Gone](/walkthrough/don-gone/#step-2)."
+      },
+      {
+       "k": "donnie-stash",
+       "tag": "side",
+       "t": "**Donnie's stash.** The photo on the back of his flight schedule points to a hangar in Southwind, across from Mile Zero Air Station. The bag is in the loft at the back; fence it for cash. [Where to look](/walkthrough/don-gone/#step-6)."
+      },
+      {
        "c": "combat:melee-combat"
       },
       {
@@ -360,13 +367,13 @@
       {
        "k": "motel-help",
        "tag": "limited",
-       "t": "**Help Me Help You Help Me:** on the table in the Starlet Motel reception. The motel is gone after Chapter 2.",
+       "t": "**Help Me Help You Help Me:** on the table in the Starlet Motel reception. The motel is gone after Chapter 2. Missed it? Another copy is in the house next to Andy's in Belville.",
        "track": "col:magazines-books-comics:help-me"
       },
       {
        "k": "motel-wang",
        "tag": "limited",
-       "t": "**The Wizard Wang book:** on a table in the Starlet Motel cafeteria.",
+       "t": "**The Wizard Wang book:** on a table in the Starlet Motel cafeteria. Missed it? Another copy is at the back of the Dr Froogal store in Stockyard.",
        "track": "col:magazines-books-comics:wizard-wang"
       },
       {
@@ -421,7 +428,10 @@
       {
        "k": "moses-cars",
        "tag": "side",
-       "t": "**Steal Vehicles for Moses.** Six cars, one at a time, from Port Gellhorn out to Kelly County, Grayson and Ambrosia; deliver all six and he leaves you his Sultan in Collect Moses' Gift. The last one, a Nightblade, is at a Final Chapter hideout, so you can leave it for later. [Moses's jobs](/guides/side-contacts/#moses)."
+       "t": "**Steal Vehicles for Moses.** Six cars, one at a time, from Port Gellhorn out to Kelly County, Grayson and Ambrosia; deliver all six and he leaves you his Sultan in Collect Moses' Gift. The last one, a Nightblade, is at a Final Chapter hideout, so you can leave it for later. [Moses's jobs](/guides/side-contacts/#moses).",
+       "near": [
+        "collectible-cards:rightwing-7"
+       ]
       },
       {
        "k": "t-boxes-start",
@@ -637,13 +647,13 @@
       {
        "k": "bay-passion",
        "tag": "limited",
-       "t": "**Passion B.C.:** next to the bathtub in the Bayside apartment. The apartment is gone after Chapter 3.",
+       "t": "**Passion B.C.:** next to the bathtub in the Bayside apartment. The apartment is gone after Chapter 3. Missed it? Another copy is in a motel room east of the Fast Cash pawn shop in Little Cuba.",
        "track": "col:magazines-books-comics:passion-bc"
       },
       {
        "k": "bay-pricks",
        "tag": "limited",
-       "t": "**Two Pricks in the Bush:** on the table in front of the TV in the Bayside apartment.",
+       "t": "**Two Pricks in the Bush:** on the table in front of the TV in the Bayside apartment. Missed it? Another copy is in a house on the northwest road in Capri.",
        "track": "col:magazines-books-comics:two-pricks"
       },
       {
@@ -732,9 +742,10 @@
       {
        "k": "belville",
        "tag": "collect",
-       "t": "**While you are in Belville:** the magazine Foiled is on a bed in a break-in garage on the northern row of houses, west of Andy's house, and The Thirsty Wolf has a pool opponent.",
+       "t": "**While you are in Belville:** the magazine Foiled is on a bed in a break-in garage on the northern row of houses, west of Andy's house, Help Me Help You Help Me is in the house right next to Andy's, and The Thirsty Wolf has a pool opponent.",
        "near": [
         "magazines-books-comics:foiled",
+        "magazines-books-comics:help-me-belville",
         "collectible-cards:corkers-16",
         "collectible-cards:hearts-13",
         "collectible-cards:ratface-10"
@@ -756,7 +767,8 @@
        "near": [
         "collectible-cards:penetrators-7",
         "collectible-cards:hearts-7",
-        "cocaine-flamingos:laperle-c-building"
+        "cocaine-flamingos:laperle-c-building",
+        "magazines-books-comics:ashes-la-perle"
        ]
       },
       {
@@ -934,7 +946,10 @@
        "k": "randy-end",
        "tag": "side",
        "track": "randyjob:tempesta",
-       "t": "**Randy's last jobs.** Once the whole wish list is in: Mansion Thrax (a car on Dalton Island), then Delivery Day, then Randy leaves you the Tempesta and the Domestic Timbers garage in Balsero. [Randy's jobs](/guides/side-contacts/#randy-jobs)."
+       "t": "**Randy's last jobs.** Once the whole wish list is in: Mansion Thrax (a car on Dalton Island), then Delivery Day, then Randy leaves you the Tempesta and the Domestic Timbers garage in Balsero (a Right Wing card sits on the warehouse roof). [Randy's jobs](/guides/side-contacts/#randy-jobs).",
+       "near": [
+        "collectible-cards:rightwing-36"
+       ]
       },
       {
        "k": "mall-rats",
@@ -1479,7 +1494,7 @@
        "k": "fr-cards",
        "track": "pct:collectible-card-sets-found",
        "tag": "collect",
-       "t": "**Collectible Card sets.** Don't Touch My Deck unlocks at 3. The [Vice City Flamingos](/collectibles/collectible-cards/vice-city-flamingos/) are fully mapped (24 cards, the Bubblegum cheat); their spots are already in the county lists above.",
+       "t": "**Collectible Card sets.** Don't Touch My Deck unlocks at 3. The [Vice City Flamingos](/collectibles/collectible-cards/vice-city-flamingos/) (24 cards, the Bubblegum cheat) and [Right Wing: America's Hero](/collectibles/collectible-cards/right-wing/) (36 cards) are fully mapped; their spots are already in the county lists above.",
        "g": "15 of 18"
       },
       {
@@ -1633,6 +1648,10 @@
       {
        "c": "survival:catch-of-the-day",
        "n": "Buy every lure type first. [Fishing, hunting and the animal log](/guides/fishing-and-hunting/#lures)."
+      },
+      {
+       "c": "survival:big-fish",
+       "n": "Placed with the other fishing challenges, once you own every lure."
       },
       {
        "k": "t-baited",

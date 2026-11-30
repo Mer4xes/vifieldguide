@@ -44,6 +44,8 @@ export default function () {
     ctr: t.counter ? { key: t.counter, ...ctrs[t.counter] } : null,
     items: (t.items || []).map((it) => withShots(t.slug, it)),
     regions: [...new Set((t.items || []).map((i) => i.region).filter(Boolean))],
+    // Rows with "alt" are extra spots for a title that already has a row; count titles, not spots.
+    titles: (t.items || []).filter((i) => !i.alt).length,
     // Sets that have mapped items, in data order, for the set filter chips on the type page.
     itemSets: [...new Set((t.items || []).map((i) => i.set).filter(Boolean))].map((name) => ({
       name,
@@ -91,7 +93,7 @@ export default function () {
   }));
   for (const t of collectibles.types) t.setLinks = Object.fromEntries((t.setPages || []).map((sp) => [sp.name, `/collectibles/${t.slug}/${sp.slug}/`]));
   collectibles.total = collectibles.types.reduce((n, t) => n + (t.total || 0), 0);
-  collectibles.mapped = collectibles.types.reduce((n, t) => n + t.items.length, 0);
+  collectibles.mapped = collectibles.types.reduce((n, t) => n + (t.titles ?? t.items.length), 0);
 
   // Vehicles and weapons share one page design ("kinds").
   const kindMeta = {

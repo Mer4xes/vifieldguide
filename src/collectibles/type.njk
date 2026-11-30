@@ -24,7 +24,7 @@
       {%- if t.total %}<div><dt>In the game</dt><dd>{{ t.total }}</dd></div>{% endif %}
       {%- if t.need %}<div><dt>100% needs</dt><dd>{{ t.need }}</dd></div>{% elif t.extra %}<div><dt>100% needs</dt><dd>None</dd></div>{% endif %}
       {%- if t.trophy %}<div class="wide"><dt>Trophy</dt><dd>{{ t.trophy }}</dd></div>{% endif %}
-      {%- if t.items.length %}<div><dt>Mapped so far</dt><dd>{{ t.items.length }}</dd></div>{% endif %}
+      {%- if t.items.length %}<div><dt>Mapped so far</dt><dd>{{ t.titles }}{% if t.titles != t.items.length %} <small>({{ t.items.length }} spots)</small>{% endif %}</dd></div>{% endif %}
       {%- if t.reward %}<div class="wide"><dt>Reward</dt><dd>{{ t.reward }}</dd></div>{% endif %}
     </dl>
     {%- if t.ctr %}
@@ -32,7 +32,7 @@
     {%- endif %}
     {%- if t.items.length %}
     <div class="progress" data-progress="col:{{ t.slug }}:" data-total="{{ t.items.length }}">
-      <div class="row"><span class="lab">Ticked off below</span><span class="pct"><span data-done>0</span> / {{ t.items.length }} mapped{% if t.total %} of {{ t.total }}{% endif %}</span></div>
+      <div class="row"><span class="lab">Ticked off below</span><span class="pct"><span data-done>0</span> / {{ t.items.length }} {% if t.titles != t.items.length %}spots{% else %}mapped{% if t.total %} of {{ t.total }}{% endif %}{% endif %}</span></div>
       <div class="bar"><i></i></div>
     </div>
     {%- endif %}

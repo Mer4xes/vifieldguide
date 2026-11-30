@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "types": [
     {
       "slug": "collectible-cards",
@@ -74,6 +74,37 @@
               "a": "None of the 24 is marked as missable, so you can collect the set at your own pace, including after the story."
             }
           ]
+        },
+        {
+          "name": "Right Wing: America's Hero",
+          "slug": "right-wing",
+          "size": 36,
+          "title": "Right Wing: America's Hero cards",
+          "seoTitle": "GTA 6 Right Wing: America's Hero Card Locations: All 36",
+          "description": "Where to find all 36 Right Wing: America's Hero collectible cards in GTA 6, in the in-game list order, with a county-by-county plan and a checklist that saves.",
+          "desc": "36 comic cards across all five regions, from the Keys to Lummox County. Two of them sit next to a sniper rifle on top of a water tower.",
+          "tips": [
+            "The list follows the in-game order under **Progress, Collections, Collectible Cards**, so the numbers here match the gaps you see in the menu.",
+            "Each character comes in three colours, Red, White and Blue, and **every colour is its own card**.",
+            "**Kelly County** holds 11 cards: four in Port Gellhorn (7, 9, 28, 35) and four in Ambrosia (11, 24, 27, 33). Do each town in one trip.",
+            "Two water towers (6 west of Leonida State Prison, 24 in Ambrosia) each have a card and a sniper rifle at the top.",
+            "Several cards are behind staff doors in shops (4, 10, 15, 18, 33). Walk in, grab it and walk out before staff get annoyed.",
+            "Your ticks here are shared with the [card checklist](/collectibles/collectible-cards/), the county checklists and the [100% route](/guides/100-percent-route/)."
+          ],
+          "faq": [
+            {
+              "q": "How many Right Wing: America's Hero cards are there in GTA 6?",
+              "a": "36. Right Wing: America's Hero is one of the 18 card sets (480 cards in all): twelve characters and duos, each in Red, White and Blue. The numbers on this page follow the in-game list under Progress, Collections, Collectible Cards."
+            },
+            {
+              "q": "When can you finish the Right Wing set?",
+              "a": "From Chapter 3. Seven cards are in Mariana County (open from Chapter 1) and sixteen in Kelly and Lummox County (Chapter 2), but the rest are in Vice City, Vice Beach, Vice-Dale and Leonard County, which open in Chapter 3."
+            },
+            {
+              "q": "Can you miss any Right Wing cards?",
+              "a": "None of the 36 is marked as missable, so you can collect the set at your own pace, including after the story."
+            }
+          ]
         }
       ],
       "items": [
@@ -108,8 +139,8 @@
           "id": "rightwing-2",
           "name": "Flamer (White)",
           "county": "mariana-county",
-          "area": "Watson Bay",
-          "where": "At the campground on the east edge of Watson Bay. Go to the toilet block in the middle, where the camp roads meet; the card is on a board on its side wall.",
+          "area": "Pelican River",
+          "where": "At the campsite, pinned to the notice board in the cooking area.",
           "set": "Right Wing: America's Hero",
           "n": 2
         },
@@ -842,19 +873,20 @@
         {
           "id": "rightwing-4",
           "name": "Right Wing (Red)",
-          "county": "vice-city",
-          "area": "Bayside",
-          "where": "In the ground-floor lobby of Bayside Apartments, on a small table in the room with the pool toys.",
+          "county": "mariana-county",
+          "area": "Grassrivers",
+          "where": "In the Xero Gas food mart: go through to the staff storeroom at the back; the card is on a shelf.",
           "set": "Right Wing: America's Hero",
           "n": 4
         },
         {
           "id": "rightwing-kalaga",
-          "name": "Right Wing",
+          "name": "Right Wing (White)",
           "county": "lummox-county",
-          "area": "Mount Kalaga National Park",
-          "where": "Northwest of the Kalaga Reservoir, on the pinboard between the doors of Rusty Willis Jr. Hunting Supplies and Redshaw's General Store. May be another colour of the Bayside card.",
-          "set": "Right Wing: America's Hero"
+          "area": "Dawson Dam",
+          "where": "Outside Redshaw's Gas & General Store, on the notice board between the shop doors.",
+          "set": "Right Wing: America's Hero",
+          "n": 5
         },
         {
           "id": "ed-10",
@@ -982,10 +1014,12 @@
         },
         {
           "id": "immigrantasma-abismo",
-          "name": "Immigrantasma",
+          "name": "Immigrantasma (Red)",
           "county": "mariana-county",
           "area": "Abismo Key",
-          "where": "In the women's public toilets on Abismo Key, by the western bridge."
+          "where": "In the women's side of the public toilets on the west of Abismo Key, by the western bridge. The card is on the toilet.",
+          "set": "Right Wing: America's Hero",
+          "n": 22
         },
         {
           "id": "powers-starlet",
@@ -1035,7 +1069,8 @@
           "county": "mariana-county",
           "area": "Key Lento",
           "where": "In the second trailer on the street south of Jason's house, outside by the back steps.",
-          "set": "Right Wing: America's Hero"
+          "set": "Right Wing: America's Hero",
+          "n": 14
         },
         {
           "id": "narcos-kasey",
@@ -1084,6 +1119,276 @@
           "area": "Permit Keys",
           "where": "Next to the little pier at the Beach Party Site on the central island.",
           "set": "Jack of Hearts Dancers"
+        },
+        {
+          "id": "rightwing-3",
+          "name": "Flamer (Blue)",
+          "county": "vice-dale-county",
+          "area": "Catalan Key",
+          "where": "On the dock at the north end of Catalan Key, propped on the fence.",
+          "set": "Right Wing: America's Hero",
+          "n": 3
+        },
+        {
+          "id": "rightwing-6",
+          "name": "Right Wing (Blue)",
+          "county": "kelly-county",
+          "area": "Gellhorn",
+          "where": "On top of the water tower west of Leonida State Prison, beside a sniper rifle. Take the spiral stairs all the way up.",
+          "set": "Right Wing: America's Hero",
+          "n": 6
+        },
+        {
+          "id": "rightwing-7",
+          "name": "President Blunt (Red)",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "On top of a billboard in the trees, straight east of Moses's place.",
+          "set": "Right Wing: America's Hero",
+          "n": 7
+        },
+        {
+          "id": "rightwing-8",
+          "name": "President Blunt (White)",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "In the fenced yard behind Rusty Town, leaning against a green wall.",
+          "set": "Right Wing: America's Hero",
+          "n": 8
+        },
+        {
+          "id": "rightwing-9",
+          "name": "President Blunt (Blue)",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "On a couch in the grassy spot with the old cannons.",
+          "set": "Right Wing: America's Hero",
+          "n": 9
+        },
+        {
+          "id": "rightwing-10",
+          "name": "Great Uncle Sam (Red)",
+          "county": "vice-beach",
+          "area": "Washington Beach",
+          "where": "Inside the Ron Stop'n'Snack: go through the staff-only door to the bathroom at the back.",
+          "set": "Right Wing: America's Hero",
+          "n": 10
+        },
+        {
+          "id": "rightwing-11",
+          "name": "Great Uncle Sam (White)",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "At the way in to Anakala Sam's tiki bar on the southwest shore of Lake Leonida, on the low wall.",
+          "set": "Right Wing: America's Hero",
+          "n": 11
+        },
+        {
+          "id": "rightwing-12",
+          "name": "Great Uncle Sam (Blue)",
+          "county": "leonard-county",
+          "area": "North Leonard County",
+          "where": "In the garage north of Lake Leonida, on the table next to a red car.",
+          "set": "Right Wing: America's Hero",
+          "n": 12
+        },
+        {
+          "id": "rightwing-13",
+          "name": "The Educated Woman (Red)",
+          "county": "vice-city",
+          "area": "Stockyard",
+          "where": "On the roof of the building next to Chido!. Climb the ladder in the alley; the card is on the low wall by a lawn chair.",
+          "set": "Right Wing: America's Hero",
+          "n": 13
+        },
+        {
+          "id": "rightwing-15",
+          "name": "The Educated Woman (Blue)",
+          "county": "vice-city",
+          "area": "Crosstown",
+          "where": "In the Globe Oil food center, on the desk in the office behind the staff door.",
+          "set": "Right Wing: America's Hero",
+          "n": 15
+        },
+        {
+          "id": "rightwing-16",
+          "name": "They (Red)",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "Up on the billboard next to Fresh Mexican Food, beside a chair.",
+          "set": "Right Wing: America's Hero",
+          "n": 16
+        },
+        {
+          "id": "rightwing-17",
+          "name": "They (White)",
+          "county": "vice-city",
+          "area": "Peacock Bay",
+          "where": "In apartment 006 of the Aralia Apartments, stuck to the fridge.",
+          "set": "Right Wing: America's Hero",
+          "n": 17
+        },
+        {
+          "id": "rightwing-18",
+          "name": "They (Blue)",
+          "county": "vice-city",
+          "area": "Little Cuba",
+          "where": "In the staff break room of the Ron Stop'n'Snack, on the fridge door.",
+          "set": "Right Wing: America's Hero",
+          "n": 18
+        },
+        {
+          "id": "rightwing-19",
+          "name": "President Quinn (Red)",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "On the chimney of a run-down house across from the LPL substation. Climb onto the roof.",
+          "set": "Right Wing: America's Hero",
+          "n": 19
+        },
+        {
+          "id": "rightwing-20",
+          "name": "President Quinn (White)",
+          "county": "lummox-county",
+          "area": "Mount Kalaga National Park",
+          "where": "On the desk inside a ranger's hut.",
+          "set": "Right Wing: America's Hero",
+          "n": 20
+        },
+        {
+          "id": "rightwing-21",
+          "name": "President Quinn (Blue)",
+          "county": "lummox-county",
+          "area": "Tallaloko",
+          "where": "On top of the billboard north of Tallaloko, right where the ladder ends.",
+          "set": "Right Wing: America's Hero",
+          "n": 21
+        },
+        {
+          "id": "rightwing-23",
+          "name": "Immigrantasma (White)",
+          "county": "vice-city",
+          "area": "La Perle",
+          "where": "On the fridge door inside a house in the middle of La Perle. The house has an alarm, so be quick.",
+          "set": "Right Wing: America's Hero",
+          "n": 23
+        },
+        {
+          "id": "rightwing-24",
+          "name": "Immigrantasma",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "At the very top of the big water tower, next to a sniper rifle. It takes several ladders to get up.",
+          "set": "Right Wing: America's Hero",
+          "n": 24
+        },
+        {
+          "id": "rightwing-25",
+          "name": "Right Wing's Truck (Red)",
+          "county": "kelly-county",
+          "area": "Frogswater",
+          "where": "At the top of the viewing tower by the oval track at the Thrillbilly Mud Club.",
+          "set": "Right Wing: America's Hero",
+          "n": 25
+        },
+        {
+          "id": "rightwing-26",
+          "name": "Right Wing's Truck (White)",
+          "county": "vice-dale-county",
+          "area": "Bluegrass",
+          "where": "On a blue couch in front of a house in the north of Bluegrass.",
+          "set": "Right Wing: America's Hero",
+          "n": 26
+        },
+        {
+          "id": "rightwing-27",
+          "name": "Right Wing's Truck (Blue)",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "Under the bleachers at Ambrosia Raceway Park, inside a fenced storage area.",
+          "set": "Right Wing: America's Hero",
+          "n": 27
+        },
+        {
+          "id": "rightwing-28",
+          "name": "Right Wing vs. Left Wing (Red)",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "In the old Gellhorn Family Fun Fair, sitting in a yellow dodgem car.",
+          "set": "Right Wing: America's Hero",
+          "n": 28
+        },
+        {
+          "id": "rightwing-29",
+          "name": "Right Wing vs. Left Wing (White)",
+          "county": "lummox-county",
+          "area": "Millport",
+          "where": "At Rushwood Logging, south of Lake Tallaloko, inside the toilet.",
+          "set": "Right Wing: America's Hero",
+          "n": 29
+        },
+        {
+          "id": "rightwing-30",
+          "name": "Right Wing vs. Left Wing (Blue)",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "where": "Behind Beachie's Bar, on a barrel.",
+          "set": "Right Wing: America's Hero",
+          "n": 30
+        },
+        {
+          "id": "rightwing-31",
+          "name": "Flamer & Right Wing (Red)",
+          "county": "mariana-county",
+          "area": "Tortoise Lake",
+          "where": "On the lower roof of the abandoned building by the lake. The ladder is round the back.",
+          "set": "Right Wing: America's Hero",
+          "n": 31
+        },
+        {
+          "id": "rightwing-32",
+          "name": "Flamer & Right Wing (White)",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "In the garage south of Waning Sands, up on a high shelf by a door.",
+          "set": "Right Wing: America's Hero",
+          "n": 32
+        },
+        {
+          "id": "rightwing-33",
+          "name": "Flamer & Right Wing (Blue)",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "In the Xero Gas food mart, on the table in the staff break room.",
+          "set": "Right Wing: America's Hero",
+          "n": 33
+        },
+        {
+          "id": "rightwing-34",
+          "name": "Great Uncle Sam & President Blunt (Red)",
+          "county": "kelly-county",
+          "area": "Emerald Springs",
+          "where": "On the floor of the men's bathroom behind the Emerald Springs Country Store.",
+          "set": "Right Wing: America's Hero",
+          "n": 34
+        },
+        {
+          "id": "rightwing-35",
+          "name": "Great Uncle Sam & President Blunt (White)",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "In a trailer home in the north of Port Gellhorn, on top of the washing machine.",
+          "set": "Right Wing: America's Hero",
+          "n": 35
+        },
+        {
+          "id": "rightwing-36",
+          "name": "Great Uncle Sam & President Blunt (Blue)",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "On the roof of the Domestic Timbers warehouse. A ladder in the alley takes you up.",
+          "set": "Right Wing: America's Hero",
+          "n": 36
         }
       ],
       "sources": [
@@ -1130,6 +1435,11 @@
           "label": "Hauk's own in-game captures and notes (Nov 29, Keys round)",
           "url": "",
           "note": "Primary source: Hauk's captures (Google Drive folder 'bilder', 88 files) and his own location notes for Abismo Key, Maroon Key, Goose Key, Permit Keys, Shoeless Keys, Riquezas Keys and the sea around the Keys. Where-lines for new rows use his words. New rows: pounders-goldbart-silver, hooker-beverly-gold, hearts-pricilla-pace (colour not shown in his capture)."
+        },
+        {
+          "label": "PowerPyx: Right Wing: America's Hero",
+          "url": "https://www.powerpyx.com/gta-6-right-wing-americas-hero-collectible-card-set-locations/",
+          "note": "Published and modified Nov 29, 2026, read Nov 30. All 36 cards with in-game card number, colour, County > Area and spot. City areas follow counties.json (Little Cuba, La Perle, Peacock Bay, Crosstown, Stockyard = Vice City; Washington Beach = Vice Beach; Hamlet, Balsero, Catalan Key = Vice-Dale); new areas filed as PowerPyx does (Pelican River, Tortoise Lake, Bluegrass, North Leonard County, Dawson Dam). Card 24 Immigrantasma has no colour on the page, so none is shown. Changed: rightwing-2 area Watson Bay to Pelican River (same campsite board); rightwing-4 Right Wing (Red) moved from the Bayside Apartments lobby (older source) to the Grassrivers Xero Gas storeroom; rightwing-kalaga is card 5 Right Wing (White) at Redshaw's (Dawson Dam); Immigrantasma on Abismo Key is card 22 (Red) of this set; Hauk's Educated Woman (White) is card 14."
         }
       ],
       "faq": [
@@ -1137,7 +1447,8 @@
           "q": "Are GTA 6 card locations the same for everyone?",
           "a": "Cards lying loose in the world are. Cards in the yellow phone boxes aren't: each box holds a random card, so you may get the one other players found, a different card or nothing. The same box can even give different cards in two save files. Spots marked Random box on this page are where a card has turned up in a box."
         }
-      ]
+      ],
+      "updated": "2026-11-30"
     },
     {
       "slug": "waink-locations",
@@ -3812,6 +4123,7 @@
       "counterLabel": "Magazines, books and comics",
       "how": [
         "Only different titles count. Picking up the same one twice doesn't help.",
+        "Most titles lie in more than one place, and each title counts once. Reading it at any one of its rows is enough, so a copy you miss in a home you leave can be read somewhere else later.",
         "Book swaps count too.",
         "Track them under Progress, Collections, Exploration."
       ],
@@ -4074,28 +4386,220 @@
           "name": "Dicked Down Deep in Space (Key Lento)",
           "county": "mariana-county",
           "area": "Key Lento",
-          "where": "On a table in the backyard of the psychic shop in Key Lento."
+          "where": "On a table in the backyard of the psychic shop in Key Lento.",
+          "alt": "dicked-down"
         },
         {
           "id": "passion-bc-kl",
           "name": "Passion B.C. (Key Lento)",
           "county": "mariana-county",
           "area": "Key Lento",
-          "where": "On the bar counter at the nudist resort west of Jason's house."
+          "where": "On the bar counter at the nudist resort west of Jason's house.",
+          "alt": "passion-bc"
         },
         {
           "id": "cowboys-prayer-kl",
           "name": "The Cowboy's Prayer is to Die Young (Key Lento)",
           "county": "mariana-county",
           "area": "Key Lento",
-          "where": "In Brian's office at the marina."
+          "where": "In Brian's office at the marina.",
+          "alt": "cowboys-prayer"
         },
         {
           "id": "remote-strike-goose",
           "name": "Remote Strike (Goose Key)",
           "county": "mariana-county",
           "area": "Goose Key",
-          "where": "Outside the bar at the pier, on a table by the waterfront."
+          "where": "Outside the bar at the pier, on a table by the waterfront.",
+          "alt": "remote-strike"
+        },
+        {
+          "id": "orca-southwind",
+          "name": "Orca: A Whole Different Animal (Southwind)",
+          "county": "mariana-county",
+          "area": "Southwind",
+          "where": "On a table inside Chicky's Tiki Bar.",
+          "alt": "orca"
+        },
+        {
+          "id": "remote-strike-southwind",
+          "name": "Remote Strike (Southwind)",
+          "county": "mariana-county",
+          "area": "Southwind",
+          "where": "On a table on the lower deck of the dock building northeast of Chicky's Tiki Bar.",
+          "alt": "remote-strike"
+        },
+        {
+          "id": "off-the-hook-247",
+          "name": "Off the Hook (247 Key Lento)",
+          "county": "mariana-county",
+          "area": "Key Lento",
+          "where": "On the magazine rack in the 247 store, next to RX Men.",
+          "alt": "off-the-hook"
+        },
+        {
+          "id": "bombazo-hamlet",
+          "name": "¡BOMBAZO! (Hamlet)",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "On the magazine rack in the 247 store in Hamlet.",
+          "alt": "bombazo"
+        },
+        {
+          "id": "special-friends-hamlet",
+          "name": "Special Friends Force (Hamlet)",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "On the magazine rack in the 247 store in Hamlet.",
+          "alt": "special-friends"
+        },
+        {
+          "id": "body-copy-hamlet",
+          "name": "Body Copy (Hamlet)",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "On the magazine rack in the 247 store in Hamlet.",
+          "alt": "body-copy"
+        },
+        {
+          "id": "law-litigation",
+          "name": "Law and Litigation in Leonida",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "In the middle one of the apartment blocks west of Mariana's Cafeteria: go up to the second floor and break into the apartment on the left. It is on the table just inside the door."
+        },
+        {
+          "id": "driveshaft",
+          "name": "Driveshaft",
+          "county": "vice-dale-county",
+          "area": "Southside",
+          "where": "On the magazine rack in the Xero Food Mart."
+        },
+        {
+          "id": "peche-southside",
+          "name": "Pêche Magazine (Southside)",
+          "county": "vice-dale-county",
+          "area": "Southside",
+          "where": "On the magazine rack in the Xero Food Mart, next to Driveshaft.",
+          "alt": "peche"
+        },
+        {
+          "id": "high-rollerz-retreat",
+          "name": "High Rollerz (Tequesta Retreat)",
+          "county": "vice-city",
+          "area": "Tequesta Retreat",
+          "where": "On a table under the gazebo beside a building at the north tip of Tequesta Retreat. A collectible card lies right next to it.",
+          "alt": "high-rollerz"
+        },
+        {
+          "id": "lethal-ocean-beach",
+          "name": "Lethal By Design (Ocean Beach)",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "In the square apartment block north of the park, southwest of WHS: third floor, the northeast corner flat, in the bedroom.",
+          "alt": "lethal-by-design"
+        },
+        {
+          "id": "passion-bc-little-cuba",
+          "name": "Passion B.C. (Little Cuba)",
+          "county": "vice-city",
+          "area": "Little Cuba",
+          "where": "On a table in the bedroom of a second-floor motel room, in the motel just east of the Fast Cash pawn shop.",
+          "alt": "passion-bc"
+        },
+        {
+          "id": "ratface-little-cuba",
+          "name": "Ratface (Little Cuba)",
+          "county": "vice-city",
+          "area": "Little Cuba",
+          "where": "On the magazine rack in the Ron Stop'n'Snack.",
+          "alt": "ratface-1"
+        },
+        {
+          "id": "ashes-la-perle",
+          "name": "Ashes of Glory (La Perle)",
+          "county": "vice-city",
+          "area": "La Perle",
+          "where": "On the kitchen table of the house north of Tyrone's apartment. There is a collectible card in the same house.",
+          "alt": "ashes-of-glory"
+        },
+        {
+          "id": "lights-camera-stockyard",
+          "name": "Lights, Camera, Affirmative Action (Stockyard)",
+          "county": "vice-city",
+          "area": "Stockyard",
+          "where": "On a table in the middle office of the building between the Lot6 bar and Stockyard Speedshop Rentals.",
+          "alt": "lights-camera"
+        },
+        {
+          "id": "wizard-wang-stockyard",
+          "name": "Wizard Wang (Stockyard)",
+          "county": "vice-city",
+          "area": "Stockyard",
+          "where": "On a table right at the back of the Dr Froogal clothing store.",
+          "alt": "wizard-wang"
+        },
+        {
+          "id": "endowed",
+          "name": "Endowed",
+          "county": "vice-beach",
+          "area": "Leaf Links",
+          "where": "On the couch by the pool behind the northernmost house in Leaf Links. Expect a guard out back: get in and out before anyone calls the police."
+        },
+        {
+          "id": "help-me-belville",
+          "name": "Help Me Help You Help Me (Belville)",
+          "county": "leonard-county",
+          "area": "Belville",
+          "where": "In the living room of the house right next to Andy's, north of Peewees.",
+          "alt": "help-me"
+        },
+        {
+          "id": "two-pricks-capri",
+          "name": "Two Pricks in the Bush (Capri)",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "In a house on the northwest road: up the stairs, in the bedroom on the right, on the bed. The people inside usually attack; you can knock them out.",
+          "alt": "two-pricks"
+        },
+        {
+          "id": "1159-port-gellhorn",
+          "name": "11:59 Survivalist Culture (Port Gellhorn)",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "On the magazine rack in Eager Beaver Express.",
+          "alt": "1159"
+        },
+        {
+          "id": "foiled-port-gellhorn",
+          "name": "Foiled (Port Gellhorn)",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "On the magazine rack in Eager Beaver Express, next to 11:59.",
+          "alt": "foiled"
+        },
+        {
+          "id": "manly-gaze",
+          "name": "Manly Gaze",
+          "county": "kelly-county",
+          "area": "Manifest Canyon",
+          "where": "At Farmer Scrumpy's Apple Orchard: climb the tractor to reach the open door at the back of the main building. It is on a barrel in that room, with a collectible card."
+        },
+        {
+          "id": "cowboys-prayer-millport",
+          "name": "The Cowboy's Prayer is to Die Young (Millport)",
+          "county": "lummox-county",
+          "area": "Millport",
+          "where": "On a table inside Jacob's Tavern.",
+          "alt": "cowboys-prayer"
+        },
+        {
+          "id": "trigger-happy-millport",
+          "name": "Trigger Happy (Millport)",
+          "county": "lummox-county",
+          "area": "Millport",
+          "where": "On the counter in the small office at the logging camp north of Millport.",
+          "alt": "trigger-happy"
         }
       ],
       "sources": [
@@ -4133,8 +4637,14 @@
           "label": "Hauk's own in-game captures and notes (Nov 29, Keys round)",
           "url": "",
           "note": "Primary source: Hauk's captures (Google Drive folder 'bilder', 88 files) and his own location notes for Abismo Key, Maroon Key, Goose Key, Permit Keys, Shoeless Keys, Riquezas Keys and the sea around the Keys. Where-lines for new rows use his words. New row: remote-strike-goose (second spot for a title already listed)."
+        },
+        {
+          "label": "PowerPyx: all 27 (one spot each that stays available)",
+          "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+          "note": "Modified Nov 29, 2026, read Nov 30. Now lists all 27 titles, one spot each 'available at any time'; says most titles can be read in several places, each only needs reading once, and missable spots can be made up elsewhere after the story. 30 including book swaps for 100%. Added 24 rows (4 new titles: Law and Litigation in Leonida, Driveshaft, Endowed, Manly Gaze; 20 second spots for titles we had). PowerPyx's list numbers changed since Nov 20, so the new rows get no n. Not added: its Dicked Down spot in a yard east of Coastal Auto Care (Key Lento) may be Hauk's psychic shop backyard spot; RX Men's 247 Key Lento spot was already ours. City areas follow counties.json (Southside, Hamlet = Vice-Dale; Leaf Links, Ocean Beach = Vice Beach)."
         }
-      ]
+      ],
+      "updated": "2026-11-30"
     },
     {
       "slug": "discovered-styles",

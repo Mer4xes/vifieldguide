@@ -8,7 +8,7 @@ summary: The short list of things that disappear for good, sorted by the chapter
 order: 2
 glow: pink
 spoilerFree: true
-updated: 2026-11-29
+updated: 2026-11-30
 facts:
   - { k: Missable for 100%, v: "Nothing", status: Reported }
   - { k: Mission replay, v: "None", status: Reported }
@@ -21,9 +21,9 @@ faq:
   - q: "Are there missables in GTA 6?"
     a: "Yes, but none of them block 100% completion. You can lose a handful of collectibles that sit inside homes you move out of, a few limited-time optional jobs, Donnie's unique revolver in Don Gone, Boobie's bricks in Bricked Up, the later parts of the Dubious Provenance job and the 1010 Snapmatic post that starts the 1010 Murals."
   - q: "What is missable in Chapter 1 of GTA 6?"
-    a: "The five magazines in Jason's house, Shirley's two optional jobs, Clock Out (if you turn Lucia's call down or miss her 4 PM deadline), Donnie's H&L .38 and any cash you carry. Recalibration is the point of no return, so save and bank your money before it."
+    a: "The five magazines in Jason's house, Shirley's two optional jobs, Clock Out (if you turn Lucia's call down or miss her 4 PM deadline), Donnie's H&L .38 and Aviator sunglasses from Don Gone, and any cash you carry. Recalibration is the point of no return, so save and bank your money before it."
   - q: "Which collectibles are missable in GTA 6?"
-    a: "The ones inside homes you leave: five magazines at Jason's house (Chapter 1), two magazines and two collectible cards at the Starlet Motel (Chapter 2) and two magazines at the Bayside apartment (Chapter 3). The balcony meditation at Jason's house is gone after Chapter 1, but it isn't needed: Learn to Meditate Together replaces it in Chapter 2."
+    a: "The ones inside homes you leave: five magazines at Jason's house (Chapter 1), two magazines and two collectible cards at the Starlet Motel (Chapter 2) and two magazines at the Bayside apartment (Chapter 3). Every one of those magazine titles can also be read somewhere else later, so only that copy is lost, not the title. The balcony meditation at Jason's house is gone after Chapter 1, but it isn't needed: Learn to Meditate Together replaces it in Chapter 2."
   - q: "Do you lose your money at the end of Chapter 1?"
     a: "You lose the cash you carry. Bank it before Recalibration, ideally at least $5,000 in Family Savings."
   - q: "What is missable in Chapter 4 of GTA 6?"

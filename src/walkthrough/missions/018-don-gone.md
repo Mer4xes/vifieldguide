@@ -4,9 +4,10 @@ chapter: Chapter 1
 protagonist: jason
 region: leonida-keys
 summary: Clear out Donnie's trailer and make his car disappear. Check the trunk first; there is a gun in there you can't get later.
-updated: 2026-11-25
+updated: 2026-11-30
 missables:
   - "**Donnie's H&L .38**, a unique revolver, is in the trunk of Donnie's car. Take it before you get rid of the car, or it is gone for good."
+  - "**Donnie's Aviator sunglasses** sit on the shelf next to the bedroom door. Put them on and keep them in your outfit until you reach a wardrobe, where you can save them."
 objectives:
   - Get Donnie's bag from the trailer
   - Pack up his things
@@ -17,7 +18,10 @@ rewards:
   - { label: Weapon, value: "Donnie's H&L .38 (from the trunk)" }
 sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
-  - { label: "nettoge (Japanese)", url: "https://nettoge.com/gta6-mission-don-gone/", note: "Mission notes from launch-day streams. Nov 18, 2026." }
+  - { label: "GamesRadar", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/22/", note: "Chapter 1 walkthrough, Don Gone. Updated Nov 23, 2026, read Nov 30. Aviator sunglasses on the shelf by the bedroom entrance, missable, keep them in the loadout and save at a wardrobe. Its $200 reward is left out (MetaForge says none)." }
+  - { label: "Nerdschalk", url: "https://nerdschalk.com/pack-donnies-belongings-gta-6/", note: "Read Nov 30, 2026. Sunglasses on the hallway shelf by the bedroom (agrees with GamesRadar); a photo taped to the back of the flight schedule notepad shows the stash hangar." }
+  - { label: "The Thumb Wars", url: "https://thethumbwars.com/gta-6-how-to-clear-out-donnies-trailer-in-chapter-1/", note: "Nov 21, 2026, read Nov 30. Picture on the back of the flight schedule marks Donnie's stash." }
+  - { label: "News Minimalist (summary of Eurogamer)", url: "https://www.newsminimalist.com/articles/gta-6-how-to-find-donnies-secret-stash-in-southwind-10fc2bd4", note: "Nov 24, 2026, read Nov 30. Stash in a hangar in Southwind opposite Mile Zero Air Station, up at the back by a mattress; a bag to fence; may only appear once Don Gone is under way. gta6map.city (player reports) agrees on the hangar loft by Mile Zero Air Station. Left out: the hangar's letters (SBW vs SBM), the climb route (only one source), the cash amount (none given), and whether it is missable (no source says). Visitor pointer via a page rating, Nov 30. nettoge removed as a source (marks pages noai)." }
 ---
 
 A short clean-up job at Donnie's trailer in Key Lento. The only thing that matters long term is the trunk.
@@ -29,6 +33,10 @@ Go into Donnie's trailer and pick up his bag.
 ## Pack his things
 
 There are six items to collect around the trailer. Use focus mode (L3 and R3 together) to highlight what you still need.
+
+> **Missable:** Donnie's Aviator sunglasses are on the shelf next to the bedroom door. They are not one of the items you pack: put them on, keep them in your outfit, and save them at a wardrobe later.
+
+> **Tip:** Flip the flight schedule notepad over when you pick it up. The photo taped to the back shows the hangar where Donnie hid a stash. See [Donnie's stash](#step-6) below.
 
 ## Trouble outside
 
@@ -43,3 +51,9 @@ Before anything happens to the car, open the trunk and take **Donnie's H&L .38**
 ## Lose the car
 
 Get rid of Donnie's car to finish the mission.
+
+## Donnie's stash
+
+This one is optional and has no marker. Once you have seen the photo, head to the hangar in Southwind, across from Mile Zero Air Station, west of Key Lento. The bag is up in the loft at the back of the hangar, by a mattress against the wall; focus mode picks it out. It is a stash bag, so take it to a [fence](/guides/fences/) to turn it into cash.
+
+> **Note:** If the bag isn't there yet, finish Don Gone first and come back.

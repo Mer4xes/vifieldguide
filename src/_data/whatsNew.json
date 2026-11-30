@@ -2,12 +2,21 @@
  {
   "date": "2026-11-30",
   "tag": "Collectibles",
+  "title": "All 36 Right Wing cards",
+  "text": "The whole Right Wing: America's Hero set in list order with a county plan, plus every magazine title and where to read the ones you missed.",
+  "url": "/collectibles/collectible-cards/right-wing/",
+  "img": "/assets/img/full/port-gellhorn-03.webp",
+  "pos": "50% 50%",
+  "cta": "Find the cards"
+ },
+ {
+  "date": "2026-11-30",
+  "tag": "Collectibles",
   "title": "Meteorites and the Burg safe",
   "text": "Where the space rocks are, how the underwater labs tie in, the safe code and who pays for them. Plus our own photos for the Keys.",
   "url": "/collectibles/meteorites/",
   "img": "/assets/img/full/act-scuba.webp",
-  "pos": "50% 50%",
-  "cta": "Find the meteorites"
+  "pos": "50% 50%"
  },
  {
   "date": "2026-11-29",
@@ -70,15 +79,6 @@
   "text": "How to raise Strength, Cardio and Focus, the workout controls, every gym with its membership price, and the ten fitness challenges to tick off.",
   "url": "/guides/fitness/",
   "img": "/assets/img/full/act-gym.webp",
-  "pos": "50% 50%"
- },
- {
-  "date": "2026-11-26",
-  "tag": "Vehicles",
-  "title": "Vehicle checklist for 100%",
-  "text": "Every vehicle class with its count, 269 base models to tick off by name, a page per class, where to find aircraft, boats and military vehicles, and the 25 Standout styles.",
-  "url": "/vehicles/",
-  "img": "/assets/img/full/act-carmeet.webp",
   "pos": "50% 50%"
  }
 ]
