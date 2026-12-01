@@ -1527,3 +1527,5 @@ html.hide-ahead .mrow.chm:not(.is-done):not(.is-next) .chm-sum{filter:blur(6px)}
 .box-note-sec{padding-block:18px 0;border-bottom:0}
 .box-note-sec+.sec{padding-top:28px}
 .box-note{margin-top:0;max-width:860px}
+/* "Hide done": a route group whose rows are all ticked leaves no empty box or lone heading behind (.is-cleared is set by site.js) */
+.route-hide-done .pnr.route.is-cleared,.route-hide-done .route-h.is-cleared{display:none}

@@ -777,12 +777,26 @@ document.addEventListener("click", (e) => {
     if (n.tagName === "H2") cur = ids.includes(n.id) ? (parts[n.id] = []) : null;
     else if (cur) cur.push(n);
   });
+  // A group (one box of rows) is cleared when every row in it is ticked or its card box is opened;
+  // with "Hide done" on, the CSS then hides the box and its heading instead of leaving an empty frame.
+  const groups = [...document.querySelectorAll(".pnr.route")];
+  const isDone = (b) => b.checked || !!b.closest(".is-boxed");
+  const sweep = () => groups.forEach((g) => {
+    const rows = [...g.querySelectorAll(":scope > ul > li")];
+    const cleared = rows.length > 0 && rows.every((li) => {
+      const boxes = [...li.querySelectorAll("input[data-track]")];
+      return boxes.length > 0 && boxes.every(isDone);
+    });
+    g.classList.toggle("is-cleared", cleared);
+    const h = g.previousElementSibling;
+    if (h && h.classList.contains("route-h")) h.classList.toggle("is-cleared", cleared);
+  });
   const paint = () => chips.forEach((c) => {
     const boxes = parts[c.getAttribute("href").slice(1)] || [];
     const done = boxes.filter((b) => b.checked || b.closest(".is-boxed")).length;
     c.querySelector("i").textContent = done + "/" + boxes.length;
     c.classList.toggle("is-full", boxes.length > 0 && done === boxes.length);
-  });
+  }) || sweep();
   const hide = bar.querySelector("[data-route-hide]");
   const setHide = (on) => {
     document.body.classList.toggle("route-hide-done", on);
