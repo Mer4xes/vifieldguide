@@ -443,7 +443,8 @@
        "tag": "side",
        "t": "**Steal Vehicles for Moses.** Six cars, one at a time, from Port Gellhorn out to Kelly County, Grayson and Ambrosia; deliver all six and he leaves you his Sultan in Collect Moses' Gift. The last one, a Nightblade, is at a Final Chapter hideout, so you can leave it for later. [Moses's jobs](/guides/side-contacts/#moses).",
        "near": [
-        "collectible-cards:rightwing-7"
+        "collectible-cards:rightwing-7",
+        "collectible-cards:hearts-20"
        ]
       },
       {
@@ -637,7 +638,12 @@
       {
        "k": "motel",
        "tag": "limited",
-       "t": "**Finish what you want to do from the Starlet Motel.** It stops being your home."
+       "t": "**Finish what you want to do from the Starlet Motel.** It stops being your home.",
+       "near": [
+        "collectible-cards:powers-starlet",
+        "collectible-cards:hearts-2",
+        "collectible-cards:hearts-36"
+       ]
       },
       {
        "m": 35
@@ -763,7 +769,8 @@
         "magazines-books-comics:help-me-belville",
         "collectible-cards:corkers-16",
         "collectible-cards:hearts-13",
-        "collectible-cards:ratface-10"
+        "collectible-cards:ratface-10",
+        "collectible-cards:manatees-6"
        ]
       },
       {
@@ -1509,7 +1516,7 @@
        "k": "fr-cards",
        "track": "pct:collectible-card-sets-found",
        "tag": "collect",
-       "t": "**Collectible Card sets.** Don't Touch My Deck unlocks at 3. The [Vice City Flamingos](/collectibles/collectible-cards/vice-city-flamingos/) (24 cards, the Bubblegum cheat) and [Right Wing: America's Hero](/collectibles/collectible-cards/right-wing/) (36 cards) are fully mapped; their spots are already in the county lists above.",
+       "t": "**Collectible Card sets.** Don't Touch My Deck unlocks at 3. The [Vice City Flamingos](/collectibles/collectible-cards/vice-city-flamingos/) (24 cards, the Bubblegum cheat), [Right Wing: America's Hero](/collectibles/collectible-cards/right-wing/) (36 cards), [Jack of Hearts Dancers](/collectibles/collectible-cards/jack-of-hearts/) (36), [Vice City Manatees](/collectibles/collectible-cards/vice-city-manatees/) (24) and [Vice City Narcos](/collectibles/collectible-cards/vice-city-narcos/) (24) are fully mapped, five sets, more than the 3 the trophy needs; their spots are already in the county lists above.",
        "g": "15 of 18"
       },
       {

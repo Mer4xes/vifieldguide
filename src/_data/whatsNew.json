@@ -1,13 +1,22 @@
 [
  {
+  "date": "2026-12-01",
+  "tag": "Collectibles",
+  "title": "Three more card sets in full",
+  "text": "All 84 Jack of Hearts, Vice City Manatees and Vice City Narcos cards, each set in list order with a county plan and safe codes.",
+  "url": "/collectibles/collectible-cards/jack-of-hearts/",
+  "img": "/assets/img/full/vice-city-12.webp",
+  "pos": "50% 75%",
+  "cta": "See the card sets"
+ },
+ {
   "date": "2026-11-30",
   "tag": "Update",
   "title": "Update 01.003.000 is out",
   "text": "The biggest GTA 6 patch so far: progress blockers, stuck weather, crashes, stunt jumps that didn't count and well over a hundred other fixes, in plain words.",
   "url": "/guides/patch-notes/",
   "img": "/assets/img/full/feat-storm.webp",
-  "pos": "50% 50%",
-  "cta": "See what it fixes"
+  "pos": "50% 50%"
  },
  {
   "date": "2026-11-30",
@@ -70,15 +79,6 @@
   "text": "Randy's four jobs after the wish list with payouts and a tracker, when Advanced Tracker cars can be registered, Kenton's check-in and final job, and a new reward garage.",
   "url": "/guides/side-contacts/#randy-jobs",
   "img": "/assets/img/full/act-scuba.webp",
-  "pos": "50% 50%"
- },
- {
-  "date": "2026-11-26",
-  "tag": "Stunts",
-  "title": "All 202 under the bridge spots",
-  "text": "Every bridge to fly under, by county, in the stunt checklist next to the jumps, knife flights and base jumps. Ticks count toward the 300 for 100%.",
-  "url": "/guides/stunts/#bridge",
-  "img": "/assets/img/full/act-heli.webp",
   "pos": "50% 50%"
  }
 ]

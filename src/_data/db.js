@@ -83,7 +83,7 @@ export default function () {
   // One page per fully mapped set (types[].setPages): items in in-game list order, grouped plan by county.
   const chNum = (w) => +(String(w || "").match(/\d+/) || [0])[0];
   collectibles.setPages = collectibles.types.flatMap((t) => (t.setPages || []).map((sp) => {
-    const items = t.items.filter((i) => i.set === sp.name).sort((a, b) => (a.n || 0) - (b.n || 0))
+    const items = t.items.filter((i) => i.set === sp.name && i.n).sort((a, b) => (a.n || 0) - (b.n || 0))
       .map((i) => ({ ...i, countyName: (collectibles.counties.find((c) => c.slug === i.county) || {}).name }));
     const plan = collectibles.counties
       .map((c) => ({ slug: c.slug, name: c.name, when: c.when, items: items.filter((i) => i.county === c.slug) }))
