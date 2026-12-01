@@ -199,6 +199,37 @@
               "a": "None of the 24 is marked as missable, so you can collect the set at your own pace, including after the story."
             }
           ]
+        },
+        {
+          "name": "The Legends of Ratface",
+          "slug": "ratface",
+          "size": 36,
+          "title": "The Legends of Ratface cards",
+          "seoTitle": "GTA 6 The Legends of Ratface Card Locations: All 36",
+          "description": "Where to find all 36 The Legends of Ratface collectible cards in GTA 6, in the in-game list order, with a county-by-county plan and a checklist that saves.",
+          "desc": "36 comic cards, twelve of them in Mariana County, plus Vice City, the swamps and a cat tree by Lake Tallaloko.",
+          "tips": [
+            "The list follows the in-game order under **Progress, Collections, Collectible Cards**, so the numbers here match the gaps you see in the menu.",
+            "Most characters come in several colours, and **every colour is its own card**: Ratface is Purple (1), Maroon (2) and Blue (3).",
+            "**Twelve cards are in Mariana County**, so you can grab a third of the set in Chapter 1: Key Lento, Corsair Key, Watson Bay, Capri, Bobcat Bight, Nehrling River and the animal park in Gullet Marsh.",
+            "Two **LTD Food Mart** break rooms hold a card on the microwave: Capri (21) and Ocean Beach (36).",
+            "Cards 30 and 29 are in **houses with an alarm** (Key Lento and Southside): grab the card and leave before the police turn up.",
+            "Your ticks here are shared with the [card checklist](/collectibles/collectible-cards/), the county checklists and the [100% route](/guides/100-percent-route/)."
+          ],
+          "faq": [
+            {
+              "q": "How many The Legends of Ratface cards are there in GTA 6?",
+              "a": "36. The Legends of Ratface is one of the 18 card sets (480 cards in all). The numbers on this page follow the in-game list under Progress, Collections, Collectible Cards."
+            },
+            {
+              "q": "When can you finish The Legends of Ratface set?",
+              "a": "From Chapter 3. Twelve cards are in Mariana County (open from Chapter 1) and four in Kelly County (Chapter 2), but the rest are in Vice City, Vice Beach, Vice-Dale, Leonard and Lummox County, which open in Chapter 3."
+            },
+            {
+              "q": "Can you miss any The Legends of Ratface cards?",
+              "a": "None of the 36 is marked as missable, so you can collect the set at your own pace, including after the story."
+            }
+          ]
         }
       ],
       "items": [
@@ -708,6 +739,41 @@
           "n": 11
         },
         {
+          "id": "wrestling-1",
+          "name": "Chico Bonez",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "At the Backyard American Mania wrestling ring behind the green and white house east of Boone Speedway, on the wooden bleachers beside the ring.",
+          "set": "Backyard Wrestling",
+          "n": 1
+        },
+        {
+          "id": "wrestling-2",
+          "name": "Judas Sterling",
+          "county": "vice-dale-county",
+          "area": "Gloriana Key",
+          "where": "At the Aqua Stadium on Gloriana Key, up in the stands.",
+          "set": "Backyard Wrestling",
+          "n": 2
+        },
+        {
+          "id": "wrestling-3",
+          "name": "Axel Hughes",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "In the trailer park in western Ambrosia, southeast of Biff's Gun Supply: on the black sofa behind the green and white mobile home.",
+          "set": "Backyard Wrestling",
+          "n": 3
+        },
+        {
+          "id": "wrestling-mclean",
+          "name": "Danny McLean",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "where": "On the east side of Watson Bay, behind a lone red house: it's on the floor of the outdoor home gym, by the punching bag.",
+          "set": "Backyard Wrestling"
+        },
+        {
           "id": "hooker-2",
           "name": "Chastity",
           "county": "vice-city",
@@ -768,7 +834,8 @@
           "county": "mariana-county",
           "area": "Key Lento",
           "where": "At the top of the tall building northeast of Donnie's trailer, in the control room, on the table next to a TV showing No Signal.",
-          "set": "Delights Dancers"
+          "set": "Delights Dancers",
+          "n": 4
         },
         {
           "id": "hearts-3",
@@ -990,7 +1057,17 @@
           "county": "mariana-county",
           "area": "Key Lento",
           "where": "Inside a house in the north of Key Lento, on the shelf over the fireplace. It counts as a break-in.",
-          "set": "Liberty City Wrath"
+          "set": "Liberty City Wrath",
+          "n": 3
+        },
+        {
+          "id": "wrath-4",
+          "name": "Armando Ibarra Jr.",
+          "county": "vice-dale-county",
+          "area": "Gloriana Key",
+          "where": "At the lifeguard station in the south of Gloriana Key, on the desk beside the laptop.",
+          "set": "Liberty City Wrath",
+          "n": 4
         },
         {
           "id": "corkers-clemmons",
@@ -1039,6 +1116,15 @@
           "area": "Balsero",
           "where": "At the rail yard in northern Balsero. Climb the stairs to the raised control building above the tracks and follow its outside wall: the card is on top of the electrical box.",
           "set": "Delights Dancers"
+        },
+        {
+          "id": "delights-15",
+          "name": "Officer XXX",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "Inside Delights, in the toilet next to the bar, beside the sink. You can only get in once the club opens again in Chapter 3.",
+          "set": "Delights Dancers",
+          "n": 15
         },
         {
           "id": "hearts-monalisa-gold",
@@ -1090,6 +1176,285 @@
           "where": "In the yellow house with crime scene tape on Surfside Dr, in the southeast. Break in and look on the floor beside the smashed shelving unit, in the dining area behind the kitchen.",
           "set": "The Legends of Ratface",
           "n": 30
+        },
+        {
+          "id": "ratface-14",
+          "name": "Captain Kreuks (Maroon)",
+          "county": "mariana-county",
+          "area": "Corsair Key",
+          "where": "In the roadside toilet block, women's side, sitting on the soap dispenser.",
+          "set": "The Legends of Ratface",
+          "n": 14
+        },
+        {
+          "id": "ratface-3",
+          "name": "Ratface (Blue)",
+          "county": "mariana-county",
+          "area": "Gullet Marsh",
+          "where": "At Marshland Animal Park west of Hamlet, in front of one of the exhibits.",
+          "set": "The Legends of Ratface",
+          "n": 3
+        },
+        {
+          "id": "ratface-34",
+          "name": "Silver Age Betrayal (Purple)",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "where": "In the garage of a house on the east side of town, on top of a chest freezer.",
+          "set": "The Legends of Ratface",
+          "n": 34
+        },
+        {
+          "id": "ratface-26",
+          "name": "Wokester (Maroon)",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "where": "In the staff-only room of Randy's Big Gas Mart, in an open filing cabinet.",
+          "set": "The Legends of Ratface",
+          "n": 26
+        },
+        {
+          "id": "ratface-8",
+          "name": "iFred (Maroon)",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "where": "Behind one of the northern houses, inside the window of a children's play castle.",
+          "set": "The Legends of Ratface",
+          "n": 8
+        },
+        {
+          "id": "ratface-35",
+          "name": "Silver Age Betrayal (Maroon)",
+          "county": "mariana-county",
+          "area": "Bobcat Bight",
+          "where": "At the public beach toilets in the north, on the toilet in the women's room.",
+          "set": "The Legends of Ratface",
+          "n": 35
+        },
+        {
+          "id": "ratface-5",
+          "name": "Diddler (Maroon)",
+          "county": "mariana-county",
+          "area": "Nehrling River",
+          "where": "Up the watchtower in the cornfield north of the river, sitting on the wall.",
+          "set": "The Legends of Ratface",
+          "n": 5
+        },
+        {
+          "id": "ratface-31",
+          "name": "Disastrous Duo (Purple)",
+          "county": "mariana-county",
+          "area": "Nehrling River",
+          "where": "At the northern campsite, on the balcony at the back of Cabin 2.",
+          "set": "The Legends of Ratface",
+          "n": 31
+        },
+        {
+          "id": "ratface-21",
+          "name": "The Ratster (Blue)",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "In the staff break room of the LTD Food Mart, on top of the microwave.",
+          "set": "The Legends of Ratface",
+          "n": 21
+        },
+        {
+          "id": "ratface-2",
+          "name": "Ratface (Maroon)",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "In the backyard of a house in the northwest of town, on a fancy dog house.",
+          "set": "The Legends of Ratface",
+          "n": 2
+        },
+        {
+          "id": "ratface-12",
+          "name": "Illuminaughty (Blue)",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "In the leftmost two-storey apartment block north of town, on the fridge door of one of the flats.",
+          "set": "The Legends of Ratface",
+          "n": 12
+        },
+        {
+          "id": "ratface-29",
+          "name": "Death of Swallow (Maroon)",
+          "county": "vice-dale-county",
+          "area": "Southside",
+          "where": "Inside the green house with an alarm, on a cabinet just past the back door.",
+          "set": "The Legends of Ratface",
+          "n": 29
+        },
+        {
+          "id": "ratface-18",
+          "name": "Swallow (Blue)",
+          "county": "vice-city",
+          "area": "Salton",
+          "where": "In the south of Salton, at the barbecue area of the Juliet Terrance Apartments.",
+          "set": "The Legends of Ratface",
+          "n": 18
+        },
+        {
+          "id": "ratface-24",
+          "name": "Todd Lang (Blue)",
+          "county": "vice-city",
+          "area": "Tequesta",
+          "where": "In the Xero Gas food mart: go through the staff door, it's in the nook in the back left corner.",
+          "set": "The Legends of Ratface",
+          "n": 24
+        },
+        {
+          "id": "ratface-6",
+          "name": "Diddler (Blue)",
+          "county": "vice-dale-county",
+          "area": "Gloriana Key",
+          "where": "Under the run-down bleachers by the water, inside an open storage shutter.",
+          "set": "The Legends of Ratface",
+          "n": 6
+        },
+        {
+          "id": "ratface-36",
+          "name": "Silver Age Betrayal (Blue)",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "In the back staff break room of the LTD Food Mart, on the microwave.",
+          "set": "The Legends of Ratface",
+          "n": 36
+        },
+        {
+          "id": "ratface-9",
+          "name": "iFred (Blue)",
+          "county": "vice-city",
+          "area": "Downtown",
+          "where": "On the Vice Dock roof by the Ferris wheel; climb the ladder at the back.",
+          "set": "The Legends of Ratface",
+          "n": 9
+        },
+        {
+          "id": "ratface-28",
+          "name": "Death of Swallow (Purple)",
+          "county": "vice-city",
+          "area": "Crosstown",
+          "where": "On the third floor of a building north of the freeway, on a chest of drawers.",
+          "set": "The Legends of Ratface",
+          "n": 28
+        },
+        {
+          "id": "ratface-4",
+          "name": "Diddler (Purple)",
+          "county": "vice-city",
+          "area": "Crosstown",
+          "where": "On the billboard walkway behind Cell Phone Zone, up a ladder.",
+          "set": "The Legends of Ratface",
+          "n": 4
+        },
+        {
+          "id": "ratface-17",
+          "name": "Swallow (Maroon)",
+          "county": "vice-city",
+          "area": "Salton",
+          "where": "Upstairs at the metro station, resting on the fire alarm next to the lift.",
+          "set": "The Legends of Ratface",
+          "n": 17
+        },
+        {
+          "id": "ratface-7",
+          "name": "iFred (Purple)",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "Inside a trailer, on a shelf at the foot of the bed.",
+          "set": "The Legends of Ratface",
+          "n": 7
+        },
+        {
+          "id": "ratface-13",
+          "name": "Captain Kreuks (Purple)",
+          "county": "vice-city",
+          "area": "La Perle",
+          "where": "Behind a house with a table tennis table in the yard, on the back doorstep.",
+          "set": "The Legends of Ratface",
+          "n": 13
+        },
+        {
+          "id": "ratface-25",
+          "name": "Wokester (Purple)",
+          "county": "vice-city",
+          "area": "La Perle",
+          "where": "In the back storeroom of Ruth & Tamar's Market, on the pallets under a shelf.",
+          "set": "The Legends of Ratface",
+          "n": 25
+        },
+        {
+          "id": "ratface-11",
+          "name": "Illuminaughty (Maroon)",
+          "county": "vice-city",
+          "area": "Stockyard",
+          "where": "On the roof next to Dr Froogal, leaning against a wall; the ladder is in the alley.",
+          "set": "The Legends of Ratface",
+          "n": 11
+        },
+        {
+          "id": "ratface-23",
+          "name": "Todd Lang (Maroon)",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "In the pool house of a villa, on the floor beside the sofa.",
+          "set": "The Legends of Ratface",
+          "n": 23
+        },
+        {
+          "id": "ratface-22",
+          "name": "Todd Lang (Purple)",
+          "county": "leonard-county",
+          "area": "Richard Barebone State Park",
+          "where": "At the top of the lookout tower at the south end of the beach, by a bench.",
+          "set": "The Legends of Ratface",
+          "n": 22
+        },
+        {
+          "id": "ratface-33",
+          "name": "Disastrous Duo (Blue)",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "Climb the Spaceship House: it's on top of the lunar lander.",
+          "set": "The Legends of Ratface",
+          "n": 33
+        },
+        {
+          "id": "ratface-32",
+          "name": "Disastrous Duo (Maroon)",
+          "county": "kelly-county",
+          "area": "Capri Sound",
+          "where": "On the beach north of Capri, next to an old sofa.",
+          "set": "The Legends of Ratface",
+          "n": 32
+        },
+        {
+          "id": "ratface-16",
+          "name": "Swallow (Purple)",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "In a trailer home in the west of town, near the TV.",
+          "set": "The Legends of Ratface",
+          "n": 16
+        },
+        {
+          "id": "ratface-20",
+          "name": "The Ratster (Maroon)",
+          "county": "lummox-county",
+          "area": "Lake Tallaloko",
+          "where": "On a raised area just east of the lake, by the drainage outflow.",
+          "set": "The Legends of Ratface",
+          "n": 20
+        },
+        {
+          "id": "ratface-1",
+          "name": "Ratface (Purple)",
+          "county": "lummox-county",
+          "area": "Lake Tallaloko",
+          "where": "Behind the house full of cats, on a cat tree.",
+          "set": "The Legends of Ratface",
+          "n": 1
         },
         {
           "id": "educated-woman",
@@ -2114,6 +2479,21 @@
         {
           "label": "tracker.gg + gta6location + Card Hunt + Game Rant + gta6.house: Perla",
           "note": "Read Dec 1, 2026 (search extracts). Balsero rail yard, raised control building above the tracks, top of the electrical box (tracker.gg, gta6location, Card Hunt); Game Rant and gta6.house describe the same spot as an electrical box on a crane cabin northwest of Vice City. Delights cards are one copy each, fixed spots. A visitor (Vendishta420, Dec 1) found a Perla on the balcony of the Key Lento tower where Thelma is; no source has a card there (Push Square, GTA Boom and Game Rant list only Thelma in the control room and the SM-69 on the balcony), so it was most likely a yellow box drop and isn't listed."
+        },
+        {
+          "label": "PowerPyx: The Legends of Ratface set (modified Nov 29)",
+          "url": "https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/",
+          "note": "Read Dec 1, 2026: all 36 with in-game numbers, none in a yellow box. 31 rows added (ratface-<n>); kept our five rows (27, 30 = ratface-swallow-blue, 15, 10, 19) and their where-lines. PowerPyx files Hamlet, Southside, Gloriana Key and Balsero under Vice-Dale County; other city areas follow the counties we already use for them. Areas with no county of ours yet: Gullet Marsh, Bobcat Bight, Nehrling River (Mariana), Capri Sound (Kelly), Richard Barebone State Park (Leonard), Lake Tallaloko (Lummox), all as PowerPyx files them."
+        },
+        {
+          "label": "Push Square: Delights Dancers (WIP, updated Nov 28) + Liberty City Wrath (WIP, updated Nov 26)",
+          "url": "https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations",
+          "note": "Read Dec 1, 2026. New rows: delights-15 Officer XXX (Delights toilet by the bar, after the club reopens in Chapter 3) and wrath-4 Armando Ibarra Jr. (southern Gloriana Key lifeguard station). Numbers set: Thelma #4, Dartanyon Pearson #3. Push Square puts Pearson in a white beach house on Sunset Dr under the living-room TV, while our row (earlier pair of sources) says a northern house, shelf over the fireplace; the where-line is kept, Hauk can check it. Push Square's Backyard Wrestling page (no longer WIP) could not be fetched (client error)."
+        },
+        {
+          "label": "Push Square: All Backyard Wrestling (no longer WIP) + Mobalytics, ShowGamer, theclick.gg, gta.wiki",
+          "url": "https://www.pushsquare.com/guides/gta-6-backyard-wrestling-card-locations",
+          "note": "Read Dec 1, 2026 from search extracts only (the page itself gave a client error). Push Square numbers and places #1 Chico Bonez (BAM ring behind the green and white house east of Boone Speedway, bleachers; Mobalytics, ShowGamer, theclick agree), #2 Judas Sterling (Aqua Stadium, Gloriana Key) and #3 Axel Hughes (western Ambrosia trailer park SE of Biff's Gun Supply; black sofa behind the green and white mobile home: ShowGamer, theclick, gta.wiki). Danny McLean: east Watson Bay, lone red house, outdoor gym by the punching bag (Mobalytics + KeenGamer earlier), no number. Left out: Judas Sterling's exact perch (Sportskeeda's stone railing vs theclick's canopy by a gnome), Cherry O' Glade (NE Watson Bay trailer vs Breakwater Quarry rail wagon vs North Mariana trailer), the other six. Read the page in full when it loads."
         }
       ],
       "faq": [
@@ -4117,6 +4497,111 @@
           "county": "mariana-county",
           "area": "Permit Keys",
           "where": "Outside the house southwest of the Beach Party Site, on the central island."
+        },
+        {
+          "id": "mzas-shack",
+          "name": "Air station shack",
+          "county": "mariana-county",
+          "area": "Mile Zero Air Station",
+          "where": "At the small shack southwest of the air base, close to the broken bridge."
+        },
+        {
+          "id": "mzas-beach",
+          "name": "Air station beach",
+          "county": "mariana-county",
+          "area": "Mile Zero Air Station",
+          "where": "On the beach just south of the same shack."
+        },
+        {
+          "id": "corsair-swamp",
+          "name": "Corsair Key swamp",
+          "county": "mariana-county",
+          "area": "Corsair Key",
+          "where": "At the southern tip of Corsair Key, in the swampy patch where real flamingos wade."
+        },
+        {
+          "id": "gullet-water",
+          "name": "Gullet Marsh, in the water",
+          "county": "mariana-county",
+          "area": "Grassrivers",
+          "where": "North of Gullet Marsh, lying in the water among other plastic flamingos."
+        },
+        {
+          "id": "gullet-box",
+          "name": "Gullet Marsh, in a box",
+          "county": "mariana-county",
+          "area": "Grassrivers",
+          "where": "Same spot north of Gullet Marsh, standing inside a box next to the others."
+        },
+        {
+          "id": "grassrivers-cave",
+          "name": "Cave between the ponds",
+          "county": "mariana-county",
+          "area": "Grassrivers",
+          "where": "Northwest of the Animal Crackers race start at Big Pine, in a cave between two ponds."
+        },
+        {
+          "id": "watson-pit",
+          "name": "Pit behind the boarded-up house",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "where": "Southeast of the Globe Oil gas station, in a pit behind a boarded-up house."
+        },
+        {
+          "id": "watson-deck",
+          "name": "Deck between two buildings",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "where": "West of the Pay 'n' Spray, on a small deck squeezed between two buildings."
+        },
+        {
+          "id": "watson-flags",
+          "name": "House with balcony flags",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "where": "North of Jim's Mini Mart, in front of the house with flags hanging from its balcony."
+        },
+        {
+          "id": "capri-shops",
+          "name": "Shuttered shops",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "West of the LTD gas station, in front of a row of shuttered shops."
+        },
+        {
+          "id": "capri-bridge",
+          "name": "Under the bridge",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "West of the LTD gas station, tucked under the northeast corner of the bridge."
+        },
+        {
+          "id": "capri-painted-house",
+          "name": "Painted house",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "West of the LTD gas station, on the west side of a brightly painted house."
+        },
+        {
+          "id": "belpoint-lighthouse",
+          "name": "Lighthouse top",
+          "county": "mariana-county",
+          "area": "Belpoint",
+          "where": "Right at the top of the lighthouse."
+        },
+        {
+          "id": "belpoint-boat",
+          "name": "Boat on its side",
+          "county": "mariana-county",
+          "area": "Belpoint",
+          "where": "In the bay northwest of the burning-flamingo houses, next to a boat lying on its side."
+        },
+        {
+          "id": "belpoint-north-dock",
+          "name": "North dock",
+          "county": "mariana-county",
+          "area": "Belpoint",
+          "where": "At the north end of the island, by the dock next to a house standing in the water."
         }
       ],
       "sources": [
@@ -4153,6 +4638,11 @@
           "label": "Hauk's own in-game captures and notes (Nov 29, Keys round)",
           "url": "",
           "note": "Primary source: Hauk's captures (Google Drive folder 'bilder', 88 files) and his own location notes for Abismo Key, Maroon Key, Goose Key, Permit Keys, Shoeless Keys, Riquezas Keys and the sea around the Keys. Where-lines for new rows use his words. New rows: goose-key-shed, goose-key-pool, permit-keys-beach-party."
+        },
+        {
+          "label": "PowerPyx: All Cocaine Flamingo Locations (WIP, modified Nov 30)",
+          "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+          "note": "Read Dec 1, 2026: 38 of 125 listed (37 Mariana, 1 Vice City). 15 rows added in our own words: mzas-shack, mzas-beach, corsair-swamp, gullet-water, gullet-box, grassrivers-cave, watson-pit, watson-deck, watson-flags, capri-shops, capri-bridge, capri-painted-house, belpoint-lighthouse, belpoint-boat, belpoint-north-dock. The rest match rows we had. Not added: PowerPyx's two Key Lento spots west of Nifty Threads (birdbath) and east of The Rusty Anchor (by the road), which may be our kl-garden-fence / kl-hydrant rows; its Watson Bay north-side 'shabby house' and 'small white house deck', one of which may be watson-north-garden; its repeated north-dock entry (counted once)."
         }
       ]
     },

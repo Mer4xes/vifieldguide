@@ -1,84 +1,84 @@
 [
- {
-  "date": "2026-12-01",
-  "tag": "Collectibles",
-  "title": "Three more card sets in full",
-  "text": "All 84 Jack of Hearts, Vice City Manatees and Vice City Narcos cards, each set in list order with a county plan and safe codes.",
-  "url": "/collectibles/collectible-cards/jack-of-hearts/",
-  "img": "/assets/img/full/vice-city-12.webp",
-  "pos": "50% 75%",
-  "cta": "See the card sets"
- },
- {
-  "date": "2026-11-30",
-  "tag": "Update",
-  "title": "Update 01.003.000 is out",
-  "text": "The biggest GTA 6 patch so far: progress blockers, stuck weather, crashes, stunt jumps that didn't count and well over a hundred other fixes, in plain words.",
-  "url": "/guides/patch-notes/",
-  "img": "/assets/img/full/feat-storm.webp",
-  "pos": "50% 50%"
- },
- {
-  "date": "2026-11-30",
-  "tag": "Collectibles",
-  "title": "All 36 Right Wing cards",
-  "text": "The whole Right Wing: America's Hero set in list order with a county plan, plus every magazine title and where to read the ones you missed.",
-  "url": "/collectibles/collectible-cards/right-wing/",
-  "img": "/assets/img/full/port-gellhorn-03.webp",
-  "pos": "50% 50%"
- },
- {
-  "date": "2026-11-30",
-  "tag": "Collectibles",
-  "title": "Meteorites and the Burg safe",
-  "text": "Where the space rocks are, how the underwater labs tie in, the safe code and who pays for them. Plus our own photos for the Keys.",
-  "url": "/collectibles/meteorites/",
-  "img": "/assets/img/full/act-scuba.webp",
-  "pos": "50% 50%"
- },
- {
-  "date": "2026-11-29",
-  "tag": "Hunting",
-  "title": "All 15 of Bret's Target Decks",
-  "text": "Every animal in every deck, where to look, which rifle to bring, what each one pays and the truck you get at the end.",
-  "url": "/guides/fishing-and-hunting/#target-decks",
-  "img": "/assets/img/full/wl-gator.webp",
-  "pos": "50% 50%"
- },
- {
-  "date": "2026-11-29",
-  "tag": "Collectibles",
-  "title": "Ahol Street Art: all 112 by area",
-  "text": "The painted-trash scans around the city in 11 sets, with a checklist by area and the one-off car for finishing them.",
-  "url": "/collectibles/ahol-street-art/",
-  "img": "/assets/img/full/vice-city-07.webp",
-  "pos": "50% 50%"
- },
- {
-  "date": "2026-11-29",
-  "tag": "100% route",
-  "title": "A smarter 100% route",
-  "text": "Nearby collectibles listed right where jobs start and end, early challenges moved to your first home, what to spend your first cash on, and card boxes you can log as you open them.",
-  "url": "/guides/100-percent-route/",
-  "img": "/assets/img/full/leonida-keys-01.webp",
-  "pos": "50% 50%"
- },
- {
-  "date": "2026-11-28",
-  "tag": "Side jobs",
-  "title": "Yasmani's robbery tips, start to finish",
-  "text": "All six of Yasmani's jobs in order, from payday loans and the Gold Blammer to bank safes and the security van, with payouts, a tracker and the one ordering trap.",
-  "url": "/guides/side-contacts/#yasmani-jobs",
-  "img": "/assets/img/full/art-jl-robbery.webp",
-  "pos": "50% 50%"
- },
- {
-  "date": "2026-11-26",
-  "tag": "Side jobs",
-  "title": "Randy's car jobs and Kenton's last dive",
-  "text": "Randy's four jobs after the wish list with payouts and a tracker, when Advanced Tracker cars can be registered, Kenton's check-in and final job, and a new reward garage.",
-  "url": "/guides/side-contacts/#randy-jobs",
-  "img": "/assets/img/full/act-scuba.webp",
-  "pos": "50% 50%"
- }
+  {
+    "date": "2026-12-01",
+    "tag": "Collectibles",
+    "title": "Four more card sets in full",
+    "text": "All 120 Jack of Hearts, Vice City Manatees, Vice City Narcos and Legends of Ratface cards, plus 15 new flamingo spots in Mariana County.",
+    "url": "/collectibles/collectible-cards/jack-of-hearts/",
+    "img": "/assets/img/full/vice-city-12.webp",
+    "pos": "50% 75%",
+    "cta": "See the card sets"
+  },
+  {
+    "date": "2026-11-30",
+    "tag": "Update",
+    "title": "Update 01.003.000 is out",
+    "text": "The biggest GTA 6 patch so far: progress blockers, stuck weather, crashes, stunt jumps that didn't count and well over a hundred other fixes, in plain words.",
+    "url": "/guides/patch-notes/",
+    "img": "/assets/img/full/feat-storm.webp",
+    "pos": "50% 50%"
+  },
+  {
+    "date": "2026-11-30",
+    "tag": "Collectibles",
+    "title": "All 36 Right Wing cards",
+    "text": "The whole Right Wing: America's Hero set in list order with a county plan, plus every magazine title and where to read the ones you missed.",
+    "url": "/collectibles/collectible-cards/right-wing/",
+    "img": "/assets/img/full/port-gellhorn-03.webp",
+    "pos": "50% 50%"
+  },
+  {
+    "date": "2026-11-30",
+    "tag": "Collectibles",
+    "title": "Meteorites and the Burg safe",
+    "text": "Where the space rocks are, how the underwater labs tie in, the safe code and who pays for them. Plus our own photos for the Keys.",
+    "url": "/collectibles/meteorites/",
+    "img": "/assets/img/full/act-scuba.webp",
+    "pos": "50% 50%"
+  },
+  {
+    "date": "2026-11-29",
+    "tag": "Hunting",
+    "title": "All 15 of Bret's Target Decks",
+    "text": "Every animal in every deck, where to look, which rifle to bring, what each one pays and the truck you get at the end.",
+    "url": "/guides/fishing-and-hunting/#target-decks",
+    "img": "/assets/img/full/wl-gator.webp",
+    "pos": "50% 50%"
+  },
+  {
+    "date": "2026-11-29",
+    "tag": "Collectibles",
+    "title": "Ahol Street Art: all 112 by area",
+    "text": "The painted-trash scans around the city in 11 sets, with a checklist by area and the one-off car for finishing them.",
+    "url": "/collectibles/ahol-street-art/",
+    "img": "/assets/img/full/vice-city-07.webp",
+    "pos": "50% 50%"
+  },
+  {
+    "date": "2026-11-29",
+    "tag": "100% route",
+    "title": "A smarter 100% route",
+    "text": "Nearby collectibles listed right where jobs start and end, early challenges moved to your first home, what to spend your first cash on, and card boxes you can log as you open them.",
+    "url": "/guides/100-percent-route/",
+    "img": "/assets/img/full/leonida-keys-01.webp",
+    "pos": "50% 50%"
+  },
+  {
+    "date": "2026-11-28",
+    "tag": "Side jobs",
+    "title": "Yasmani's robbery tips, start to finish",
+    "text": "All six of Yasmani's jobs in order, from payday loans and the Gold Blammer to bank safes and the security van, with payouts, a tracker and the one ordering trap.",
+    "url": "/guides/side-contacts/#yasmani-jobs",
+    "img": "/assets/img/full/art-jl-robbery.webp",
+    "pos": "50% 50%"
+  },
+  {
+    "date": "2026-11-26",
+    "tag": "Side jobs",
+    "title": "Randy's car jobs and Kenton's last dive",
+    "text": "Randy's four jobs after the wish list with payouts and a tracker, when Advanced Tracker cars can be registered, Kenton's check-in and final job, and a new reward garage.",
+    "url": "/guides/side-contacts/#randy-jobs",
+    "img": "/assets/img/full/act-scuba.webp",
+    "pos": "50% 50%"
+  }
 ]
