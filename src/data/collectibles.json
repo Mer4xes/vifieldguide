@@ -1033,6 +1033,14 @@
           "set": "Delights Dancers"
         },
         {
+          "id": "delights-perla",
+          "name": "Perla",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "At the rail yard in northern Balsero. Climb the stairs to the raised control building above the tracks and follow its outside wall: the card is on top of the electrical box.",
+          "set": "Delights Dancers"
+        },
+        {
           "id": "hearts-monalisa-gold",
           "name": "MonaLi$a (Gold)",
           "county": "mariana-county",
@@ -2102,6 +2110,10 @@
           "label": "PowerPyx: Jack of Hearts Dancers, Vice City Manatees, Vice City Narcos",
           "url": "https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/",
           "note": "Read Dec 1, 2026 via ?p=372987 (Jack of Hearts, published Nov 28, modified Nov 29: all 36, listed by proximity with the in-game number per card), ?p=372994 (Manatees, Nov 27: all 24 in in-game order) and ?p=372976 (Narcos, Nov 27: all 24 in in-game order). No card on these pages is in a yellow box. Our names follow the in-game text where Hauk's captures show it (Georgie Macklerath, not George; plain white cards without a colour, as Carl Kasey shows in-game). PowerPyx writes Leroy Rook once and Leroy Rock twice: Rook used (Tech4Gamers agrees). Dylan Eequiel Mack Jr. spelled as PowerPyx has it. County headings followed counties.json where they differ (Narcos 12 Port Gellhorn is under Leonard on PowerPyx, 10 Hamlet under Mariana; Port Gellhorn = Kelly, Hamlet = Vice-Dale here). Jack of Hearts 3 (Kadisha Pink): PowerPyx puts it in a house under the freeway in Salton, while Tech4Gamers + KeenGamer had a trailer south-west of the Pawn City pawn shop (VCIA); PowerPyx (trusted) used, Hauk asked to check. Malena at Mount Kalaga = Malena (Pink) 15 (PowerPyx: firewatch tower, Dawson Dam). Bryson Powers at the Starlet Motel (Tech4Gamers + KeenGamer) is kept as a second copy of Narcos 1. Trusted source."
+        },
+        {
+          "label": "tracker.gg + gta6location + Card Hunt + Game Rant + gta6.house: Perla",
+          "note": "Read Dec 1, 2026 (search extracts). Balsero rail yard, raised control building above the tracks, top of the electrical box (tracker.gg, gta6location, Card Hunt); Game Rant and gta6.house describe the same spot as an electrical box on a crane cabin northwest of Vice City. Delights cards are one copy each, fixed spots. A visitor (Vendishta420, Dec 1) found a Perla on the balcony of the Key Lento tower where Thelma is; no source has a card there (Push Square, GTA Boom and Game Rant list only Thelma in the control room and the SM-69 on the balcony), so it was most likely a yellow box drop and isn't listed."
         }
       ],
       "faq": [

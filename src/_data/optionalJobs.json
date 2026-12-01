@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "chapters": [
     {
       "id": "ch1",
@@ -92,10 +92,11 @@
       "ch": "ch1",
       "track": "route:donnie-drugs",
       "name": "Donnie's Lost Drugs",
-      "when": "After Swamped · Jason",
+      "when": "After Swamped · Jason · before Tourist Trap",
       "d": "Dive to Donnie's sunken boat off Corsair Key.",
       "u": "#donnie-drugs",
-      "pay": "$1,200"
+      "pay": "$1,200",
+      "tags": "missable"
     },
     {
       "id": "pick-up-gun",
