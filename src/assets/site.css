@@ -1529,3 +1529,8 @@ html.hide-ahead .mrow.chm:not(.is-done):not(.is-next) .chm-sum{filter:blur(6px)}
 .box-note{margin-top:0;max-width:860px}
 /* "Hide done": a route group whose rows are all ticked leaves no empty box or lone heading behind (.is-cleared is set by site.js) */
 .route-hide-done .pnr.route.is-cleared,.route-hide-done .route-h.is-cleared{display:none}
+
+/* Standout vehicle counters on /vehicles/ (Dec 2) */
+.veh-ctrs{margin-top:14px;grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.veh-ctrs .ctr-btns input{width:46px}
+.veh-ctrs .ctr-meta:empty{display:none}

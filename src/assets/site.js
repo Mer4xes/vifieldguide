@@ -44,8 +44,10 @@
   }
 
   var state = read(KEY);
-  // Route rows that became shared collectible ticks (Nov 20): carry old ticks over.
-  var MOVED = {"route:read-ashes":"col:magazines-books-comics:ashes-of-glory","route:read-lethal":"col:magazines-books-comics:lethal-by-design","route:read-orca":"col:magazines-books-comics:orca","route:read-hook":"col:magazines-books-comics:off-the-hook","route:read-body":"col:magazines-books-comics:body-copy","route:read-rx":"col:magazines-books-comics:rx-men","route:motel-help":"col:magazines-books-comics:help-me","route:motel-wang":"col:magazines-books-comics:wizard-wang","route:motel-vicki":"col:collectible-cards:delights-1","route:motel-victor":"col:collectible-cards:corkers-2","route:read-johnsons":"col:magazines-books-comics:johnsons-1","route:read-dicked":"col:magazines-books-comics:dicked-down","route:bay-passion":"col:magazines-books-comics:passion-bc","route:bay-pricks":"col:magazines-books-comics:two-pricks","route:read-remote":"col:magazines-books-comics:remote-strike","route:read-lights":"col:magazines-books-comics:lights-camera","route:read-bombazo":"col:magazines-books-comics:bombazo","route:vault-poster":"col:unique-playlists:vault","route:balcony":"col:meditation-spots:jasons-house"};
+  // Ticks whose key changed (route rows that became shared collectible ticks, Nov 20; merged rows): carry old ticks over.
+  var MOVED = {"route:read-ashes":"col:magazines-books-comics:ashes-of-glory","route:read-lethal":"col:magazines-books-comics:lethal-by-design","route:read-orca":"col:magazines-books-comics:orca","route:read-hook":"col:magazines-books-comics:off-the-hook","route:read-body":"col:magazines-books-comics:body-copy","route:read-rx":"col:magazines-books-comics:rx-men","route:motel-help":"col:magazines-books-comics:help-me","route:motel-wang":"col:magazines-books-comics:wizard-wang","route:motel-vicki":"col:collectible-cards:delights-1","route:motel-victor":"col:collectible-cards:corkers-2","route:read-johnsons":"col:magazines-books-comics:johnsons-1","route:read-dicked":"col:magazines-books-comics:dicked-down","route:bay-passion":"col:magazines-books-comics:passion-bc","route:bay-pricks":"col:magazines-books-comics:two-pricks","route:read-remote":"col:magazines-books-comics:remote-strike","route:read-lights":"col:magazines-books-comics:lights-camera","route:read-bombazo":"col:magazines-books-comics:bombazo","route:vault-poster":"col:unique-playlists:vault","route:balcony":"col:meditation-spots:jasons-house",
+    // Flamingo rows folded into their PowerPyx match (Dec 2).
+    "col:cocaine-flamingos:mzas-shack":"col:cocaine-flamingos:goose-key-shed","col:cocaine-flamingos:mzas-beach":"col:cocaine-flamingos:goose-key-pool","col:cocaine-flamingos:cottonmouth-sandbar":"col:cocaine-flamingos:grassrivers-burned-houses"};
   var moved = false;
   for (var old in MOVED) if (state[old]) { state[MOVED[old]] = 1; delete state[old]; moved = true; }
   if (moved) write(KEY, state);
@@ -545,7 +547,8 @@ document.addEventListener("click", (e) => {
       setTimeout(() => { if (reset.classList.contains("armed")) { reset.classList.remove("armed"); reset.textContent = reset.dataset.label; } }, 4000);
       return;
     }
-    counts = {}; save(); paint(); reset.classList.remove("armed"); reset.textContent = reset.dataset.label;
+    // Only clear the counters on this page (vfg.counts.v1 is shared between pages).
+    boxes.forEach((b) => { delete counts[b.dataset.count]; }); save(); paint(); reset.classList.remove("armed"); reset.textContent = reset.dataset.label;
   });
   window.addEventListener("storage", (e) => { if (e.key === KEY) { try { counts = JSON.parse(e.newValue || "{}") || {}; } catch (x) {} paint(); } });
   paint();

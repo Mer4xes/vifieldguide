@@ -403,7 +403,7 @@
       {
        "k": "motel-victor",
        "tag": "limited",
-       "t": "**Victor Maravilla card:** on the fridge in the motel kitchen.",
+       "t": "**Victor Maravilla card:** on the fridge in the motel kitchen. Missed it? The same card (Corkers 2) is on a bench outside the restrooms in Ambrosia.",
        "track": "col:collectible-cards:corkers-2"
       },
       {
@@ -449,7 +449,8 @@
        "t": "**Steal Vehicles for Moses.** Six cars, one at a time, from Port Gellhorn out to Kelly County, Grayson and Ambrosia; deliver all six and he leaves you his Sultan in Collect Moses' Gift. The last one, a Nightblade, is at a Final Chapter hideout, so you can leave it for later. [Moses's jobs](/guides/side-contacts/#moses).",
        "near": [
         "collectible-cards:rightwing-7",
-        "collectible-cards:hearts-20"
+        "collectible-cards:hearts-20",
+        "cocaine-flamingos:pg-moses-green-house"
        ]
       },
       {

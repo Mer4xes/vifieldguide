@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "types": [
     {
       "slug": "collectible-cards",
@@ -228,6 +228,37 @@
             {
               "q": "Can you miss any The Legends of Ratface cards?",
               "a": "None of the 36 is marked as missable, so you can collect the set at your own pace, including after the story."
+            }
+          ]
+        },
+        {
+          "name": "Los Santos Corkers",
+          "slug": "los-santos-corkers",
+          "size": 24,
+          "title": "Los Santos Corkers cards",
+          "seoTitle": "GTA 6 Los Santos Corkers Card Locations: All 24",
+          "description": "Where to find all 24 Los Santos Corkers collectible cards in GTA 6, in the in-game list order, with a county-by-county plan, the Starlet Motel copy and a checklist that saves.",
+          "desc": "24 cards over all seven counties, with half of them in the city. A few need a climb, a safe or a break-in.",
+          "tips": [
+            "The list follows the in-game order under **Progress, Collections, Collectible Cards**, so the numbers here match the gaps you see in the menu.",
+            "Several players appear more than once (Samuel Buono is 13, 14 and 15; Anthony Herndon 22, 23 and 24), and **every one is its own card**, so go by the number.",
+            "**Card 2** (Victor Maravilla) has a second copy on the fridge in the Starlet Motel kitchen. Grab it while you live there in Chapter 2 and you can skip the bench in Ambrosia.",
+            "**Card 23** is in a back room at the airport's Lost & Found, and walking in brings the police. Go in with a getaway plan.",
+            "**Card 24** is in a safe in a Tequesta storage garage, and **card 13** is at the top of a radio tower in Grassrivers.",
+            "Your ticks here are shared with the [card checklist](/collectibles/collectible-cards/), the county checklists and the [100% route](/guides/100-percent-route/)."
+          ],
+          "faq": [
+            {
+              "q": "How many Los Santos Corkers cards are there in GTA 6?",
+              "a": "24. Los Santos Corkers is one of the 18 card sets (480 cards in all). The numbers on this page follow the in-game list under Progress, Collections, Collectible Cards."
+            },
+            {
+              "q": "When can you finish the Los Santos Corkers set?",
+              "a": "From Chapter 3. Five cards are in Mariana County (open from Chapter 1) and four in Kelly and Lummox County (Chapter 2), but the other fifteen are in Vice City, Vice Beach, Vice-Dale and Leonard County, which open in Chapter 3."
+            },
+            {
+              "q": "Can you miss any Los Santos Corkers cards?",
+              "a": "No. The copy of card 2 at the Starlet Motel goes when Chapter 2 ends, but the same card stays on a bench in Ambrosia, so the set can always be finished, including after the story."
             }
           ]
         }
@@ -661,26 +692,26 @@
           "name": "Aoi Watanabe",
           "county": "vice-city",
           "area": "Peacock Bay",
-          "where": "At the mall with the Nola store, up in the rooftop tower on the northwest corner.",
+          "where": "At the mall with the Nola store, at the very top of the rooftop tower on the northwest corner, on the railing by the lawn chairs that look down on the mall.",
           "set": "Los Santos Corkers",
           "n": 1
         },
         {
           "id": "corkers-2",
-          "name": "Victor Maravilla",
+          "name": "Victor Maravilla, second copy",
           "county": "kelly-county",
           "area": "Gellhorn",
-          "where": "On the fridge in the Starlet Motel kitchen.",
+          "where": "On the fridge in the Starlet Motel kitchen. This is a copy of card 2 you can grab while you live at the motel; if you miss it, the one in Ambrosia stays.",
           "set": "Los Santos Corkers",
-          "n": 2,
-          "missable": "Chapter 2 only"
+          "missable": "Chapter 2 only",
+          "alt": "corkers-2-ambrosia"
         },
         {
           "id": "corkers-16",
           "name": "Franklin Turner (Bronze)",
           "county": "leonard-county",
           "area": "Belville",
-          "where": "On the northern row of houses west of Andy's house, break into the garage of the westernmost one. The card is on the counter.",
+          "where": "On the northern row of houses west of Andy's house, break into the garage of the westernmost one. The card is on the workbench next to a baseball bat.",
           "set": "Los Santos Corkers",
           "n": 16
         },
@@ -689,7 +720,7 @@
           "name": "Carlos Larios (Bronze)",
           "county": "vice-beach",
           "area": "Ocean Beach",
-          "where": "On the ground in the western dugout of the baseball field, in the northwest corner of the park.",
+          "where": "In the northwest corner of the park, at the baseball field: on the ground in the western dugout, under the roof by the cooler.",
           "set": "Los Santos Corkers",
           "n": 19
         },
@@ -1074,8 +1105,189 @@
           "name": "Jonah Clemmons (Silver)",
           "county": "mariana-county",
           "area": "Watson Bay",
-          "where": "In the bedroom furthest from the door of a small house. Breaking in gets you reported.",
-          "set": "Los Santos Corkers"
+          "where": "In a small house in Watson Bay: walk down the hallway past the woman lying on the floor, and it's on a stand in the bedroom on the right, the one furthest from the door. Breaking in gets you reported.",
+          "set": "Los Santos Corkers",
+          "n": 10
+        },
+        {
+          "id": "corkers-2-ambrosia",
+          "name": "Victor Maravilla",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "On a bench just outside the public restrooms. If you picked up the copy in the Starlet Motel kitchen in Chapter 2, you already have this card.",
+          "set": "Los Santos Corkers",
+          "n": 2
+        },
+        {
+          "id": "corkers-3",
+          "name": "Si-Woo Choo",
+          "county": "vice-beach",
+          "area": "Washington Beach",
+          "where": "On the counter of the refreshment stand that's shut.",
+          "set": "Los Santos Corkers",
+          "n": 3
+        },
+        {
+          "id": "corkers-4",
+          "name": "Miguel Ayala",
+          "county": "lummox-county",
+          "area": "Moreau",
+          "where": "On the concrete wall behind the Ranger Station.",
+          "set": "Los Santos Corkers",
+          "n": 4
+        },
+        {
+          "id": "corkers-5",
+          "name": "Xavier Gomez",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "Stuck to the fridge in the car wash office.",
+          "set": "Los Santos Corkers",
+          "n": 5
+        },
+        {
+          "id": "corkers-6",
+          "name": "Jesus De Fuente",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "On the banister of the upstairs floor.",
+          "set": "Los Santos Corkers",
+          "n": 6
+        },
+        {
+          "id": "corkers-7",
+          "name": "Terrence Jackson",
+          "county": "lummox-county",
+          "area": "East Lummox County",
+          "where": "At the property full of garden gnomes: it's inside the shipping container there.",
+          "set": "Los Santos Corkers",
+          "n": 7
+        },
+        {
+          "id": "corkers-8",
+          "name": "Terrence Jackson",
+          "county": "leonard-county",
+          "area": "Belville",
+          "where": "Lying on the ground beside a lounge chair by a pool.",
+          "set": "Los Santos Corkers",
+          "n": 8
+        },
+        {
+          "id": "corkers-9",
+          "name": "Terrence Jackson",
+          "county": "mariana-county",
+          "area": "Grassrivers",
+          "where": "On the floor by the bench nearest the ticket window.",
+          "set": "Los Santos Corkers",
+          "n": 9
+        },
+        {
+          "id": "corkers-11",
+          "name": "Jonah Clemmons",
+          "county": "vice-city",
+          "area": "Salton",
+          "where": "On a chess table under the overhang.",
+          "set": "Los Santos Corkers",
+          "n": 11
+        },
+        {
+          "id": "corkers-12",
+          "name": "Jonah Clemmons",
+          "county": "vice-dale-county",
+          "area": "Southside",
+          "where": "Up on the rooftops, on the ground next to a chair.",
+          "set": "Los Santos Corkers",
+          "n": 12
+        },
+        {
+          "id": "corkers-13",
+          "name": "Samuel Buono",
+          "county": "mariana-county",
+          "area": "Grassrivers",
+          "where": "Climb the radio tower: the card is on the junction box at the very top.",
+          "set": "Los Santos Corkers",
+          "n": 13
+        },
+        {
+          "id": "corkers-14",
+          "name": "Samuel Buono",
+          "county": "vice-city",
+          "area": "Tequesta",
+          "where": "On a bench at the tram station.",
+          "set": "Los Santos Corkers",
+          "n": 14
+        },
+        {
+          "id": "corkers-15",
+          "name": "Samuel Buono",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "where": "Upstairs on the front porch of a house, on a bench.",
+          "set": "Los Santos Corkers",
+          "n": 15
+        },
+        {
+          "id": "corkers-17",
+          "name": "Franklin Turner",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "In a garage, on the counter at the back.",
+          "set": "Los Santos Corkers",
+          "n": 17
+        },
+        {
+          "id": "corkers-18",
+          "name": "Franklin Turner",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "Go up to the second floor of the building: it's on a table at the foot of the stairs that lead to the third floor.",
+          "set": "Los Santos Corkers",
+          "n": 18
+        },
+        {
+          "id": "corkers-20",
+          "name": "Carlos Larios",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "On the corkboard inside the US National Mail Service building.",
+          "set": "Los Santos Corkers",
+          "n": 20
+        },
+        {
+          "id": "corkers-21",
+          "name": "Carlos Larios",
+          "county": "vice-city",
+          "area": "Rockridge",
+          "where": "On the roof of the building, on the ground near some chairs.",
+          "set": "Los Santos Corkers",
+          "n": 21
+        },
+        {
+          "id": "corkers-22",
+          "name": "Anthony Herndon",
+          "county": "kelly-county",
+          "area": "Frogswater",
+          "where": "On a workbench in the detached garage.",
+          "set": "Los Santos Corkers",
+          "n": 22
+        },
+        {
+          "id": "corkers-23",
+          "name": "Anthony Herndon",
+          "county": "vice-dale-county",
+          "area": "VCIA",
+          "where": "At the airport, in the room behind the Lost & Found, on a desk. Walking into that room brings the police.",
+          "set": "Los Santos Corkers",
+          "n": 23
+        },
+        {
+          "id": "corkers-24",
+          "name": "Anthony Herndon",
+          "county": "vice-city",
+          "area": "Tequesta",
+          "where": "In a safe inside the storage garage.",
+          "set": "Los Santos Corkers",
+          "n": 24
         },
         {
           "id": "panic-lopez",
@@ -1158,7 +1370,8 @@
           "county": "kelly-county",
           "area": "Gellhorn",
           "where": "Starlet Motel laundry room, on top of a washing machine. Pick it up while you live at the motel.",
-          "set": "Vice City Narcos"
+          "set": "Vice City Narcos",
+          "alt": "narcos-1"
         },
         {
           "id": "ed-rightwing-bronze",
@@ -2494,6 +2707,11 @@
           "label": "Push Square: All Backyard Wrestling (no longer WIP) + Mobalytics, ShowGamer, theclick.gg, gta.wiki",
           "url": "https://www.pushsquare.com/guides/gta-6-backyard-wrestling-card-locations",
           "note": "Read Dec 1, 2026 from search extracts only (the page itself gave a client error). Push Square numbers and places #1 Chico Bonez (BAM ring behind the green and white house east of Boone Speedway, bleachers; Mobalytics, ShowGamer, theclick agree), #2 Judas Sterling (Aqua Stadium, Gloriana Key) and #3 Axel Hughes (western Ambrosia trailer park SE of Biff's Gun Supply; black sofa behind the green and white mobile home: ShowGamer, theclick, gta.wiki). Danny McLean: east Watson Bay, lone red house, outdoor gym by the punching bag (Mobalytics + KeenGamer earlier), no number. Left out: Judas Sterling's exact perch (Sportskeeda's stone railing vs theclick's canopy by a gnome), Cherry O' Glade (NE Watson Bay trailer vs Breakwater Quarry rail wagon vs North Mariana trailer), the other six. Read the page in full when it loads."
+        },
+        {
+          "label": "PowerPyx: Los Santos Corkers (complete)",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+          "note": "Read Dec 2, 2026 via ?p=372981 and the slug URL (published Dec 1 08:00, modified 08:06 UTC): all 24 with in-game card number, County > Area and spot, listed by proximity; no colours given. Read twice; the two readings matched. Existing rows kept: corkers-1, 16, 19 (spots agree), corkers-clemmons = #10. PowerPyx now has card 2 on a bench outside the restrooms in Ambrosia, while its older Corkers page (and our corkers-2) had the Starlet Motel kitchen (Chapter 2 only): both kept, the Ambrosia row is the set page's #2 and the motel row is a second copy (alt). Bryson Powers' motel copy (powers-starlet) got alt too, so the mapped-card count is titles, not spots. City areas follow counties.json (Peacock Bay, Salton, Tequesta, Rockridge = Vice City; Hamlet, Southside, Balsero, VCIA = Vice-Dale; Washington Beach = Vice Beach). No card on the page is in a yellow box. Trusted source."
         }
       ],
       "faq": [
@@ -4278,218 +4496,17 @@
         "Shoot a flamingo and it drops a parcel of cocaine.",
         "The cocaine is worth money: sell it to a [fence](/guides/activities-and-collectibles/#fences). It also counts toward the $100,000 of narcotics the 100% checklist wants.",
         "Destroying 50 unlocks the **Inflatable Flamingo** spawn cheat.",
-        "Track them under Progress, Collections, Exploration, Cocaine Flamingos."
+        "Track them under Progress, Collections, Exploration, Cocaine Flamingos.",
+        "Flamingos have no map icon, before or after you shoot them, so tick them off here as you go.",
+        "Many spots mix the real one in with plastic decoys. Use **Focus** (L3 + R3 while not aiming) to pick out the real flamingos."
       ],
       "items": [
-        {
-          "id": "belpoint-docks",
-          "name": "Belpoint docks",
-          "county": "mariana-county",
-          "area": "Belpoint",
-          "where": "On the docks at the southeast end of Belpoint."
-        },
-        {
-          "id": "belpoint-big-house",
-          "name": "Burning yard, big house",
-          "county": "mariana-county",
-          "area": "Belpoint",
-          "where": "Southeast Belpoint has a group of houses where flamingos are being burned. This one is in front of the big white house."
-        },
-        {
-          "id": "belpoint-small-house",
-          "name": "Burning yard, small house",
-          "county": "mariana-county",
-          "area": "Belpoint",
-          "where": "Same group of houses, at the corner of the small white house."
-        },
-        {
-          "id": "belpoint-container",
-          "name": "Beach container, inside",
-          "county": "mariana-county",
-          "area": "Belpoint",
-          "where": "On the beach there's a container full of burning flamingos. One is inside the container."
-        },
-        {
-          "id": "belpoint-fire",
-          "name": "Beach container, by the fire",
-          "county": "mariana-county",
-          "area": "Belpoint",
-          "where": "Same beach, on the ground beside the fire, next to the body and the tipped-over camping chair."
-        },
-        {
-          "id": "belpoint-yellow",
-          "name": "Beach container, in the water",
-          "county": "mariana-county",
-          "area": "Belpoint",
-          "where": "Same beach, standing on the yellow container out in the water."
-        },
-        {
-          "id": "watson-motel",
-          "name": "Motel",
-          "county": "mariana-county",
-          "area": "Watson Bay",
-          "where": "On the east edge of Watson Bay, at the southwest corner of a motel building with rubbish piled all round it."
-        },
-        {
-          "id": "laperle-c-building",
-          "name": "C-shaped building",
-          "county": "vice-city",
-          "area": "La Perle",
-          "where": "Northwest of the apartment block where Tyrone lives, on the ground in the middle of the C-shaped building."
-        },
-        {
-          "id": "kl-hydrant",
-          "name": "North Key Lento, by the hydrant",
-          "county": "mariana-county",
-          "area": "Key Lento",
-          "where": "At the north end of Key Lento, on the ground between two trees next to a fire hydrant."
-        },
-        {
-          "id": "kl-decorated-house",
-          "name": "Decorated house",
-          "county": "mariana-county",
-          "area": "Key Lento",
-          "where": "At the house in Key Lento that is covered in bright decorations. Check the beaks: only one of the flamingos out front is the real thing."
-        },
-        {
-          "id": "watson-north-garden",
-          "name": "North end, back garden",
-          "county": "mariana-county",
-          "area": "Watson Bay",
-          "where": "At the north end of Watson Bay, behind the house next door to the one that holds the Chip card (Delights Dancers)."
-        },
-        {
-          "id": "capri-halloween",
-          "name": "Halloween house",
-          "county": "mariana-county",
-          "area": "Capri",
-          "where": "In the front garden of the house done up for Halloween, in the streets south of Tortoise Lake. The house is a WAiNK curiosity too."
-        },
-        {
-          "id": "capri-volcano-coffee",
-          "name": "West of Volcano Coffee Co.",
-          "county": "mariana-county",
-          "area": "Capri",
-          "where": "In the front garden of the house just west of Volcano Coffee Co., among the lawn ornaments."
-        },
-        {
-          "id": "capri-sw-hotel",
-          "name": "Southwest Capri hotel",
-          "county": "mariana-county",
-          "area": "Capri",
-          "where": "In southwest Capri, in the garden beside a hotel entrance."
-        },
-        {
-          "id": "abismo-bridge-shore",
-          "name": "Shore by the bridge",
-          "county": "mariana-county",
-          "area": "Abismo Key",
-          "where": "On the Abismo Key shore near the bridge to Key Lento, standing among other beach ornaments."
-        },
         {
           "id": "riquezas-radome",
           "name": "Radar dome island",
           "county": "mariana-county",
           "area": "Riquezas Keys",
-          "where": "On the big southwestern island with the radar dome, inside one of the buildings there."
-        },
-        {
-          "id": "cottonmouth-sandbar",
-          "name": "Sandbar island",
-          "county": "mariana-county",
-          "area": "Cottonmouth Lake",
-          "where": "South of Cottonmouth Lake, on an island by the largest sandbar."
-        },
-        {
-          "id": "meerwunder-1",
-          "name": "Wreck of the Meerwunder (1 of 3)",
-          "county": "lummox-county",
-          "area": "Featherstone Islands",
-          "where": "Three flamingos stand on the beach right beside the stranded Meerwunder. This is the first."
-        },
-        {
-          "id": "meerwunder-2",
-          "name": "Wreck of the Meerwunder (2 of 3)",
-          "county": "lummox-county",
-          "area": "Featherstone Islands",
-          "where": "Same beach, beside the wreck."
-        },
-        {
-          "id": "meerwunder-3",
-          "name": "Wreck of the Meerwunder (3 of 3)",
-          "county": "lummox-county",
-          "area": "Featherstone Islands",
-          "where": "Same beach, beside the wreck."
-        },
-        {
-          "id": "featherstone-north-point",
-          "name": "Northern island, north point",
-          "county": "lummox-county",
-          "area": "Featherstone Islands",
-          "where": "On the beach at the northernmost tip of the northern Featherstone island."
-        },
-        {
-          "id": "featherstone-north-se",
-          "name": "Northern island, southeast shore",
-          "county": "lummox-county",
-          "area": "Featherstone Islands",
-          "where": "On the southeast shore of the northern Featherstone island."
-        },
-        {
-          "id": "featherstone-north-south",
-          "name": "Northern island, south beach",
-          "county": "lummox-county",
-          "area": "Featherstone Islands",
-          "where": "On the south beach of the northern Featherstone island."
-        },
-        {
-          "id": "pg-rubbish-island",
-          "name": "Rubbish heap island",
-          "county": "kelly-county",
-          "area": "Port Gellhorn",
-          "where": "On the small island just west of Port Gellhorn. Climb the big rubbish heap: it is at the top, under a dumped fridge."
-        },
-        {
-          "id": "kl-house-corner",
-          "name": "White house on Surfside Dr",
-          "county": "mariana-county",
-          "area": "Key Lento",
-          "where": "At the corner of a white house on Surfside Dr, just south of Key Lento Kahuna, next to an empty boat trailer."
-        },
-        {
-          "id": "kl-garden-fence",
-          "name": "Sunset Dr garden",
-          "county": "mariana-county",
-          "area": "Key Lento",
-          "where": "In the garden of a waterfront house on Sunset Dr, in the flowerbed between the wooden fence and the outside stairs."
-        },
-        {
-          "id": "kl-rocks",
-          "name": "Sunset Dr shore",
-          "county": "mariana-county",
-          "area": "Key Lento",
-          "where": "Behind the houses on Sunset Dr, on the rocks at the water's edge. Plastic flamingos float in the water just off the rocks."
-        },
-        {
-          "id": "grassrivers-burned-houses",
-          "name": "Burned Houses, Find the Lost Drugs",
-          "county": "mariana-county",
-          "area": "Grassrivers",
-          "where": "In the Burned Houses search zone of the optional job [Find the Lost Drugs](/guides/optional-jobs/#lost-drugs), at the spot where men turn up by boat and attack. Shoot it while you're there for Donnie's packages."
-        },
-        {
-          "id": "goose-key-shed",
-          "name": "Abandoned shed",
-          "county": "mariana-county",
-          "area": "Goose Key",
-          "where": "Inside a small abandoned shed down by the water."
-        },
-        {
-          "id": "goose-key-pool",
-          "name": "Pool by the shed",
-          "county": "mariana-county",
-          "area": "Goose Key",
-          "where": "Right outside the abandoned shed, in the small pool next to the excavators."
+          "where": "On the big southwestern island with the radar dome, west of Mile Zero Air Station. It is inside one of the buildings east of the dome."
         },
         {
           "id": "permit-keys-beach-party",
@@ -4499,18 +4516,60 @@
           "where": "Outside the house southwest of the Beach Party Site, on the central island."
         },
         {
-          "id": "mzas-shack",
-          "name": "Air station shack",
+          "id": "goose-key-shed",
+          "name": "Abandoned shed",
           "county": "mariana-county",
-          "area": "Mile Zero Air Station",
-          "where": "At the small shack southwest of the air base, close to the broken bridge."
+          "area": "Goose Key",
+          "where": "Southwest of Mile Zero Air Station, close to the broken old bridge: inside a small abandoned shed down by the water."
         },
         {
-          "id": "mzas-beach",
-          "name": "Air station beach",
+          "id": "goose-key-pool",
+          "name": "Pool by the shed",
           "county": "mariana-county",
-          "area": "Mile Zero Air Station",
-          "where": "On the beach just south of the same shack."
+          "area": "Goose Key",
+          "where": "On the beach just south of the abandoned shed, in the small pool next to the excavators."
+        },
+        {
+          "id": "abismo-bridge-shore",
+          "name": "Shore by the bridge",
+          "county": "mariana-county",
+          "area": "Abismo Key",
+          "where": "On the Abismo Key shore near the bridge to Key Lento, standing among other beach ornaments."
+        },
+        {
+          "id": "kl-decorated-house",
+          "name": "Decorated house",
+          "county": "mariana-county",
+          "area": "Key Lento",
+          "where": "South of The Wonder Whale clothing store, at the house covered in bright animal decorations. Check the beaks: only one of the flamingos out front is the real thing."
+        },
+        {
+          "id": "kl-rocks",
+          "name": "Sunset Dr shore",
+          "county": "mariana-county",
+          "area": "Key Lento",
+          "where": "Northwest of The Wonder Whale, behind the houses on Sunset Dr, on the rocks at the water's edge. Plastic flamingos float in the water just off the rocks."
+        },
+        {
+          "id": "kl-garden-fence",
+          "name": "Sunset Dr garden",
+          "county": "mariana-county",
+          "area": "Key Lento",
+          "where": "In the garden of a waterfront house on Sunset Dr, in the flowerbed between the wooden fence and the outside stairs."
+        },
+        {
+          "id": "kl-house-corner",
+          "name": "White house on Surfside Dr",
+          "county": "mariana-county",
+          "area": "Key Lento",
+          "where": "At the corner of a white house on Surfside Dr, just south of Key Lento Kahuna, next to an empty boat trailer."
+        },
+        {
+          "id": "kl-hydrant",
+          "name": "North Key Lento, by the hydrant",
+          "county": "mariana-county",
+          "area": "Key Lento",
+          "where": "At the north end of Key Lento, on the ground between two trees next to a fire hydrant."
         },
         {
           "id": "corsair-swamp",
@@ -4518,6 +4577,13 @@
           "county": "mariana-county",
           "area": "Corsair Key",
           "where": "At the southern tip of Corsair Key, in the swampy patch where real flamingos wade."
+        },
+        {
+          "id": "grassrivers-burned-houses",
+          "name": "Burned Houses, Find the Lost Drugs",
+          "county": "mariana-county",
+          "area": "Grassrivers",
+          "where": "Southwest of Cottonmouth Lake, just west of a cluster of burned-out houses. This is the Burned Houses search zone of the optional job [Find the Lost Drugs](/guides/optional-jobs/#lost-drugs), at the spot where men turn up by boat and attack. Shoot it while you're there for Donnie's packages."
         },
         {
           "id": "gullet-water",
@@ -4534,11 +4600,11 @@
           "where": "Same spot north of Gullet Marsh, standing inside a box next to the others."
         },
         {
-          "id": "grassrivers-cave",
-          "name": "Cave between the ponds",
+          "id": "watson-motel",
+          "name": "Motel",
           "county": "mariana-county",
-          "area": "Grassrivers",
-          "where": "Northwest of the Animal Crackers race start at Big Pine, in a cave between two ponds."
+          "area": "Watson Bay",
+          "where": "On the east edge of Watson Bay, at the southwest corner of a motel building with rubbish piled all round it."
         },
         {
           "id": "watson-pit",
@@ -4562,6 +4628,48 @@
           "where": "North of Jim's Mini Mart, in front of the house with flags hanging from its balcony."
         },
         {
+          "id": "watson-north-garden",
+          "name": "North end, back garden",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "where": "At the north end of Watson Bay, behind the house next door to the one that holds the Chip card (Delights Dancers)."
+        },
+        {
+          "id": "watson-north-white-deck",
+          "name": "Small white house deck",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "where": "On the north side of Watson Bay, on the deck of a small white house on the north side of the road."
+        },
+        {
+          "id": "grassrivers-cave",
+          "name": "Cave between the ponds",
+          "county": "mariana-county",
+          "area": "Grassrivers",
+          "where": "Northwest of the Animal Crackers race start at Big Pine, in a cave between two ponds."
+        },
+        {
+          "id": "capri-halloween",
+          "name": "Halloween house",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "North of the Capri Classic mod shop, in the front garden of the house done up for Halloween, in the streets south of Tortoise Lake. The house is a WAiNK curiosity too."
+        },
+        {
+          "id": "capri-sw-hotel",
+          "name": "Southwest Capri hotel",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "Southwest of the Hair by Clair salon, on the front lawn of a hotel, next to a few plastic flamingos."
+        },
+        {
+          "id": "capri-volcano-coffee",
+          "name": "West of Volcano Coffee Co.",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "In the front garden of the house just west of Volcano Coffee Co., among the lawn ornaments."
+        },
+        {
           "id": "capri-shops",
           "name": "Shuttered shops",
           "county": "mariana-county",
@@ -4583,11 +4691,32 @@
           "where": "West of the LTD gas station, on the west side of a brightly painted house."
         },
         {
+          "id": "belpoint-docks",
+          "name": "Belpoint docks",
+          "county": "mariana-county",
+          "area": "Belpoint",
+          "where": "On the docks at the southeast end of Belpoint."
+        },
+        {
+          "id": "belpoint-big-house",
+          "name": "Burning yard, big house",
+          "county": "mariana-county",
+          "area": "Belpoint",
+          "where": "Southeast Belpoint has a group of houses where flamingos are being burned. This one is in front of the big white house."
+        },
+        {
+          "id": "belpoint-small-house",
+          "name": "Burning yard, small house",
+          "county": "mariana-county",
+          "area": "Belpoint",
+          "where": "Same group of houses, at the corner of the small white house."
+        },
+        {
           "id": "belpoint-lighthouse",
           "name": "Lighthouse top",
           "county": "mariana-county",
           "area": "Belpoint",
-          "where": "Right at the top of the lighthouse."
+          "where": "Right at the top of the lighthouse by the burning-flamingo houses. The lighthouse is a WAiNK landmark too."
         },
         {
           "id": "belpoint-boat",
@@ -4597,11 +4726,655 @@
           "where": "In the bay northwest of the burning-flamingo houses, next to a boat lying on its side."
         },
         {
-          "id": "belpoint-north-dock",
-          "name": "North dock",
+          "id": "belpoint-fire",
+          "name": "Beach container, by the fire",
           "county": "mariana-county",
           "area": "Belpoint",
-          "where": "At the north end of the island, by the dock next to a house standing in the water."
+          "where": "Same beach, on the ground beside the fire, next to the body and the tipped-over camping chair."
+        },
+        {
+          "id": "belpoint-container",
+          "name": "Beach container, inside",
+          "county": "mariana-county",
+          "area": "Belpoint",
+          "where": "On the beach there's a container full of burning flamingos. One is inside the container."
+        },
+        {
+          "id": "belpoint-yellow",
+          "name": "Beach container, in the water",
+          "county": "mariana-county",
+          "area": "Belpoint",
+          "where": "Same beach, standing on the yellow container out in the water."
+        },
+        {
+          "id": "belpoint-north-dock",
+          "name": "North dock (1 of 2)",
+          "county": "mariana-county",
+          "area": "Belpoint",
+          "where": "At the north end of the island, by the dock next to a house standing in the water. Two flamingos stand here; shoot both."
+        },
+        {
+          "id": "belpoint-north-dock-2",
+          "name": "North dock (2 of 2)",
+          "county": "mariana-county",
+          "area": "Belpoint",
+          "where": "The second flamingo at the north dock, next to the house standing in the water."
+        },
+        {
+          "id": "svd-power-station-swamp",
+          "name": "Swamp west of the power station",
+          "county": "vice-dale-county",
+          "area": "South Vice-Dale County",
+          "where": "West of the T.H. Power Station, out in the swamp near its north tip, by a pair of small islands. Watch for alligators."
+        },
+        {
+          "id": "hamlet-green-house",
+          "name": "Green house by the police station",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "West of Hamlet Thrift, in front of the green house just west of the Hamlet Police Department."
+        },
+        {
+          "id": "hamlet-l-house",
+          "name": "L-shaped house",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "West of Ramon's Groceries stand three houses together. It's at the southeast corner of the eastern one, the L-shaped house."
+        },
+        {
+          "id": "hamlet-bmx-yard",
+          "name": "BMX Stunt Run start",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "Where the BMX Stunt Run race starts, in an empty yard full of rubbish."
+        },
+        {
+          "id": "bluegrass-container",
+          "name": "Container by the gazebos",
+          "county": "vice-dale-county",
+          "area": "Bluegrass",
+          "where": "West of Phil's Ammu-Nation, inside a shipping container near some white gazebos."
+        },
+        {
+          "id": "peacock-church-pond",
+          "name": "Church pond",
+          "county": "vice-city",
+          "area": "Peacock Bay",
+          "where": "North of the Peacock Estates island, in the grounds of a stone church, by a pond ringed with plastic flamingos."
+        },
+        {
+          "id": "southside-pawn-house",
+          "name": "House by Joyeria Empeños",
+          "county": "vice-dale-county",
+          "area": "Southside",
+          "where": "Northwest of the Joyeria Empeños pawn shop, in front of a house on the east side of the street."
+        },
+        {
+          "id": "southside-corner-lot",
+          "name": "Empty corner lot",
+          "county": "vice-dale-county",
+          "area": "Southside",
+          "where": "North of Reggie's Family Soul Food, in an empty corner lot next to a pile of rubbish."
+        },
+        {
+          "id": "southside-community-center",
+          "name": "North of the community center",
+          "county": "vice-dale-county",
+          "area": "Southside",
+          "where": "Straight north of the Kamar Devon Community Center (a robbery spot), in front of a house."
+        },
+        {
+          "id": "peacock-colossus",
+          "name": "Across from the Colossus",
+          "county": "vice-city",
+          "area": "Peacock Bay",
+          "where": "Southeast of Los Bollos, in front of the house opposite the Colossus WAiNK spot."
+        },
+        {
+          "id": "catalan-aquarium-1",
+          "name": "Aquarium pond (1 of 2)",
+          "county": "vice-dale-county",
+          "area": "Catalan Key",
+          "where": "In the aquarium grounds, on the north side of the long flamingo pond, beside a green cart. Two flamingos stand here; shoot both."
+        },
+        {
+          "id": "catalan-aquarium-2",
+          "name": "Aquarium pond (2 of 2)",
+          "county": "vice-dale-county",
+          "area": "Catalan Key",
+          "where": "The second flamingo by the green cart at the aquarium's flamingo pond."
+        },
+        {
+          "id": "gloriana-beach",
+          "name": "Beach below the treatment plant",
+          "county": "vice-dale-county",
+          "area": "Gloriana Key",
+          "where": "On the beach in the bay south of the water treatment plant, among plastic flamingos lying on the sand."
+        },
+        {
+          "id": "tequesta-water-feature",
+          "name": "Rock water feature",
+          "county": "vice-city",
+          "area": "Tequesta",
+          "where": "East of the Fleeca bank, on a rock water feature in front of a square building."
+        },
+        {
+          "id": "salton-yellow-house",
+          "name": "Yellow house",
+          "county": "vice-city",
+          "area": "Salton",
+          "where": "West of Marbles, in front of the yellow house."
+        },
+        {
+          "id": "salton-riverside-garage",
+          "name": "Riverside building",
+          "county": "vice-city",
+          "area": "Salton",
+          "where": "East of Vice City Firearms, inside the angular building by the river. Break open the garage door at the back to get in."
+        },
+        {
+          "id": "wvd-restroom-block",
+          "name": "Green restroom block",
+          "county": "vice-dale-county",
+          "area": "West Vice-Dale County",
+          "where": "West of the 247 store, on the corner of the green restroom building."
+        },
+        {
+          "id": "wvd-construction-site",
+          "name": "Construction site",
+          "county": "vice-dale-county",
+          "area": "West Vice-Dale County",
+          "where": "Northeast of the Pay 'n' Spray, in the northeast corner of a building site, among other plastic flamingos."
+        },
+        {
+          "id": "little-cuba-beige-house",
+          "name": "Beige house",
+          "county": "vice-city",
+          "area": "Little Cuba",
+          "where": "Southwest of the Little Cuba Souvenir Store, in the front garden of a beige house."
+        },
+        {
+          "id": "downtown-drone-start",
+          "name": "Drone race start",
+          "county": "vice-city",
+          "area": "Downtown",
+          "where": "South of Top Fun Drones, at the Downtown start point, on the east side of the orange tents."
+        },
+        {
+          "id": "balsero-market-fence",
+          "name": "Flea market, south fence",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "In the flea market south of the Cuban Food Counter, among the plants by an electrical box on the south fence."
+        },
+        {
+          "id": "balsero-market-path",
+          "name": "Flea market path",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "In the flea market west of Crown Jewels, on a path between the stalls next to another plastic flamingo."
+        },
+        {
+          "id": "balsero-market-shelf",
+          "name": "Flea market corridor",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "West of Crown Jewels, on a shelf in the corridor that runs out to the market's outer wall."
+        },
+        {
+          "id": "balsero-market-barrier",
+          "name": "Flea market roadside",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "South of Zotico's bar by the flea market, beside a concrete barrier at the edge of the road."
+        },
+        {
+          "id": "rockridge-river",
+          "name": "Riverbank",
+          "county": "vice-city",
+          "area": "Rockridge",
+          "where": "West of Salon Belle, along the edge of the river among more plastic flamingos."
+        },
+        {
+          "id": "rockridge-dorado-pawn",
+          "name": "Dorado Pawn Shop",
+          "county": "vice-city",
+          "area": "Rockridge",
+          "where": "Inside Dorado Pawn Shop, leaning against the wall in the back corridor."
+        },
+        {
+          "id": "bayside-sumerian",
+          "name": "Sumerian Hotel, 5th floor",
+          "county": "vice-city",
+          "area": "Bayside",
+          "where": "Southeast of Aldernaey Joe's, inside the Sumerian Hotel. Ride the lobby lift to the 5th floor and head south to the giant chessboard."
+        },
+        {
+          "id": "crosstown-tattoo-lot",
+          "name": "Lot behind the tattoo shop",
+          "county": "vice-city",
+          "area": "Crosstown",
+          "where": "East of Cross My Heart Tattoos, in the empty lot right behind the building."
+        },
+        {
+          "id": "crosstown-for-sale-lot",
+          "name": "For Sale lot",
+          "county": "vice-city",
+          "area": "Crosstown",
+          "where": "Southeast of the Jack of Hearts club, in an empty corner lot next to a For Sale sign."
+        },
+        {
+          "id": "laperle-lawn-ornaments",
+          "name": "House with lawn ornaments",
+          "county": "vice-city",
+          "area": "La Perle",
+          "where": "Southeast of Aunt Zola's Soul Food, in the front garden of a house full of lawn decorations."
+        },
+        {
+          "id": "laperle-c-building",
+          "name": "C-shaped building",
+          "county": "vice-city",
+          "area": "La Perle",
+          "where": "Northwest of the apartment block where Tyrone lives, on the ground in the middle of the C-shaped building."
+        },
+        {
+          "id": "balsero-bridge-walkway",
+          "name": "Under the La Perle bridge",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "West of Drip Drops, lying on a wooden walkway under the bridge between Balsero and La Perle."
+        },
+        {
+          "id": "laperle-warehouse-yard",
+          "name": "Warehouse yard",
+          "county": "vice-city",
+          "area": "La Perle",
+          "where": "Northeast of Zak's Liquor, along the north wall of the big warehouse yard, among other plastic flamingos."
+        },
+        {
+          "id": "decor-rooftop",
+          "name": "Grass rooftop by Nola",
+          "county": "vice-city",
+          "area": "Decor District",
+          "where": "Southwest of the Nola store, on a grassy rooftop. Take the escalator and then the stairwell east of the store to get up."
+        },
+        {
+          "id": "ocean-thin-apartments",
+          "name": "Narrow apartment block",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "East of the LTD gas station, at the southwest corner of a narrow apartment building."
+        },
+        {
+          "id": "ocean-callus-balcony",
+          "name": "Balcony by Callus",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "West of the Callus shoe store, on a balcony. The stairs up are on the east side of the building."
+        },
+        {
+          "id": "ocean-park-house",
+          "name": "House by the park",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "South of WHS, in front of a house whose back faces the park."
+        },
+        {
+          "id": "vespucci-construction",
+          "name": "Vespucci Island building site",
+          "county": "vice-dale-county",
+          "area": "Vespucci Island",
+          "where": "At the south end of the construction area on Vespucci Island, on the rocks at the water's edge. The workers there may call the police."
+        },
+        {
+          "id": "washington-island-bush",
+          "name": "Behind a bush on Washington Island",
+          "county": "vice-beach",
+          "area": "Washington Beach",
+          "where": "On Washington Island, southeast of the Pay 'n' Spray, in front of a long building, tucked behind a bush in the corner."
+        },
+        {
+          "id": "buckskin-campsite",
+          "name": "Wrecked campsite",
+          "county": "kelly-county",
+          "area": "Buckskin Swamp",
+          "where": "Northeast of Kowaachobee Cafe & Bar, in the swamp north of the road, in the middle of a wrecked campsite."
+        },
+        {
+          "id": "buckskin-broken-tree",
+          "name": "Broken tree",
+          "county": "kelly-county",
+          "area": "Buckskin Swamp",
+          "where": "In the same swamp north of the road, on the ground by a shattered tree among other plastic flamingos."
+        },
+        {
+          "id": "pg-rubbish-island",
+          "name": "Rubbish heap island",
+          "county": "kelly-county",
+          "area": "Draper Island",
+          "where": "On the smaller rubbish-dump island southwest of Draper Island, just west of Port Gellhorn. Climb the big heap: it is at the top, under a dumped fridge."
+        },
+        {
+          "id": "pg-pink-house",
+          "name": "Pink house",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "Northwest of the Dirt Merchants mod shop, in front of the pink house."
+        },
+        {
+          "id": "pg-moses-green-house",
+          "name": "Green house by Moses's shop",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "North of Moses's shop, at the corner of the green house."
+        },
+        {
+          "id": "pg-avery-inn",
+          "name": "The Avery Inn office",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "Northeast of Delights Cabaret, in front of the office of The Avery Inn."
+        },
+        {
+          "id": "pg-purple-trailer",
+          "name": "Purple trailer",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "West of Dunk's trailer, in front of a purple trailer."
+        },
+        {
+          "id": "pg-west-pool",
+          "name": "Pool on the west edge",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "Among the westernmost houses in town, in the pool across the street from the house with balloons outside."
+        },
+        {
+          "id": "pg-trailer-park-shack",
+          "name": "Trailer park shack",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "East of the La Cascara Motel (a robbery spot), in the trailer park, in front of the small white shack closest to the railway bridge."
+        },
+        {
+          "id": "pg-drive-in",
+          "name": "Drive-in buildings",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "North of the Cash Flow payday loan store, inside the middle one of the long buildings along the east side of the run-down drive-in's parking lot."
+        },
+        {
+          "id": "pg-blue-house",
+          "name": "Blue house yard",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "Southwest of the Wasteland Off-Road mod shop, in the yard of a blue house full of plastic flamingos."
+        },
+        {
+          "id": "pg-yellow-roof",
+          "name": "Yellow house roof",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "North of the Wasteland Off-Road mod shop, up on the roof of a yellow house next to a couch."
+        },
+        {
+          "id": "pg-river-mud",
+          "name": "River mud by Manifest Canyon",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "At the northeast tip of Port Gellhorn, where it meets Manifest Canyon: on a muddy patch in the river among other plastic flamingos."
+        },
+        {
+          "id": "ambrosia-bridge-slab",
+          "name": "Slab under the bridge",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "At the far south end, past the train yard, on the west edge of the concrete slab under the bridge, among more plastic flamingos."
+        },
+        {
+          "id": "ambrosia-farm-house",
+          "name": "Blue farmhouse",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "East of Top Fun Drones, at the corner of the blue house on the north side of the farm."
+        },
+        {
+          "id": "ambrosia-flag-market",
+          "name": "Flag-covered market",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "Inside the building draped in flags that holds the market stalls."
+        },
+        {
+          "id": "ambrosia-krever-flag",
+          "name": "Next to the Buddy Krever house",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "Southeast of Captain Starling's Barber Shop, at the front corner of the house next to the one with a Buddy Krever flag over its garage."
+        },
+        {
+          "id": "ambrosia-biker-yard",
+          "name": "Across from the bikers' hangout",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "South of Biff's Gun Supply, in a front yard across the street from the arch-roofed building where bikers gather."
+        },
+        {
+          "id": "ambrosia-green-townhouse",
+          "name": "Green townhouse",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "Southwest of Biff's Gun Supply, in front of a green townhouse on the east side of the curving road."
+        },
+        {
+          "id": "belville-bank-yard",
+          "name": "Back yard south of the bank",
+          "county": "leonard-county",
+          "area": "Belville",
+          "where": "South of Druthers State Bank, in a back yard next to another plastic flamingo."
+        },
+        {
+          "id": "belville-big-house-lawn",
+          "name": "Lawn of a big house",
+          "county": "leonard-county",
+          "area": "Belville",
+          "where": "North of Empowered Electronics, on the front lawn of a large house you can go into."
+        },
+        {
+          "id": "waning-river-mud",
+          "name": "River mud",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "At the south end, on a muddy patch in the river just south of the big neighbourhood."
+        },
+        {
+          "id": "waning-backyard-1",
+          "name": "Back yard by the covered pool (1 of 2)",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "At the south end of the big neighbourhood, in the back yard of the house southwest of the pond with the covered pool. Two flamingos stand here; shoot both."
+        },
+        {
+          "id": "waning-backyard-2",
+          "name": "Back yard by the covered pool (2 of 2)",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "The second flamingo in the same back yard."
+        },
+        {
+          "id": "waning-row-house",
+          "name": "Row of square houses",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "Southeast of Alpha Sports, in the top-right row of rectangular houses, about halfway along on the east side."
+        },
+        {
+          "id": "waning-pink-garage",
+          "name": "Pink house garage",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "At the southeast tip, at the pink house one down (south) from the open square house. Go in through the side door of the garage: it's on the back wall, and a collectible card is in the same garage."
+        },
+        {
+          "id": "waning-pink-flowers",
+          "name": "Pink house flowerbed",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "Behind the same pink house, in the middle of the pink flower bushes."
+        },
+        {
+          "id": "lake-leonida-island",
+          "name": "Lake Leonida island",
+          "county": "leonard-county",
+          "area": "North Leonard County",
+          "where": "In Lake Leonida, on the small round island near the north shore, next to an upturned boat."
+        },
+        {
+          "id": "barebone-wreck-rock",
+          "name": "By the shipwreck, on a rock",
+          "county": "leonard-county",
+          "area": "Richard Barebone State Park",
+          "where": "On the east shore by the shipwreck with plastic flamingos round it: a little north of the wreck, lying on a rock."
+        },
+        {
+          "id": "barebone-wreck-inside",
+          "name": "Inside the shipwreck",
+          "county": "leonard-county",
+          "area": "Richard Barebone State Park",
+          "where": "The same shipwreck, on the ground inside the wreck."
+        },
+        {
+          "id": "hardin-rock-hole-1",
+          "name": "Rock hole by the lighthouse (1 of 2)",
+          "county": "leonard-county",
+          "area": "Little Hardin Island",
+          "where": "South of the lighthouse on the north tip, in a small hole in the rocks by the water."
+        },
+        {
+          "id": "hardin-rock-hole-2",
+          "name": "Rock hole by the lighthouse (2 of 2)",
+          "county": "leonard-county",
+          "area": "Little Hardin Island",
+          "where": "Another rocky hole a little further north of the first."
+        },
+        {
+          "id": "kalaga-cycling-cave",
+          "name": "Cave under the cycling trail bridge",
+          "county": "lummox-county",
+          "area": "Mount Kalaga National Park",
+          "where": "Northwest of Mount Kalaga, where the Cycling Trail race starts. Drop off the south side of the bridge, swim into the cave and look in its northeast corner."
+        },
+        {
+          "id": "grayson-ledford-yard",
+          "name": "Front yard by Ledford",
+          "county": "lummox-county",
+          "area": "Grayson",
+          "where": "Just northeast of Ledford Motorcycle Workshop, in the front yard of a house."
+        },
+        {
+          "id": "moreau-junk-rock",
+          "name": "Junk yard by the river",
+          "county": "lummox-county",
+          "area": "Moreau",
+          "where": "Northeast of the 247 gas station in West Kalaga, on the north bank of the river in the area full of junk, lying on a rock."
+        },
+        {
+          "id": "moreau-junk-firepit",
+          "name": "Junk yard fire pit",
+          "county": "lummox-county",
+          "area": "Moreau",
+          "where": "In the same junk area: cross the train cars to the northwest and look by the fire pit."
+        },
+        {
+          "id": "moreau-ranger-shore",
+          "name": "Shore by the ranger station",
+          "county": "lummox-county",
+          "area": "Moreau",
+          "where": "East of the Buck Creek Country Store gas station, on the shore east of the ranger station, with other plastic flamingos."
+        },
+        {
+          "id": "attaway-cave-1",
+          "name": "Island cave (1 of 2)",
+          "county": "lummox-county",
+          "area": "Saint Attaway Islands",
+          "where": "Northeast of the Buck Creek Country Store, on the southern island: a cave on the west side, by the sand, is full of plastic flamingos. The first real one is just inside."
+        },
+        {
+          "id": "attaway-cave-2",
+          "name": "Island cave (2 of 2)",
+          "county": "lummox-county",
+          "area": "Saint Attaway Islands",
+          "where": "Deeper in the same cave, possibly under a few of the plastic ones."
+        },
+        {
+          "id": "bonanza-pier-rocks",
+          "name": "Rocks by the pier",
+          "county": "lummox-county",
+          "area": "Bonanza",
+          "where": "Northwest of town, on the rocks by the pier across from the robbery spot, among other plastic flamingos."
+        },
+        {
+          "id": "bonanza-south-islet",
+          "name": "South islet",
+          "county": "lummox-county",
+          "area": "Bonanza",
+          "where": "Southwest of town, on the west tip of a small island at the southern edge of the county, away from the other plastic flamingos."
+        },
+        {
+          "id": "meerwunder-1",
+          "name": "Wreck of the Meerwunder (1 of 5)",
+          "county": "lummox-county",
+          "area": "Featherstone Islands",
+          "where": "On the east side of the stranded Meerwunder, on the ground beside a long metal arm. Five flamingos are round the wreck."
+        },
+        {
+          "id": "meerwunder-2",
+          "name": "Wreck of the Meerwunder (2 of 5)",
+          "county": "lummox-county",
+          "area": "Featherstone Islands",
+          "where": "A little west of the first, standing on top of a container."
+        },
+        {
+          "id": "meerwunder-3",
+          "name": "Wreck of the Meerwunder (3 of 5)",
+          "county": "lummox-county",
+          "area": "Featherstone Islands",
+          "where": "Between two containers that sit side by side, partly in the water."
+        },
+        {
+          "id": "meerwunder-4",
+          "name": "Wreck of the Meerwunder (4 of 5)",
+          "county": "lummox-county",
+          "area": "Featherstone Islands",
+          "where": "On the beach west of the containers. Two flamingos stand here; this is the first."
+        },
+        {
+          "id": "meerwunder-5",
+          "name": "Wreck of the Meerwunder (5 of 5)",
+          "county": "lummox-county",
+          "area": "Featherstone Islands",
+          "where": "The second flamingo on the beach west of the containers."
+        },
+        {
+          "id": "featherstone-north-south",
+          "name": "Northern island, south beach",
+          "county": "lummox-county",
+          "area": "Featherstone Islands",
+          "where": "On the south beach of the northern Featherstone island."
+        },
+        {
+          "id": "featherstone-north-se",
+          "name": "Northern island, southeast shore",
+          "county": "lummox-county",
+          "area": "Featherstone Islands",
+          "where": "On the southeast shore of the northern Featherstone island."
+        },
+        {
+          "id": "featherstone-north-point",
+          "name": "Northern island, north point",
+          "county": "lummox-county",
+          "area": "Featherstone Islands",
+          "where": "On the beach at the northernmost tip of the northern Featherstone island."
         }
       ],
       "sources": [
@@ -4643,6 +5416,30 @@
           "label": "PowerPyx: All Cocaine Flamingo Locations (WIP, modified Nov 30)",
           "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
           "note": "Read Dec 1, 2026: 38 of 125 listed (37 Mariana, 1 Vice City). 15 rows added in our own words: mzas-shack, mzas-beach, corsair-swamp, gullet-water, gullet-box, grassrivers-cave, watson-pit, watson-deck, watson-flags, capri-shops, capri-bridge, capri-painted-house, belpoint-lighthouse, belpoint-boat, belpoint-north-dock. The rest match rows we had. Not added: PowerPyx's two Key Lento spots west of Nifty Threads (birdbath) and east of The Rusty Anchor (by the road), which may be our kl-garden-fence / kl-hydrant rows; its Watson Bay north-side 'shabby house' and 'small white house deck', one of which may be watson-north-garden; its repeated north-dock entry (counted once)."
+        },
+        {
+          "label": "PowerPyx: All Cocaine Flamingo Locations (complete)",
+          "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+          "note": "Published Dec 1, 2026 13:00, modified 16:35 UTC, read Dec 2: all 125 by County > Area with a spot each (Mariana 37, 'Vice-Dale County' 39 = whole city, Kelly 19, Leonard 13, Lummox 17); 100 needed for 100%; no map icons; Focus highlights the real ones; none missable. Read three times in parts; the descriptions matched each time. Our list follows PowerPyx's order. City areas follow counties.json; Rialto Islands = Vespucci Island; Draper Island now holds pg-rubbish-island. Five pairs share one description on PowerPyx (36/37, 48/49, 99/100, 107/108 near-same, 121/122): two flamingos at that spot. Matching to older rows: Hauk's Goose Key shed and pool (his map shows the broken old bridge) = PowerPyx #3/#4 at Mile Zero Air Station, so mzas-shack/mzas-beach were folded into goose-key-shed/goose-key-pool (ticks moved in site.js MOVED); cottonmouth-sandbar (GTADB + GTA6Bugs) = #12, the only flamingo near Cottonmouth Lake, folded into grassrivers-burned-houses. Key Lento has exactly five on PowerPyx and we had five: landmarks added only where the pairing is clear (Wonder Whale for kl-decorated-house and kl-rocks). Watson Bay north side: watson-north-garden kept as one of #19/#20, the other added. Featherstone north island rows kept for #123-125 (three and three). Meerwunder rows renumbered to PowerPyx's five. Left out: 'The Thirsty Wolf' as the landmark for #92 (our route puts that bar in Belville), the bikers' gang name at #94. Trusted source."
+        }
+      ],
+      "updated": "2026-12-02",
+      "faq": [
+        {
+          "q": "How many Cocaine Flamingos are there in GTA 6?",
+          "a": "125: 37 in Mariana County, 19 in Kelly County, 17 in Lummox County, 13 in Leonard County and 39 across Vice City, Vice Beach and Vice-Dale. They are all on this page, grouped by county."
+        },
+        {
+          "q": "How many Cocaine Flamingos do you need for 100%?",
+          "a": "Any 100 of the 125. Destroying 50 also unlocks the **Inflatable Flamingo** spawn cheat. Your count is under Progress, Collections, Exploration, Cocaine Flamingos."
+        },
+        {
+          "q": "How do you tell a Cocaine Flamingo from a plastic one?",
+          "a": "Many spots have the real one standing among plastic decoys. Use **Focus** (L3 + R3 while you're not aiming) to highlight the real ones, then shoot it and pick up the parcel."
+        },
+        {
+          "q": "Can you miss any Cocaine Flamingos?",
+          "a": "No. They stay in the open world, so you can find them at any point, including after the story. They have no map icon, so tick them off here as you go."
         }
       ]
     },

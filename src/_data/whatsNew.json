@@ -1,13 +1,22 @@
 [
   {
+    "date": "2026-12-02",
+    "tag": "Collectibles",
+    "title": "All 125 Cocaine Flamingos",
+    "text": "Every flamingo in all seven counties with a checklist that saves, plus the full Los Santos Corkers card set and a Standout counter for each vehicle style.",
+    "url": "/collectibles/cocaine-flamingos/",
+    "img": "/assets/img/full/leonida-keys-02.webp",
+    "pos": "45% 50%",
+    "cta": "See the flamingos"
+  },
+  {
     "date": "2026-12-01",
     "tag": "Collectibles",
     "title": "Four more card sets in full",
     "text": "All 120 Jack of Hearts, Vice City Manatees, Vice City Narcos and Legends of Ratface cards, plus 15 new flamingo spots in Mariana County.",
     "url": "/collectibles/collectible-cards/jack-of-hearts/",
     "img": "/assets/img/full/vice-city-12.webp",
-    "pos": "50% 75%",
-    "cta": "See the card sets"
+    "pos": "50% 75%"
   },
   {
     "date": "2026-11-30",
@@ -70,15 +79,6 @@
     "text": "All six of Yasmani's jobs in order, from payday loans and the Gold Blammer to bank safes and the security van, with payouts, a tracker and the one ordering trap.",
     "url": "/guides/side-contacts/#yasmani-jobs",
     "img": "/assets/img/full/art-jl-robbery.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-11-26",
-    "tag": "Side jobs",
-    "title": "Randy's car jobs and Kenton's last dive",
-    "text": "Randy's four jobs after the wish list with payouts and a tracker, when Advanced Tracker cars can be registered, Kenton's check-in and final job, and a new reward garage.",
-    "url": "/guides/side-contacts/#randy-jobs",
-    "img": "/assets/img/full/act-scuba.webp",
     "pos": "50% 50%"
   }
 ]

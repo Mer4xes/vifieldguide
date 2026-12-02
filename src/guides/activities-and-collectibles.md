@@ -82,7 +82,7 @@ You can meditate more than once, and Jason and Lucia can both meditate at the sa
 
 <h2 id="collectible-cards">Collectible cards</h2>
 
-There are **480 cards** in **18 sets**, hidden around the map. The sets are themed, including sports teams like the **Vice City Flamingos** (24 cards). **Don't Touch My Deck** needs 3 complete sets; the 100% checklist needs 15. Completing the Vice City Flamingos set also unlocks the **Bubblegum** cheat; [all 24 Flamingos cards are mapped](/collectibles/collectible-cards/vice-city-flamingos/), and so are [all 36 Right Wing: America's Hero cards](/collectibles/collectible-cards/right-wing/), the [Jack of Hearts Dancers](/collectibles/collectible-cards/jack-of-hearts/) (36), [Vice City Manatees](/collectibles/collectible-cards/vice-city-manatees/) (24) and [Vice City Narcos](/collectibles/collectible-cards/vice-city-narcos/) (24).
+There are **480 cards** in **18 sets**, hidden around the map. The sets are themed, including sports teams like the **Vice City Flamingos** (24 cards). **Don't Touch My Deck** needs 3 complete sets; the 100% checklist needs 15. Completing the Vice City Flamingos set also unlocks the **Bubblegum** cheat; [all 24 Flamingos cards are mapped](/collectibles/collectible-cards/vice-city-flamingos/), and so are [all 36 Right Wing: America's Hero cards](/collectibles/collectible-cards/right-wing/), the [Jack of Hearts Dancers](/collectibles/collectible-cards/jack-of-hearts/) (36), [Vice City Manatees](/collectibles/collectible-cards/vice-city-manatees/) (24) [Vice City Narcos](/collectibles/collectible-cards/vice-city-narcos/) (24), [The Legends of Ratface](/collectibles/collectible-cards/ratface/) (36) and [Los Santos Corkers](/collectibles/collectible-cards/los-santos-corkers/) (24).
 
 <h2 id="waink">WAiNK scans</h2>
 
@@ -112,7 +112,7 @@ There are **397 stunts** of four kinds: 130 stunt jumps, 202 under the bridge, 4
 
 <h2 id="cocaine-flamingos">Cocaine Flamingos</h2>
 
-Pink flamingo ornaments placed around the map. Shoot one and it drops a parcel of cocaine you can sell to a fence. There are **125**; the 100% checklist wants 100 of them, and 50 unlock the **Inflatable Flamingo** spawn cheat.
+Pink flamingo ornaments placed around the map. Shoot one and it drops a parcel of cocaine you can sell to a fence. There are **125**; the 100% checklist wants 100 of them, and 50 unlock the **Inflatable Flamingo** spawn cheat. They have no map icon, and many stand among plastic decoys, so use Focus to spot the real one. [All 125 are mapped](/collectibles/cocaine-flamingos/), county by county, with a checklist that saves.
 
 <h2 id="underwater">Diving and underwater discoveries</h2>
 
