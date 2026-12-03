@@ -5,7 +5,7 @@ protagonist: jason
 giver: Donnie
 unlocks: "Donnie's trailer drop (fence)"
 summary: One of Donnie's packages has gone missing from the riverbank. Find out who took it and bring it back to his trailer.
-updated: 2026-11-18
+updated: 2026-12-03
 objectives:
   - Go to the riverbank and look for the package
   - Take the boat down the river
@@ -17,13 +17,14 @@ rewards:
 sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-clean-up-after-donnie-donnies-drop-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "VGC", url: "https://www.videogameschronicle.com/guide/gta-6-clean-up-after-donnie-mission-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
+  - { label: "Hauk's own play", url: "", note: "Dec 3, 2026, new save: the package marker is southwest of Boone Speedway in Greelands (Hamlet); activities can't be started while carrying it; delivering the bag brings up the WAiNK notification for the Badger R&D Tower." }
 ---
 
 Donnie calls with a job: a drop he was expecting is not where it should be. This one ends in a gunfight you can't sneak past.
 
 ## Find the package
 
-Go to the marker by the river. The package is gone. Look around at the water's edge and examine what is left of it.
+Go to the marker by the river, southwest of Boone Speedway in the Greelands area of Hamlet. The package is gone. Look around at the water's edge and examine what is left of it.
 
 ## Down the river
 
@@ -41,4 +42,8 @@ Go inside the shack and pick up the package. More Kingfishers turn up by boat; t
 
 Take the package to Donnie's trailer in Key Lento and leave it in the box behind it.
 
+> **Note:** Activities like races can't be started while you have the package, so deliver it before you do anything else around Hamlet.
+
 > **Tip:** The drop behind Donnie's trailer stays open after this mission as a fence. Bring narcotics you find there to sell them. It is one of the better early ways to make money.
+
+> **Tip:** Dropping the bag off brings up a WAiNK prompt for the Badger R&D Tower across the road, and a collectible card waits at the top of that tower. Both are under *While you're here* on the [100% route](/guides/100-percent-route/).
