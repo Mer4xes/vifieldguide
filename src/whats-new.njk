@@ -1,0 +1,55 @@
+---
+layout: layouts/base.njk
+title: What's New
+permalink: /whats-new/
+seoTitle: "What's New in The VI Field Guide: GTA 6 Guide Changelog"
+description: "Every bigger change to The VI Field Guide in one place: new GTA 6 guides, new 100% route features, full collectible sets and new tools, newest first."
+updated: 2026-12-03
+---
+{%- set log = changelog.entries -%}
+<header class="mast" style="--glow:var(--cyan)">
+  <div class="wrap">
+    <p class="kicker">Changelog</p>
+    <h1>What's New</h1>
+    <p class="tagline">The bigger changes to the guide, newest first: new guides and tools, new features on the 100% route, and collectible sets that are now complete. Small fixes inside a walkthrough aren't listed.</p>
+  </div>
+</header>
+<section class="sec">
+  <div class="wrap cl">
+    <div class="filters cl-filter" role="group" aria-label="Show">
+      <button type="button" class="fchip is-on" aria-pressed="true" data-cl="">All <span>{{ log.length }}</span></button>
+      {%- for k, label in changelog.kinds %}
+      {%- set n = (log | where("kind", k)).length %}
+      {%- if n %}<button type="button" class="fchip" aria-pressed="false" data-cl="{{ k }}">{{ label }} <span>{{ n }}</span></button>{% endif %}
+      {%- endfor %}
+    </div>
+    {%- for day in log | groupBy("date") %}
+    <div class="cl-day" data-cl-day>
+      <h2 class="cl-date" id="d-{{ day.key }}"><time datetime="{{ day.key }}">{{ day.key | niceDate }}</time></h2>
+      <ul class="cl-list">
+        {%- for e in day.items %}
+        <li class="cl-item k-{{ e.kind }}" data-kind="{{ e.kind }}">
+          <span class="cl-kind">{{ changelog.kinds[e.kind] }}</span>
+          <h3><a href="{{ e.url }}">{{ e.title }}</a></h3>
+          <p>{{ e.text }}</p>
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endfor %}
+    <p class="cl-foot">Want to know when a single page changed? Each guide shows its own "Updated" date, and the <a href="/feed.xml">feed</a> lists recently updated pages.</p>
+  </div>
+</section>
+<script>
+(function(){
+  var bs=document.querySelectorAll('.cl-filter [data-cl]');
+  bs.forEach(function(b){b.addEventListener('click',function(){
+    var k=b.getAttribute('data-cl');
+    bs.forEach(function(x){x.classList.toggle('is-on',x===b);x.setAttribute('aria-pressed',x===b);});
+    document.querySelectorAll('.cl-item').forEach(function(li){li.hidden=!!k&&li.dataset.kind!==k;});
+    document.querySelectorAll('[data-cl-day]').forEach(function(d){d.hidden=!d.querySelector('.cl-item:not([hidden])');});
+  });});
+  var h=location.hash.slice(1);
+  bs.forEach(function(b){if(h&&b.getAttribute('data-cl')===h)b.click();});
+})();
+</script>

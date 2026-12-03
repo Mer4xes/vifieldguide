@@ -1,0 +1,230 @@
+{
+  "kinds": {
+    "route": "100% route",
+    "guide": "New guide",
+    "walkthrough": "Walkthrough",
+    "collectibles": "Collectibles",
+    "tools": "Tools",
+    "update": "Game update",
+    "site": "Site"
+  },
+  "entries": [
+    {
+      "date": "2026-12-03",
+      "kind": "route",
+      "title": "Move rows to free roam",
+      "text": "Not in the mood for a side job or challenge right now? Every row in a chapter that isn't a mission, a limited item or a save point now has a \"Later: move to free roam\" button. It moves to a \"Moved here by you\" group at the top of Free roam, with its nearby collectibles, and \"Back to Chapter N\" puts it back. Saved in your browser and in your progress code.",
+      "url": "/guides/100-percent-route/"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "route",
+      "title": "Route fixes from a fresh 100% save",
+      "text": "Steal the Scooter now sits after Shirley's errands (it opens later), Lucia's clothes errand is marked as time-limited, and the Chapter 1 money advice says how much Family Savings counts. Plus fishing spots, fitness levels and a dozen smaller timing fixes.",
+      "url": "/guides/100-percent-route/"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "collectibles",
+      "title": "One tick for every copy",
+      "text": "Magazines, books and cards that can be picked up in more than one place now share a tick: tick one copy and every other spot with the same title is ticked too, on every page.",
+      "url": "/collectibles/"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "guide",
+      "title": "Kitty Litter labs: 18 on the tracker",
+      "text": "Five more labs, how many you need for Spin On This, what each lab pays and Tyrone's reward at the end.",
+      "url": "/guides/side-contacts/#kitty-litter-labs"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "collectibles",
+      "title": "All 125 Cocaine Flamingos",
+      "text": "Every flamingo in all seven counties with a checklist, plus the full Los Santos Corkers card set and a counter for each Standout vehicle style.",
+      "url": "/collectibles/cocaine-flamingos/"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "collectibles",
+      "title": "Four more card sets in full",
+      "text": "Jack of Hearts, Vice City Manatees, Vice City Narcos and The Legends of Ratface, each with its own set page in list order.",
+      "url": "/collectibles/collectible-cards/"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "route",
+      "title": "Hide done clears empty groups",
+      "text": "With \"Hide done\" on, a group whose rows are all ticked now disappears together with its heading, so the route only shows what's left.",
+      "url": "/guides/100-percent-route/"
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "update",
+      "title": "Update 01.003.000 patch notes",
+      "text": "The second post-launch patch in plain words, with the headline fixes up front and the rest in expandable lists. New patches now get a banner on the home page.",
+      "url": "/guides/patch-notes/"
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "collectibles",
+      "title": "Yellow boxes are random loot",
+      "text": "Card lists now show only cards that lie in the same spot for everyone. Yellow boxes hand out a random mix of cards, jewelry and cash, and every collectibles page says so at the top.",
+      "url": "/collectibles/"
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "collectibles",
+      "title": "Right Wing set, all magazine titles, meteorites",
+      "text": "All 36 Right Wing cards with a set page, every magazine title with a spot that stays available, and a new meteorites list.",
+      "url": "/collectibles/"
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "site",
+      "title": "Notice when the guide has changed",
+      "text": "If the guide is updated while you have a page open, a bar offers to refresh, so you never follow an old version.",
+      "url": "/"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "route",
+      "title": "\"While you're here\" collectibles",
+      "text": "Route rows now list the collectibles found where a job starts or ends, with shared ticks. Basketball challenges and Vehicle Modder moved into Chapter 1, with tips on what to spend your first cash on.",
+      "url": "/guides/100-percent-route/"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "site",
+      "title": "Comments on every page",
+      "text": "Spotted a mistake or have a tip? There is a comment box at the bottom of every page. Comments show once they have been read and approved.",
+      "url": "/about/"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "guide",
+      "title": "All 15 Target Decks and Ahol Street Art",
+      "text": "Bret's hunting decks with every animal, area, rifle and payout, and all 112 Ahol Street Art scans in a checklist by area.",
+      "url": "/guides/fishing-and-hunting/#target-decks"
+    },
+    {
+      "date": "2026-11-28",
+      "kind": "guide",
+      "title": "Yasmani's robbery jobs, start to finish",
+      "text": "All of Yasmani's tips in order, from ATMs and payday loans to bank safes and the security van, with payouts and a tracker.",
+      "url": "/guides/side-contacts/#yasmani-jobs"
+    },
+    {
+      "date": "2026-11-27",
+      "kind": "collectibles",
+      "title": "Our own photos for collectibles",
+      "text": "Collectibles we have found ourselves now show up to three in-game shots: the map pin, where it lies and a close-up. The Keys are first.",
+      "url": "/collectibles/"
+    },
+    {
+      "date": "2026-11-27",
+      "kind": "tools",
+      "title": "A checklist page per vehicle class",
+      "text": "Every vehicle class has its own page with a tick list that shares progress with the main vehicle list.",
+      "url": "/vehicles/"
+    },
+    {
+      "date": "2026-11-26",
+      "kind": "route",
+      "title": "Route bar: Next up, Hide done, progress per part",
+      "text": "A sticky bar on the 100% route jumps to the next open row, hides what's done and shows how far you are in each part.",
+      "url": "/guides/100-percent-route/"
+    },
+    {
+      "date": "2026-11-26",
+      "kind": "walkthrough",
+      "title": "Chapter overview pages",
+      "text": "One page per chapter with who you play, where you live, what opens up, what can be missed and what to finish before you move on.",
+      "url": "/walkthrough/chapter-1/"
+    },
+    {
+      "date": "2026-11-26",
+      "kind": "guide",
+      "title": "Beginner tips, fitness, vehicles and weapons",
+      "text": "A real beginner's guide, a stats and fitness guide, and checklists for vehicles and weapons.",
+      "url": "/guides/beginner-tips/"
+    },
+    {
+      "date": "2026-11-26",
+      "kind": "tools",
+      "title": "Move your progress to another device",
+      "text": "Copy all your ticks as one code and paste it on another phone or computer.",
+      "url": "/progress/"
+    },
+    {
+      "date": "2026-11-25",
+      "kind": "guide",
+      "title": "Optional missions, unique weapons, aliens",
+      "text": "Every optional job between story missions in the order they open, the gold weapon variants we can place, the alien secret and Wyman's classic cars.",
+      "url": "/guides/optional-jobs/"
+    },
+    {
+      "date": "2026-11-24",
+      "kind": "guide",
+      "title": "Garages and a full shop finder",
+      "text": "Every garage you can buy or earn, and clothing, shoe, salon, tattoo, gas station, electronics and bar locations by county.",
+      "url": "/guides/garages/"
+    },
+    {
+      "date": "2026-11-23",
+      "kind": "walkthrough",
+      "title": "Every story mission has a page",
+      "text": "The walkthrough now covers the whole story, start to finish, with spoilers kept in closed blocks.",
+      "url": "/walkthrough/"
+    },
+    {
+      "date": "2026-11-23",
+      "kind": "guide",
+      "title": "Robberies, races, cars, fishing and patch notes",
+      "text": "Five new guides with tick lists: every robbery with payouts, races and ranges, cars and trackers, fishing and hunting, and the patch notes page.",
+      "url": "/guides/robberies/"
+    },
+    {
+      "date": "2026-11-23",
+      "kind": "site",
+      "title": "Rate any page",
+      "text": "A \"Was this page helpful?\" band on every page, so we can see what needs work.",
+      "url": "/about/"
+    },
+    {
+      "date": "2026-11-22",
+      "kind": "guide",
+      "title": "Stunts, equipment and a page per trophy",
+      "text": "All stunts by kind with tick lists, every piece of equipment and what it opens, and a page for each open-world trophy.",
+      "url": "/guides/stunts/"
+    },
+    {
+      "date": "2026-11-21",
+      "kind": "guide",
+      "title": "Cheats, gang operations and shops",
+      "text": "All cheats with their unlocks, every gang operation, and Ammu-Nation, mod shop, Pay 'n' Spray and car wash locations. Plus a contact form.",
+      "url": "/guides/cheats/"
+    },
+    {
+      "date": "2026-11-20",
+      "kind": "guide",
+      "title": "Money, missables and collectibles by area",
+      "text": "A money guide by chapter, everything you can miss, mission rewards, and collectible checklists for each county.",
+      "url": "/guides/missables/"
+    },
+    {
+      "date": "2026-11-19",
+      "kind": "route",
+      "title": "The 100% route",
+      "text": "One list with the whole game in order: missions, side jobs, challenges, collectibles and missables, chapter by chapter.",
+      "url": "/guides/100-percent-route/"
+    },
+    {
+      "date": "2026-11-18",
+      "kind": "site",
+      "title": "Launch day",
+      "text": "The walkthrough mission list, the trophy list, the 100% checklist, the collection tracker and site search went live with the game.",
+      "url": "/walkthrough/"
+    }
+  ]
+}

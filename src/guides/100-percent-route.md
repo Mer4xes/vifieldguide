@@ -69,6 +69,7 @@ This is the whole game as one list. Missions are in story order, and around them
 <li>Every row has a tag on the right: <span class="rt rt-mission">Mission</span> story mission, <span class="rt rt-limited">Limited</span> can be lost at a cut-off the row names, <span class="rt">Side job</span> optional job, <span class="rt rt-challenge">Challenge</span> a checklist challenge, <span class="rt">Collect</span> a county's collectibles, <span class="rt rt-trophy">Trophy</span> a trophy to aim for, <span class="rt">Save</span> make a manual save here, <span class="rt">Heads-up</span> a note worth reading at that point.</li>
 <li><b>Only the Limited rows are urgent.</b> Everything else can wait until free roam after the credits if you would rather play the story first. <b>Later: move to free roam</b> under a row puts it at the top of Free roam for you (in this browser), and <b>Back to</b> returns it.</li>
 <li>Open a <b>county row</b> to see its collectibles; "While you're here" lists the ones near where a job starts or ends. Ticks are shared with the collectible pages.</li>
+<li>New features and bigger changes to the route are listed under <a href="/whats-new/#route">What's new</a>.</li>
 </ul>
 </div>
 
