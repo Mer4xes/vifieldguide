@@ -1543,3 +1543,11 @@ html.hide-ahead .mrow.chm:not(.is-done):not(.is-next) .chm-sum{filter:blur(6px)}
 .route-legend li b{color:var(--text,inherit)}
 .route-legend .rt{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);border:1px solid var(--line);border-radius:6px;padding:1px 6px;white-space:nowrap}
 .route-legend .rt-mission{color:var(--pink)}.route-legend .rt-limited{color:var(--gold)}.route-legend .rt-challenge{color:var(--cyan)}.route-legend .rt-trophy{color:var(--violet)}
+
+/* 100% route: "Later" moves a row to free roam in this browser (Dec 3) */
+.track li > .rmove{display:block;margin:-8px 15px 10px 49px;padding:0;background:none;border:0;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);cursor:pointer;text-align:left}
+.track li > .rmove:hover,.track li > .rmove:focus-visible{color:var(--cyan)}
+.track li.is-moved > .rmove{color:var(--cyan)}
+.route-moved-h span{font-weight:400;letter-spacing:.04em;text-transform:none;margin-left:6px}
+.route-moved{border-color:rgba(39,226,212,.35)}
+@media (max-width:520px){.track li > .rmove{margin:-6px 10px 9px 42px}}

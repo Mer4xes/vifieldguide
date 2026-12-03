@@ -784,6 +784,74 @@ document.addEventListener("click", (e) => {
   });
 })();
 
+// 100% route: "Later" (Hauk, Dec 3). Rows in the chapters that aren't missions, Limited or Save rows get a
+// button that moves them (with their "While you're here" list) to a "Moved here by you" group at the top of
+// Free roam, in this browser only; "Back to Chapter N" puts them back. Stored as { tickKey: 1 } in vfg.moved.v1.
+(() => {
+  const free = document.getElementById("free-roam");
+  if (!free || !document.querySelector(".route-bar")) return;
+  const K = "vfg.moved.v1";
+  let moved = {};
+  try { moved = JSON.parse(localStorage.getItem(K) || "{}") || {}; } catch (e) {}
+  const save = () => { try { localStorage.setItem(K, JSON.stringify(moved)); } catch (e) {} };
+  const before = (a, b) => !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
+  const groups = [...document.querySelectorAll(".pnr.route")].filter((g) => before(g, free));
+  const heads = [...document.querySelectorAll("h2[id]")];
+  const h = document.createElement("p");
+  h.className = "route-h route-moved-h";
+  h.innerHTML = "Moved here by you <span>only in this browser</span>";
+  const box = document.createElement("div");
+  box.className = "pnr route route-moved";
+  const ul = document.createElement("ul");
+  ul.className = "track";
+  box.appendChild(ul);
+  let at = free.nextElementSibling;
+  while (at && !at.classList.contains("route-h") && !at.classList.contains("pnr")) at = at.nextElementSibling;
+  free.parentNode.insertBefore(h, at);
+  free.parentNode.insertBefore(box, at);
+  const rows = {};
+  groups.forEach((g) => [...g.querySelectorAll(":scope > ul > li[data-track-row]")].forEach((li) => {
+    if (li.querySelector(".rt-mission, .rt-limited, .rt-save")) return;
+    const input = li.querySelector(":scope > label > input[data-track]");
+    if (!input) return;
+    const k = input.getAttribute("data-track");
+    const head = heads.filter((x) => before(x, li)).pop();
+    const near = li.nextElementSibling && li.nextElementSibling.classList.contains("rnear") ? li.nextElementSibling : null;
+    const mark = document.createComment("route row");
+    li.parentNode.insertBefore(mark, li);
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "rmove";
+    li.appendChild(btn);
+    rows[k] = { li, near, mark, btn, back: head ? head.textContent.split(":")[0] : "its chapter" };
+    btn.addEventListener("click", () => {
+      if (moved[k]) delete moved[k]; else moved[k] = 1;
+      save(); place(k); tidy();
+      document.dispatchEvent(new CustomEvent("vfg:route-moved"));
+    });
+  }));
+  const place = (k) => {
+    const r = rows[k], out = !!moved[k];
+    if (out) { ul.appendChild(r.li); if (r.near) ul.appendChild(r.near); }
+    else { r.mark.parentNode.insertBefore(r.li, r.mark.nextSibling); if (r.near) r.li.parentNode.insertBefore(r.near, r.li.nextSibling); }
+    r.btn.textContent = out ? "↑ Back to " + r.back : "Later: move to free roam ↓";
+    r.btn.setAttribute("aria-label", (out ? "Move back to " + r.back : "Move to free roam") + ": " + r.li.querySelector(".txt").textContent.trim().slice(0, 80));
+    r.li.classList.toggle("is-moved", out);
+  };
+  // A box that has given all its rows away is hidden with its heading; the moved group shows only when it has rows.
+  const tidy = () => {
+    groups.forEach((g) => {
+      const empty = !g.querySelector(":scope > ul > li");
+      g.hidden = empty;
+      const hd = g.previousElementSibling;
+      if (hd && hd.classList.contains("route-h")) hd.hidden = empty;
+    });
+    h.hidden = box.hidden = !ul.children.length;
+  };
+  Object.keys(rows).forEach(place);
+  tidy();
+})();
+
 // 100% route: sticky bar with progress per part, "Next up" and "Hide done".
 (() => {
   const bar = document.querySelector(".route-bar");
@@ -791,13 +859,17 @@ document.addEventListener("click", (e) => {
   const K = "vfg.route.v1";
   const chips = [...bar.querySelectorAll("a[href^='#']")];
   const ids = chips.map((c) => c.getAttribute("href").slice(1));
-  const nodes = [...document.querySelectorAll("h2[id], input[data-track]:not([data-route-dup])")];
-  const parts = {};
-  let cur = null;
-  nodes.forEach((n) => {
-    if (n.tagName === "H2") cur = ids.includes(n.id) ? (parts[n.id] = []) : null;
-    else if (cur) cur.push(n);
-  });
+  // Rows can move between parts ("Later"), so the parts are read from the page again before each paint.
+  let parts = {};
+  const collect = () => {
+    parts = {};
+    let cur = null;
+    document.querySelectorAll("h2[id], input[data-track]:not([data-route-dup])").forEach((n) => {
+      if (n.tagName === "H2") cur = ids.includes(n.id) ? (parts[n.id] = []) : null;
+      else if (cur) cur.push(n);
+    });
+  };
+  collect();
   // A group (one box of rows) is cleared when every row in it is ticked or its card box is opened;
   // with "Hide done" on, the CSS then hides the box and its heading instead of leaving an empty frame.
   const groups = [...document.querySelectorAll(".pnr.route")];
@@ -812,7 +884,7 @@ document.addEventListener("click", (e) => {
     const h = g.previousElementSibling;
     if (h && h.classList.contains("route-h")) h.classList.toggle("is-cleared", cleared);
   });
-  const paint = () => chips.forEach((c) => {
+  const paint = () => collect() || chips.forEach((c) => {
     const boxes = parts[c.getAttribute("href").slice(1)] || [];
     const done = boxes.filter((b) => b.checked || b.closest(".is-boxed")).length;
     c.querySelector("i").textContent = done + "/" + boxes.length;
@@ -841,6 +913,7 @@ document.addEventListener("click", (e) => {
     setTimeout(() => row.classList.remove("is-flash"), 1600);
   });
   document.addEventListener("change", () => setTimeout(paint, 0));
+  document.addEventListener("vfg:route-moved", () => setTimeout(paint, 0));
   window.addEventListener("pageshow", () => setTimeout(paint, 0));
   window.addEventListener("storage", () => setTimeout(paint, 0));
   document.addEventListener("DOMContentLoaded", paint);
@@ -938,7 +1011,7 @@ document.addEventListener("click", (e) => {
 (() => {
   const box = document.querySelector("[data-xfer]");
   if (!box) return;
-  const KEYS = ["vfg.progress.v1", "vfg.counts.v1", "vfg.prefs.v1", "vfg.route.v1", "vfg.boxes.v1"];
+  const KEYS = ["vfg.progress.v1", "vfg.counts.v1", "vfg.prefs.v1", "vfg.route.v1", "vfg.boxes.v1", "vfg.moved.v1"];
   const out = box.querySelector("[data-xfer-out]"), inp = box.querySelector("[data-xfer-in]");
   const msg = box.querySelector("[data-xfer-msg]"), sum = box.querySelector("[data-xfer-sum]");
   const get = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
@@ -981,6 +1054,10 @@ document.addEventListener("click", (e) => {
       const picks = obj(KEYS[4]), tp = JSON.parse(data[KEYS[4]] || "{}");
       Object.keys(tp).forEach((k) => { if (!picks[k]) picks[k] = tp[k]; });
       localStorage.setItem(KEYS[4], JSON.stringify(picks));
+      // Route rows moved to free roam: keep this device's choices, add the other device's.
+      const mv = obj(KEYS[5]), tm = JSON.parse(data[KEYS[5]] || "{}");
+      Object.keys(tm).forEach((k) => { if (tm[k]) mv[k] = 1; });
+      localStorage.setItem(KEYS[5], JSON.stringify(mv));
       inp.value = "";
       build();
       say("Done. " + added + " new tick" + (added === 1 ? "" : "s") + " added to this device.");
@@ -1021,6 +1098,7 @@ document.addEventListener("click", (e) => {
       localStorage.setItem("vfg.prefs.v1", JSON.stringify(prefs));
       if (d["vfg.route.v1"] != null && localStorage.getItem("vfg.route.v1") == null) localStorage.setItem("vfg.route.v1", d["vfg.route.v1"]);
       if (d["vfg.boxes.v1"] != null && localStorage.getItem("vfg.boxes.v1") == null) localStorage.setItem("vfg.boxes.v1", d["vfg.boxes.v1"]);
+      if (d["vfg.moved.v1"] != null && localStorage.getItem("vfg.moved.v1") == null) localStorage.setItem("vfg.moved.v1", d["vfg.moved.v1"]);
       localStorage.setItem(DONE, String(Date.now()));
     } catch (e) { return; }
     if (added) location.reload();

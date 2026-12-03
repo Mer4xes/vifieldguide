@@ -10,7 +10,7 @@ eleventyExcludeFromCollections: true
 <script>
 (function () {
   if (location.hostname !== "www.vifieldguide.com" || window.parent === window) return;
-  var keys = ["vfg.progress.v1", "vfg.counts.v1", "vfg.prefs.v1", "vfg.route.v1", "vfg.boxes.v1"], data = {};
+  var keys = ["vfg.progress.v1", "vfg.counts.v1", "vfg.prefs.v1", "vfg.route.v1", "vfg.boxes.v1", "vfg.moved.v1"], data = {};
   try { keys.forEach(function (k) { var v = localStorage.getItem(k); if (v != null) data[k] = v; }); } catch (e) { data = null; }
   parent.postMessage({ vfgCarry: 1, data: data }, "https://vifieldguide.com");
 })();
