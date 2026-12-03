@@ -13,6 +13,7 @@ sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-gear-up-pick-up-another-gun-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "VGC", url: "https://www.videogameschronicle.com/guide/gta-6-gear-up-mission-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "Hauk's own play", url: "", note: "Dec 2, 2026, new save: the two guns and prices, the half-price attachment offer and its four prices." }
+  - { label: "Hauk's own play", url: "", note: "Dec 3, 2026, second save: the half-price attachment offer is for whichever of the two guns you buy, not only the shotgun." }
 ---
 
 A short mission that introduces shops and your first proper weapon. Nothing in it can be missed.
@@ -32,7 +33,7 @@ Talk to the clerk and pick a long gun from the counter. There are two to choose 
 
 The mission continues either way. Both count toward the 50 weapons for 100%, so the other one can wait until you have money to spare.
 
-> **Tip:** The clerk then offers the shotgun's attachments at half price: Brightour Tactical Lights $55, an 8 rounds magazine $55, Modified Choke Muzzles & Suppressors $80 and Stiff Tip Micro Optics $65. They're optional; the bigger magazine is the most useful of the four.
+> **Tip:** The clerk then offers a few attachments for the gun you picked at half price. For the Moreland 850 that's Brightour Tactical Lights $55, an 8 rounds magazine $55, Modified Choke Muzzles & Suppressors $80 and Stiff Tip Micro Optics $65. They're optional; the bigger magazine is the most useful of the four.
 
 ## Deal with the welcome party
 
