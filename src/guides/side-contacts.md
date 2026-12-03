@@ -115,6 +115,9 @@ faq:
   - q: "How do you unlock The Lone Rider in GTA 6?"
     a: "Finish Billy's last job, Hometown Heroes, in Chapter 3. Before it come Thrillbillies, Twist Wrist, Smash, Grab, Mall Rats (solo) and The Impaler."
 sources:
+  - label: "Hauk's own play"
+    url: ""
+    note: "Dec 2, 2026, new save: Kenton's first three dive sites weren't there right after Island Dreams and showed up the next in-game day."
   - label: "PowerPyx: Randy's Wish List Car Locations"
     url: "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough"
     note: "Read Nov 25, 2026 (published 20:55 UTC). Trusted. Starts after Clonin' Keys, Makin' GS; Map > Robberies > Randy's Wish List; Randy gives one location at a time, cars also spawn randomly; 16 cars listed (no total stated); fixed spots: Vitello Waning Sands mansion right garage (auto objective), Infernus Crosstown police lockup car park 7th floor, stair door code 5270 (auto objective), Windsor Drop/Paragon/Jubilee/RSX/Dubsta Bayside dealership west of Dynamix Fitness, Toros/Growler/Banshee Southside hexagonal showrooms (Banshee = Capitol Offense), Tempesta/Furia/Baller Rialto Islands driveways, Hellfire Capri hotel parking, Jugular Belville locked garage; gas station north of Randy's showroom to repair; damage lowers pay, condition bonus; questline continues with Dale Mamba. Per-car payouts ($3,150-$20,200) not used: Output Lag gives different figures."
@@ -612,7 +615,7 @@ The first wreck, **Nuestra Señora Del Ocio**, is part of Island Dreams: pick up
 {%- endfor %}
 </div>
 
-> **Note:** Kenton doesn't open all seven at once. The first three appear after Island Dreams. Clear them and he calls you to **check in with him**, which opens three more. The seventh opens after his job in Chapter 3.
+> **Note:** Kenton doesn't open all seven at once. The first three appear the in-game day after Island Dreams, not straight after it. Clear them and he calls you to **check in with him**, which opens three more. The seventh opens after his job in Chapter 3.
 
 > **Tip:** All seven are in Mariana County, so dive whatever is open in Chapter 1 while Key Lento is home. Kenton leaves the map when the chapter ends; when he's back later, carry on where you stopped.
 

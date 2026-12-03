@@ -137,7 +137,11 @@
        "m": 4
       },
       {
-       "m": 5
+       "m": 5,
+       "near": [
+        "waink-locations:sculpture-whale",
+        "collectible-cards:ratface-27"
+       ]
       },
       {
        "c": "criminal:mugging"
@@ -154,11 +158,6 @@
        "t": "**Get Shirley's Rum.** Optional, and only exists in Chapter 1."
       },
       {
-       "k": "shirley-scooter",
-       "tag": "limited",
-       "t": "**Steal the Scooter.** Optional, and only exists in Chapter 1."
-      },
-      {
        "m": 8
       },
       {
@@ -167,7 +166,7 @@
       {
        "k": "kenton-start",
        "tag": "side",
-       "t": "**Start Kenton's dives.** After Island Dreams he calls, then shows up under a green KR icon in Key Lento. All seven of his treasure sets are in Mariana County, so this is the time to dive. Three open first; clear them and he calls you to check in, which opens three more. The seventh waits until his Chapter 3 job. [The sets and their pieces](/guides/side-contacts/#kenton-treasure). He drops off the map after Chapter 1 and returns later.",
+       "t": "**Start Kenton's dives.** After Island Dreams he calls, then shows up under a green KR icon in Key Lento. All seven of his treasure sets are in Mariana County, so this is the time to dive. Three open first, the next in-game day rather than straight after the mission; clear them and he calls you to check in, which opens three more. The seventh waits until his Chapter 3 job. [The sets and their pieces](/guides/side-contacts/#kenton-treasure). He drops off the map after Chapter 1 and returns later.",
        "near": [
         "collectible-cards:panic-3"
        ]
@@ -182,7 +181,7 @@
       {
        "k": "console-ch1",
        "tag": "collect",
-       "t": "**Start the three games on the home TV:** Tenebrae Lux, Street Trash III and Time Jackers Rewind. Starting each one counts, and the console is out of reach in Chapter 2."
+       "t": "**Start the three games on the home TV:** Tenebrae Lux, Street Trash III and Time Jackers Rewind. The console only comes into play when Cal comes over in Feng Shui, where you play the first two; start Time Jackers Rewind on the same TV afterwards. Starting each one counts, and the console is out of reach in Chapter 2."
       },
       {
        "k": "cal-fishing",
@@ -195,7 +194,12 @@
       {
        "k": "ch1-errands",
        "tag": "side",
-       "t": "**Optional errands before Coming Home:** Pick up Groceries, Buy Flowers, Buy Lucia a Necklace, Get The Chop, Get Lucia's Clothes."
+       "t": "**Optional errands before Coming Home:** Pick up Groceries, Buy Flowers, Buy Lucia a Necklace, Get The Chop, Get Lucia's Clothes, plus the four repairs around Jason's house. Get Lucia's Clothes has an hourglass on the map: it's time-limited, and Andy is at the shop at night too."
+      },
+      {
+       "k": "shirley-scooter",
+       "tag": "limited",
+       "t": "**Steal the Scooter.** Optional, and only exists in Chapter 1. It doesn't open straight after Get Shirley's Rum: Shirley gets back in touch later, around the time of the Coming Home errands."
       }
      ]
     },
@@ -340,7 +344,7 @@
       {
        "k": "bank-ch1",
        "tag": "limited",
-       "t": "**Deposit your cash**, ideally at least $5,000 in Family Savings. Anything you carry is lost."
+       "t": "**Deposit your cash.** Put up to $5,000 in Family Savings: that's all the savings that carry over from Chapter 1. Pocket cash, BuckMe checking and the cash under the floorboards are lost. Spend what's left on guns, which you keep."
       },
       {
        "m": 20

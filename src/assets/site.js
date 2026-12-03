@@ -51,9 +51,27 @@
   var moved = false;
   for (var old in MOVED) if (state[old]) { state[MOVED[old]] = 1; delete state[old]; moved = true; }
   if (moved) write(KEY, state);
+  // One title, several spots (Hauk, Dec 3): window.VFG_SAME maps an extra spot's key to its main row's key
+  // (rows with "alt" in collectibles.json). Ticking any of them ticks the whole group, so nobody goes
+  // looking for a copy of something they've already read or picked up.
+  var SAME = window.VFG_SAME || {}, GROUP = {};
+  (function () {
+    var byMain = {}, a, m;
+    for (a in SAME) { m = SAME[a]; (byMain[m] = byMain[m] || [m]).push(a); }
+    for (m in byMain) byMain[m].forEach(function (k) { GROUP[k] = byMain[m]; });
+    var synced = false;
+    for (m in byMain) {
+      if (!byMain[m].some(function (k) { return state[k]; })) continue;
+      byMain[m].forEach(function (k) { if (!state[k]) { state[k] = 1; synced = true; } });
+    }
+    if (synced) write(KEY, state);
+  })();
+  function setKey(key, on) {
+    (GROUP[key] || [key]).forEach(function (k) { if (on) state[k] = 1; else delete state[k]; });
+  }
   var prefs = read(PREFS);
   // Lets other blocks (the yellow box picker) tick a key through the same state, so it is never overwritten.
-  window.vfgTick = function (key) { state[key] = 1; write(KEY, state); refresh(); };
+  window.vfgTick = function (key) { setKey(key, true); write(KEY, state); refresh(); };
 
   function countPrefix(prefix) {
     var n = 0;
@@ -177,7 +195,7 @@
     var box = e.target;
     if (!box.matches || !box.matches("input[data-track]")) return;
     var key = box.getAttribute("data-track");
-    if (box.checked) state[key] = 1; else delete state[key];
+    setKey(key, box.checked);
     write(KEY, state);
     refresh();
   });

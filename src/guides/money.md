@@ -8,7 +8,7 @@ summary: What pays in each chapter, when it opens, and how to keep the cash once
 order: 3
 glow: gold
 spoilerFree: true
-updated: 2026-11-29
+updated: 2026-12-03
 facts:
   - { k: Best early earner, v: "Cars for Moses", status: Reported }
   - { k: Small bank jobs, v: "14, from Credit Check", status: Reported }
@@ -45,6 +45,9 @@ faq:
   - q: "How do you get the key cloner in GTA 6?"
     a: "It unlocks on its own at the start of Randy's job Clonin' Keys, Makin' GS (Steal the Zorrusso for Randy), about halfway through Chapter 3, and goes straight onto your phone. The rest of the break-in kit, and when you get each piece, is in the [equipment guide](/guides/equipment/). Stand at the door of a keyless car, press interact and choose Clone Key."
 sources:
+  - label: "KeenGamer + GTABase + gurugamer: Chapter 1 money"
+    url: "https://www.keengamer.com/articles/guides/gta-6-chapter-2-lost-money-what-carries-over-and-how-to-get-it-back/"
+    note: "Read Dec 3, 2026. All three: pocket cash, BuckMe checking and the floorboard stash are lost at Tourist Trap; Family Savings carries over, up to $5,000 (KeenGamer 'Kept, max $5,000'; GTABase 'move up to $5,000 into Family Savings'; gurugamer 'no benefit to putting more than $5,000 in during Chapter 1'). KeenGamer: bought guns, clothes and tattoos carry over. Left out: the Rainy Day Fund (its place is a story spoiler)."
   - label: "PowerPyx: Pay Abe's Fee"
     url: "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough/"
     note: "Read Nov 22, 2026. Chapter 4, right after Party Hard, a text asks you to pay Abe Gonzalez $75,000 through BuckMe; mandatory to advance; completes instantly; links the money guide if you're short."
@@ -82,7 +85,7 @@ The first rule matters more than any method: **cash in your pocket is not safe.*
 
 - **BuckMe** arrives in [Buck Me](/walkthrough/buck-me/) in Chapter 1. Deposit cash at any ATM; the app's ATM Finder points you to the nearest one.
 - **Family Savings** in the same app can never be lost, but it can't be taken out again either. Only put in what you won't need.
-- **End of Chapter 1:** the cash Jason carries is lost in the run-up to the end of the chapter. Bank it before [Recalibration](/walkthrough/recalibration/#before-you-start). Or spend it first: guns and gun upgrades at the Mariana County gun stores, or five car mods at Coastal Auto Care (retro cars) or Capri Classic (muscle cars), which also ticks off the Vehicle Modder challenge ([shops](/guides/shops/#mod-shops)).
+- **End of Chapter 1:** the cash Jason carries, his BuckMe checking balance and the cash under the floorboards are all lost in the run-up to the end of the chapter. Family Savings carries over, but only **up to $5,000** of it counts from Chapter 1, so there's no point putting in more. Guns, clothes and tattoos you've bought stay with you, which makes guns the best use of anything above $5,000. Bank it before [Recalibration](/walkthrough/recalibration/#before-you-start). Or spend it first: guns and gun upgrades at the Mariana County gun stores, or five car mods at Coastal Auto Care (retro cars) or Capri Classic (muscle cars), which also ticks off the Vehicle Modder challenge ([shops](/guides/shops/#mod-shops)).
 - **End of Chapter 2:** [Checking Out](/walkthrough/checking-out/#before-you-start) won't start until you have **$15,000**, and it should be in BuckMe rather than your pocket.
 - **Chapter 4:** straight after [Party Hard](/walkthrough/party-hard/#step-14), Abe's law firm asks for **$75,000** (Pay Abe's Fee). You pay it through BuckMe, and the story waits until you do.
 - **Chapter 5:** Abe's office asks again, this time for **$150,000** through BuckMe. The [second-to-last mission](/walkthrough/protective-custody/#before-you-start) doesn't open until it's paid. [Mission 91](/walkthrough/operation-savage-glory/) pays **$50,000** towards it.

@@ -39,8 +39,8 @@
       "ch": "ch1",
       "track": "route:shirley-scooter",
       "name": "Steal the Scooter",
-      "when": "Between Pipework and Hey Arnold!",
-      "d": "Shirley's second job.",
+      "when": "Later in Chapter 1, some time after Get Shirley's Rum",
+      "d": "Shirley's second job. It doesn't open straight after the rum: she gets in touch again later in the chapter.",
       "u": "/guides/missables/#chapter-1",
       "pay": "Chapter 1 only",
       "tags": "missable"

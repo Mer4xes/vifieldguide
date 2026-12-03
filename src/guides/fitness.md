@@ -8,7 +8,7 @@ summary: "What Strength, Cardio and Focus do and the quickest way to raise each,
 order: 6
 glow: lime
 spoilerFree: true
-updated: 2026-11-26
+updated: 2026-12-03
 image: /assets/img/full/act-gym.webp
 facts:
   - { k: Stats, v: "3", status: Reported }
@@ -39,6 +39,9 @@ faq:
   - q: "Why can't I gain any more Strength or Cardio?"
     a: "You've reached what one session can give. The game tells you when the gains are maxed for now. Rest, have some protein to recover sooner, and train again later."
 sources:
+  - label: "Hauk's own play"
+    url: ""
+    note: "Dec 2, 2026, new save: Fitness app shows Strength 3/4 and Cardio 1/4 with a percentage, 'workout window' or 'Workout complete, rest and recover'; diving in Island Dreams added about 30% Cardio."
   - label: "PowerPyx: GTA 6 How to Increase Character Stats (Health, Cardio, Focus)"
     url: "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/"
     note: "Published Nov 18, modified Nov 19, 2026, read Nov 26. Trusted. Three stats: Strength/Health (max health), Cardio/Stamina (max stamina), Focus (max combat focus time, L3+R3). Check in the Jason & Lucia menu (pick a character, scroll down); workout progress in the Fitness App. Finish a workout or gains are lost; protein afterwards speeds recovery (protein shake in your fridge, protein bar at fitness studios). Later you can work out with your partner at fitness studios: the other one finishes their workout automatically. Strength: weights on the terrace of your house in Chapter 1, or fitness studios (membership fee). Cardio: treadmills/bikes at fitness studios best, also running, cycling, swimming. Focus: shooting range challenges best (Rodgers Ranch & Shooting Range, Kelly County, NE edge of Port Gellhorn, $5 waiver pass, Market Range Beginner about 5 s, quit and repeat), golf, pool, fishing. Left out: headshots at the psychopath criminal profile rating raise Focus (criminal profile tiers aren't on the site)."
@@ -53,7 +56,7 @@ sources:
     note: "Fitness challenges from challenges.json; Personal Best trophy (trophies.json, PowerPyx trophy guide); Making Gainz at Ajax Gym and the no-public-together rule until VCIA Takedown (mission 69, route); shooting ranges (racesRanges.json: each finished or quit challenge raises Focus, $5 Waiver Pass); fishing raises Focus (fishing guide); alien rescue (mysteries) and The Final Flush (side contacts) raise max stats for good."
 ---
 
-> **Note:** How many levels each stat has isn't listed yet. The challenges ask for Level 4 in Strength and Cardio.
+> **Note:** Strength and Cardio each go up to **Level 4**, the level the challenges ask for. The Fitness app shows the level you're on (3/4, say) and how far into it you are, and tells you when a stat has a workout window open or when it's done for now and needs rest.
 
 <h2 id="stats">The three stats</h2>
 
@@ -91,7 +94,7 @@ Jason's house has **weights** outside, behind the house, from the first chapter,
 <h2 id="cardio">Cardio out in the world</h2>
 
 - **Run.** Keep going for a while and a notification tells you Cardio went up.
-- **Cycle** or **swim**. Both count, and both have challenges of their own: **Pro Cyclist** (15 miles in a day) and **Pro Swimmer** (3 miles in a day).
+- **Cycle** or **swim**. Diving counts as swimming: a dive mission alone gave about a third of a level. Both count, and both have challenges of their own: **Pro Cyclist** (15 miles in a day) and **Pro Swimmer** (3 miles in a day).
 - Once Cardio is maxed for the session, more running won't add anything until you've rested.
 
 <h2 id="focus">Raising Focus</h2>

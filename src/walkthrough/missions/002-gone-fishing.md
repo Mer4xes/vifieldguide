@@ -6,7 +6,7 @@ region: leonida-keys
 giver: Cal
 unlocks: Jason's house in Key Lento
 summary: Jason's first job. He and Cal go out on the water to pick up a drop for Donnie, and it doesn't stay simple for long.
-updated: 2026-11-18
+updated: 2026-12-03
 objectives:
   - Follow Donnie's plane by boat and pick up the packages
   - Watch the hand-off through binoculars
@@ -22,13 +22,14 @@ sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-gone-fishing-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "VGC", url: "https://www.videogameschronicle.com/guide/gta-6-gone-fishing-mission-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "Beebom", url: "https://beebom.com/gta-6-gone-fishing/", note: "Mission guide. Nov 18, 2026." }
+  - { label: "Hauk's own play", url: "", note: "Dec 1, 2026, new save: packages drop one at a time; mission ends on arrival at Jason's house." }
 ---
 
 The first mission as Jason, and the one that sets up stealth, focus mode and the criminal profile. Finishing it earns the **Just Like Paradise** trophy.
 
 ## Pick up the drop
 
-Donnie's plane drops packages into the sea. Steer the boat behind it and ease off the throttle next to each package so Cal can hook it out of the water.
+Donnie's plane drops packages into the sea. Steer the boat behind it and ease off the throttle next to each package so Cal can hook it out of the water. They come down one at a time: the next package only drops once Cal has the last one aboard.
 
 ## Watch the deal
 
@@ -60,7 +61,9 @@ Fly the damaged seaplane to the marker. To land, slow right down and keep the no
 
 ## Head home
 
-Drive Cal back to his place, then drive to Jason's house in Key Lento, which is now yours to use.
+Drive Cal back to his place, then drive to Jason's house in Key Lento, which is now yours to use. The mission only ends when you get there.
+
+> **Tip:** Five books lie around the house. Read them while you're home: the house is gone after Chapter 1, and although each title has a copy somewhere else, these are the easy ones. The [100% route](/guides/100-percent-route/) lists where each one lies.
 
 > **Spoiler:** On the way home Lucia calls. She is getting out early.
 

@@ -6,7 +6,7 @@ region: leonida-keys
 giver: Lucia
 unlocks: Lucia moves in at Jason's house
 summary: Lucia gets out of prison. Get the house and a few gifts ready, pick her up and take her out for a night at the Rusty Anchor.
-updated: 2026-11-19
+updated: 2026-12-03
 objectives:
   - "Optional: run the errands and fix up Jason's house"
   - Wait for Lucia's call
@@ -26,6 +26,7 @@ choices:
 sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "Beebom", url: "https://beebom.com/gta-6-coming-home-mission/", note: "Mission guide. Nov 18, 2026." }
+  - { label: "Hauk's own play", url: "", note: "Dec 2, 2026, new save: Lucia's clothes errand has an hourglass (time-limited); Andy was there at night." }
 ---
 
 Lucia's release date comes in by phone after **Feng Shui**. There is no fail state for most of this one, but what you do before the pickup decides how the relationship between Jason and Lucia starts.
@@ -33,6 +34,8 @@ Lucia's release date comes in by phone after **Feng Shui**. There is no fail sta
 ## Get ready before she's out
 
 You have free time before Lucia calls. There are five optional errands: buy groceries, buy flowers, buy Lucia a necklace, get a haircut ("The Chop") and pick up clothes for her. You can also fix up Jason's house, which Lucia notices when she gets there.
+
+> **Note:** Get Lucia's Clothes shows an hourglass on the map. That marks a time-limited errand, not a closed shop: Andy is at work at night too.
 
 > **Tip:** Do all five errands before the pickup and the relationship starts at three of four hearts. You can check it in the Jason and Lucia menu.
 

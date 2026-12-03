@@ -6,7 +6,7 @@ region: leonida-keys
 giver: Brian
 unlocks: Hey Arnold!
 summary: Another of Brian's tenants, another excuse not to pay. This time it is a blocked sink.
-updated: 2026-11-18
+updated: 2026-12-03
 objectives:
   - Talk to Mandy
   - Find the plunger
@@ -16,6 +16,7 @@ sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "VGC", url: "https://www.videogameschronicle.com/guide/gta-6-pipework-mission-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "nettoge (Japanese)", url: "https://nettoge.com/gta6-mission-pipework/", note: "Mission notes from launch-day streams. Nov 18, 2026." }
+  - { label: "Hauk's own play", url: "", note: "Dec 2, 2026, new save: the Macizo Cigar is a smokable item, not a collectible." }
 ---
 
 A short rent run for Brian. Nothing here affects anything later.
@@ -38,6 +39,6 @@ At the kitchen sink, press R3 to use the plunger. A short repair follows under t
 
 Wrap things up with Mandy and head out.
 
-> **Tip:** As you leave, Mandy throws a cigar box into the street. Pick it up to get the **Macizo Cigar**. Grab it before you drive off.
+> **Tip:** As you leave, Mandy throws a cigar box into the street. Pick it up to get the **Macizo Cigar**. It's a cigar you can smoke, like a cigarette; it isn't a collectible and doesn't count toward anything.
 
 Brian calls a few minutes later with the next job.

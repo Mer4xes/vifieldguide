@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "types": [
     {
       "slug": "collectible-cards",
@@ -15,6 +15,8 @@
         "There are **480 cards** split over **18 sets**, from sports teams to dancers and comics.",
         "Cards are lying around indoors and out. Pick one up and it goes into your collection.",
         "Finishing the **Vice City Flamingos** set (24 cards) unlocks the **Bubblegum** cheat.",
+        "Pawn shops buy cards for cash, and a pawned card stays in your collection.",
+        "Where the same card lies in two places, ticking one ticks the other.",
         "Track them under Progress, Collections, Collectible Cards."
       ],
       "sets": [
@@ -2712,6 +2714,11 @@
           "label": "PowerPyx: Los Santos Corkers (complete)",
           "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
           "note": "Read Dec 2, 2026 via ?p=372981 and the slug URL (published Dec 1 08:00, modified 08:06 UTC): all 24 with in-game card number, County > Area and spot, listed by proximity; no colours given. Read twice; the two readings matched. Existing rows kept: corkers-1, 16, 19 (spots agree), corkers-clemmons = #10. PowerPyx now has card 2 on a bench outside the restrooms in Ambrosia, while its older Corkers page (and our corkers-2) had the Starlet Motel kitchen (Chapter 2 only): both kept, the Ambrosia row is the set page's #2 and the motel row is a second copy (alt). Bryson Powers' motel copy (powers-starlet) got alt too, so the mapped-card count is titles, not spots. City areas follow counties.json (Peacock Bay, Salton, Tequesta, Rockridge = Vice City; Hamlet, Southside, Balsero, VCIA = Vice-Dale; Washington Beach = Vice Beach). No card on the page is in a yellow box. Trusted source."
+        },
+        {
+          "label": "Hauk's own play (Dec 1-3, new save)",
+          "url": "",
+          "note": "Primary source. Pawning a collectible card at a pawn shop paid cash and the card stayed in the collection."
         }
       ],
       "faq": [
@@ -2722,9 +2729,13 @@
         {
           "q": "Do yellow boxes in GTA 6 always have a card?",
           "a": "No. There are hundreds of yellow boxes, and each gives a random item from a pool of cards, jewelry and cash. They're worth opening as you pass, but you can't plan a card set around them."
+        },
+        {
+          "q": "Can you sell collectible cards in GTA 6?",
+          "a": "Yes. A pawn shop pays cash for them, and the card stays in your collection, so it still counts toward its set and the 100% checklist."
         }
       ],
-      "updated": "2026-12-01"
+      "updated": "2026-12-03"
     },
     {
       "slug": "waink-locations",
@@ -6089,8 +6100,10 @@
       "how": [
         "Only different titles count. Picking up the same one twice doesn't help.",
         "Most titles lie in more than one place, and each title counts once. Reading it at any one of its rows is enough, so a copy you miss in a home you leave can be read somewhere else later.",
+        "Tick one spot of a title here and its other spots tick with it, so you won't go looking for a copy you've already read.",
         "Book swaps count too.",
-        "Track them under Progress, Collections, Exploration."
+        "Track them under Progress, Collections, Exploration.",
+        "The reading counter only shows up in Progress after your first title."
       ],
       "items": [
         {
@@ -6607,9 +6620,14 @@
           "label": "PowerPyx: all 27 (one spot each that stays available)",
           "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
           "note": "Modified Nov 29, 2026, read Nov 30. Now lists all 27 titles, one spot each 'available at any time'; says most titles can be read in several places, each only needs reading once, and missable spots can be made up elsewhere after the story. 30 including book swaps for 100%. Added 24 rows (4 new titles: Law and Litigation in Leonida, Driveshaft, Endowed, Manly Gaze; 20 second spots for titles we had). PowerPyx's list numbers changed since Nov 20, so the new rows get no n. Not added: its Dicked Down spot in a yard east of Coastal Auto Care (Key Lento) may be Hauk's psychic shop backyard spot; RX Men's 247 Key Lento spot was already ours. City areas follow counties.json (Southside, Hamlet = Vice-Dale; Leaf Links, Ocean Beach = Vice Beach)."
+        },
+        {
+          "label": "Hauk's own play (Dec 1-3, new save)",
+          "url": "",
+          "note": "Primary source. Reading Body Copy again at the Hamlet 247 after the Jason's house copy didn't move the reading counter; the counter is hidden until the first title is read. Reading Off the Hook marks five fishing spots on the map (fishing guide)."
         }
       ],
-      "updated": "2026-11-30"
+      "updated": "2026-12-03"
     },
     {
       "slug": "discovered-styles",

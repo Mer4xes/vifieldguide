@@ -8,7 +8,7 @@ summary: "Rod, lures and controls, what happens to the fish you catch, how Bret'
 order: 6
 glow: cyan
 spoilerFree: true
-updated: 2026-11-29
+updated: 2026-12-03
 facts:
   - { k: Animals in the log, v: "255", status: Reported }
   - { k: Fish species, v: "35", status: Reported }
@@ -44,6 +44,9 @@ faq:
   - q: "How do you add animals to the log in GTA 6?"
     a: "Get close, or use binoculars from far away, aim at the animal and hold R1/RB until the meter fills. Its species name comes up and it goes into Progress, Animals. Once studied, friendly animals can be petted too."
 sources:
+  - label: "Hauk's own play"
+    url: ""
+    note: "Dec 1-2, 2026, new save: reading Off the Hook marked five fishing spots (Great Barracuda, Mahi-Mahi, Yellowfin Tuna, Candy Fish, Atlantic Tarpon); studying animals in the Marshland Animal Park enclosures counted in the animal log."
   - label: "GamesRadar: Full GTA 6 animals list and how to add them to your collection"
     url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/"
     note: "Updated Nov 23, 2026, read Nov 23. Trusted. Pause > Progress > Animals; 255 total by category: Hunting 61, Fishing 35, Mammals 18, Cats & Dogs 34, Reptiles & Amphibians 6, Birds 60, Aquatic 18, Other 23. Study: aim (hold L2/LT) at an animal, Study prompt if not collected, hold R1/RB until meter fills, binoculars work at range; name appears and it is logged. Friendly animals can be petted after study. Rare/Discoverable/Legendary categories mentioned without detail (not used)."
@@ -129,6 +132,8 @@ In free roam every fish goes **back in the water**. You can't keep, cook or sell
 - **The Fisheye cheat** after **100 fish**. See [cheats](/guides/cheats/).
 - **Challenges** and **trophies**: see the list [below](#tick-list).
 
+> **Tip:** Read the magazine **Off the Hook** (it lies in the tool shed under Jason's house) and five fishing spots go on your map: Great Barracuda, Mahi-Mahi, Yellowfin Tuna, Candy Fish and Atlantic Tarpon.
+
 Cal's fishing challenge, for **Baited My Tackle**, opens after [Feng Shui](/walkthrough/feng-shui/) in Chapter 1: a stoplight parrotfish over 2 lbs in Gambit Bay. The full how-to is on [side contacts](/guides/side-contacts/#cal).
 
 <h2 id="hunting">Hunting</h2>
@@ -197,6 +202,7 @@ The pause menu keeps a log of every animal you've **studied**, under **Progress 
 **To study an animal**, aim at it (hold **L2/LT**) up close, or look through the binoculars from further off. When the **Study** prompt shows, hold **R1/RB** until the meter fills. The species name pops up and it's in the log. Friendly animals you've studied can then be **petted** the same way.
 
 - The 100% checklist wants **100 of the 255**. Studying is all it asks: you never have to kill, skin or catch anything for it.
+- Animals in the enclosures at **Marshland Animal Park**, west of Hamlet, count when you study them, so one visit adds a lot of entries.
 - Every dog and cat breed is its own entry, so a walk through a park or the [zoo](/activities/#zoos) fills the log fast.
 - Animals also count toward **Encyclopedia** (100 animals, vehicles and weapons). How vehicle scans work is in [activities and collectibles](/guides/activities-and-collectibles/#study-and-scan).
 - What lives where, from the reef to the Grassrivers, is on our [wildlife page](/wildlife/).

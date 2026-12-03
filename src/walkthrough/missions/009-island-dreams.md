@@ -6,7 +6,7 @@ region: leonida-keys
 giver: Kenton
 unlocks: Feng Shui
 summary: Kenton needs a hand taking a bachelor party diving. Bring the metal detector.
-updated: 2026-11-18
+updated: 2026-12-03
 objectives:
   - Take the boat to the dive spot
   - Suit up and dive
@@ -19,6 +19,7 @@ rewards:
 sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "nettoge (Japanese)", url: "https://nettoge.com/gta6-mission-island-dreams/", note: "Mission notes from launch-day streams. Nov 18, 2026." }
+  - { label: "Hauk's own play", url: "", note: "Dec 2, 2026, new save: Kenton's first three dive sites opened the next in-game day." }
 ---
 
 Your first dive. Kenton runs the Island Dreams shop by the beach; talk to him there to start.
@@ -48,3 +49,5 @@ One of the guests gets stuck under a grate. Lift it to free them, then escort ev
 > **Tip:** Hold R1/RB near fish to study them. It is optional, but animals you study count toward 100%.
 
 > **Spoiler:** Whether you save the guest from the shark only changes the dialogue at the end.
+
+> **Note:** Kenton's own treasure dives don't open straight away. The first three dive sites show up the next in-game day. [Kenton's sets](/guides/side-contacts/#kenton-treasure).

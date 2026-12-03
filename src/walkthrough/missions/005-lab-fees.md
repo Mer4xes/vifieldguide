@@ -6,7 +6,7 @@ region: leonida-keys
 giver: Brian
 unlocks: "Brian's lockup (fence)"
 summary: One of Brian's tenants is behind on rent. Go and collect, one way or another.
-updated: 2026-11-18
+updated: 2026-12-03
 objectives:
   - Go to the shop Brian rents out
   - Ask the clerk for the rent
@@ -19,13 +19,14 @@ rewards:
 sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-lab-fees-collect-brians-rent-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "VGC", url: "https://www.videogameschronicle.com/guide/gta-6-lab-fees-mission-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
+  - { label: "Hauk's own play", url: "", note: "Dec 2, 2026, new save: shop by the Sunbelt Hwy next to The Wonder Whale; one code, from the clerk or a notepad." }
 ---
 
 Brian's first rent run. You can do this before or after **Just a Scratch**.
 
 ## Go to the shop
 
-Drive to the marker. The shop out front sells beach odds and ends; the real business is in the back.
+Drive to the marker, by the Sunbelt Hwy next to The Wonder Whale. The shop out front sells beach odds and ends; the real business is in the back.
 
 ## Ask for the rent
 
@@ -35,7 +36,9 @@ Talk to the clerk. He can't, or won't, pay. Lean on him until he gives in.
 
 ## Open the back room
 
-The back room has a keypad. The code is **0420**.
+The back room has a keypad. The code is **0420**. There's one code and two ways to get it: lean on the clerk until he gives it up, or find it written on a notepad in the shop.
+
+> **Tip:** The Wonder Whale next door is a WAiNK scan, and a Legends of Ratface card lies on the bench outside the shop. Both are listed under *While you're here* on the [100% route](/guides/100-percent-route/).
 
 ## Take the goods and call Brian
 
