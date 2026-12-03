@@ -227,7 +227,8 @@
        "m": 11
       },
       {
-       "m": 12
+       "m": 12,
+       "n": "Lucia's call can come later in the day, so Clean Up After Donnie can go first."
       },
       {
        "m": 13,
@@ -237,17 +238,17 @@
        ]
       },
       {
-       "m": 14
-      },
-      {
        "k": "lost-drugs",
        "tag": "side",
-       "t": "**Find the Lost Drugs.** Optional, Jason. A call after Down to Earth: four search zones in the Mariana County swamps, then drop the packages at Donnie's trailer. In the Burned Houses zone, shoot the Cocaine Flamingo where the boat crew turns up. [Step by step](/guides/optional-jobs/#lost-drugs).",
+       "t": "**Find the Lost Drugs.** Optional, Jason. Cal calls a while after you've dropped the first package at Donnie's trailer: four search zones in the Mariana County swamps, then drop the packages at Donnie's trailer. In the Burned Houses zone, shoot the Cocaine Flamingo where the boat crew turns up. [Step by step](/guides/optional-jobs/#lost-drugs).",
        "near": [
         "cocaine-flamingos:grassrivers-burned-houses",
         "collectible-cards:delights-thelma",
         "waink-locations:landmark-badger"
        ]
+      },
+      {
+       "m": 14
       },
       {
        "k": "balcony",

@@ -8,7 +8,7 @@ summary: Getting into a car, what its tracker means, how to make it yours, and h
 order: 4
 glow: cyan
 spoilerFree: true
-updated: 2026-11-26
+updated: 2026-12-03
 facts:
   - { k: Personal vehicle, v: "One each for Jason and Lucia", status: Reported }
   - { k: First registered car, v: "Chapter 2, Moses", status: Reported }
@@ -37,6 +37,9 @@ faq:
   - q: "Can you keep a stolen car without registering it?"
     a: "Yes, but only while it survives. The map marks the last unowned car you left. Park it in a space outside a safehouse or in a garage to keep it; if it's destroyed, it's gone with everything in the trunk."
 sources:
+  - label: "Hauk's own play"
+    url: ""
+    note: "Dec 3, 2026, new save: calling Joey repairs a damaged car automatically and for free."
   - label: "GamesRadar: How to use NOS in GTA 6"
     url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-nos-nitrous-boost/"
     note: "Published Nov 25, 2026. Trusted. Hold L3/LS with R2/RT fully pressed (less than full throttle = horn); Nitrous Boost at any mod shop, Performance > Boost, $5,000, small speed/acceleration gains on some cars; few cars come with it, e.g. the Declasse Yosemite 1500 for Moses in Chapter 2 (keep it); blue ring icon next to engine health and fuel; short bursts, refills on its own."
@@ -128,6 +131,10 @@ The map index shows where an impounded car is, under **Personal**. Scooter Bros 
 <h2 id="keep-stolen">Keeping a stolen car</h2>
 
 You don't have to register a car to hold on to it, but you have to look after it. The map only remembers the last unowned car you left. Park it in a space outside a safehouse, where there is one, or put it in one of your garages. A stolen car that gets destroyed can't be recovered.
+
+<h2 id="repairs">Free repairs</h2>
+
+Don't pay a mod shop to fix a damaged car. Call **Joey** from your phone and the car is repaired for free.
 
 <h2 id="fuel">Fuel</h2>
 

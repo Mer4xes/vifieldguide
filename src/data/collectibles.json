@@ -1152,7 +1152,7 @@
           "name": "Jesus De Fuente",
           "county": "vice-dale-county",
           "area": "Hamlet",
-          "where": "On the banister of the upstairs floor.",
+          "where": "On the railing of the upper floor of a building on Galerina Street, just east of Ramon's Groceries.",
           "set": "Los Santos Corkers",
           "n": 6
         },
@@ -2719,6 +2719,11 @@
           "label": "Hauk's own play (Dec 1-3, new save)",
           "url": "",
           "note": "Primary source. Pawning a collectible card at a pawn shop paid cash and the card stayed in the collection."
+        },
+        {
+          "label": "Hauk's own play",
+          "url": "",
+          "note": "Dec 3, 2026: Jesus De Fuente (Corkers 6) lies on the upper-floor railing of a building on Galerina Street just east of Ramon's Groceries (his words)."
         }
       ],
       "faq": [

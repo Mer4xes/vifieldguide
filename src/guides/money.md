@@ -16,6 +16,7 @@ facts:
   - { k: Biggest single hit, v: "Up to $205,000", status: Reported }
 tldr:
   - "**Bank everything.** Cash in your pocket is lost when you die or get arrested. Deposit it at an ATM into BuckMe from [Buck Me](/walkthrough/buck-me/) on."
+  - "**Don't pay for repairs.** Call Joey and a damaged car is fixed for free. [More](/guides/cars/#repairs)."
   - "**Chapter 1 isn't worth farming.** Pocket cash doesn't survive the end of the chapter. Play the story and bank what you have before [Recalibration](/walkthrough/recalibration/)."
   - "**The real money starts in Vice City:** jewelry stores for Yasmani, Randy's wish list once you have the key cloner, and the small bank jobs after Credit Check. The large bank vaults at the end of Chapter 4 pay the most by far."
 methodsKicker: At a glance

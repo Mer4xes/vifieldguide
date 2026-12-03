@@ -8,7 +8,7 @@ summary: The optional jobs that open between story missions, in chapter order, w
 order: 4
 glow: pink
 spoilerFree: true
-updated: 2026-12-01
+updated: 2026-12-03
 image: /assets/img/full/leonida-keys-02.webp
 facts:
   - { k: Optional jobs listed, v: "29", status: Reported }
@@ -28,7 +28,7 @@ faq:
   - q: "How do you get the Rusty Anchor shirt in GTA 6?"
     a: "Do Ring the Bell!. After Day Release, Cal texts Jason on the way to the marina for Swamped: go to The Rusty Anchor before you meet Brian, have a drink with him, choose Give Ride Home and help him up the stairs at his house. The White Rusty Anchor T-Shirt and the Rusty Anchor Cap then go on sale at the bar. Skip it and they never do."
   - q: "How do you find the lost drugs in GTA 6?"
-    a: "After Down to Earth, Jason gets a call about drugs lost in the Mariana County swamps. Search the four marked zones (Recreation Area, Burned Houses, Pelican Valley and Thorpe Adventures) for beeping packages with a flashing yellow light, then drop the haul at Donnie's trailer. The packages at Thorpe Adventures have been taken: kill the two men in the shed for the half brick instead."
+    a: "Some time after Clean Up After Donnie, Cal calls Jason about more of Donnie's packages lost in the Mariana County swamps. Search the four marked zones (Recreation Area, Burned Houses, Pelican Valley and Thorpe Adventures) for beeping packages with a flashing yellow light, then drop the haul at Donnie's trailer. The packages at Thorpe Adventures have been taken: kill the two men in the shed for the half brick instead."
   - q: "Where is Donnie's sunken boat in GTA 6?"
     a: "Off Corsair Key, out in the ocean north of Key Lento. Take a boat to the pink search area, dive in its south-east part to the wreck on the seabed and open the compartment at the back of the boat. Brian pays $1,200 for the bag at his lockup."
   - q: "Why didn't Clock Out start in GTA 6?"
@@ -40,6 +40,7 @@ faq:
   - q: "Should you kill or spare Felipe in Bad Driver?"
     a: "Killing him pays $20,000 from Andrea. Sparing him pays nothing on the spot, but he gets in touch later with another optional job, Collect Felipe's Gift, which ends with his car."
 sources:
+  - { label: "Hauk's own play", url: "", note: "Dec 3, 2026, new save: Cal's call about more of Donnie's packages came a while after the first package was dropped at Donnie's trailer (Clean Up After Donnie), before Down to Earth; optional to start straight away. Replaces PowerPyx's 'after Down to Earth'." }
   - { label: "PowerPyx: GTA 6 Full Walkthrough - All Missions", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", note: "Read Nov 25, 2026 (modified Nov 25 02:33 UTC). Optional entries and order per chapter; icon colours; hourglass = time-sensitive; finished optional missions aren't listed in-game; order can vary. Trusted source." }
   - { label: "PowerPyx: Find the Lost Drugs", url: "https://www.powerpyx.com/gta-6-find-the-lost-drugs-walkthrough/", note: "Read Nov 25, 2026 (modified Nov 22). Ch1, call after Down to Earth, Jason; 4 zones south to north: Recreation Area 2 (tree at the beach with 3 enemies, end of the docks in the water), Burned Houses 3 (south shore in front of the second house, single house on the north shore, blue kids' pool by a slide in the south-west), Pelican Valley 2 (alligators), Thorpe Adventures (looted, empty package outside a shed, 2 enemies inside, Half Brick of Cocaine); beeping, flashing yellow light; drop at Donnie's trailer; no direct reward, sold as fence goods. Trusted source." }
   - { label: "PowerPyx: Donnie's Lost Drugs", url: "https://www.powerpyx.com/gta-6-donnies-lost-drugs-walkthrough/", note: "Read Nov 25, 2026 (modified Nov 22). Ch1 after Swamped, Brian, Jason; boat Donnie sank off Corsair Key; marker in the ocean off Key Lento's north coast; steal a boat; pink search area, sunken boat in its south-east part, compartment at the back; Brian's Lockup $1,200. Trusted source." }
@@ -92,9 +93,9 @@ Between the story missions, Leonida keeps throwing small jobs at you: errands fo
 
 <h3 id="lost-drugs">Find the Lost Drugs</h3>
 
-**Jason · Mariana County · after [Down to Earth](/walkthrough/down-to-earth/)**
+**Jason · Mariana County · after [Clean Up After Donnie](/walkthrough/clean-up-after-donnie/)**
 
-A call comes in once Down to Earth is done: a load of drugs has gone missing in the swamps, and it's on Jason to bring it back. Four search zones appear on the map, strung out from south to north. Every package gives off a beep and a flashing yellow light, so slow down and listen once you're inside a circle. Try not to die, and don't lose the bag on the way back.
+Some time after you've left the first package at Donnie's trailer in Clean Up After Donnie, Cal calls about more of Donnie's packages sending out a signal: a load has gone missing in the swamps, and it's on Jason to bring it back. You can start it whenever you like. Four search zones appear on the map, strung out from south to north. Every package gives off a beep and a flashing yellow light, so slow down and listen once you're inside a circle. Try not to die, and don't lose the bag on the way back.
 
 <ol class="cheat-steps">
 <li><b>Recreation Area (the southern zone), 2 packages.</b> One is caught up in a tree by the beach, where three men are waiting. Deal with them, then shoot the package down. The other floats at the far end of the docks, in the south of the zone.</li>

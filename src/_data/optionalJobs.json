@@ -60,7 +60,7 @@
       "ch": "ch1",
       "track": "route:lost-drugs",
       "name": "Find the Lost Drugs",
-      "when": "After Down to Earth · Jason",
+      "when": "After Clean Up After Donnie · Jason",
       "d": "Search four zones of the swamp for packages that beep.",
       "u": "#lost-drugs",
       "pay": "Fence goods"

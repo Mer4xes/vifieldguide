@@ -8,7 +8,7 @@ summary: Tick lists for the activities the 100% checklist counts one by one. Dro
 order: 5
 glow: pink
 spoilerFree: true
-updated: 2026-11-23
+updated: 2026-12-03
 facts:
   - { k: Drone time trials, v: "42", status: Reported }
   - { k: Shooting golds, v: "42", status: Reported }
@@ -33,6 +33,9 @@ faq:
   - q: "Where are the pool opponents in GTA 6?"
     a: "The Rusty Anchor (Key Lento), Skeeter's (Hamlet), Zotico's (Balsero), The Thirsty Wolf (Belville), Jacob's Tavern (Milport), Delights Cabaret (Port Gellhorn) and Kowaachobee Cafe & Bar (Buckskin Swamp). Beat five of the seven for the 100% checklist."
 sources:
+  - label: "Hauk's own play"
+    url: ""
+    note: "Dec 3, 2026, new save: Boone Speedway elimination races need an off-road vehicle rated 500-999, rentable at the track for $300-450; the Hamlet BMX Stunt Run needs a BMX, and one stands at the track (an Immortal BMX Standout)."
   - label: "PowerPyx: drone races, shooting ranges, race challenges, unique races and pool opponents"
     url: "https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/"
     note: "Read Nov 23, 2026. Five location pages; full notes per page in src/_data/racesRanges.json. Trusted source."
@@ -123,7 +126,7 @@ sources:
 <p class="stunt-how">Thirteen timed trials with bronze, silver and gold. Gold in any 10 covers the checklist. They're listed in the same order as <b>Progress › Activities › Race Challenges</b>, so you can spot the gaps, and the map's <b>Activities › Racing</b> filter shows which ones you've played and your medal.</p>
 <div class="trophies chal-list gangop-list">
 {%- for c in racesRanges.raceChallenges %}
-<label class="tr" data-track-row for="rr-c-{{ c.id }}" data-tags="race" data-text="{{ (c.name + ' race challenge') | lower }}"><input class="cb" type="checkbox" id="rr-c-{{ c.id }}" data-track="rr:rc:{{ c.id }}"><div class="body"><div class="name">{{ loop.index }}. {{ c.name }}</div></div><div class="side"><span class="need">Gold</span></div></label>
+<label class="tr" data-track-row for="rr-c-{{ c.id }}" data-tags="race" data-text="{{ (c.name + ' race challenge') | lower }}"><input class="cb" type="checkbox" id="rr-c-{{ c.id }}" data-track="rr:rc:{{ c.id }}"><div class="body"><div class="name">{{ loop.index }}. {{ c.name }}</div>{% if c.note %}<div class="desc">{{ c.note }}</div>{% endif %}</div><div class="side"><span class="need">Gold</span></div></label>
 {%- endfor %}
 </div>
 </div>
@@ -134,6 +137,7 @@ sources:
 {%- for v in racesRanges.venues %}
 <h3 class="chal-h" id="race-{{ v.id }}">{{ v.n }} <small>{{ v.where }} · {{ v.total }} races{% if v.kind %} · {{ v.kind }}{% endif %}</small></h3>
 {%- if v.unlock %}<p class="stunt-how"><b>Opens:</b> {{ v.unlock | md | safe }}</p>{% endif %}
+{%- if v.need %}<p class="stunt-how"><b>You need:</b> {{ v.need | md | safe }}</p>{% endif %}
 {%- for s in v.spots %}
 <div data-filter-parent>
 {%- if v.spots.length > 1 %}<p class="stunt-region">{{ s.n }}<span>{{ s.count }}</span></p>{% endif %}

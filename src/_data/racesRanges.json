@@ -667,7 +667,8 @@
   },
   {
    "id": "hamlet-bmx-stunt-run",
-   "name": "Hamlet BMX Stunt Run"
+   "name": "Hamlet BMX Stunt Run",
+   "note": "Needs a BMX: there's one waiting at the track."
   },
   {
    "id": "boone-speedway-trial",
@@ -798,7 +799,8 @@
      "n": "Boone Speedway",
      "count": 2
     }
-   ]
+   ],
+   "need": "An off-road vehicle rated 500 to 999. No car of your own that fits? Rent one at the track for $300 to $450."
   },
   {
    "id": "ambrosia",
