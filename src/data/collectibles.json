@@ -6703,6 +6703,13 @@
           "area": "Permit Keys",
           "who": "Lucia",
           "where": "Just north of the little pier at the Beach Party Site, on a raised wooden platform with magazines and chairs. Scan the magazine on the floor."
+        },
+        {
+          "id": "backyard-wrestling-belt",
+          "name": "Backyard Wrestling Belt & Luchadore (tattoo)",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "At the Backyard American Mania wrestling ring behind the green and white house east of Boone Speedway: scan the magazine on the couch under the BAM flag. The Chico Bonez card is on the bleachers right next to it."
         }
       ],
       "sources": [
@@ -6720,6 +6727,11 @@
           "label": "Hauk's own in-game captures and notes (Nov 29, Keys round)",
           "url": "",
           "note": "Primary source: Hauk's captures (Google Drive folder 'bilder', 88 files) and his own location notes for Abismo Key, Maroon Key, Goose Key, Permit Keys, Shoeless Keys, Riquezas Keys and the sea around the Keys. Where-lines for new rows use his words. New row: freedom-raft (who can use it is not known yet)."
+        },
+        {
+          "label": "Hauk's own play",
+          "url": "",
+          "note": "Dec 4, 2026, second save: scanned the Backyard Wrestling Belt & Luchadore tattoo magazine on the couch under the BAM flag by the Chico Bonez card (his words). GTABase's map has the same tattoo magazine at that spot."
         }
       ]
     },
