@@ -8,14 +8,14 @@ summary: Every mission in order, with the side jobs, limited-time missions, chal
 order: 2
 glow: gold
 spoilerFree: true
-updated: 2026-11-29
+updated: 2026-12-03
 facts:
   - { k: Playthroughs, v: "One", status: Reported }
   - { k: Mission replay, v: "None", status: Reported }
   - { k: Missable for 100%, v: "Nothing", status: Reported }
 tldr:
   - "**Nothing on the 100% checklist can be missed.** Everything on it can still be done in free roam after the story."
-  - "What can slip away is a short list of **optional missions and one meditation**, each tied to a chapter. They are ticked off below."
+  - "What can slip away is a short list of **optional missions and items**, each tied to a chapter. They are marked Limited below."
   - "Progress counts **from the first minute**, even though the checklist stays hidden until the credits. Scan vehicles and study animals as you go."
   - "There is **no mission replay**. Keep a manual save at the start and end of every chapter."
 faq:
@@ -28,7 +28,7 @@ faq:
   - q: "Can you keep playing after the GTA 6 story ends?"
     a: "Yes. After the final mission and the credits, the game puts you back in free roam at the point just before the second-to-last mission, so everything left on the map is still there. That is also when the 100% checklist shows up."
   - q: "Are there missable trophies in GTA 6?"
-    a: "Possibly one. Positive Mental Attitude needs all 18 meditation spots, and a meditation Lucia offers at Jason's house in Chapter 1 may not come back, so accept it if she asks. Race Against Yago is limited-time and belongs to a strand that counts toward Strangers & Freaks."
+    a: "No trophy is lost for good if you follow the route. Positive Mental Attitude needs all 18 meditation spots, and the Chapter 1 balcony meditation at Jason's house is not one you have to take: skip it and Learn to Meditate Together comes up in Chapter 2 instead. Race Against Yago is limited-time and belongs to a strand that counts toward Strangers & Freaks, so do it when it appears."
   - q: "Can you replay missions in GTA 6?"
     a: "No. Keep manual saves at the start and end of each chapter. You have 15 manual slots."
   - q: "Do cheats disable trophies in GTA 6?"
@@ -61,6 +61,16 @@ sources:
 ---
 
 This is the whole game as one list. Missions are in story order, and around them sit the side jobs, the limited-time missions, the [challenges](/guides/challenges/) and the [collectibles](/collectibles/#by-area) of the county you are in at that point. Open a county to see every mapped card, WAiNK scan, hoop, flamingo, magazine and meditation spot there, with where to find it. After the credits comes the free roam clean-up. Ticks are saved in this browser ([move them to another device](/progress/)) and shared with the walkthrough, the challenge list, the trophy list, the collectible checklists and the [100% checklist](/guides/100-percent-checklist/). Only want the things that can slip away? They are on one page in [Missables](/guides/missables/).
+
+<div class="route-legend">
+<p class="route-legend-h">How to read the route</p>
+<ul>
+<li>Go <b>top to bottom</b>. Each part is one stretch of the story; the chips under the bar show how much of each part you have ticked. <b>Next up</b> jumps to the first unticked row.</li>
+<li>Every row has a tag on the right: <span class="rt rt-mission">Mission</span> story mission, <span class="rt rt-limited">Limited</span> can be lost at a cut-off the row names, <span class="rt">Side job</span> optional job, <span class="rt rt-challenge">Challenge</span> a checklist challenge, <span class="rt">Collect</span> a county's collectibles, <span class="rt rt-trophy">Trophy</span> a trophy to aim for, <span class="rt">Save</span> make a manual save here, <span class="rt">Heads-up</span> a note worth reading at that point.</li>
+<li><b>Only the Limited rows are urgent.</b> Everything else can wait until free roam after the credits if you would rather play the story first.</li>
+<li>Open a <b>county row</b> to see its collectibles; "While you're here" lists the ones near where a job starts or ends. Ticks are shared with the collectible pages.</li>
+</ul>
+</div>
 
 > **Note:** **Where each challenge sits is our suggestion**, worked out from its requirement and what the game has opened by then.
 

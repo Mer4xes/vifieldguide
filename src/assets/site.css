@@ -1534,3 +1534,12 @@ html.hide-ahead .mrow.chm:not(.is-done):not(.is-next) .chm-sum{filter:blur(6px)}
 .veh-ctrs{margin-top:14px;grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
 .veh-ctrs .ctr-btns input{width:46px}
 .veh-ctrs .ctr-meta:empty{display:none}
+
+/* 100% route: how-to-read legend */
+.route-legend{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:14px 18px;margin:18px 0}
+.route-legend-h{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin:0 0 8px}
+.route-legend ul{margin:0;padding-left:18px}
+.route-legend li{margin:6px 0;color:var(--muted)}
+.route-legend li b{color:var(--text,inherit)}
+.route-legend .rt{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);border:1px solid var(--line);border-radius:6px;padding:1px 6px;white-space:nowrap}
+.route-legend .rt-mission{color:var(--pink)}.route-legend .rt-limited{color:var(--gold)}.route-legend .rt-challenge{color:var(--cyan)}.route-legend .rt-trophy{color:var(--violet)}
