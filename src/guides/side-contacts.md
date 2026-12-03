@@ -8,26 +8,31 @@ summary: Who the side contacts are, what they want from Jason and Lucia, where y
 order: 4
 glow: violet
 spoilerFree: true
-updated: 2026-11-30
+updated: 2026-12-03
 labs:
-  - { id: story, area: "Story lab", where: "A trailer giving off pink smoke, with two guards outside.", pay: "2,000" }
-  - { id: balsero-1, area: "Balsero", n: 1, where: "A garage in a building on the north edge of the area, about three people inside. There's a paper to read just left of the door.", pay: "2,000" }
-  - { id: balsero-2, area: "Balsero", n: 2, where: "A garage in the building at the centre of the area. The keypad code is 1999, also on a billboard nearby.", pay: "2,500" }
-  - { id: balsero-3, area: "Balsero", n: 3, where: "The second trailer from the south end, with a guard and a Spin On This van outside. Snap Gun or break the door.", pay: "2,500" }
-  - { id: rockridge-1, area: "Central Rockridge", where: "A garage in the middle of the area, darker than the ones around it. Get in from the alley on the west side.", pay: "2,500" }
-  - { id: crosstown-1, area: "Crosstown", n: 1, where: "A second-floor flat on the north side, with a Spin On This van outside. The person inside may set the room on fire.", pay: "2,000" }
-  - { id: crosstown-2, area: "Crosstown", n: 2, where: "A garage behind Cross My Heart Tattoos. Expect a guard.", pay: "2,500" }
-  - { id: crosstown-3, area: "Crosstown", n: 3, where: "A garage on the east side of the building in the middle. Hold up the cook before you torch it.", pay: "2,500" }
-  - { id: decor-1, area: "Decor District", where: "A garage in the building in the northwest corner, next to the highway. Hold up the cook.", pay: "2,500" }
-  - { id: littlecuba-1, area: "Little Cuba", where: "The long building in the middle of the area. Snap Gun or break the door.", pay: "2,500" }
-  - { id: salton-1, area: "Salton", where: "The apartment block that fills the search area; climb in through the east window. Shooting the two cooks can start a fire.", pay: "2,000" }
-  - { id: tequesta-1, area: "Tequesta", where: "Upstairs in the C-shaped motel on the east side. Snap Gun or break the door, and watch for a thrown beaker.", pay: "2,500" }
-  - { id: vicedale-1, area: "Vice-Dale", where: "The trailer in the middle of the area; climb in through the east window. No cook here, just a squatter.", pay: "2,500" }
+  - { id: story, area: "La Perle", n: 1, where: "The first lab, the one Tyrone sends you to: a trailer in the trailer park giving off pink smoke, with guards outside." }
+  - { id: laperle-2, area: "La Perle", n: 2, where: "The trailer park across the road from Zenon's Pawn Shop, an Ammu-Nation in the southwest of La Perle. Guards wait at the front, so slip round the back." }
+  - { id: balsero-1, area: "Balsero", n: 1, where: "A garage in a building on the north edge of the area, about three people inside. There's a paper to read just left of the door." }
+  - { id: balsero-2, area: "Balsero", n: 2, where: "A garage in the building at the centre of the area. The keypad code is 1999, also on a billboard nearby." }
+  - { id: balsero-3, area: "Balsero", n: 3, where: "In the trailer park across the river: the second trailer from the south end, with a guard and a Spin On This van outside. Snap Gun or break the door." }
+  - { id: crosstown-1, area: "Crosstown", n: 1, where: "A second-floor flat on the north side, with a Spin On This van outside. The person inside may set the room on fire." }
+  - { id: crosstown-2, area: "Crosstown", n: 2, where: "A garage behind Cross My Heart Tattoos. Expect a guard." }
+  - { id: crosstown-3, area: "Crosstown", n: 3, where: "A garage on the east side of the building in the middle. Hold up the cook before you torch it." }
+  - { id: decor-1, area: "Decor District", where: "A garage in the homeware and decor store's car park, in the northwest corner next to the highway. Hold up the cook." }
+  - { id: littlecuba-1, area: "Little Cuba", where: "The long building in the middle of the area, south of Salon Perez and Safia Restaurant, with a Spin On This van parked nearby. Snap Gun or break the door." }
+  - { id: rockridge-1, area: "Rockridge", n: 1, where: "A garage next to the Xero Gas station east of Fleeca Field, darker than the ones around it. Get in from the alley on the west side." }
+  - { id: rockridge-2, area: "Rockridge", n: 2, where: "A shuttered garage in a workshop yard in the northeast, on the La Perle border. A van is parked in front of it: get in, move it, then lift the shutter." }
+  - { id: rockridge-3, area: "Rockridge", n: 3, where: "Apartment 5, upstairs in a small block just west of Bump & Grind Coffee, southeast of Fleeca Field." }
+  - { id: rockridge-4, area: "Rockridge", n: 4, where: "The ground-floor door of the condo block across the road south of the hospital." }
+  - { id: salton-1, area: "Salton", n: 1, where: "The long apartment block at the south end of Salton, north of the Slator Towing robbery; climb the dumpster to the open window on the east side. Shooting the two cooks can start a fire." }
+  - { id: salton-2, area: "Salton", n: 2, where: "An old building west of the Xero Gas station in north Salton, across the train tracks. Lift the garage shutter." }
+  - { id: tequesta-1, area: "Tequesta", where: "Upstairs in the C-shaped motel on the east side, west of the Vice Seven Condominiums gym. Snap Gun or break the door, and watch for a thrown beaker." }
+  - { id: vicedale-1, area: "Vice-Dale", where: "The trailer park behind the Arrow Gas station on the edge of the airport: the trailer in the middle, in through the east window. No cook here, just a squatter." }
 facts:
   - { k: Strangers & Freaks, v: "8 strands", status: Confirmed }
   - { k: Counting strands known, v: "8 of 8", status: Reported }
   - { k: Contact trophies, v: "7", status: Confirmed }
-  - { k: Kitty Litter labs, v: "$2,000–$2,500 each", status: Reported }
+  - { k: Kitty Litter labs for Spin On This, v: "15", status: Reported }
   - { k: Moses's car jobs, v: "6 cars, $18,610 base", status: Reported }
   - { k: Kenton's treasure sets, v: "7, 5 needed for 100%", status: Reported }
 tldr:
@@ -98,7 +103,9 @@ faq:
   - q: "How do you get the tranquilizer rifle in GTA 6?"
     a: "It's the Mister Mangrove Laird 350, from Kirk's last job, Help Kirk Find Mr. Mangrove. You're given it as soon as you climb into Kirk's helicopter, so you keep it whichever ending you pick."
   - q: "How do you destroy a Kitty Litter lab in GTA 6?"
-    a: "Head into the purple search area, find the building leaking pink gas and wreck the equipment inside with explosives or fire: a molotov, or a propane or gas canister you shoot. Tyrone pays $2,000 or $2,500 a lab through BuckMe. The labs aren't missable, and enough of them unlock Spin On This."
+    a: "Head into the purple search area, find the building leaking pink gas and wreck the equipment inside with explosives or fire: a molotov, or a propane or gas canister you shoot. Tyrone pays at least $2,000 a lab through BuckMe. The labs aren't missable, and once 15 are gone he calls with his last job, Spin On This."
+  - q: "How many Kitty Litter labs do you need for Spin On This in GTA 6?"
+    a: "Fifteen. Once you've destroyed 15 labs, Tyrone calls with his last job, Spin On This, at a diner outside Grayson in Lummox County. Finishing it gets you his gold W-10 SMG and a better price from him for narcotics. The labs don't run out on you, so you can take them at your own pace."
   - q: "What cars does Moses want in GTA 6?"
     a: "After Daily Driver, Moses asks for six vehicles, one at a time: a Declasse Yosemite 1500 ($1,850), a Karin Futo ($1,500), an Annis Hellion ($1,400), a BF Bandito ($3,350), a Declasse Vamos ($4,200) and a Western Nightblade ($6,310). Each pays more if it arrives in good condition, and the next request only comes once you've delivered the last one."
   - q: "How do you get Moses's Sultan in GTA 6?"
@@ -261,6 +268,18 @@ sources:
   - label: "PowerPyx: all Kitty Litter lab locations"
     url: "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/"
     note: "Read Nov 21, 2026 (via ?p=372506). Purple search areas, pink gas, explosives or fire, $2,000/$2,500 via BuckMe, not missable, cooks can point to another lab. Page says 14 labs but lists 13; we list the 13 and give no total. Balsero #2 keypad 1999. Trusted source."
+  - label: "GamesRadar: GTA 6 Kitty Litter lab locations"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-kitty-litter-labs/"
+    note: "Read Dec 3, 2026 (published Nov 30). Trusted. Says 20 labs ($2,000 each, 15 for Spin On This; Tyrone's gold W-10 at his home afterwards and top narcotics price). New labs used only where PC Gamer agrees: La Perle 2 (across from Zenon's Pawn Shop), Rockridge 2-4 (van-blocked garage on the La Perle border, apartment 5 west of Bump & Grind, condo south of the hospital), Salton 2 (west of Xero Gas, north Salton). Landmarks added to existing rows where both agree. Not added: its Crosstown 1-4 and 'Vice City' lab (can't be matched to PowerPyx's three Crosstown rows without guessing), Harnett Hardware / Randy's workshop / Slim Jim / pink bleach bottles details (one source)."
+  - label: "PC Gamer: Kitty Litter lab locations"
+    url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-kitty-litter-lab-locations/"
+    note: "Read Dec 3, 2026 (published Nov 24). Trusted. Says 19 labs, $2,000 each, 15 for Spin On This, Tyrone's gold W-10 at his apartment, higher narcotics prices. Total disagrees with GamesRadar (20) and PowerPyx (14, lists 13), so no total is shown; per-lab $2,500 figures from PowerPyx are no longer shown since both say $2,000."
+  - label: "Push Square: Kitty Litter lab locations (WIP)"
+    url: "https://www.pushsquare.com/guides/gta-6-kitty-litter-lab-locations"
+    note: "Read Dec 3, 2026 (modified Nov 23). 7 listed. Agrees on Rockridge apartment 5 west of Bump & Grind and the Rockridge block with a ground-floor door."
+  - label: "GTABase: Tyrone's W-10"
+    url: "https://www.gtabase.com/gta-6/weapons/tyrones-w-10"
+    note: "Read Dec 3, 2026. Name Tyrone's W-10 (Wortham), unique SMG variant, reward for Tyrone's jobs. Matches GamesRadar and PC Gamer."
   - label: "PowerPyx: Spin On This (Shut Down the Labs)"
     url: "https://www.powerpyx.com/gta-6-spin-on-this-shut-down-the-labs-walkthrough/"
     note: "Read Nov 21, 2026 (via ?p=372507). Lummox County > Grayson diner, motel east of it, green door and guard, key from the clerk, trapdoor to the lab, two vats, pipe chase, $10,000 + Spin On This!. Trusted source."
@@ -677,7 +696,7 @@ Alongside the list Randy has three jobs of his own, then a gift. Jason or Lucia 
 
 <h2 id="tyrone">Tyrone and the Kitty Litter labs</h2>
 
-Tyrone buys drugs, and his strand is about shutting down an operation called Kitty Litter. It starts in Chapter 3 with the story missions [Tyrone](/walkthrough/tyrone/) and [Here, Kitty Kitty](/walkthrough/here-kitty-kitty/), after which he works as a [fence](/guides/fences/) and starts sending you after labs. Destroy enough of them and he gives you his last job, **Spin On This**, which earns **Spin On This!** The strand doesn't count toward **Strangers & Freaks**.
+Tyrone buys drugs, and his strand is about shutting down an operation called Kitty Litter. It starts in Chapter 3 with the story missions [Tyrone](/walkthrough/tyrone/) and [Here, Kitty Kitty](/walkthrough/here-kitty-kitty/), after which he works as a [fence](/guides/fences/) and starts sending you after labs. Destroy 15 of them and he calls with his last job, **Spin On This**, which earns **Spin On This!** The strand doesn't count toward **Strangers & Freaks**.
 
 <h3 id="kitty-litter-labs">How to take out a lab</h3>
 
@@ -685,24 +704,24 @@ Tyrone buys drugs, and his strand is about shutting down an operation called Kit
 <li><b>Get a location.</b> Tyrone or Dook send you labs as purple search areas, and you can also stumble on them yourself. A cook you hold up will sometimes give away another lab.</li>
 <li><b>Find the building.</b> Inside the area, look for the one leaking pink gas. Many are locked garages or trailers: pick the lock with the Snap Gun or break the door.</li>
 <li><b>Wreck the equipment.</b> Explosives or fire both work: throw a molotov, or shoot a propane or gas canister near the gear. Careful with the cooks, who can set the room alight themselves.</li>
-<li><b>Get paid.</b> Tyrone sends $2,000 or $2,500 through BuckMe. Labs are not missable and stay open in free roam.</li>
+<li><b>Get paid.</b> Tyrone sends at least $2,000 a lab through BuckMe. Labs are not missable and stay open in free roam.</li>
 </ol>
 
 <div class="progress" data-progress="lab:" data-total="{{ labs.length }}">
-<div class="row"><span class="lab">Labs on our list you've destroyed</span><span class="pct"><span data-done>0</span> / {{ labs.length }} · <span data-pct>0%</span></span></div>
+<div class="row"><span class="lab">Labs destroyed · 15 needed</span><span class="pct"><span data-done>0</span> / {{ labs.length }} · <span data-pct>0%</span></span></div>
 <div class="bar"><i></i></div>
 </div>
 
 <div class="trophies chal-list lab-list">
 {%- for l in labs %}
-<label class="tr" data-track-row for="lab-{{ l.id }}"><input class="cb" type="checkbox" id="lab-{{ l.id }}" data-track="lab:{{ l.id }}"><div class="body"><div class="name">{{ l.area }}{% if l.n %} #{{ l.n }}{% endif %}</div><div class="desc">{{ l.where }}</div></div><div class="side"><span class="need">${{ l.pay }}</span></div></label>
+<label class="tr" data-track-row for="lab-{{ l.id }}"><input class="cb" type="checkbox" id="lab-{{ l.id }}" data-track="lab:{{ l.id }}"><div class="body"><div class="name">{{ l.area }}{% if l.n %} #{{ l.n }}{% endif %}</div><div class="desc">{{ l.where }}</div></div></label>
 {%- endfor %}
 </div>
 
-> **Note:** These are the labs we can place so far. The total isn't settled yet, so if Spin On This hasn't shown up after these, keep an eye out for more purple areas.
+> **Note:** Spin On This opens after 15 labs, so this list is enough to get there. It isn't every lab in the city: Crosstown in particular holds more than the three placed here.
 
 <ol class="strand">
-<li><div class="strand-h">Spin On This <span class="chip plain">Chapter 3 on</span> <span class="flag">Jason</span></div><span class="strand-pay">$10,000</span><p>Opens once you've destroyed enough labs. It starts at a diner outside Grayson in Lummox County, and it kicks off as soon as you get close, so put on body armour and carry a rifle before you drive up. Go to the motel east of the diner. While Tyrone keeps the clerk busy, take the stairs on the left to a green door with a guard; deal with him quietly and look at the wooden hatch in the floor inside. The key is on the clerk upstairs. Open the hatch, clear the lab below (some come at you, others shoot from the floor above), plant explosives on the two vats upstairs and hold off the second wave. Tyrone then opens a hatch by a pipe: drop in and chase the man in charge to the far end while the lab goes up. Outside he opens fire; bring him down, then walk back to Tyrone. Finishing it unlocks <b>Spin On This!</b></p></li>
+<li><div class="strand-h">Spin On This <span class="chip plain">Chapter 3 on</span> <span class="flag">Jason</span></div><span class="strand-pay">$10,000</span><p>Opens once you've destroyed 15 labs. It starts at a diner outside Grayson in Lummox County, and it kicks off as soon as you get close, so put on body armour and carry a rifle before you drive up. Go to the motel east of the diner. While Tyrone keeps the clerk busy, take the stairs on the left to a green door with a guard; deal with him quietly and look at the wooden hatch in the floor inside. The key is on the clerk upstairs. Open the hatch, clear the lab below (some come at you, others shoot from the floor above), plant explosives on the two vats upstairs and hold off the second wave. Tyrone then opens a hatch by a pipe: drop in and chase the man in charge to the far end while the lab goes up. Outside he opens fire; bring him down, then walk back to Tyrone. Finishing it unlocks <b>Spin On This!</b> Afterwards Tyrone hands you his gold <a href="/guides/unique-weapons/#tyrones-w-10">Tyrone's W-10</a> SMG at his place, and he pays more for the drugs you bring him.</p></li>
 </ol>
 
 <h2 id="eddie">Eddie Acosta's party</h2>

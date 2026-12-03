@@ -8,7 +8,7 @@ summary: Who buys what, where they are and which mission opens them, from Brian'
 order: 4
 glow: gold
 spoilerFree: true
-updated: 2026-11-23
+updated: 2026-12-03
 facts:
   - { k: Fences so far, v: "7", status: Reported }
   - { k: Vehicles for 100%, v: "$200,000", status: Reported }
@@ -30,7 +30,7 @@ faq:
 sources:
   - label: "Promptowy (Polish): Here, Kitty Kitty"
     url: "https://promptowy.com/gta-6-solucja-here-kitty-kitty/"
-    note: "Tyrone becomes a drop for goods after the mission. Nov 19, 2026."
+    note: "Tyrone becomes a drop for goods after the mission. Nov 19, 2026. Dec 3: GamesRadar + PC Gamer lab guides agree he pays more for narcotics after his last job."
   - label: "Promptowy (Polish): Car Service"
     url: "https://promptowy.com/gta-6-solucja-car-service/"
     note: "Randy at the Balsero dealership takes stolen cars after the mission. Nov 19, 2026."
@@ -70,7 +70,7 @@ sources:
 
 <h2 id="narcotics">Selling narcotics</h2>
 
-You can sell drugs from Chapter 1. [Lab Fees](/walkthrough/lab-fees/) turns **Brian's lockup** into a fence, and after [Clean Up After Donnie](/walkthrough/clean-up-after-donnie/) the **drop behind Donnie's trailer** in Key Lento takes narcotics as well. In Chapter 2, **Dunk's trailer** in Port Gellhorn opens from [Slam Dunk](/walkthrough/slam-dunk/), and Dunk also marks two robbery targets on your map the day after. In Vice City, **Tyrone** starts buying once you've found Charles for him in [Here, Kitty Kitty](/walkthrough/here-kitty-kitty/).
+You can sell drugs from Chapter 1. [Lab Fees](/walkthrough/lab-fees/) turns **Brian's lockup** into a fence, and after [Clean Up After Donnie](/walkthrough/clean-up-after-donnie/) the **drop behind Donnie's trailer** in Key Lento takes narcotics as well. In Chapter 2, **Dunk's trailer** in Port Gellhorn opens from [Slam Dunk](/walkthrough/slam-dunk/), and Dunk also marks two robbery targets on your map the day after. In Vice City, **Tyrone** starts buying once you've found Charles for him in [Here, Kitty Kitty](/walkthrough/here-kitty-kitty/). Shut down his [Kitty Litter labs](/guides/side-contacts/#kitty-litter-labs) and finish his last job, and he pays his best price for narcotics from then on.
 
 <h2 id="jewelry">Selling jewelry and Marked Bills</h2>
 
