@@ -147,7 +147,10 @@
        "c": "criminal:mugging"
       },
       {
-       "m": 6
+       "m": 6,
+       "near": [
+        "waink-locations:sculpture-7"
+       ]
       },
       {
        "m": 7

@@ -8,7 +8,7 @@ summary: "Rod, lures and controls, what happens to the fish you catch, how Bret'
 order: 6
 glow: cyan
 spoilerFree: true
-updated: 2026-12-03
+updated: 2026-12-04
 facts:
   - { k: Animals in the log, v: "255", status: Reported }
   - { k: Fish species, v: "35", status: Reported }
@@ -44,6 +44,9 @@ faq:
   - q: "How do you add animals to the log in GTA 6?"
     a: "Get close, or use binoculars from far away, aim at the animal and hold R1/RB until the meter fills. Its species name comes up and it goes into Progress, Animals. Once studied, friendly animals can be petted too."
 sources:
+  - label: "Hauk's own play"
+    url: ""
+    note: "Dec 4, 2026, second save: a yellow box next to the two men fishing by the Marshland Boat Ride in the animal park."
   - label: "Hauk's own play"
     url: ""
     note: "Dec 1-2, 2026, new save: reading Off the Hook marked five fishing spots (Great Barracuda, Mahi-Mahi, Yellowfin Tuna, Candy Fish, Atlantic Tarpon); studying animals in the Marshland Animal Park enclosures counted in the animal log."
@@ -202,7 +205,7 @@ The pause menu keeps a log of every animal you've **studied**, under **Progress 
 **To study an animal**, aim at it (hold **L2/LT**) up close, or look through the binoculars from further off. When the **Study** prompt shows, hold **R1/RB** until the meter fills. The species name pops up and it's in the log. Friendly animals you've studied can then be **petted** the same way.
 
 - The 100% checklist wants **100 of the 255**. Studying is all it asks: you never have to kill, skin or catch anything for it.
-- Animals in the enclosures at **Marshland Animal Park**, west of Hamlet, count when you study them, so one visit adds a lot of entries.
+- Animals in the enclosures at **Marshland Animal Park**, west of Hamlet, count when you study them, so one visit adds a lot of entries. By the Marshland Boat Ride, next to the two men fishing, there's a yellow box with random loot.
 - Every dog and cat breed is its own entry, so a walk through a park or the [zoo](/activities/#zoos) fills the log fast.
 - Animals also count toward **Encyclopedia** (100 animals, vehicles and weapons). How vehicle scans work is in [activities and collectibles](/guides/activities-and-collectibles/#study-and-scan).
 - What lives where, from the reef to the Grassrivers, is on our [wildlife page](/wildlife/).
