@@ -1,15 +1,36 @@
 ---
 layout: layouts/page.njk
 title: Move your progress
-headline: Move Your Progress
+headline: Use Your Progress on Another Device
 kicker: Your checklists
-seoTitle: "Move Your GTA 6 Checklist Progress to Another Device"
-description: "Copy your VI Field Guide ticks and counters from one device to another with a code. No account, and nothing is sent anywhere."
-summary: Your ticks live in this browser only. Copy a code here, paste it on your other device, and both carry the same progress. No account needed.
+seoTitle: "Use Your GTA 6 Checklist Progress on Another Device"
+description: "How saving works on The VI Field Guide, and how to carry your ticks and counters from one device to another with a code. No account, and nothing is sent anywhere."
+summary: Everything you tick is saved in the browser you ticked it in. To see it on your phone, tablet or another computer, copy a code here and paste it there. It takes about a minute and needs no account.
 glow: cyan
 hideRating: true
-updated: 2026-11-26
+updated: 2026-12-04
+faq:
+  - q: Why don't my ticks show up on my other device?
+    a: The guide has no accounts, so it can't know that your phone and your computer belong to the same person. Each browser keeps its own copy until you bring the code across.
+  - q: Do I have to do this every time?
+    a: Only when you want the other device to catch up. Tick away on your phone during a session, then copy a fresh code from the phone and add it on the computer. It works in both directions.
+  - q: Can I lose anything by adding a code?
+    a: No. Adding a code only adds. Anything ticked on either device ends up ticked, and each counter keeps the higher number.
+  - q: How do I get the code from one device to the other?
+    a: Any way you would send yourself a line of text - a note app that syncs, an email or a message to yourself. The code is long, so use the Copy button rather than typing it.
+  - q: What does the code contain?
+    a: Your ticks, counters, the rows you moved on the 100% route and your spoiler setting. Nothing about you, and it is never sent to us.
+  - q: Will clearing my browser data remove my progress?
+    a: Yes. Clearing site data, or using a private window, wipes what the browser saved. A code kept in a note is a simple backup - paste it back in and everything returns.
 ---
+<h2>How it works</h2>
+<ol class="how3">
+  <li><b>Copy the code</b><span>On the device that has your ticks, press Copy code below.</span></li>
+  <li><b>Send it to yourself</b><span>A note, an email or a message. Any way you like.</span></li>
+  <li><b>Paste it on the other device</b><span>Open this page there, paste the code and press Add.</span></li>
+</ol>
+<p>Both devices now show the same progress. Nothing is ever removed, so you can't break anything by trying it.</p>
+
 <div class="xfer" data-xfer>
   <h2>1. On the device that has your progress</h2>
   <p>Copy this code. It holds every tick and counter saved in this browser: <b data-xfer-sum></b>.</p>
@@ -17,15 +38,23 @@ updated: 2026-11-26
   <p><button type="button" class="btn primary" data-xfer-copy>Copy code</button></p>
 
   <h2>2. On the other device</h2>
-  <p>Open this page there, paste the code and press Add. Send it to yourself any way you like: a note, an email, a message.</p>
+  <p>Open <b>vifieldguide.com/progress</b> there, paste the code and press Add.</p>
   <textarea data-xfer-in rows="4" placeholder="Paste a progress code here" aria-label="Paste a progress code"></textarea>
   <p><button type="button" class="btn" data-xfer-load>Add to this device</button></p>
   <p class="xfer-msg" data-xfer-msg role="status" aria-live="polite"></p>
 
-  <h2>What happens</h2>
+  <h2>Good to know</h2>
   <ul>
     <li><b>Nothing is removed.</b> Anything ticked on either device ends up ticked, and each counter keeps the higher number.</li>
-    <li><b>It is a copy, not a sync.</b> Do it again whenever you want the other device to catch up.</li>
+    <li><b>It is a copy, not a live sync.</b> Do it again whenever you want the other device to catch up.</li>
     <li><b>Nothing leaves your browser.</b> The code is your progress written out as text. There is no account and no server.</li>
   </ul>
 </div>
+
+<h2 id="faq">Questions</h2>
+<div class="faq">
+  {%- for q in faq %}
+  <details{% if loop.first %} open{% endif %}><summary>{{ q.q }}</summary><div>{{ q.a | md | safe }}</div></details>
+  {%- endfor %}
+</div>
+<script type="application/ld+json">{{ faq | faqld | safe }}</script>

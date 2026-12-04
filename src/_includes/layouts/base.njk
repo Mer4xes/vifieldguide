@@ -42,11 +42,17 @@
 <link rel="preload" href="/assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v={{ site.buildId }}">
-<script>(function(){var r=document.documentElement;try{var p=JSON.parse(localStorage.getItem("vfg.prefs.v1")||"{}");if(p.spoilers)r.classList.add("spoilers-on");if(p.hideAhead)r.classList.add("hide-ahead")}catch(e){}if(Date.now()>=new Date(r.getAttribute("data-launch")).getTime())r.classList.add("is-live")})()</script>
+<script>(function(){var r=document.documentElement;try{var p=JSON.parse(localStorage.getItem("vfg.prefs.v1")||"{}");if(p.spoilers)r.classList.add("spoilers-on");if(p.hideAhead)r.classList.add("hide-ahead");if(localStorage.getItem("vfg.tipbar.v1"))r.classList.add("tipbar-off")}catch(e){}if(Date.now()>=new Date(r.getAttribute("data-launch")).getTime())r.classList.add("is-live")})()</script>
 {% ldjson title, metaTitle, metaDesc, crumbParent, schema, updated, published %}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="tipbar" data-tipbar>
+  <div class="wrap tipbar-row">
+    <p><span class="tipbar-txt">Your ticks are saved in this browser.</span> <a href="/progress/">Use them on your phone or another device&nbsp;→</a></p>
+    <button type="button" class="tipbar-x" data-tipbar-x aria-label="Hide this line">×</button>
+  </div>
+</div>
 <header class="nav">
   <div class="wrap nav-row">
     <a class="brand" href="/">VI&nbsp;Field&nbsp;Guide</a>

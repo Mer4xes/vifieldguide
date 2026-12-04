@@ -1245,3 +1245,13 @@ document.addEventListener("click", (e) => {
   });
   setInterval(check, 10 * 60 * 1000);
 })();
+
+/* top line about using progress on another device: the × hides it in this browser */
+(function () {
+  var x = document.querySelector("[data-tipbar-x]");
+  if (!x) return;
+  x.addEventListener("click", function () {
+    document.documentElement.classList.add("tipbar-off");
+    try { localStorage.setItem("vfg.tipbar.v1", "1"); } catch (e) {}
+  });
+})();

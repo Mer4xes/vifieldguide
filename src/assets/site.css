@@ -1585,3 +1585,24 @@ html.hide-ahead .mrow.chm:not(.is-done):not(.is-next) .chm-sum{filter:blur(6px)}
 .setcard-ok{display:none;color:var(--cyan)}
 .setcard.is-complete{border-color:var(--cyan);background:rgba(39,226,212,.08)}
 .setcard.is-complete .setcard-ok{display:inline}
+
+/* ---------- top line: progress on other devices ---------- */
+.tipbar{background:linear-gradient(92deg,rgba(39,226,212,.14),rgba(168,119,255,.14));border-bottom:1px solid var(--line);font-size:13px}
+html.tipbar-off .tipbar{display:none}
+.tipbar .wrap{max-width:1160px}
+.tipbar-row{display:flex;align-items:center;justify-content:center;gap:10px;min-height:34px;padding-top:5px;padding-bottom:5px}
+.tipbar p{margin:0;color:var(--muted);text-align:center;line-height:1.35}
+.tipbar a{color:var(--cyan);font-weight:700;white-space:nowrap}
+.tipbar-x{flex:none;background:none;border:0;color:var(--muted);font-size:18px;line-height:1;padding:4px 8px;cursor:pointer;border-radius:6px}
+.tipbar-x:hover{color:var(--fg)}
+@media (max-width:560px){.tipbar-txt{display:none}.tipbar-row{justify-content:space-between}.tipbar p{text-align:left}}
+@media print{.tipbar{display:none}}
+/* progress page: how it works */
+.how3{list-style:none;padding:0;margin:18px 0 8px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;counter-reset:how}
+.how3 li{counter-increment:how;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 16px 14px;margin:0}
+.how3 li::before{content:counter(how);display:block;font-family:var(--display);font-size:30px;line-height:1;color:var(--cyan);margin-bottom:8px}
+.how3 b{display:block;color:#fff;margin-bottom:4px}
+.how3 span{color:var(--muted);font-size:14.5px}
+@media (max-width:720px){.how3{grid-template-columns:1fr}}
+.prose .how3{padding-left:0;margin-left:0}
+.xfer{margin-top:28px}
