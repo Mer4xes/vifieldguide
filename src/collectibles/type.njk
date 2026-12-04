@@ -53,9 +53,23 @@
     {%- endif %}
     {%- if t.sets and t.sets.length %}
     <h2 class="sec-h sm" style="margin-top:30px">The {{ t.sets.length }} sets</h2>
+    {%- if t.setBoard %}
+    <p class="lede">{{ t.setBoardFull }} of {{ t.sets.length }} sets are fully mapped and have their own page (tap the name). The bars fill as you tick cards below. <span class="setboard-sum" hidden>Sets complete in your game: <b data-sets-complete>0</b>.</span></p>
+    <div class="setboard">
+      {%- for b in t.setBoard %}
+      <div class="setcard{% if b.url %} is-full{% endif %}" data-set-progress="{{ b.slug }}" data-size="{{ b.size }}">
+        <p class="setcard-h">{% if b.url %}<a href="{{ b.url }}">{{ b.name }}</a>{% else %}{{ b.name }}{% endif %}</p>
+        <p class="setcard-meta">{{ b.size }} cards · {% if b.mapped >= b.size %}full set mapped{% elif b.url %}{{ b.mapped }} mapped, the last only from yellow boxes{% else %}{{ b.mapped }} mapped so far{% endif %}{% if b.reward %} · unlocks {{ b.reward }}{% endif %}</p>
+        <div class="bar"><i></i></div>
+        <p class="setcard-found"><b data-done>0</b> of {{ b.size }} found<span class="setcard-ok"> · Complete</span></p>
+      </div>
+      {%- endfor %}
+    </div>
+    {%- else %}
     <div class="castlist">{% for x in t.sets %}{% if t.setLinks[x] %}<a href="{{ t.setLinks[x] }}" title="Every card in this set is mapped">{{ x }}</a>{% else %}<span>{{ x }}</span>{% endif %}{% endfor %}</div>
     {%- if t.setPages and t.setPages.length %}
     <p class="lede" style="margin-top:12px">Fully mapped, with its own page: {% for sp in t.setPages %}<a href="{{ t.setLinks[sp.name] }}">{{ sp.name }}</a> ({{ sp.size }}{% if sp.reward %}, unlocks {{ sp.reward }}{% endif %}){% if not loop.last %}, {% endif %}{% endfor %}.</p>
+    {%- endif %}
     {%- endif %}
     {%- endif %}
   </div>
@@ -88,7 +102,7 @@
         {%- for i in here %}
         {%- set key = "col:" + t.slug + ":" + i.id %}
         {%- set sslug = "" %}{% for s in t.itemSets %}{% if s.name == i.set %}{% set sslug = s.slug %}{% endif %}{% endfor %}
-        <li class="item" data-track-row id="{{ i.id }}"{% if i.box %} data-box="{{ i.id }}"{% endif %}{% if multi %} data-tags="{{ sslug or 'set-none' }}"{% endif %}>
+        <li class="item" data-track-row id="{{ i.id }}"{% if i.box %} data-box="{{ i.id }}"{% endif %}{% if multi %} data-tags="{{ sslug or 'set-none' }}"{% endif %}{% if t.setBoard and sslug and not i.alt %} data-set="{{ sslug }}"{% endif %}>
           <input class="cb" type="checkbox" id="c-{{ t.slug }}-{{ i.id }}" data-track="{{ key }}" aria-label="Mark {{ i.name }} found">
           <span class="item-no">{% if i.n %}{{ i.n | pad }}{% else %}·{% endif %}</span>
           <div class="item-body">

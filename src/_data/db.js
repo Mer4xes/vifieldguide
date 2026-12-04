@@ -94,6 +94,18 @@ export default function () {
   // Extra spots for a title we already have ("alt"): their tick key -> the main row's key, shared on every page (site.js).
   collectibles.same = Object.fromEntries(collectibles.types.flatMap((t) => t.items.filter((i) => i.alt).map((i) => [`col:${t.slug}:${i.id}`, `col:${t.slug}:${i.alt}`])));
   for (const t of collectibles.types) t.setLinks = Object.fromEntries((t.setPages || []).map((sp) => [sp.name, `/collectibles/${t.slug}/${sp.slug}/`]));
+  // Set board on the type page (types[].setSizes): one card per set with its size, how many cards are mapped
+  // (titles, not extra spots) and a live "found" count from the ticks on that page.
+  for (const t of collectibles.types) {
+    if (!t.setSizes) continue;
+    t.setBoard = (t.sets || []).map((name) => {
+      const own = t.items.filter((i) => i.set === name && !i.alt);
+      const s = t.itemSets.find((x) => x.name === name);
+      const sp = (t.setPages || []).find((x) => x.name === name);
+      return { name, size: t.setSizes[name], mapped: own.length, slug: s ? s.slug : "", url: t.setLinks[name] || "", reward: sp && sp.reward };
+    });
+    t.setBoardFull = t.setBoard.filter((b) => b.url).length;
+  }
   collectibles.total = collectibles.types.reduce((n, t) => n + (t.total || 0), 0);
   collectibles.mapped = collectibles.types.reduce((n, t) => n + (t.titles ?? t.items.length), 0);
 

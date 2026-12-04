@@ -10,6 +10,20 @@
   },
   "entries": [
     {
+      "date": "2026-12-04",
+      "kind": "collectibles",
+      "title": "Seven more card sets in full",
+      "text": "Vice City Club De Fútbol, Ed Comics Universe, Los Santos Pounders, Los Santos Panic, America's Next Top Hooker, Delights Dancers and Backyard Wrestling are now mapped card for card, each with its own page in the in-game list order and a county plan. That makes 14 of the 18 sets.",
+      "url": "/collectibles/collectible-cards/"
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "collectibles",
+      "title": "A progress board for every card set",
+      "text": "The collectible cards page now shows all 18 sets as cards with their size, how much of each is mapped and a bar that fills as you tick cards, so you can see at a glance which sets are close to done for the 15 that 100% needs.",
+      "url": "/collectibles/collectible-cards/"
+    },
+    {
       "date": "2026-12-03",
       "kind": "route",
       "title": "Move rows to free roam",

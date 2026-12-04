@@ -585,7 +585,10 @@
       {
        "k": "pool-delights",
        "tag": "limited",
-       "t": "**Pool at Delights Cabaret,** Port Gellhorn. Beat the opponent before the chapter ends, or wait until the club reopens later."
+       "t": "**Pool at Delights Cabaret,** Port Gellhorn. Beat the opponent before the chapter ends, or wait until the club reopens later.",
+       "near": [
+        "collectible-cards:delights-3"
+       ]
       },
       {
        "k": "aliens",
@@ -940,7 +943,10 @@
       {
        "k": "lucia-payday",
        "tag": "side",
-       "t": "**Rob the Little Cuba payday loan again as Lucia**, on her own, and leave on foot, not in a car. A hidden trophy depends on it."
+       "t": "**Rob the Little Cuba payday loan again as Lucia**, on her own, and leave on foot, not in a car. A hidden trophy depends on it.",
+       "near": [
+        "collectible-cards:panic-17"
+       ]
       },
       {
        "k": "t-blitz",
@@ -1640,7 +1646,10 @@
        "track": "pct:pool-opponents-defeated",
        "tag": "collect",
        "t": "**Pool opponents.** The Rusty Anchor (Key Lento), Skeeter's (Hamlet), Zotico's (Balsero), The Thirsty Wolf (Belville), Jacob's Tavern (Milport), Delights Cabaret (Port Gellhorn) and Kowaachobee Cafe & Bar (Buckskin Swamp). [Tick list](/guides/races-and-ranges/#pool).",
-       "g": "5 of 7"
+       "g": "5 of 7",
+       "near": [
+        "collectible-cards:pounders-11"
+       ]
       }
      ]
     },

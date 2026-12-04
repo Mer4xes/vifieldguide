@@ -1,13 +1,22 @@
 [
   {
+    "date": "2026-12-04",
+    "tag": "Collectibles",
+    "title": "Seven more card sets in full",
+    "text": "Club De Fútbol, Ed Comics, Pounders, Panic, Top Hooker, Delights and Backyard Wrestling: 14 of the 18 sets now have a full page, plus a progress board for every set.",
+    "url": "/collectibles/collectible-cards/",
+    "img": "/assets/img/full/art-jl-rooftop.webp",
+    "pos": "50% 50%",
+    "cta": "See the flamingos"
+  },
+  {
     "date": "2026-12-02",
     "tag": "Collectibles",
     "title": "All 125 Cocaine Flamingos",
     "text": "Every flamingo in all seven counties with a checklist that saves, plus the full Los Santos Corkers card set and a Standout counter for each vehicle style.",
     "url": "/collectibles/cocaine-flamingos/",
     "img": "/assets/img/full/leonida-keys-02.webp",
-    "pos": "45% 50%",
-    "cta": "See the flamingos"
+    "pos": "45% 50%"
   },
   {
     "date": "2026-12-01",
@@ -70,15 +79,6 @@
     "text": "Nearby collectibles listed right where jobs start and end, early challenges moved to your first home, what to spend your first cash on, and card boxes you can log as you open them.",
     "url": "/guides/100-percent-route/",
     "img": "/assets/img/full/leonida-keys-01.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-11-28",
-    "tag": "Side jobs",
-    "title": "Yasmani's robbery tips, start to finish",
-    "text": "All six of Yasmani's jobs in order, from payday loans and the Gold Blammer to bank safes and the security van, with payouts, a tracker and the one ordering trap.",
-    "url": "/guides/side-contacts/#yasmani-jobs",
-    "img": "/assets/img/full/art-jl-robbery.webp",
     "pos": "50% 50%"
   }
 ]

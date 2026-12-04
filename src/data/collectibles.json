@@ -39,6 +39,26 @@
         "Right Wing: America's Hero",
         "Ed Comics Universe"
       ],
+      "setSizes": {
+        "Vice City Flamingos": 24,
+        "Vice City Narcos": 24,
+        "Vice City Manatees": 24,
+        "Vice City Club De Futbol": 30,
+        "Liberty City Swingers": 24,
+        "Liberty City Penetrators": 24,
+        "Liberty City Wrath": 24,
+        "Los Santos Corkers": 24,
+        "Los Santos Panic": 24,
+        "Los Santos Pounders": 24,
+        "Backyard Wrestling": 12,
+        "America's Next Top Hooker": 24,
+        "Delights Dancers": 18,
+        "Jack of Hearts Dancers": 36,
+        "Nine1Nine Dancers": 36,
+        "The Legends of Ratface": 36,
+        "Right Wing: America's Hero": 36,
+        "Ed Comics Universe": 36
+      },
       "setPages": [
         {
           "name": "Vice City Flamingos",
@@ -263,6 +283,221 @@
               "a": "No. The copy of card 2 at the Starlet Motel goes when Chapter 2 ends, but the same card stays on a bench in Ambrosia, so the set can always be finished, including after the story."
             }
           ]
+        },
+        {
+          "name": "Backyard Wrestling",
+          "slug": "backyard-wrestling",
+          "size": 12,
+          "title": "Backyard Wrestling cards",
+          "seoTitle": "GTA 6 Backyard Wrestling Card Locations: All 12",
+          "description": "Where to find all 12 Backyard Wrestling collectible cards in GTA 6, in the in-game list order, with a county-by-county plan and a checklist that saves.",
+          "desc": "The smallest set: 12 cards in five counties, from a Watson Bay crane to a Mount Kalaga cabin porch.",
+          "tips": [
+            "The list follows the in-game order under **Progress, Collections, Collectible Cards**, so the numbers here match the gaps you see in the menu.",
+            "**Watson Bay** has two cards (10 and 12), and so does **Mount Kalaga National Park** (6 and 7). Do each pair in one trip.",
+            "**Card 2** is on the roof of the Aqua Stadium (ladder from the platform above the seats) and **card 5** on a Rockridge office roof: take the lift, or land a helicopter.",
+            "**Card 11** sits in the mouth of a gator head on a Grassrivers shack, not in a box, so it's there for everyone.",
+            "Your ticks here are shared with the [card checklist](/collectibles/collectible-cards/), the county checklists and the [100% route](/guides/100-percent-route/)."
+          ],
+          "faq": [
+            {
+              "q": "How many Backyard Wrestling cards are there in GTA 6?",
+              "a": "12, the smallest of the 18 card sets (480 cards in all). The numbers on this page follow the in-game list under Progress, Collections, Collectible Cards."
+            },
+            {
+              "q": "When can you finish the Backyard Wrestling set?",
+              "a": "From Chapter 3. Four cards are in Mariana County (open from Chapter 1) and five in Kelly and Lummox County (Chapter 2), but cards 1, 2 and 5 are in Hamlet, Gloriana Key and Rockridge, which open in Chapter 3."
+            },
+            {
+              "q": "Can you miss any Backyard Wrestling cards?",
+              "a": "No. Every card lies loose in the world and stays there, so the set can be finished at any time, including after the story."
+            }
+          ]
+        },
+        {
+          "name": "Los Santos Panic",
+          "slug": "los-santos-panic",
+          "size": 24,
+          "title": "Los Santos Panic cards",
+          "seoTitle": "GTA 6 Los Santos Panic Card Locations: All 24",
+          "description": "Where to find all 24 Los Santos Panic collectible cards in GTA 6, in the in-game list order, with a county-by-county plan, the three safe cards and a checklist that saves.",
+          "desc": "24 basketball cards over all seven counties, with most of them in the city. Three sit in safes and a few need a climb.",
+          "tips": [
+            "The list follows the in-game order under **Progress, Collections, Collectible Cards**, so the numbers here match the gaps you see in the menu.",
+            "Most players appear three times (Nikkander Orlov is 7, 8 and 9; Quinton Allen 22, 23 and 24), and **every one is its own card**, so go by the number.",
+            "**Little Cuba** has three cards close together (6, 10 and 17), and so do **Ambrosia** (1, 16 and 23) and **Waning Sands** (9, 14 and 18). **Tequesta** has two (2 and 12), as do Key Lento (3 and 4) and East Lummox County (11 and 22). Do each group in one trip.",
+            "All three **Quinton Allen** cards are in safes: room 115 of the Big Day Motel north of Ambrosia (23, code 4242), a riverside camper in East Lummox County (22) and an abandoned swamp house in Emerald Springs (24), where you drop in through the roof and need explosives for the safe.",
+            "Four spots are **climbs**: the billboard walkway in Waning Sands (14), the Payday Loans roof in Little Cuba (17, by ladder), the top of the Aguilar Apartments tower in Salton (21) and the rooftop of Avast Apartments on Washington Beach (13).",
+            "Your ticks here are shared with the [card checklist](/collectibles/collectible-cards/), the county checklists and the [100% route](/guides/100-percent-route/)."
+          ],
+          "faq": [
+            {
+              "q": "How many Los Santos Panic cards are there in GTA 6?",
+              "a": "24. Los Santos Panic is one of the 18 card sets (480 cards in all). The numbers on this page follow the in-game list under Progress, Collections, Collectible Cards."
+            },
+            {
+              "q": "When can you finish the Los Santos Panic set?",
+              "a": "From Chapter 3. Three cards are in Mariana County (open from Chapter 1) and six in Kelly and Lummox County (Chapter 2), but the other fifteen are in Vice City, Vice Beach, Vice-Dale and Leonard County, which open in Chapter 3. Card 24 also needs explosives to open its safe."
+            },
+            {
+              "q": "Can you miss any Los Santos Panic cards?",
+              "a": "No. None of the 24 is tied to a chapter, so the set can be finished at any time from Chapter 3, including after the story."
+            }
+          ]
+        },
+        {
+          "name": "Los Santos Pounders",
+          "slug": "los-santos-pounders",
+          "size": 24,
+          "title": "Los Santos Pounders cards",
+          "seoTitle": "GTA 6 Los Santos Pounders Card Locations: All 24",
+          "description": "Where to find all 24 Los Santos Pounders collectible cards in GTA 6, in the in-game list order, with a county-by-county plan, the Cottonmouth Lake safe code and a checklist that saves.",
+          "desc": "24 cards over all seven counties, with three in every county of the city. One is locked in a safe and a few need a climb.",
+          "tips": [
+            "The list follows the in-game order under **Progress, Collections, Collectible Cards**, so the numbers here match the gaps you see in the menu.",
+            "Six players appear three times each (Sione Apa is 7, 8 and 9; Dravy Mease 10, 11 and 12; Maximus Goldbart 13, 14 and 15; Rider Butler 16, 17 and 18; Laki Maivia 19, 20 and 21; Randolph Topolski 22, 23 and 24), and **every one is its own card**, so go by the number.",
+            "**Waning Sands** holds three cards (2, 4 and 15) and **Ocean Beach** three more (12, 18 and 20), with card 10 just up the coast in Washington Beach. **Hamlet** (11 and 22) and **Tequesta** (8 and 24) have two each.",
+            "**Card 19** is in a safe in a trailer by Cottonmouth Lake: the code is **44017**. **Card 20** needs the ladder up to a rooftop lounge, **card 23** a climb up a tractor into the orchard barn, and **card 24** is on the roof of the Fenestra Plaza tower.",
+            "Your ticks here are shared with the [card checklist](/collectibles/collectible-cards/), the county checklists and the [100% route](/guides/100-percent-route/)."
+          ],
+          "faq": [
+            {
+              "q": "How many Los Santos Pounders cards are there in GTA 6?",
+              "a": "24. Los Santos Pounders is one of the 18 card sets (480 cards in all). The numbers on this page follow the in-game list under Progress, Collections, Collectible Cards."
+            },
+            {
+              "q": "When can you finish the Los Santos Pounders set?",
+              "a": "From Chapter 3. Four cards are in Mariana County (open from Chapter 1) and five in Kelly and Lummox County (Chapter 2), but the other fifteen are in Vice City, Vice Beach, Vice-Dale and Leonard County, which open in Chapter 3."
+            },
+            {
+              "q": "Can you miss any Los Santos Pounders cards?",
+              "a": "No. None of the 24 is tied to a chapter or a mission, so the set can always be finished, including after the story."
+            }
+          ]
+        },
+        {
+          "name": "Vice City Club De Futbol",
+          "slug": "vice-city-club-de-futbol",
+          "size": 30,
+          "title": "Vice City Club De Fútbol cards",
+          "seoTitle": "GTA 6 Vice City Club De Fútbol Card Locations: All 30",
+          "description": "Where to find all 30 Vice City Club De Fútbol collectible cards in GTA 6, in the in-game list order, with a county-by-county plan, the Lucia-only locker room card and a checklist that saves.",
+          "desc": "30 football cards over all seven counties, most of them in the city and on the beaches. One needs a helicopter, one needs Lucia.",
+          "tips": [
+            "The list follows the in-game order under **Progress, Collections, Collectible Cards**, so the numbers here match the gaps you see in the menu.",
+            "Most players appear three times in different colours (Badge has five: Bronze, Silver, Gold, Teal and Pink), and **every colour is its own card**, so go by the number.",
+            "**Ocean Beach** holds four cards (1, 16, 18 and 21), Downtown three (8, 9 and 20), and Capri, Belville and Washington Beach two each, so clear those areas in one visit.",
+            "**Card 26** is on a football pitch part-way up the side of The Place in Tequesta: land a helicopter on it or parachute down from a taller building. **Card 8** is in the Zenith gym's women's locker room, which only opens for Lucia.",
+            "**Card 15** is on a grass roof in the Decor District (ladder on the north side) and **card 20** on the Badger building's roof, at the foot of the big white sphere. Walking into the trailer for **card 2** counts as a break-in.",
+            "Your ticks here are shared with the [card checklist](/collectibles/collectible-cards/), the county checklists and the [100% route](/guides/100-percent-route/)."
+          ],
+          "faq": [
+            {
+              "q": "How many Vice City Club De Fútbol cards are there in GTA 6?",
+              "a": "30. Vice City Club De Fútbol is one of the 18 card sets (480 cards in all). The numbers on this page follow the in-game list under Progress, Collections, Collectible Cards."
+            },
+            {
+              "q": "When can you finish the Vice City Club De Fútbol set?",
+              "a": "From Chapter 3. Four cards are in Mariana County (open from Chapter 1) and four in Kelly and Lummox County (Chapter 2), but the other 22 are in Vice City, Vice Beach, Vice-Dale and Leonard County, which open in Chapter 3. Card 8 also needs Lucia."
+            },
+            {
+              "q": "Can you miss any Vice City Club De Fútbol cards?",
+              "a": "No. None of the 30 cards is tied to a chapter, so the set can always be finished, including after the story."
+            }
+          ]
+        },
+        {
+          "name": "America's Next Top Hooker",
+          "slug": "americas-next-top-hooker",
+          "size": 24,
+          "title": "America's Next Top Hooker cards",
+          "seoTitle": "GTA 6 America's Next Top Hooker Card Locations: All 24 Cards",
+          "description": "Where to find the America's Next Top Hooker collectible cards in GTA 6 in the in-game list order, with a county plan, the climbs and a checklist that saves.",
+          "desc": "24 cards over all seven counties, with six names that each come in Bronze, Silver and Gold. A few need a climb, and card 1 only turns up in yellow boxes.",
+          "tips": [
+            "The list follows the in-game order under **Progress, Collections, Collectible Cards**, so the numbers here match the gaps you see in the menu.",
+            "**Card 1** (Kalvyn) has no fixed spot: the places that give it are yellow boxes, which hand out random loot, so the list here has the other 23.",
+            "Angel, Beverly, Boris, Drake, Kalisha and Sapphire each turn up in **Bronze, Silver and Gold**, and **every colour is its own card**, so go by the number.",
+            "**Mariana County** has six: two in Grassrivers (20 behind Dome Depot in Big Pine, 24 on a concrete tower), the old docks northeast of Grassrivers (9), the Capri water tower (12) and two small islands in the Keys (14 and 18). **Moreau** has two more (15 at the gold mine and 23 in a crushed car), with Millport (8) and Bonanza (11) close by.",
+            "Four spots are **climbs**: the Capri water tower (12), the communications tower in Belville (16), and two where you park a vehicle to get up, the Grassrivers tower (24) and the mansion roof on Catalan Island (21). **Card 8** is inside an empty tank in Millport.",
+            "Your ticks here are shared with the [card checklist](/collectibles/collectible-cards/), the county checklists and the [100% route](/guides/100-percent-route/)."
+          ],
+          "faq": [
+            {
+              "q": "How many America's Next Top Hooker cards are there in GTA 6?",
+              "a": "24. America's Next Top Hooker is one of the 18 card sets (480 cards in all). The numbers on this page follow the in-game list under Progress, Collections, Collectible Cards. Card 1 (Kalvyn) is not listed with a spot because it only turns up in yellow boxes, which give random loot."
+            },
+            {
+              "q": "When can you finish the America's Next Top Hooker set?",
+              "a": "From Chapter 3. Six cards are in Mariana County (open from Chapter 1) and nine in Kelly and Lummox County (Chapter 2), but eight are in Vice City, Vice Beach, Vice-Dale and Leonard County, which open in Chapter 3."
+            },
+            {
+              "q": "Can you miss any America's Next Top Hooker cards?",
+              "a": "No. None of the 23 fixed spots is tied to a chapter, so the set can be finished at any time, including after the story. Card 1 only comes from yellow boxes, so keep opening them as you go."
+            }
+          ]
+        },
+        {
+          "name": "Delights Dancers",
+          "slug": "delights-dancers",
+          "size": 18,
+          "title": "Delights Dancers cards",
+          "seoTitle": "GTA 6 Delights Dancers Card Locations: All 18 Cards",
+          "description": "Where to find the Delights Dancers collectible cards in GTA 6 in the in-game list order, with a county plan, the missable Starlet Motel card and a checklist that saves.",
+          "desc": "18 cards from the Keys to Port Gellhorn and the city, with most of them in Vice City. One sits in the Starlet Motel and goes when Chapter 2 ends.",
+          "tips": [
+            "The list follows the in-game order under **Progress, Collections, Collectible Cards**, so the numbers here match the gaps you see in the menu.",
+            "**Card 5** (Amber) has no fixed spot: the places that give it are yellow boxes, which hand out random loot, so the list here has the other 17.",
+            "**Card 1** (Vicki) is in the Starlet Motel office and can only be picked up in Chapter 2. **Delights** in Port Gellhorn holds two more: Harley (3) on a booth seat and Officer XXX (15), which only appears once the club opens again in Chapter 3.",
+            "**La Perle** has two cards close together (12 at the Xero gas station and 13 in a mobile home), and **Salton** two (8 and 14). Do them in one trip each.",
+            "Four spots are **climbs**: the Key Lento tower (4), the rail yard crane in Balsero (10) and the roofs reached by ladder in Salton (8) and Southside (16). **Card 7** in Downtown needs the **Snap Gun** for a locked door.",
+            "Your ticks here are shared with the [card checklist](/collectibles/collectible-cards/), the county checklists and the [100% route](/guides/100-percent-route/)."
+          ],
+          "faq": [
+            {
+              "q": "How many Delights Dancers cards are there in GTA 6?",
+              "a": "18. Delights Dancers is one of the 18 card sets (480 cards in all). The numbers on this page follow the in-game list under Progress, Collections, Collectible Cards. Card 5 (Amber) is not listed with a spot because it only turns up in yellow boxes, which give random loot."
+            },
+            {
+              "q": "When can you finish the Delights Dancers set?",
+              "a": "From Chapter 3. Two cards are in Mariana County (open from Chapter 1) and five in Kelly and Lummox County (Chapter 2), but ten are in Vice City, Vice Beach and Vice-Dale, which open in Chapter 3. Card 15 also waits until Delights opens again in Chapter 3, and card 7 needs the Snap Gun from Yasmani's jewelry jobs."
+            },
+            {
+              "q": "Can you miss any Delights Dancers cards?",
+              "a": "One: card 1 (Vicki) is in the Starlet Motel office, which you can't get into after Chapter 2, so pick it up while you stay there. Harley (card 3) is safe: if you miss her in Chapter 2, Delights opens again later."
+            }
+          ]
+        },
+        {
+          "name": "Ed Comics Universe",
+          "slug": "ed-comics-universe",
+          "size": 36,
+          "title": "Ed Comics Universe cards",
+          "seoTitle": "GTA 6 Ed Comics Universe Card Locations: All 36",
+          "description": "Where to find all 36 Ed Comics Universe collectible cards in GTA 6, in the in-game list order, with a county-by-county plan, the rooftop climbs and a checklist that saves.",
+          "desc": "36 comic hero cards over all seven counties, most of them in the city. Several sit on roofs, billboards and towers.",
+          "tips": [
+            "The list follows the in-game order under **Progress, Collections, Collectible Cards**, so the numbers here match the gaps you see in the menu.",
+            "Each of the 12 heroes appears three times (Capsule is 1, 2 and 3; Femi-Nemesis 28, 29 and 30), and **every one is its own card**, so go by the number. Most heroes come in Blue, Pink and Orange; Femi-Nemesis, Ratface and Right Wing come in Bronze, Silver and Gold.",
+            "Good clusters: **Hamlet** has four (6, 13, 26 and 32), **La Perle** three close to the Pay 'n' Spray (16, 30 and 31), **Port Gellhorn** three (5, 10 and 27) and **Buckskin Swamp** two (19 and 22).",
+            "**Card 9** is on the roof of the Grassrivers Visitor Center, where no ladder goes, so bring a helicopter. **Card 30**'s ladder is inside a San4San gang operation in La Perle, and **card 33** needs the lift to Parking 4 and a ladder behind the Vice Beach Police building.",
+            "**Cards 8 and 13** are up on billboards in and near Hamlet, and **cards 27 and 28** are at the top of towers (a water tower in Port Gellhorn and the observation tower on Maroon Key), so look up as well as in rooms.",
+            "Your ticks here are shared with the [card checklist](/collectibles/collectible-cards/), the county checklists and the [100% route](/guides/100-percent-route/)."
+          ],
+          "faq": [
+            {
+              "q": "How many Ed Comics Universe cards are there in GTA 6?",
+              "a": "36: twelve comic heroes, three cards each. Ed Comics Universe is one of the 18 card sets (480 cards in all). The numbers on this page follow the in-game list under Progress, Collections, Collectible Cards."
+            },
+            {
+              "q": "When can you finish the Ed Comics Universe set?",
+              "a": "From Chapter 3. Five cards are in Mariana County (open from Chapter 1) and nine in Kelly and Lummox County (Chapter 2), but the other 22 are in Vice City, Vice Beach, Vice-Dale and Leonard County, which open in Chapter 3."
+            },
+            {
+              "q": "Can you miss any Ed Comics Universe cards?",
+              "a": "No. None of the 36 is tied to a chapter or a mission, so the set can be finished at any time, including after the story."
+            }
+          ]
         }
       ],
       "items": [
@@ -276,6 +511,24 @@
           "n": 27
         },
         {
+          "id": "panic-1",
+          "name": "Carl Camp",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "Behind the Colonel Crystal Recreation Center in northern Ambrosia, next to the two tennis courts and the basketball court. The card is on the top row of the northernmost bleachers.",
+          "set": "Los Santos Panic",
+          "n": 1
+        },
+        {
+          "id": "panic-2",
+          "name": "Lloyd Robinson",
+          "county": "vice-city",
+          "area": "Tequesta",
+          "where": "The control tower of the Catalan Blvd bridge, over the canal between Tequesta and Downtown. Go up to the control room at the top; the card is on the desk.",
+          "set": "Los Santos Panic",
+          "n": 2
+        },
+        {
           "id": "panic-3",
           "name": "Marquise Bernard",
           "county": "mariana-county",
@@ -285,13 +538,193 @@
           "n": 3
         },
         {
+          "id": "panic-lopez",
+          "name": "Santiago Lopez",
+          "county": "mariana-county",
+          "area": "Key Lento",
+          "where": "In the trailer just west of Jason's house, in the bedroom, by a box of ammo on the nightstand.",
+          "set": "Los Santos Panic",
+          "n": 4
+        },
+        {
+          "id": "panic-5",
+          "name": "Oluwa Mohammed",
+          "county": "vice-city",
+          "area": "Rockridge",
+          "where": "At the yellow apartment block in Rockridge, go into the middle apartment on the ground floor. The card is on a desk in the small room at the back.",
+          "set": "Los Santos Panic",
+          "n": 5
+        },
+        {
+          "id": "panic-6",
+          "name": "Jackson Belton",
+          "county": "vice-city",
+          "area": "Little Cuba",
+          "where": "A white brick house in Little Cuba. Go up to its second-floor balcony; the card rests on the metal railing.",
+          "set": "Los Santos Panic",
+          "n": 6
+        },
+        {
           "id": "panic-7",
           "name": "Nikkander Orlov (Silver)",
           "county": "mariana-county",
           "area": "Watson Bay",
-          "where": "On the east edge of Watson Bay. Look in the covered outdoor area next to a house: it's on a shelf.",
+          "where": "On the east edge of Watson Bay, a green house has a makeshift carport under a roof at its side. The card is on the storage shelves there, one shelf up from the bottom.",
           "set": "Los Santos Panic",
           "n": 7
+        },
+        {
+          "id": "panic-8",
+          "name": "Nikkander Orlov",
+          "county": "vice-dale-county",
+          "area": "Southside",
+          "where": "Go round the back of a pink house in Southside. The card is on the wooden railing of the back porch.",
+          "set": "Los Santos Panic",
+          "n": 8
+        },
+        {
+          "id": "panic-9",
+          "name": "Nikkander Orlov",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "A large white villa in the south of Waning Sands. In its garage, the card is on the counter by the back wall, next to a magazine.",
+          "set": "Los Santos Panic",
+          "n": 9
+        },
+        {
+          "id": "panic-10",
+          "name": "Jakob Markic",
+          "county": "vice-city",
+          "area": "Little Cuba",
+          "where": "A red-and-white apartment complex in northern Little Cuba is built in two halves. In the passage between them, under the staircase, the card lies on a grimy washing machine.",
+          "set": "Los Santos Panic",
+          "n": 10
+        },
+        {
+          "id": "panic-11",
+          "name": "Jakob Markic",
+          "county": "lummox-county",
+          "area": "East Lummox County",
+          "where": "A grey house on the east shore of Lake Tallaloko. The card leans against the base of the basketball hoop on the front lawn.",
+          "set": "Los Santos Panic",
+          "n": 11
+        },
+        {
+          "id": "panic-12",
+          "name": "Jakob Markic",
+          "county": "vice-city",
+          "area": "Tequesta",
+          "where": "Up on the platform of the raised tram station that spans South Vice Ave in Tequesta. The card is at the end of the northern bench.",
+          "set": "Los Santos Panic",
+          "n": 12
+        },
+        {
+          "id": "panic-13",
+          "name": "Damarion Carter",
+          "county": "vice-beach",
+          "area": "Washington Beach",
+          "where": "The Avast Apartments building on Washington Beach has an outdoor seating area on its roof. The card is in a folder on the desk unit up there.",
+          "set": "Los Santos Panic",
+          "n": 13
+        },
+        {
+          "id": "panic-14",
+          "name": "Damarion Carter",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "The billboard behind the gas station, above the I-97 in Waning Sands. Climb up to its walkway; the card is on the floor in the corner, by a chair.",
+          "set": "Los Santos Panic",
+          "n": 14
+        },
+        {
+          "id": "panic-15",
+          "name": "Damarion Carter",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "A yellow-and-teal apartment block in Ocean Beach. On the second floor, in front of the lift, the card is on the railing of the right-hand balcony.",
+          "set": "Los Santos Panic",
+          "n": 15
+        },
+        {
+          "id": "panic-16",
+          "name": "Chibuike Bello",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "A blue mobile home in western Ambrosia. The card is stuck to the side of the fridge in its kitchen.",
+          "set": "Los Santos Panic",
+          "n": 16
+        },
+        {
+          "id": "panic-17",
+          "name": "Chibuike Bello",
+          "county": "vice-city",
+          "area": "Little Cuba",
+          "where": "Climb the ladder to the roof of the Payday Loans store in Little Cuba. The card is on the roof edge beside the ladder, near a lawn chair.",
+          "set": "Los Santos Panic",
+          "n": 17
+        },
+        {
+          "id": "panic-18",
+          "name": "Chibuike Bello (Gold)",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "A large beige villa on the Waning Sands waterfront. The card is in its detached garage, on the counter near a cooler.",
+          "set": "Los Santos Panic",
+          "n": 18
+        },
+        {
+          "id": "panic-19",
+          "name": "Terrance Ericks (Bronze)",
+          "county": "vice-city",
+          "area": "La Perle",
+          "where": "The locked lockup behind the Tropical Thrift shop, northwest of Aunt Zola's Soul Food. Inside, the card is on a shelf at the back.",
+          "set": "Los Santos Panic",
+          "n": 19
+        },
+        {
+          "id": "panic-20",
+          "name": "Terrance Ericks (Silver)",
+          "county": "vice-city",
+          "area": "Decor District",
+          "where": "Brock's Antiques, the empty shop just west of Roval Jewelry. In the staff-only room in its southeast corner, the card hangs on the board on the wall.",
+          "set": "Los Santos Panic",
+          "n": 20
+        },
+        {
+          "id": "panic-21",
+          "name": "Terrance Ericks",
+          "county": "vice-city",
+          "area": "Salton",
+          "where": "Aguilar Apartments in Salton. Climb to the top of the eastern tower and make for the highest corner of the roof: the card is on the edge in front of a lawn chair.",
+          "set": "Los Santos Panic",
+          "n": 21
+        },
+        {
+          "id": "panic-22",
+          "name": "Quinton Allen",
+          "county": "lummox-county",
+          "area": "East Lummox County",
+          "where": "A red-and-beige camper on the riverbank in the northwest of East Lummox County, just off the I-297. The card is in the safe on top of the minifridge inside.",
+          "set": "Los Santos Panic",
+          "n": 22
+        },
+        {
+          "id": "panic-23",
+          "name": "Quinton Allen",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "The Big Day Motel next to the gas station just north of Ambrosia. Go into room 115: the safe straight ahead holds the card, code 4242 (the man in the bathtub gives you the hint).",
+          "set": "Los Santos Panic",
+          "n": 23
+        },
+        {
+          "id": "panic-24",
+          "name": "Quinton Allen",
+          "county": "kelly-county",
+          "area": "Emerald Springs",
+          "where": "An abandoned swamp house in southern Emerald Springs. Get in through the roof, then blow open the safe on a crate in the corner with planted explosives.",
+          "set": "Los Santos Panic",
+          "n": 24
         },
         {
           "id": "rightwing-2",
@@ -312,6 +745,168 @@
           "n": 21
         },
         {
+          "id": "pounders-beach",
+          "name": "Granian Beach",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "where": "In a house on Kingston Rd, at the north end of town. Take the first bedroom on the right: the card lies on the floor.",
+          "set": "Los Santos Pounders",
+          "n": 1
+        },
+        {
+          "id": "pounders-2",
+          "name": "Zander Paton",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "At the seaside pavilion on the north shore of the eastern island. The card is outside, near the bench by the stone railing behind the building.",
+          "set": "Los Santos Pounders",
+          "n": 2
+        },
+        {
+          "id": "pounders-3",
+          "name": "Lionel Taber",
+          "county": "mariana-county",
+          "area": "Key Lento",
+          "where": "At the party house on Dolphin Dr: go upstairs to the bathroom on the left of the entrance. The card is on the toilet.",
+          "set": "Los Santos Pounders",
+          "n": 3
+        },
+        {
+          "id": "pounders-4",
+          "name": "Tyson Brooks",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "Inside a garage, lying on the counter.",
+          "set": "Los Santos Pounders",
+          "n": 4
+        },
+        {
+          "id": "pounders-5",
+          "name": "Benjamin Quintana",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "At the Copperheads ball field in northern Ambrosia, on a windowsill of the recreation pavilion, on the side under the canopy.",
+          "set": "Los Santos Pounders",
+          "n": 5
+        },
+        {
+          "id": "pounders-6",
+          "name": "Bingo Johnson",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "In a green-and-white trailer on the dirt roads off Gellhorn Ave. The card hangs on the fridge in the kitchen.",
+          "set": "Los Santos Pounders",
+          "n": 6
+        },
+        {
+          "id": "pounders-7",
+          "name": "Sione Apa",
+          "county": "vice-city",
+          "area": "Rockridge",
+          "where": "In the brightly coloured apartment complex, go up to the top floor and into the apartment's back room: the card is on a desk.",
+          "set": "Los Santos Pounders",
+          "n": 7
+        },
+        {
+          "id": "pounders-8",
+          "name": "Sione Apa (Red)",
+          "county": "vice-city",
+          "area": "Tequesta",
+          "where": "In the gym at the Vice Seven Condominiums, in the southern changing room.",
+          "set": "Los Santos Pounders",
+          "n": 8
+        },
+        {
+          "id": "pounders-9",
+          "name": "Sione Apa",
+          "county": "lummox-county",
+          "area": "Grayson",
+          "where": "At Stick's Bar on SR-45, on the deck along the side of the building: the card is tucked inside a magazine by the side door.",
+          "set": "Los Santos Pounders",
+          "n": 9
+        },
+        {
+          "id": "pounders-10",
+          "name": "Dravy Mease",
+          "county": "vice-beach",
+          "area": "Washington Beach",
+          "where": "At an apartment building with a pool, go up to the second-floor walkway on the pool side. The card is with a box of sports memorabilia on the floor.",
+          "set": "Los Santos Pounders",
+          "n": 10
+        },
+        {
+          "id": "pounders-11",
+          "name": "Dravy Mease",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "On the railing of the front patio at Skeeter's bar.",
+          "set": "Los Santos Pounders",
+          "n": 11
+        },
+        {
+          "id": "pounders-12",
+          "name": "Dravy Mease",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "At the Muscle Sands outdoor gym on the beach: the card hangs on the lockers inside the shipping container.",
+          "set": "Los Santos Pounders",
+          "n": 12
+        },
+        {
+          "id": "pounders-goldbart-silver",
+          "name": "Maximus Goldbart (Silver)",
+          "county": "mariana-county",
+          "area": "Goose Key",
+          "where": "On the screened porch of the house across the street from the Cangrejo St dead-end hoop by the docks, on the TV table.",
+          "set": "Los Santos Pounders",
+          "n": 13
+        },
+        {
+          "id": "pounders-14",
+          "name": "Maximus Goldbart (Red)",
+          "county": "vice-city",
+          "area": "Salton",
+          "where": "Outside the parking garage in southern Salton: the card sits in the card slot of the chess table by the entrance.",
+          "set": "Los Santos Pounders",
+          "n": 14
+        },
+        {
+          "id": "pounders-15",
+          "name": "Maximus Goldbart (Yellow)",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "In the garage of the villa east of the Waning Sands Pay 'n' Spray, on the shelf on the back wall. It's the same garage where you find the Pegassi Vitello for Randy.",
+          "set": "Los Santos Pounders",
+          "n": 15
+        },
+        {
+          "id": "pounders-16",
+          "name": "Rider Butler",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "Inside a red mobile home, on the bookcase in the living room.",
+          "set": "Los Santos Pounders",
+          "n": 16
+        },
+        {
+          "id": "pounders-17",
+          "name": "Rider Butler",
+          "county": "lummox-county",
+          "area": "Millport",
+          "where": "At the Millport train station, on the platform floor between a bench and the payphone.",
+          "set": "Los Santos Pounders",
+          "n": 17
+        },
+        {
+          "id": "pounders-18",
+          "name": "Rider Butler",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "At the Hummingbird Park public pool, on the low seat that rings a palm tree beside the pool.",
+          "set": "Los Santos Pounders",
+          "n": 18
+        },
+        {
           "id": "pounders-19",
           "name": "Laki Maivia (Bronze)",
           "county": "mariana-county",
@@ -319,6 +914,51 @@
           "where": "Inside a safe in a trailer on the southwest shore of Cottonmouth Lake. The code is **44017**; it's in the photos on the wall to the left of the safe.",
           "set": "Los Santos Pounders",
           "n": 19
+        },
+        {
+          "id": "pounders-20",
+          "name": "Laki Maivia",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "In an apartment building, go up to the top floor and climb the ladder where the purple lights are to reach the rooftop lounge. The card is on the ground by the workout equipment.",
+          "set": "Los Santos Pounders",
+          "n": 20
+        },
+        {
+          "id": "pounders-21",
+          "name": "Laki Maivia (Gold)",
+          "county": "vice-dale-county",
+          "area": "Vespucci Island",
+          "where": "In the white mansion at the north end of Casanova Island, in the gym on the second floor, on the TV stand.",
+          "set": "Los Santos Pounders",
+          "n": 21
+        },
+        {
+          "id": "pounders-22",
+          "name": "Randolph Topolski",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "In the small maintenance shed next to a farm: the card is on the floor under a folding chair.",
+          "set": "Los Santos Pounders",
+          "n": 22
+        },
+        {
+          "id": "pounders-23",
+          "name": "Randolph Topolski",
+          "county": "kelly-county",
+          "area": "Manifest Canyon",
+          "where": "At the apple orchard, climb the tractor parked at the back of the barn to get into the upper floor. The card is up there.",
+          "set": "Los Santos Pounders",
+          "n": 23
+        },
+        {
+          "id": "pounders-24",
+          "name": "Randolph Topolski",
+          "county": "vice-city",
+          "area": "Tequesta",
+          "where": "On the roof of the Fenestra Plaza tower, below the helipad: next to a chair by the roof door, which can't be opened.",
+          "set": "Los Santos Pounders",
+          "n": 24
         },
         {
           "id": "hearts-10",
@@ -573,40 +1213,283 @@
           "n": 9
         },
         {
-          "id": "futbol-3",
+          "id": "futbol-1",
+          "name": "Gerry Northgate",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "The green lifeguard station on the south end of the beach. The card is tucked into a magazine lying on the desk inside.",
+          "set": "Vice City Club De Futbol",
+          "n": 1
+        },
+        {
+          "id": "futbol-juarez",
+          "name": "Lupin Juarez",
+          "county": "mariana-county",
+          "area": "Key Lento",
+          "where": "Inside the trailer east of The Rusty Anchor. Walking in counts as a break-in.",
+          "set": "Vice City Club De Futbol",
+          "n": 2
+        },
+        {
+          "id": "futbol-3-port-gellhorn",
           "name": "Ayokunumi Kasimu",
-          "county": "vice-city",
-          "area": "Decor District",
-          "where": "West of Roval Jewelry, north of the building you can enter. It's inside a yellow SCOOP container that you open with the Cut-off Tool.",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "At the scruffy football field on the west side of Port Gellhorn, climb the easternmost bleachers. The card is on the top bench beside a rucksack.",
           "set": "Vice City Club De Futbol",
           "n": 3
+        },
+        {
+          "id": "futbol-3",
+          "name": "Ayokunumi Kasimu, second copy",
+          "county": "vice-city",
+          "area": "Decor District",
+          "where": "West of Roval Jewelry, north of the building you can enter. It's inside a yellow SCOOP container that you open with the Cut-off Tool. The same card also lies on the bleachers at the football field in Port Gellhorn.",
+          "set": "Vice City Club De Futbol",
+          "alt": "futbol-3-port-gellhorn"
+        },
+        {
+          "id": "futbol-4",
+          "name": "Oskar Wolff (Silver)",
+          "county": "vice-beach",
+          "area": "Washington Beach",
+          "where": "On Oldby Island, at an apartment complex. The card sits on the little steps up to the patio of one of the ground-floor flats.",
+          "set": "Vice City Club De Futbol",
+          "n": 4
+        },
+        {
+          "id": "futbol-5",
+          "name": "Oskar Wolff",
+          "county": "leonard-county",
+          "area": "Belville",
+          "where": "In the front yard of a mansion on the east side of Belville. The card lies on a metal grate next to a football goal.",
+          "set": "Vice City Club De Futbol",
+          "n": 5
+        },
+        {
+          "id": "futbol-6",
+          "name": "Oskar Wolff (Pink)",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "The waterfront warehouse in the north of Capri. Go up to the office on the second floor; the card is pinned to the noticeboard.",
+          "set": "Vice City Club De Futbol",
+          "n": 6
+        },
+        {
+          "id": "futbol-7",
+          "name": "Anne Florence (Silver)",
+          "county": "vice-dale-county",
+          "area": "Gloriana Key",
+          "where": "The lifeguard post on the east beach of Gloriana Key. The card is on a shelf inside.",
+          "set": "Vice City Club De Futbol",
+          "n": 7
+        },
+        {
+          "id": "futbol-8",
+          "name": "Anne Florence (Teal)",
+          "county": "vice-city",
+          "area": "Downtown",
+          "where": "Inside the Zenith gym, in the women's locker room, at the end of a bench. Only Lucia can open the locker room door.",
+          "set": "Vice City Club De Futbol",
+          "n": 8
+        },
+        {
+          "id": "futbol-9",
+          "name": "Anne Florence (Pink)",
+          "county": "vice-city",
+          "area": "Downtown",
+          "where": "By the water on the east side of Downtown. The card lies on the counter of the small rental kiosk.",
+          "set": "Vice City Club De Futbol",
+          "n": 9
+        },
+        {
+          "id": "futbol-10",
+          "name": "Ellie Burke (Silver)",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "A red house in west Ambrosia with lots of political signs outside. The card is on the bookshelf in the bedroom.",
+          "set": "Vice City Club De Futbol",
+          "n": 10
+        },
+        {
+          "id": "futbol-11",
+          "name": "Ellie Burke (Teal)",
+          "county": "vice-city",
+          "area": "Little Cuba",
+          "where": "A red apartment block in the south of Little Cuba. Only one flat on the second floor opens; the card is stuck to its kitchen fridge.",
+          "set": "Vice City Club De Futbol",
+          "n": 11
+        },
+        {
+          "id": "futbol-12",
+          "name": "Ellie Burke (Pink)",
+          "county": "leonard-county",
+          "area": "Belville",
+          "where": "Behind a yellow house near the Ammu-Nation, on the west side of Belville. The card is on the wooden steps down from the back porch.",
+          "set": "Vice City Club De Futbol",
+          "n": 12
+        },
+        {
+          "id": "futbol-13",
+          "name": "Renata Vasquez (Silver)",
+          "county": "vice-dale-county",
+          "area": "Bluegrass",
+          "where": "In the cemetery in Bluegrass. The card lies on the headstone inscribed \"Hermano - Had Zero Game\".",
+          "set": "Vice City Club De Futbol",
+          "n": 13
+        },
+        {
+          "id": "futbol-14",
+          "name": "Renata Vasquez (Teal)",
+          "county": "mariana-county",
+          "area": "North Mariana County",
+          "where": "A farm in North Mariana County. The card is in a corner of the small run-down shed, beside a folding chair.",
+          "set": "Vice City Club De Futbol",
+          "n": 14
+        },
+        {
+          "id": "futbol-15",
+          "name": "Renata Vasquez (Pink)",
+          "county": "vice-city",
+          "area": "Decor District",
+          "where": "On the grass-covered roof of a building in the Decor District, at the roof edge. A ladder on the north side of the building takes you up.",
+          "set": "Vice City Club De Futbol",
+          "n": 15
         },
         {
           "id": "futbol-16",
           "name": "Ian Harris (Silver)",
           "county": "vice-beach",
           "area": "Ocean Beach",
-          "where": "In the orange lifeguard stand on the beach, east of the Ocean View rooftop bar.",
+          "where": "In the orange lifeguard stand on the beach, east of the Ocean View rooftop bar, on the shelf on the wall inside.",
           "set": "Vice City Club De Futbol",
           "n": 16
+        },
+        {
+          "id": "futbol-17",
+          "name": "Ian Harris (Gold)",
+          "county": "vice-beach",
+          "area": "Leaf Links",
+          "where": "A mansion in the west of Leaf Links. The card is on a shelf in its garage.",
+          "set": "Vice City Club De Futbol",
+          "n": 17
         },
         {
           "id": "futbol-18",
           "name": "Ian Harris (Pink)",
           "county": "vice-beach",
           "area": "Ocean Beach",
-          "where": "Southwest of the WHS shoe shop is a square apartment block. The card is in the top-floor flat in its southeast corner.",
+          "where": "The Adella Whittaker Condominium, the square block southwest of the WHS shoe shop. Take the lift to the fifth floor; the card is on a desk in a small room on the east side.",
           "set": "Vice City Club De Futbol",
           "n": 18
+        },
+        {
+          "id": "futbol-19",
+          "name": "Emma Croydon (Silver)",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "In the garage of a house in the south of Waning Sands. The card is on top of a set of drawers.",
+          "set": "Vice City Club De Futbol",
+          "n": 19
+        },
+        {
+          "id": "futbol-20",
+          "name": "Emma Croydon (Gold)",
+          "county": "vice-city",
+          "area": "Downtown",
+          "where": "On the roof of the Badger building, at the foot of the giant white sphere, by the roof access door.",
+          "set": "Vice City Club De Futbol",
+          "n": 20
+        },
+        {
+          "id": "futbol-21",
+          "name": "Emma Croydon (Pink)",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "Inside Venus Fitness. Walk to the back of the gym; the card is on a bench.",
+          "set": "Vice City Club De Futbol",
+          "n": 21
+        },
+        {
+          "id": "futbol-22",
+          "name": "Leon Correo (Silver)",
+          "county": "vice-city",
+          "area": "Peacock Bay",
+          "where": "At an apartment complex in Peacock Bay, walk round to the back. The card is pinned to the noticeboard outside apartment 017.",
+          "set": "Vice City Club De Futbol",
+          "n": 22
+        },
+        {
+          "id": "futbol-23",
+          "name": "Leon Correo (Gold)",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "A mansion in southeast Capri. On the second floor, the card is on the marble stand under the huge TV.",
+          "set": "Vice City Club De Futbol",
+          "n": 23
+        },
+        {
+          "id": "futbol-24",
+          "name": "Leon Correo (Pink)",
+          "county": "vice-beach",
+          "area": "Washington Beach",
+          "where": "On Washington Island, at an apartment complex on the north side. In the ground-floor corner apartment, the card is on the shelf beside the TV.",
+          "set": "Vice City Club De Futbol",
+          "n": 24
+        },
+        {
+          "id": "futbol-25",
+          "name": "Sue Prettyman",
+          "county": "vice-dale-county",
+          "area": "Southside",
+          "where": "Outside a blue house in the north of Southside, on top of the low blue wall by the front door.",
+          "set": "Vice City Club De Futbol",
+          "n": 25
+        },
+        {
+          "id": "futbol-26",
+          "name": "Badge (Bronze)",
+          "county": "vice-city",
+          "area": "Tequesta",
+          "where": "On the football pitch built into the side of The Place tower in north Tequesta (part-way up, not on the roof), next to a bench with a backpack. Land a helicopter on the pitch or parachute down from a taller building.",
+          "set": "Vice City Club De Futbol",
+          "n": 26
         },
         {
           "id": "futbol-27",
           "name": "Badge (Silver)",
           "county": "lummox-county",
           "area": "Mount Kalaga National Park",
-          "where": "In the hut near the top of Mount Kalaga. Climb the ladder to the upper level.",
+          "where": "In the open wooden hut near the top of Mount Kalaga. Climb the ladder into the loft; the card is at the foot of the wall.",
           "set": "Vice City Club De Futbol",
           "n": 27
+        },
+        {
+          "id": "futbol-28",
+          "name": "Badge (Gold)",
+          "county": "lummox-county",
+          "area": "Tallaloko",
+          "where": "A cabin at the campground on the west shore of the lake in Tallaloko. In the living room, the card is on the bottom shelf to the left of the TV.",
+          "set": "Vice City Club De Futbol",
+          "n": 28
+        },
+        {
+          "id": "futbol-29",
+          "name": "Badge (Teal)",
+          "county": "vice-city",
+          "area": "La Perle",
+          "where": "A white house in La Perle. The card is on the bookshelf in the bedroom.",
+          "set": "Vice City Club De Futbol",
+          "n": 29
+        },
+        {
+          "id": "futbol-30",
+          "name": "Badge (Pink)",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "A blue house on a street corner in the south of Balsero. The card is on the bedside table in the bedroom.",
+          "set": "Vice City Club De Futbol",
+          "n": 30
         },
         {
           "id": "swingers-4",
@@ -727,51 +1610,6 @@
           "n": 19
         },
         {
-          "id": "panic-19",
-          "name": "Terrance Ericks (Bronze)",
-          "county": "vice-city",
-          "area": "La Perle",
-          "where": "In a locked building northwest of Aunt Zola's Soul Food.",
-          "set": "Los Santos Panic",
-          "n": 19
-        },
-        {
-          "id": "panic-20",
-          "name": "Terrance Ericks (Silver)",
-          "county": "vice-city",
-          "area": "Decor District",
-          "where": "In the empty building right west of Roval Jewelry, in the office in its southeast corner.",
-          "set": "Los Santos Panic",
-          "n": 20
-        },
-        {
-          "id": "pounders-8",
-          "name": "Sione Apa (Red)",
-          "county": "vice-city",
-          "area": "Tequesta",
-          "where": "In the gym at the Vice Seven Condominiums, in the southern changing room.",
-          "set": "Los Santos Pounders",
-          "n": 8
-        },
-        {
-          "id": "pounders-15",
-          "name": "Maximus Goldbart (Yellow)",
-          "county": "leonard-county",
-          "area": "Waning Sands",
-          "where": "In the garage of the villa east of the Waning Sands Pay 'n' Spray, the same place you find the Pegassi Vitello for Randy.",
-          "set": "Los Santos Pounders",
-          "n": 15
-        },
-        {
-          "id": "wrestling-11-alt",
-          "name": "J.D. Wild",
-          "county": "mariana-county",
-          "area": "Grassrivers",
-          "where": "Northeast of the Manatee Motel Kingfishers spot, south of Hamlet, a small settlement has a shack with a severed gator head. The card is in its mouth.",
-          "set": "Backyard Wrestling",
-          "n": 11
-        },
-        {
           "id": "wrestling-1",
           "name": "Chico Bonez",
           "county": "vice-dale-county",
@@ -785,7 +1623,7 @@
           "name": "Judas Sterling",
           "county": "vice-dale-county",
           "area": "Gloriana Key",
-          "where": "At the Aqua Stadium on Gloriana Key, up in the stands.",
+          "where": "Inside the abandoned Aqua Stadium, make for the platform above the seats and take its ladder up through the hatch onto the roof. The card is straight away on your left, by some garden gnomes.",
           "set": "Backyard Wrestling",
           "n": 2
         },
@@ -799,12 +1637,85 @@
           "n": 3
         },
         {
+          "id": "wrestling-4",
+          "name": "Cherry O'Glade",
+          "county": "mariana-county",
+          "area": "Seabell Avenue",
+          "where": "An old yellow train car stands on its own just off the main road by Seabell Avenue, in the north of the county. Hop up through the gap in its side: the card is on the floor among the rubbish.",
+          "set": "Backyard Wrestling",
+          "n": 4
+        },
+        {
+          "id": "wrestling-5",
+          "name": "Katie K",
+          "county": "vice-city",
+          "area": "Rockridge",
+          "where": "Ride the right-hand lift in the Harper Simmons Legal Services building, near Fleeca Field, up to the roof. Go out through the door across from the stairwell and round behind it: the card is on the ledge by some plastic chairs. A helicopter can land up there too.",
+          "set": "Backyard Wrestling",
+          "n": 5
+        },
+        {
+          "id": "wrestling-6",
+          "name": "Chrissy DeAngelo",
+          "county": "lummox-county",
+          "area": "Mount Kalaga National Park",
+          "where": "On the porch of The Boulder Cabin in the east of the park, on the floor by the front door next to a small backpack.",
+          "set": "Backyard Wrestling",
+          "n": 6
+        },
+        {
+          "id": "wrestling-7",
+          "name": "Luke X",
+          "county": "lummox-county",
+          "area": "Mount Kalaga National Park",
+          "where": "In the bedroom of a grey and red mobile home.",
+          "set": "Backyard Wrestling",
+          "n": 7
+        },
+        {
+          "id": "wrestling-8",
+          "name": "Shovel",
+          "county": "kelly-county",
+          "area": "Wild Hog Point",
+          "where": "The lone mobile home on the beach in the west of Wild Hog Point. In the living room, the card is on the little table between the two armchairs.",
+          "set": "Backyard Wrestling",
+          "n": 8
+        },
+        {
+          "id": "wrestling-9",
+          "name": "Blood Smith",
+          "county": "kelly-county",
+          "area": "Manifest Canyon",
+          "where": "At a small camp with three treehouses east of Rodgers Ranch & Shooting Range. Climb the ladders to the one draped in a red sheet: the card is on its floor by a small chair.",
+          "set": "Backyard Wrestling",
+          "n": 9
+        },
+        {
+          "id": "wrestling-10",
+          "name": "L.Heavy",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "where": "By the water in the north of Watson Bay, climb the ladders onto the big container crane that runs on rails. Follow the steps round it and duck under the arm: the card is on the ledge on the far side of the walkway.",
+          "set": "Backyard Wrestling",
+          "n": 10
+        },
+        {
+          "id": "wrestling-11-alt",
+          "name": "J.D. Wild",
+          "county": "mariana-county",
+          "area": "Grassrivers",
+          "where": "Northeast of the Manatee Motel Kingfishers spot, south of Hamlet, a small settlement has a shack with a severed gator head. The card is in its mouth.",
+          "set": "Backyard Wrestling",
+          "n": 11
+        },
+        {
           "id": "wrestling-mclean",
           "name": "Danny McLean",
           "county": "mariana-county",
           "area": "Watson Bay",
-          "where": "On the east side of Watson Bay, behind a lone red house: it's on the floor of the outdoor home gym, by the punching bag.",
-          "set": "Backyard Wrestling"
+          "where": "At the back of a house in Watson Bay there's a small outdoor gym: the card lies on the ground by the punching bag, next to a magazine.",
+          "set": "Backyard Wrestling",
+          "n": 12
         },
         {
           "id": "hooker-2",
@@ -816,13 +1727,202 @@
           "n": 2
         },
         {
+          "id": "hooker-3",
+          "name": "Crystal",
+          "county": "kelly-county",
+          "area": "North Kelly County",
+          "where": "In the big red barn north of the Thrillbilly Mud Club. Go into its bathroom: the card lies on the floor beside the toilet.",
+          "set": "America's Next Top Hooker",
+          "n": 3
+        },
+        {
+          "id": "hooker-4",
+          "name": "Diego",
+          "county": "vice-city",
+          "area": "Tequesta",
+          "where": "Inside the control tower of the bridge in Tequesta. On the ground floor, the card is by a folding chair, with a magazine.",
+          "set": "America's Next Top Hooker",
+          "n": 4
+        },
+        {
+          "id": "hooker-5",
+          "name": "Skyla",
+          "county": "vice-city",
+          "area": "Tequesta",
+          "where": "At the Velvet Palm Executive Motel: look under the pink chair by the way into reception.",
+          "set": "America's Next Top Hooker",
+          "n": 5
+        },
+        {
+          "id": "hooker-6",
+          "name": "Bambi",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "Walk down the alley behind the Ciao Mangione! restaurant. The card sits at the top of a short set of steps, next to a chair.",
+          "set": "America's Next Top Hooker",
+          "n": 6
+        },
+        {
+          "id": "hooker-7",
+          "name": "Boris (Bronze)",
+          "county": "vice-beach",
+          "area": "Washington Beach",
+          "where": "At the Xero gas station on the northwest side of Washington Beach. Go through the staff area to the back room; the card is on the mattress by the fridge and the microwave.",
+          "set": "America's Next Top Hooker",
+          "n": 7
+        },
+        {
+          "id": "hooker-8",
+          "name": "Boris (Silver)",
+          "county": "lummox-county",
+          "area": "Millport",
+          "where": "Climb into the big empty industrial tank. The card rests on a metal latch inside.",
+          "set": "America's Next Top Hooker",
+          "n": 8
+        },
+        {
+          "id": "hooker-9",
+          "name": "Boris (Gold)",
+          "county": "mariana-county",
+          "area": "North Mariana County",
+          "where": "In the large abandoned dock area northeast of Grassrivers. Find the small white building by the perimeter fence and go up its few steps: the card is on the ledge at the entrance.",
+          "set": "America's Next Top Hooker",
+          "n": 9
+        },
+        {
+          "id": "hooker-10",
+          "name": "Kalisha (Bronze)",
+          "county": "lummox-county",
+          "area": "Mount Kalaga National Park",
+          "where": "At a small camp in the woods by Forest Mill Rd. The card lies on top of a sleeping bag.",
+          "set": "America's Next Top Hooker",
+          "n": 10
+        },
+        {
           "id": "hooker-11",
           "name": "Kalisha (Silver)",
           "county": "lummox-county",
           "area": "Bonanza",
-          "where": "At the end of a dock southwest of the town.",
+          "where": "At the end of a dock on the shore southwest of Bonanza.",
           "set": "America's Next Top Hooker",
           "n": 11
+        },
+        {
+          "id": "hooker-12",
+          "name": "Kalisha (Gold)",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "Climb the ladders from the foot of the Capri water tower to the very top. The card is next to a cushion and a few magazines.",
+          "set": "America's Next Top Hooker",
+          "n": 12
+        },
+        {
+          "id": "hooker-13",
+          "name": "Drake (Bronze)",
+          "county": "kelly-county",
+          "area": "Manifest Canyon",
+          "where": "In the men's restroom at the Three Needles Recreational Area, northwest of the Thrillbilly Mud Club.",
+          "set": "America's Next Top Hooker",
+          "n": 13
+        },
+        {
+          "id": "hooker-drake-silver",
+          "name": "Drake (Silver)",
+          "county": "mariana-county",
+          "area": "Key Lento",
+          "where": "On a small island just off the Key Lento coast, at a campsite, beside the sun lounger.",
+          "set": "America's Next Top Hooker",
+          "n": 14
+        },
+        {
+          "id": "hooker-15",
+          "name": "Drake (Gold)",
+          "county": "lummox-county",
+          "area": "Moreau",
+          "where": "At the MacAlister Gold Mine, go into the run-down building. The card is on the wooden workbench.",
+          "set": "America's Next Top Hooker",
+          "n": 15
+        },
+        {
+          "id": "hooker-16",
+          "name": "Beverly (Bronze)",
+          "county": "leonard-county",
+          "area": "Belville",
+          "where": "Climb the tall communications tower above the burning fields. At the top, the card lies beside a chair that has tipped over.",
+          "set": "America's Next Top Hooker",
+          "n": 16
+        },
+        {
+          "id": "hooker-17",
+          "name": "Beverly (Silver)",
+          "county": "vice-dale-county",
+          "area": "VCIA",
+          "where": "South of the airport, a small garage stands behind an abandoned house. Inside, the card is on the second shelf of the racks, among cardboard boxes.",
+          "set": "America's Next Top Hooker",
+          "n": 17
+        },
+        {
+          "id": "hooker-beverly-gold",
+          "name": "Beverly (Gold)",
+          "county": "mariana-county",
+          "area": "Riquezas Keys",
+          "where": "On a small island in the northern part of the Riquezas Keys, on the ground next to a sun lounger.",
+          "set": "America's Next Top Hooker",
+          "n": 18
+        },
+        {
+          "id": "hooker-19",
+          "name": "Angel (Bronze)",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "On a small island off Port Gellhorn, at the Blue Shell Oyster Farms oyster bar. The card is on the ledge in front of the kiosk's closed shutters.",
+          "set": "America's Next Top Hooker",
+          "n": 19
+        },
+        {
+          "id": "hooker-20",
+          "name": "Angel (Silver)",
+          "county": "mariana-county",
+          "area": "Grassrivers",
+          "where": "Behind the Dome Depot buildings in Big Pine, by some gas cylinders, is a small roofless block you can climb into. The card is on the floor next to a chair.",
+          "set": "America's Next Top Hooker",
+          "n": 20
+        },
+        {
+          "id": "hooker-21",
+          "name": "Angel (Gold)",
+          "county": "vice-dale-county",
+          "area": "Catalan Island",
+          "where": "At the mansion, park a vehicle beside the covered walkway between the garage and the house. Climb from the vehicle onto the walkway and up to the roof: the card is on the roof railing next to a beer can.",
+          "set": "America's Next Top Hooker",
+          "n": 21
+        },
+        {
+          "id": "hooker-22",
+          "name": "Sapphire (Bronze)",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "At a big red farmhouse, go round the back and in through the opening to the basement. The card is on the bedside cabinet by a lamp.",
+          "set": "America's Next Top Hooker",
+          "n": 22
+        },
+        {
+          "id": "hooker-23",
+          "name": "Sapphire (Silver)",
+          "county": "lummox-county",
+          "area": "Moreau",
+          "where": "Open the trunk of the red car that a landslide has crushed.",
+          "set": "America's Next Top Hooker",
+          "n": 23
+        },
+        {
+          "id": "hooker-24",
+          "name": "Sapphire (Gold)",
+          "county": "mariana-county",
+          "area": "Grassrivers",
+          "where": "The bottom of the side ladder on this concrete tower is broken, so drive a vehicle up next to the tower, stand on it and climb the ladders up the side. The card is on the top ledge by a flashlight and a cooler.",
+          "set": "America's Next Top Hooker",
+          "n": 24
         },
         {
           "id": "delights-1",
@@ -835,6 +1935,15 @@
           "missable": "Chapter 2 only"
         },
         {
+          "id": "delights-2",
+          "name": "Nicole",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "At the apartment complex in central Hamlet, south of the airport, go to the middle block. The card is in the second apartment from the right-hand end, on a small table beside the bed.",
+          "set": "Delights Dancers",
+          "n": 2
+        },
+        {
           "id": "delights-3",
           "name": "Harley",
           "county": "kelly-county",
@@ -842,6 +1951,33 @@
           "where": "Inside Delights, on the seat of a small booth along the east wall. If you miss it in Chapter 2, the club opens again later.",
           "set": "Delights Dancers",
           "n": 3
+        },
+        {
+          "id": "delights-thelma",
+          "name": "Thelma",
+          "county": "mariana-county",
+          "area": "Key Lento",
+          "where": "At the top of the tall building northeast of Donnie's trailer, in the control room, on the table next to a TV showing No Signal.",
+          "set": "Delights Dancers",
+          "n": 4
+        },
+        {
+          "id": "delights-6",
+          "name": "Kandi",
+          "county": "vice-city",
+          "area": "Little Cuba",
+          "where": "Upstairs at the Farmacia Tu Salud pharmacy. Go into the first apartment on the second floor; the card is on the closed toilet lid in its bathroom.",
+          "set": "Delights Dancers",
+          "n": 6
+        },
+        {
+          "id": "delights-7",
+          "name": "Crystal",
+          "county": "vice-city",
+          "area": "Downtown",
+          "where": "Under a chair at the far end of a stone balcony above an alley off the main road. Open the alley door with the Snap Gun and take the first door on the right, then the door on the left, up two flights of stairs and right through the door; force or pick the door on your left to step onto the balcony. The Snap Gun comes with Yasmani's jewelry jobs in Chapter 3.",
+          "set": "Delights Dancers",
+          "n": 7
         },
         {
           "id": "delights-8",
@@ -862,13 +1998,85 @@
           "n": 9
         },
         {
-          "id": "delights-thelma",
-          "name": "Thelma",
-          "county": "mariana-county",
-          "area": "Key Lento",
-          "where": "At the top of the tall building northeast of Donnie's trailer, in the control room, on the table next to a TV showing No Signal.",
+          "id": "delights-perla",
+          "name": "Perla",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "At the rail yard in northern Balsero. Climb the ladders up the big container crane that runs on rails over the tracks; the card is on top of the electrical box at the back of its control cabin.",
           "set": "Delights Dancers",
-          "n": 4
+          "n": 10
+        },
+        {
+          "id": "delights-11",
+          "name": "Cleo",
+          "county": "lummox-county",
+          "area": "Mount Kalaga National Park",
+          "where": "The small white building just in front of the Kalaga Reservoir, by the dam. Inside, the card lies on top of a big battery in the far right-hand corner.",
+          "set": "Delights Dancers",
+          "n": 11
+        },
+        {
+          "id": "delights-12",
+          "name": "Daisy",
+          "county": "vice-city",
+          "area": "La Perle",
+          "where": "The Xero gas station in the north of La Perle. Walk through the store to the staff area at the back; in the room with a microwave on top of the fridge, the card is pinned to the cork board on the right-hand wall.",
+          "set": "Delights Dancers",
+          "n": 12
+        },
+        {
+          "id": "delights-13",
+          "name": "Lucky",
+          "county": "vice-city",
+          "area": "La Perle",
+          "where": "The mobile home with a blue gazebo out front, on the corner of Caldonia Blvd and NW 9th Avenue. The card is on the dresser in the bedroom.",
+          "set": "Delights Dancers",
+          "n": 13
+        },
+        {
+          "id": "delights-14",
+          "name": "Cyrus",
+          "county": "vice-city",
+          "area": "Salton",
+          "where": "Park Apartments, on the east side of the airport. Walk along the top floor to the second-last apartment; the card is stuck to the fridge in its kitchen.",
+          "set": "Delights Dancers",
+          "n": 14
+        },
+        {
+          "id": "delights-15",
+          "name": "Officer XXX",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "Inside Delights, in the toilet next to the bar, on the counter by the sinks. You can only get in once the club opens again in Chapter 3.",
+          "set": "Delights Dancers",
+          "n": 15
+        },
+        {
+          "id": "delights-16",
+          "name": "Mario",
+          "county": "vice-dale-county",
+          "area": "Southside",
+          "where": "The sewage works building. Go round to the back, where ladders lead up to the roof; the card is on the roof edge next to a blue plastic chair.",
+          "set": "Delights Dancers",
+          "n": 16
+        },
+        {
+          "id": "delights-17",
+          "name": "Lance",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "Up in the lifeguard cabin on the beach, on the desk beside a laptop.",
+          "set": "Delights Dancers",
+          "n": 17
+        },
+        {
+          "id": "delights-chip",
+          "name": "Chip",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "where": "A house on the west side, at the north end of Watson Bay. Go up the stairs and turn left into the bathroom: the card lies on the toilet seat.",
+          "set": "Delights Dancers",
+          "n": 18
         },
         {
           "id": "hearts-3",
@@ -1024,6 +2232,87 @@
           "n": 5
         },
         {
+          "id": "ed-1",
+          "name": "Capsule (Blue)",
+          "county": "vice-city",
+          "area": "Tequesta",
+          "where": "By the Vice Seven Condominiums Gym, in the outdoor dining area: the card lies on a chess table.",
+          "set": "Ed Comics Universe",
+          "n": 1
+        },
+        {
+          "id": "ed-2",
+          "name": "Capsule (Pink)",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "Inside a trailer home, sitting on top of the toilet.",
+          "set": "Ed Comics Universe",
+          "n": 2
+        },
+        {
+          "id": "ed-3",
+          "name": "Capsule (Orange)",
+          "county": "leonard-county",
+          "area": "Belville",
+          "where": "At the public toilets on the east side of Belville. The card is on the low wall around their parking area.",
+          "set": "Ed Comics Universe",
+          "n": 3
+        },
+        {
+          "id": "ed-4",
+          "name": "General Surgeon (Blue)",
+          "county": "vice-dale-county",
+          "area": "West Vice-Dale County",
+          "where": "In the 247 Gas supermarket, pinned to the bulletin board in the staff storage room.",
+          "set": "Ed Comics Universe",
+          "n": 4
+        },
+        {
+          "id": "ed-5",
+          "name": "General Surgeon (Pink)",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "In a trailer home behind the Dirt Merchants mod shop, stuck to the fridge door.",
+          "set": "Ed Comics Universe",
+          "n": 5
+        },
+        {
+          "id": "ed-6",
+          "name": "General Surgeon (Orange)",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "At the Leonida Truck Stop just north of Boone Speedway. Go into the staff office; the card is on a shelf.",
+          "set": "Ed Comics Universe",
+          "n": 6
+        },
+        {
+          "id": "ed-7",
+          "name": "Diagnosis (Blue)",
+          "county": "vice-city",
+          "area": "Crosstown",
+          "where": "In a trailer home underneath the highway, on the kitchen counter.",
+          "set": "Ed Comics Universe",
+          "n": 7
+        },
+        {
+          "id": "ed-8",
+          "name": "Diagnosis (Pink)",
+          "county": "vice-dale-county",
+          "area": "South Vice-Dale County",
+          "where": "On the billboard beside the highway between Hamlet and Southside. Climb its ladder; the card is on the walkway up top.",
+          "set": "Ed Comics Universe",
+          "n": 8
+        },
+        {
+          "id": "ed-9",
+          "name": "Diagnosis (Orange)",
+          "county": "mariana-county",
+          "area": "Shoeless Keys",
+          "where": "In a bird's nest on the roof of the Grassrivers Visitor Center. No ladder goes up there, so land on the roof with a helicopter.",
+          "set": "Ed Comics Universe",
+          "n": 9
+        },
+        {
           "id": "ed-10",
           "name": "Side Effect (Blue)",
           "county": "kelly-county",
@@ -1033,22 +2322,184 @@
           "n": 10
         },
         {
+          "id": "ed-11",
+          "name": "Side Effect (Pink)",
+          "county": "lummox-county",
+          "area": "Lake Tallaloko",
+          "where": "At Finn's Diner on the east side of the lake, lying on the counter.",
+          "set": "Ed Comics Universe",
+          "n": 11
+        },
+        {
+          "id": "ed-12",
+          "name": "Side Effect (Orange)",
+          "county": "vice-city",
+          "area": "Rockridge",
+          "where": "In the Xero Gas food mart: the card is on the floor of the staff toilet.",
+          "set": "Ed Comics Universe",
+          "n": 12
+        },
+        {
+          "id": "ed-13",
+          "name": "Vaccerine (Blue)",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "Behind the Big Shots gun store, climb the ladder up the billboard. The card is on the walkway.",
+          "set": "Ed Comics Universe",
+          "n": 13
+        },
+        {
+          "id": "ed-14",
+          "name": "Vaccerine (Pink)",
+          "county": "mariana-county",
+          "area": "Tola Bay",
+          "where": "Behind Lost Mines Souvenirs, inside the shed with the open front.",
+          "set": "Ed Comics Universe",
+          "n": 14
+        },
+        {
+          "id": "ed-15",
+          "name": "Vaccerine (Orange)",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "On the roof of Vivi's Vegan Deli & Bakery. The ladder up is in the alley with the two food stalls.",
+          "set": "Ed Comics Universe",
+          "n": 15
+        },
+        {
           "id": "ed-16",
           "name": "Dr. Placebo (Blue)",
           "county": "vice-city",
           "area": "La Perle",
-          "where": "In the building southwest of the La Perle Pay 'n' Spray, on a shelf in the big room on the ground floor.",
+          "where": "At La Perle Coin Laundry, southwest of the La Perle Pay 'n' Spray. The card is on a shelf in the big garage room on the ground floor.",
           "set": "Ed Comics Universe",
           "n": 16
+        },
+        {
+          "id": "ed-17",
+          "name": "Dr. Placebo (Pink)",
+          "county": "vice-city",
+          "area": "Bayside",
+          "where": "In the Ron Stop'N'Snack, on a shelf in the storeroom marked for staff only.",
+          "set": "Ed Comics Universe",
+          "n": 17
+        },
+        {
+          "id": "ed-18",
+          "name": "Dr. Placebo (Orange)",
+          "county": "vice-dale-county",
+          "area": "West Vice-Dale County",
+          "where": "In a run-down garage up on a hill near Three Toe Lake, on a shelf.",
+          "set": "Ed Comics Universe",
+          "n": 18
+        },
+        {
+          "id": "ed-19",
+          "name": "MR.I (Blue)",
+          "county": "kelly-county",
+          "area": "Buckskin Swamp",
+          "where": "On the dock east of the Kowaachobee Cafe & Bar, lying on a barrel.",
+          "set": "Ed Comics Universe",
+          "n": 19
+        },
+        {
+          "id": "ed-20",
+          "name": "MR.I (Pink)",
+          "county": "vice-city",
+          "area": "Decor District",
+          "where": "In the abandoned building that looks out over the big pink pistol sculpture. The card is up on the scaffolding inside.",
+          "set": "Ed Comics Universe",
+          "n": 20
+        },
+        {
+          "id": "ed-21",
+          "name": "MR.I (Orange)",
+          "county": "vice-city",
+          "area": "Downtown",
+          "where": "On the roof of the Snakepit. Go to the northwest corner of the building: the ladder is behind a broken section of wall.",
+          "set": "Ed Comics Universe",
+          "n": 21
+        },
+        {
+          "id": "ed-22",
+          "name": "Fornicator (Blue)",
+          "county": "kelly-county",
+          "area": "Buckskin Swamp",
+          "where": "At King Gator Adventure Golf, in the tower that looks down on hole 17.",
+          "set": "Ed Comics Universe",
+          "n": 22
+        },
+        {
+          "id": "ed-23",
+          "name": "Fornicator (Pink)",
+          "county": "kelly-county",
+          "area": "Gellhorn Raceway",
+          "where": "On the beach just west of the raceway, beside a couch.",
+          "set": "Ed Comics Universe",
+          "n": 23
+        },
+        {
+          "id": "ed-24",
+          "name": "Fornicator (Orange)",
+          "county": "kelly-county",
+          "area": "South Kelly County",
+          "where": "Outside the Xero Gas food mart, right next to the gumball machine.",
+          "set": "Ed Comics Universe",
+          "n": 24
+        },
+        {
+          "id": "ed-25",
+          "name": "Funny Bones (Blue)",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "In an abandoned trailer home: open the kitchen drawer.",
+          "set": "Ed Comics Universe",
+          "n": 25
+        },
+        {
+          "id": "ed-26",
+          "name": "Funny Bones (Pink)",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "In the Globe Oil Food Center, in the staff bathroom.",
+          "set": "Ed Comics Universe",
+          "n": 26
+        },
+        {
+          "id": "ed-27",
+          "name": "Funny Bones (Orange)",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "At the very top of the water tower in the north of Port Gellhorn.",
+          "set": "Ed Comics Universe",
+          "n": 27
+        },
+        {
+          "id": "ed-femi-bronze",
+          "name": "Femi-Nemesis (Bronze)",
+          "county": "mariana-county",
+          "area": "Maroon Key",
+          "where": "On the road out to the blimp, climb the rusty observation tower. The card is at the top.",
+          "set": "Ed Comics Universe",
+          "n": 28
         },
         {
           "id": "ed-29",
           "name": "Femi-Nemesis (Silver)",
           "county": "vice-dale-county",
           "area": "VCIA",
-          "where": "Southwest of the Pawn City pawn shop, in the trailer you can walk into, on the dresser.",
+          "where": "Southwest of the Pawn City pawn shop, inside the trailer you can walk into.",
           "set": "Ed Comics Universe",
           "n": 29
+        },
+        {
+          "id": "ed-30",
+          "name": "Femi-Nemesis (Gold)",
+          "county": "vice-city",
+          "area": "La Perle",
+          "where": "On the roof of the building next to Janjak's Garage. The ladder up stands inside a San4San gang operation, so climb it without being seen.",
+          "set": "Ed Comics Universe",
+          "n": 30
         },
         {
           "id": "ed-31",
@@ -1060,6 +2511,51 @@
           "n": 31
         },
         {
+          "id": "ed-32",
+          "name": "Ratface (Silver)",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "On the joined-up rooftops behind the Layin' Ink tattoo parlor. Get up by the stairs at the back of Valentin's Cuban Cuisine.",
+          "set": "Ed Comics Universe",
+          "n": 32
+        },
+        {
+          "id": "ed-33",
+          "name": "Ratface (Gold)",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "At the top of the tower behind the Vice Beach Police building. Take the lift to Parking 4, then climb the ladder the rest of the way.",
+          "set": "Ed Comics Universe",
+          "n": 33
+        },
+        {
+          "id": "ed-rightwing-bronze",
+          "name": "Right Wing (Bronze)",
+          "county": "mariana-county",
+          "area": "Key Lento",
+          "where": "On the roof over the pumps at the 247 gas station in Key Lento. Climb up at the back of the station, then jump across to the pump canopy.",
+          "set": "Ed Comics Universe",
+          "n": 34
+        },
+        {
+          "id": "ed-35",
+          "name": "Right Wing (Silver)",
+          "county": "vice-city",
+          "area": "Peacock Bay",
+          "where": "In the alley behind the Wells Rosa store, sitting inside a crate.",
+          "set": "Ed Comics Universe",
+          "n": 35
+        },
+        {
+          "id": "ed-36",
+          "name": "Right Wing (Gold)",
+          "county": "vice-dale-county",
+          "area": "VCIA",
+          "where": "At Park Apartments by the airport, on a table inside one of the apartments.",
+          "set": "Ed Comics Universe",
+          "n": 36
+        },
+        {
           "id": "narcos-mcvee",
           "name": "Nicky McVee (Silver)",
           "county": "mariana-county",
@@ -1067,14 +2563,6 @@
           "where": "On the fridge inside a small house. Going in sets off the alarm, so be quick.",
           "set": "Vice City Narcos",
           "n": 20
-        },
-        {
-          "id": "futbol-juarez",
-          "name": "Lupin de Juarez",
-          "county": "mariana-county",
-          "area": "Key Lento",
-          "where": "Inside the trailer east of The Rusty Anchor. Walking in counts as a break-in.",
-          "set": "Vice City Club De Futbol"
         },
         {
           "id": "penetrators-marcus-gold",
@@ -1292,55 +2780,6 @@
           "n": 24
         },
         {
-          "id": "panic-lopez",
-          "name": "Santiago Lopez",
-          "county": "mariana-county",
-          "area": "Key Lento",
-          "where": "In the trailer just west of Jason's house, in the bedroom, by a box of ammo on the nightstand.",
-          "set": "Los Santos Panic"
-        },
-        {
-          "id": "pounders-beach",
-          "name": "Granian Beach",
-          "county": "mariana-county",
-          "area": "Watson Bay",
-          "where": "In the bedroom of a house on Kingston Rd, at the north end of town.",
-          "set": "Los Santos Pounders"
-        },
-        {
-          "id": "hooker-drake-silver",
-          "name": "Drake (Silver)",
-          "county": "mariana-county",
-          "area": "Key Lento",
-          "where": "On a small island just off the Key Lento coast, at a campsite, beside the sun lounger.",
-          "set": "America's Next Top Hooker"
-        },
-        {
-          "id": "delights-chip",
-          "name": "Chip",
-          "county": "mariana-county",
-          "area": "Watson Bay",
-          "where": "Inside a house on the west side, at the north end of Watson Bay.",
-          "set": "Delights Dancers"
-        },
-        {
-          "id": "delights-perla",
-          "name": "Perla",
-          "county": "vice-dale-county",
-          "area": "Balsero",
-          "where": "At the rail yard in northern Balsero. Climb the stairs to the raised control building above the tracks and follow its outside wall: the card is on top of the electrical box.",
-          "set": "Delights Dancers"
-        },
-        {
-          "id": "delights-15",
-          "name": "Officer XXX",
-          "county": "kelly-county",
-          "area": "Port Gellhorn",
-          "where": "Inside Delights, in the toilet next to the bar, beside the sink. You can only get in once the club opens again in Chapter 3.",
-          "set": "Delights Dancers",
-          "n": 15
-        },
-        {
           "id": "hearts-monalisa-gold",
           "name": "MonaLi$a (Gold)",
           "county": "mariana-county",
@@ -1348,14 +2787,6 @@
           "where": "On a small island off Abismo Key, on the ground beside a sun lounger.",
           "set": "Jack of Hearts Dancers",
           "n": 24
-        },
-        {
-          "id": "ed-femi-bronze",
-          "name": "Femi-Nemesis (Bronze)",
-          "county": "mariana-county",
-          "area": "Maroon Key",
-          "where": "On the road out to the blimp, climb the rusty observation tower. The card is at the top.",
-          "set": "Ed Comics Universe"
         },
         {
           "id": "immigrantasma-abismo",
@@ -1374,14 +2805,6 @@
           "where": "Starlet Motel laundry room, on top of a washing machine. Pick it up while you live at the motel.",
           "set": "Vice City Narcos",
           "alt": "narcos-1"
-        },
-        {
-          "id": "ed-rightwing-bronze",
-          "name": "Right Wing (Bronze)",
-          "county": "mariana-county",
-          "area": "Key Lento",
-          "where": "On the roof over the pumps at the 247 gas station in Key Lento. Climb up at the back of the station, then jump across to the pump canopy.",
-          "set": "Ed Comics Universe"
         },
         {
           "id": "ratface-swallow-blue",
@@ -1705,22 +3128,6 @@
           "area": "Key Lento",
           "where": "In the fenced basketball court behind the Crastenburg Hotel on Surfside Dr, on the ground in a corner.",
           "set": "Liberty City Penetrators"
-        },
-        {
-          "id": "pounders-goldbart-silver",
-          "name": "Maximus Goldbart (Silver)",
-          "county": "mariana-county",
-          "area": "Goose Key",
-          "where": "On the screened porch of the house across the street from the Cangrejo St dead-end hoop by the docks, on the TV table.",
-          "set": "Los Santos Pounders"
-        },
-        {
-          "id": "hooker-beverly-gold",
-          "name": "Beverly (Gold)",
-          "county": "mariana-county",
-          "area": "Riquezas Keys",
-          "where": "On a small island in the northern part of the Riquezas Keys, on the ground next to a sun lounger.",
-          "set": "America's Next Top Hooker"
         },
         {
           "id": "hearts-pricilla-pace",
@@ -2724,6 +4131,41 @@
           "label": "Hauk's own play",
           "url": "",
           "note": "Dec 3, 2026: Jesus De Fuente (Corkers 6) lies on the upper-floor railing of a building on Galerina Street just east of Ramon's Groceries (his words)."
+        },
+        {
+          "label": "PowerPyx: Backyard Wrestling (complete)",
+          "url": "https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/",
+          "note": "Read Dec 4, 2026 (published Dec 3 07:30, modified 08:32 UTC): all 12 with in-game card number, County > Area and spot, listed by proximity; no colours, no reward. Push Square's page (WIP, modified Nov 26) has all 12 too and agrees on numbers and spots. Card 11: PowerPyx's main spot is a yellow box on a back deck north of the Grayson Pay 'n' Spray (left out, yellow boxes are random loot); its alternate is our Grassrivers gator-head shack. Card 12: PowerPyx spells Danny McClean, Push Square Danny McLean; we keep McLean. PowerPyx says pink house, Push Square big red house in western Watson Bay (our old line said east side), so colour and side are left out. Card 7: dressing table (PowerPyx) vs bedside cabinet (Push Square), left out; area Mount Kalaga NP (PowerPyx) vs South West Lummox County (Push Square). Axel Hughes: PowerPyx says Leonard County > Ambrosia; we keep Ambrosia in Kelly County. Seabell Avenue is a new Mariana area (PowerPyx; Push Square: North Mariana County, next to Seabell Ave). Trusted source."
+        },
+        {
+          "label": "PowerPyx: Los Santos Panic (complete)",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/",
+          "note": "PowerPyx: GTA 6 Los Santos Panic Collectible Card Set Locations, https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/ (published Dec 1, 2026 08:20 UTC, modified Dec 1 08:29 UTC). Read Dec 4, 2026 (three fetches): all 24 cards with in-game number, County > Area and a one-line spot, listed by proximity; no colours, no missable cards, no yellow boxes, no set reward. Used for every number, name, area and spot, and for the room 115 safe code 4242 and card 24's roof entry and explosives. PowerPyx's one-line spots are short, so building names and landmarks in the where-lines come where showgamer.com (en, 'All Los Santos Panic Basketball Card Locations', with nexzyapp.com's page a rewrite of the same text) and game-checklists.com's card set checklist agree with each other and with PowerPyx's spot: Colonel Crystal Recreation Center, Catalan Blvd bridge tower, yellow apartment block (Rockridge), white brick house, green house, pink house, white and beige villas, red-and-white complex, grey house on Lake Tallaloko, Avast Apartments, yellow-and-teal block, blue mobile home, Payday Loans roof ladder, Tropical Thrift, Brock's Antiques, Aguilar Apartments east tower, red-and-beige camper off I-297, Big Day Motel, swamp house. Push Square's WIP page (3 of 24, modified Dec 3) agrees on 3, 4 and 23 (room 115, code 4242, hint from the man in the bathtub). Colours: Tech4Gamers (Silver 7, Bronze 19, Silver 20, Gold 18) plus showgamer and game-checklists for the rest, which all agree and follow a Bronze/Silver/Gold or Silver/Yellow/Purple pattern per player; cards 1-6 are white (no colour in the name). Kept unchanged: panic-3 and panic-lopez where-lines (Hauk's own captures). Left out: most street names (Willow Ave, Meadowlark Rd, Flamingo Pkwy, Mamey Cir, Grape St, NW 3rd/4th Ave, NW 5th St, SW 6th Ave, SW 12th St, Northbrook Dr, Del Rio Blvd, Atlantic Ave, Crockett Ter, US-35), the Rottweiler in the card 11 yard and Dolphin Dr (game-checklists/Push Square only), game-checklists' claim that no code is known for room 115 and that card 11 is in Mount Kalaga National Park, Tech4Gamers' 'northwestern end of the Vinewood Beach strip' for card 18 (showgamer says northeastern Waning Sands), PowerPyx's 'desk' vs the others' 'folder on a cabinet' for card 13 (written as a folder on the desk unit) and 'corkboard' vs 'clipboard' for card 20 (written as the board on the wall). How to open the card 22 safe is not given by any source."
+        },
+        {
+          "label": "PowerPyx: Los Santos Pounders (complete)",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/",
+          "note": "PowerPyx: GTA 6 Los Santos Pounders Collectible Card Set Locations, https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/ (published Dec 1, 2026 09:10 UTC, modified Dec 1 09:17 UTC). Read Dec 4, 2026 (three fetches, text matched each time): all 24 cards with in-game number and County > Area, listed by proximity, each with a one-line spot (the rest is in images); no colours, no set reward, no missables, no yellow boxes. Used for every number and spot. PowerPyx files the city under Vice-Dale County, Hamlet's Topolski under Hamlet, card 19 under Cottonmouth Lake and card 13 under Southwind; ours follow counties.json and existing rows (Rockridge, Salton, Tequesta = Vice City; Ocean Beach, Washington Beach = Vice Beach; Hamlet, Balsero = Vice-Dale; Rialto Islands = Vespucci Island as for the flamingos; card 13 stays on Hauk's Goose Key row, his own words; card 19 stays Grassrivers). Landmarks added only where Fextralife's Los Santos Pounders page (last edited Nov 28) and Mobalytics' card map (Dec 1) agree with each other and with PowerPyx's spot: Copperheads field (5), green-and-white trailer off Gellhorn Ave (6), Stick's Bar on SR-45 (9), front patio railing (11), parking garage in southern Salton (14, KeenGamer agrees: Parking Department building), red mobile home and bookcase (16), bench and payphone (17), Hummingbird Park pool and the palm tree seat (18), white mansion at the north end of Casanova Island (21, Tech4Gamers agrees), maintenance shed by a farm and folding chair (22), Fenestra Plaza tower below the helipad (24); Lionel Taber's party house on Dolphin Dr and the bathroom left of the entrance from Tech4Gamers + Fextralife + Mobalytics. Fextralife and Mobalytics read alike in places, so they may share an origin. Colours only where Tech4Gamers or KeenGamer agree with them: Maximus Goldbart 14 Red (KeenGamer), Laki Maivia 21 Gold (Tech4Gamers); 8 Red, 13 Silver, 15 Yellow and 19 Bronze were already on our rows. Left out: Fextralife/Mobalytics-only colours (Dravy Mease 10 Silver, 11 Red, 12 Yellow; Laki Maivia 20 Silver; Rider Butler 16 Bronze, 17 Silver, 18 Gold; Sione Apa 7 Silver, 9 Yellow; Randolph Topolski 22 Bronze, 23 Silver, 24 Gold); the Rockridge apartment number (PowerPyx 23, Fextralife and Mobalytics 21); Fextralife-only details (farmhouse near I-297 for card 4, yellow-and-teal building for 10, light blue building for 20, crate by an old TV for 23, 'Farmer Scrumpy's' orchard name, the magazine on the Fenestra Plaza roof, which PowerPyx puts next to a chair); street names given by one site only (Aminita Road, Farmers Walk, NW 22nd Place, Cubera Lane, Reservoir Street); Mobalytics' Vinewood Beach label for card 10 and Fextralife's Bluegrass label for card 22 (PowerPyx: Washington Beach, Hamlet); KeenGamer's Christian Yee (Hamlet 247), which is not a Pounders card on PowerPyx; Tech4Gamers' La Cascara Motel landmark for card 6 (one source)."
+        },
+        {
+          "label": "PowerPyx: Vice City Club De Fútbol (complete)",
+          "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+          "note": "PowerPyx, GTA 6 Vice City Club De Fútbol Collectible Card Set Locations (https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/), published Dec 1, 2026 04:01 UTC, modified Dec 1 04:43 UTC, read Dec 4. Trusted. Complete: all 30 cards in in-game order with colour, County > Area and a one-line spot; no reward stated (only that 15 full sets count for 100%); card 8 only opens as Lucia; no yellow or phone boxes. Used: every number, name, colour and spot. Our county split wins over PowerPyx's 'Vice-Dale County' label; Oldby Island and Washington Island are filed under Washington Beach (vice-beach) as elsewhere on the site, PowerPyx's 'Vice Beach' area for card 18 is our Ocean Beach. Street and building names that PowerPyx doesn't give (from game-checklists.com, showgamer.com and sweatschool.app, which are worded so alike that they probably share one base list) are left out; only directions and details that match PowerPyx's spots were used from them (east/west/north/south parts of an area, the metal grate by the goal on card 5, the yellow house on card 12, the campground on card 28). Lupin Juarez's spelling is from Hauk's in-game capture (the set shows in game as 'Vice City Club de Fútbol'). Left out: the three lists' colours where they differ from PowerPyx (they call card 5 Teal where PowerPyx says White, and use 'Dusty Pink' for Pink); the grave name 'Strall Randy' for card 13 (PowerPyx gives the headstone 'Hermano - Had Zero Game'); 'on top of' the water taxi kiosk for card 9 (PowerPyx: on the counter); 'lifeguard boat' for card 7 (PowerPyx: lifeguard hut); game-checklists' claim that card 11 must be pawned before it counts. The Decor District SCOOP container copy of card 3 (older row futbol-3, from game-checklists and Sweat School) is kept as a second copy, since PowerPyx and showgamer put card 3 on the Port Gellhorn bleachers."
+        },
+        {
+          "label": "PowerPyx: America's Next Top Hooker (complete)",
+          "url": "https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/",
+          "note": "PowerPyx: GTA 6 America's Next Top Hooker Collectible Card Set Locations, https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/ (published Dec 3, 2026 08:27 UTC, modified Dec 3 08:31 UTC). Read Dec 4, 2026 (three fetches, which matched): all 24 with in-game card number, colour, County > Area and spot, listed by proximity; no set reward, no missable warnings, no safes or break-ins. Used for every number and spot. PowerPyx spells card 12 'Kalsiha' once and card 24's area 'Grasslands'; Kalisha and Grassrivers used. PowerPyx files the city under Vice Dale County and gives several areas only as directions; ours: Decor District, Tequesta = Vice City; Ocean Beach, Washington Beach = Vice Beach; Catalan Island (new area, a separate island in Catalan Bay next to Catalan Key) and VCIA ('south of VC International Airport') = Vice-Dale; 'north-east of Grassrivers' = North Mariana County; 'north of Thrillbilly Mud Club' = North Kelly County; Three Needles 'north-west of Thrillbilly Mud Club' = Manifest Canyon; 'Vice Beach' (Ciao Mangione!) = Ocean Beach; 'Leonida Keys' (Beverly Gold) = Riquezas Keys, Hauk's row. Ocean Beach, Manifest Canyon, North Kelly County and North Mariana County for those cards come from fextralife's set page and showgamer.com, which word and order the set the same way and are counted as one source. Hauk's rows hooker-drake-silver (14) and hooker-beverly-gold (18) kept unchanged with their numbers added. Left out: card 1 Kalvyn (PowerPyx gives only a phone box on the Big House Storage Inc. roof in Crosstown and a yellow box west of Roval Jewelry in Decor District, both random-loot boxes; fextralife/showgamer instead put Kalvyn loose on a lower roof of Harmony Plaza in Ocean Beach, a single source); fextralife/showgamer's other spots that contradict PowerPyx (Chastity outside Lusting Sensations in Salton, Crystal in a Key Lento rooftop control room; both list PowerPyx's spots as 'unconfirmed' alternates); their 'Bluegrass, Farmers Walk' for card 17, 'The Sandbars' for card 19, 'at the MacAlister Gold Mine' for card 23, 'stone' tower for card 24, and every street name they give (Sycamore Ave, Harborside Ave, SW 4th Ave, Atlantic Ave, South Vice Ave, Chestnut Dr, NW 3rd Ave, SR-27, Moonstone Hwy). Trusted source."
+        },
+        {
+          "label": "PowerPyx: Delights Dancers (complete)",
+          "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+          "note": "PowerPyx: GTA 6 Delights Dancers Collectible Card Set Locations, https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/ (published Dec 3, 2026 06:28 UTC, modified Dec 3 08:32 UTC). Read Dec 4, 2026 (three fetches): all 18 cards with in-game number, County > Area and spot, listed by proximity; no colours; no set reward stated. Used for numbers and spots of 2 Nicole, 6 Kandi, 7 Crystal, 11 Cleo, 12 Daisy, 13 Lucky, 14 Cyrus, 16 Mario, 17 Lance, numbers for Perla (10) and Chip (18), and fuller where-lines for Chip, Perla and Officer XXX. PowerPyx files city areas under Vice-Dale County, Nicole as 'Mariana County > Hamlet', Perla as 'Leonard County > Northern Balsero' and Tracy as 'Vice City > Salton'; ours follow counties.json and existing areas (Hamlet, Balsero, Southside = Vice-Dale; Salton, Little Cuba, Downtown, La Perle = Vice City; Ocean Beach = Vice Beach). 'Near the airport' on Nicole and Cyrus, 'north of La Perle' on Daisy and 'by the dam' on Cleo come from Game Rant and gta6location, which agree with each other and with PowerPyx's spots. Left out: card 5 Amber (PowerPyx gives only yellow phone box spots, on Draper Island by Moses's Karin Futo building and on an Ocean Beach roof west of Cafe Orquidea; Game Rant and gta6location instead put Amber loose at the Agricore tower in South Leonard County but describe the spot differently); the '(Jason)' after Officer XXX in PowerPyx's heading (Push Square names the card Officer XXX; Game Rant and gta6location call the Delights toilet card 'Jason'); Game Rant's claim that card 15 is missable unless you help the dancers in its Chapter 2 mission (PowerPyx doesn't mark it missable); a second Vicki copy on a Southside apartment roof under a blue chair (Game Rant + gta6location only; PowerPyx marks Vicki missable); street names that only gta6location gives (Formosa Avenue, Northbrook Drive, East Royale Street, Kingston Road)."
+        },
+        {
+          "label": "PowerPyx: Ed Comics Universe (complete)",
+          "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+          "note": "PowerPyx: GTA 6 Ed Comics Universe Collectible Card Set Locations, https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/ (published Nov 30, 2026 23:55 UTC, modified Dec 1, 04:00 UTC). Read Dec 4, 2026 (four fetches; the list order, card numbers and spots matched in every reading): all 36 cards with in-game card number, colour, County > Area and a short spot, listed by proximity; no set reward, no chapter limits, no missable cards and no yellow or phone box spots. Used for every number, name, area and spot. PowerPyx files the city under \"Vice-Dale County\"; ours follow counties.json (Tequesta, Crosstown, Rockridge, La Perle, Bayside, Decor District, Downtown, Peacock Bay = Vice City; Ocean Beach = Vice Beach; Hamlet, South/West Vice-Dale County, Balsero, VCIA = Vice-Dale). New areas: Tola Bay (Mariana, PowerPyx's county; Lost Mines Souvenirs is a Mariana shop in shops.json) and Gellhorn Raceway (Kelly, PowerPyx's county). PowerPyx typos fixed: \"Diangosis\" (card 8) = Diagnosis, \"Ring Wing\" (35) = Right Wing, \"Rat Face\" (31) = Ratface. Existing rows kept: ed-10, ed-16, ed-29, ed-31 have the same numbers and places; ed-femi-bronze = #28 and ed-rightwing-bronze = #34 (both Hauk's own captures; where-lines unchanged; PowerPyx adds that the 247 roof ladder is behind the Marbles burger place). ed-16 now names La Perle Coin Laundry. ed-29: the older reading had the card on the dresser, PowerPyx now has a washing machine, so the object is left out. Left out: which Park Apartments unit holds card 36 (not given), what the Snakepit is, any floor numbers."
         }
       ],
       "faq": [
@@ -2740,7 +4182,7 @@
           "a": "Yes. A pawn shop pays cash for them, and the card stays in your collection, so it still counts toward its set and the 100% checklist."
         }
       ],
-      "updated": "2026-12-03"
+      "updated": "2026-12-04"
     },
     {
       "slug": "waink-locations",

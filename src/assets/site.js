@@ -139,6 +139,21 @@
       all("[data-pct]", el).forEach(function (n) { n.textContent = pct + "%"; });
     });
 
+    // Set board on a collectible type page: cards found per set (rows with data-set, extra spots left out).
+    var setsDone = 0, board = all("[data-set-progress]");
+    board.forEach(function (card) {
+      var slug = card.getAttribute("data-set-progress"), size = +card.getAttribute("data-size") || 0;
+      var done = slug ? all('[data-set="' + slug + '"] input[data-track]').filter(function (b) { return b.checked; }).length : 0;
+      var pct = size ? Math.min(100, Math.round((done / size) * 100)) : 0;
+      var fill = card.querySelector(".bar > i");
+      if (fill) fill.style.width = pct + "%";
+      all("[data-done]", card).forEach(function (n) { n.textContent = done; });
+      var full = size && done >= size;
+      card.classList.toggle("is-complete", !!full);
+      if (full) setsDone++;
+    });
+    all("[data-sets-complete]").forEach(function (n) { n.textContent = setsDone; var w = n.closest(".setboard-sum"); if (w) w.hidden = !setsDone; });
+
     applyPrefs();
     all("[data-filter-group]").forEach(function (g) { applyFilter(g.getAttribute("data-filter-group")); });
     tick();
