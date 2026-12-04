@@ -124,12 +124,7 @@
        "n": "Scanning with WAiNK counts. Keep scanning after this: the checklist wants 200."
       },
       {
-       "c": "exploration:waink-locations",
-       "n": "Every WAiNK spot can be scanned from the start. Two are a short walk from Jason's house on Sunset Dr.",
-       "near": [
-        "waink-locations:landmark-badger",
-        "waink-locations:curiosity-christmas"
-       ]
+       "c": "exploration:waink-locations"
       },
       {
        "c": "survival:zoologist",
@@ -152,34 +147,7 @@
        "c": "criminal:mugging"
       },
       {
-       "m": 6,
-       "near": [
-        "waink-locations:sculpture-7"
-       ]
-      },
-      {
-       "k": "hamlet-ch1",
-       "tag": "collect",
-       "t": "**Hamlet, while you're there.** Unwanted Attention ends at Big Shots in Hamlet, and the town's collectibles are a short drive apart. Marshland Animal Park just west of town fills a lot of the animal log, and the BMX Stunt Run is already open (there's a BMX at the track, and a yellow box with random loot under one of the ramps).",
-       "near": [
-        "magazines-books-comics:bombazo-hamlet",
-        "magazines-books-comics:special-friends-hamlet",
-        "magazines-books-comics:body-copy-hamlet",
-        "collectible-cards:penetrators-8",
-        "collectible-cards:narcos-10",
-        "collectible-cards:rightwing-19",
-        "collectible-cards:ratface-12",
-        "basketball-hoops:hamlet-courtyard",
-        "cocaine-flamingos:hamlet-l-house",
-        "collectible-cards:corkers-6",
-        "cocaine-flamingos:hamlet-green-house",
-        "collectible-cards:corkers-5",
-        "cocaine-flamingos:hamlet-bmx-yard",
-        "collectible-cards:wrestling-1",
-        "discovered-styles:backyard-wrestling-belt",
-        "collectible-cards:ratface-3",
-        "collectible-cards:wrestling-11-alt"
-       ]
+       "m": 6
       },
       {
        "m": 7
@@ -190,13 +158,7 @@
        "t": "**Get Shirley's Rum.** Optional, and only exists in Chapter 1."
       },
       {
-       "m": 8,
-       "near": [
-        "basketball-hoops:kl-surfside-court",
-        "collectible-cards:penetrators-herbert-orange",
-        "basketball-hoops:kl-red-lotus",
-        "waink-locations:sculpture-plaque"
-       ]
+       "m": 8
       },
       {
        "m": 9
