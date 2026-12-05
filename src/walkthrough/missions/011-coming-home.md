@@ -27,7 +27,7 @@ sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "Beebom", url: "https://beebom.com/gta-6-coming-home-mission/", note: "Mission guide. Nov 18, 2026." }
   - { label: "Hauk's own play", url: "", note: "Dec 2, 2026, new save: Lucia's clothes errand has an hourglass (time-limited); Andy was there at night." }
-  - { label: "Hauk's own play", url: "", note: "Dec 4-5, 2026, third save: errand spots (groceries and flowers near The Wonder Whale, necklace and haircut near the Key Lento Pay 'n' Spray, Andy's shop past the 247 in north Key Lento); Lucia's call only comes the next day, so the errand day is free; opening the car door for Lucia gives a little extra; optional things to do at the Rusty Anchor (dialogue only); the next morning Lucia is at work before you get control; afterwards Donnie calls (Clean Up After Donnie) and Cal's fishing challenge is on the map; Kenton texted about new dives before Coming Home." }
+  - { label: "Hauk's own play", url: "", note: "Dec 4-5, 2026, third save: errand spots (groceries and flowers near The Wonder Whale, necklace and haircut near the Key Lento Pay 'n' Spray, Andy's shop past the 247 in north Key Lento); Lucia's call only comes the next day, so the errand day is free; opening the car door for Lucia gives a little extra; optional things to do at the Rusty Anchor (dialogue only); the next morning Lucia is at work before you get control; afterwards Donnie calls (Clean Up After Donnie) and Cal's fishing challenge is on the map; Kenton texted before Coming Home to come by his shop (the check-in, no new dive sites yet)." }
 ---
 
 Lucia's release date comes in by phone after **Feng Shui**. There is no fail state for most of this one, but what you do before the pickup decides how the relationship between Jason and Lucia starts.
@@ -80,4 +80,4 @@ Mattia challenges Jason to a game of pool. A few shots in, a group of Aviators s
 
 The police show up. Run with Lucia toward the beach to get away. The night ends back at Jason's house, where Lucia now lives.
 
-The next morning Lucia has already left for work when you get control back. Donnie calls with a problem, which starts **Clean Up After Donnie**, and Cal's fishing challenge is now on the map. Kenton may have texted about new dives too: drop by his shop when you're ready.
+The next morning Lucia has already left for work when you get control back. Donnie calls with a problem, which starts **Clean Up After Donnie**, and Cal's fishing challenge is now on the map. Kenton may also text you to come by his shop; that's the next step in his story, not new dive sites yet.
