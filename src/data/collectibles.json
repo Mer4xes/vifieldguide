@@ -498,6 +498,37 @@
               "a": "No. None of the 36 is tied to a chapter or a mission, so the set can be finished at any time, including after the story."
             }
           ]
+        },
+        {
+          "name": "Nine1Nine Dancers",
+          "slug": "nine1nine-dancers",
+          "size": 36,
+          "title": "Nine1Nine Dancers cards",
+          "seoTitle": "GTA 6 Nine1Nine Dancers Card Locations: All 36 Cards",
+          "description": "Where to find all 36 Nine1Nine Dancers collectible cards in GTA 6, in the in-game list order, with a county-by-county plan, the climbs and a checklist that saves.",
+          "desc": "36 dancer cards spread over all seven counties, from the Keys to the Lummox hills. Twelve dancers, three cards each.",
+          "tips": [
+            "The list follows the in-game order under **Progress, Collections, Collectible Cards**, so the numbers here match the gaps you see in the menu.",
+            "Each of the 12 dancers appears three times and **every copy is its own card**, so go by the number. Aimie, Braelynn, Chrissie, Lavinia, Lenora and Georgia come in Pink, Purple and Red; Jesenia, Clarissa, Meghan, Serena, Louise and Julia in Bronze, Silver and Gold.",
+            "**Mariana County** has six you can pick up in Chapter 1: two in Key Lento (1 at The Rusty Anchor, 17 at the construction yard), two in Capri (2 and 23), one at the boat party off Permit Keys (20) and one on a tower in Big Pine (24).",
+            "**Millport** in Lummox County has three close together (5, 10 and 18), and **Balsero** two (19 on a water tank, 33 on the casino roof).",
+            "Look up: **card 4** is behind a billboard by Gellhorn Raceway (easiest by helicopter), **card 27** sits on top of the King Gator billboard over the highway and **card 24** is at the top of a long ladder. **Card 11** is behind planks you have to shoot away.",
+            "Your ticks here are shared with the [card checklist](/collectibles/collectible-cards/), the county checklists and the [100% route](/guides/100-percent-route/)."
+          ],
+          "faq": [
+            {
+              "q": "How many Nine1Nine Dancers cards are there in GTA 6?",
+              "a": "36: twelve dancers, three cards each. Nine1Nine Dancers is one of the 18 card sets (480 cards in all). The numbers on this page follow the in-game list under Progress, Collections, Collectible Cards."
+            },
+            {
+              "q": "When can you finish the Nine1Nine Dancers set?",
+              "a": "From Chapter 3. Six cards are in Mariana County (open from Chapter 1) and fifteen in Kelly and Lummox County (Chapter 2), but the other fifteen are in Vice City, Vice Beach, Vice-Dale and Leonard County, which open in Chapter 3."
+            },
+            {
+              "q": "Can you miss any Nine1Nine Dancers cards?",
+              "a": "No. None of the 36 is tied to a chapter or a mission, so the set can be finished at any time, including after the story."
+            }
+          ]
         }
       ],
       "items": [
@@ -2124,6 +2155,267 @@
           "n": 15
         },
         {
+          "id": "nine-aimie",
+          "name": "Aimie (Pink)",
+          "county": "mariana-county",
+          "area": "Key Lento",
+          "where": "Inside The Rusty Anchor, on the toilet in the men's room.",
+          "set": "Nine1Nine Dancers",
+          "n": 1
+        },
+        {
+          "id": "nine-2",
+          "name": "Aimie (Purple)",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "On the balcony at the back of a brightly painted house. Climb the low part of the wall to get up.",
+          "set": "Nine1Nine Dancers",
+          "n": 2
+        },
+        {
+          "id": "nine-3",
+          "name": "Aimie (Red)",
+          "county": "kelly-county",
+          "area": "Buckskin Swamp",
+          "where": "On a small dock out in the middle of the swamp, beside a few tents.",
+          "set": "Nine1Nine Dancers",
+          "n": 3
+        },
+        {
+          "id": "nine-4",
+          "name": "Braelynn (Pink)",
+          "county": "kelly-county",
+          "area": "Gellhorn Raceway",
+          "where": "Behind the Xero Gas billboard next to the raceway track. A helicopter is the easiest way up.",
+          "set": "Nine1Nine Dancers",
+          "n": 4
+        },
+        {
+          "id": "nine-5",
+          "name": "Braelynn (Purple)",
+          "county": "lummox-county",
+          "area": "Millport",
+          "where": "Upstairs in a run-down building, next to a mattress.",
+          "set": "Nine1Nine Dancers",
+          "n": 5
+        },
+        {
+          "id": "nine-braelynn",
+          "name": "Braelynn (Red)",
+          "county": "kelly-county",
+          "area": "North Kelly County",
+          "where": "At the Hoffman Observatory. Climb the car scrap on the outside to the platform above, go in, and look on the wooden platform beside the old magazines.",
+          "set": "Nine1Nine Dancers",
+          "n": 6
+        },
+        {
+          "id": "nine-chrissie",
+          "name": "Chrissie (Pink)",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "In a trailer on Baywood Rd, east of Uncle Jack's Liquor. The door is already open; the card is pushed down the back of an armchair.",
+          "set": "Nine1Nine Dancers",
+          "n": 7
+        },
+        {
+          "id": "nine-8",
+          "name": "Chrissie (Purple)",
+          "county": "kelly-county",
+          "area": "Manifest Canyon",
+          "where": "Deep in a cave system in the canyon, next to some rope.",
+          "set": "Nine1Nine Dancers",
+          "n": 8
+        },
+        {
+          "id": "nine-9",
+          "name": "Chrissie (Red)",
+          "county": "lummox-county",
+          "area": "Moreau",
+          "where": "Inside the MacAlister Gold Mine, on a beach towel beside a small pool of water.",
+          "set": "Nine1Nine Dancers",
+          "n": 9
+        },
+        {
+          "id": "nine-10",
+          "name": "Lavinia (Pink)",
+          "county": "lummox-county",
+          "area": "Millport",
+          "where": "In a hidden moonshine lab built onto an abandoned grocery store. Climb the ladder at the back and drop in through the roof.",
+          "set": "Nine1Nine Dancers",
+          "n": 10
+        },
+        {
+          "id": "nine-11",
+          "name": "Lavinia (Purple)",
+          "county": "lummox-county",
+          "area": "Moreau",
+          "where": "At the derailed train, on a shelf inside the red carriage. Wooden planks block the way in: shoot them away first.",
+          "set": "Nine1Nine Dancers",
+          "n": 11
+        },
+        {
+          "id": "nine-12",
+          "name": "Lavinia (Red)",
+          "county": "kelly-county",
+          "area": "Draper Island",
+          "where": "At Draper Refinery, on a desk in the Engineering Maintenance building.",
+          "set": "Nine1Nine Dancers",
+          "n": 12
+        },
+        {
+          "id": "nine-13",
+          "name": "Lenora (Pink)",
+          "county": "vice-city",
+          "area": "Rockridge",
+          "where": "In a top-floor apartment of a three-storey block, on a table.",
+          "set": "Nine1Nine Dancers",
+          "n": 13
+        },
+        {
+          "id": "nine-14",
+          "name": "Lenora (Purple)",
+          "county": "vice-city",
+          "area": "Tequesta",
+          "where": "Up the stairs beside the car park entrance of Food & Pharmacy.",
+          "set": "Nine1Nine Dancers",
+          "n": 14
+        },
+        {
+          "id": "nine-15",
+          "name": "Lenora (Red)",
+          "county": "vice-city",
+          "area": "Tequesta Retreat",
+          "where": "On a yellow couch outside the Saint Malo I Condominiums.",
+          "set": "Nine1Nine Dancers",
+          "n": 15
+        },
+        {
+          "id": "nine-16",
+          "name": "Georgia (Pink)",
+          "county": "vice-city",
+          "area": "La Perle",
+          "where": "In a run-down house across the street from Zenon's Pawn Shop, on a mattress.",
+          "set": "Nine1Nine Dancers",
+          "n": 16
+        },
+        {
+          "id": "nine-georgia",
+          "name": "Georgia (Purple)",
+          "county": "mariana-county",
+          "area": "Key Lento",
+          "where": "At Steven Strachan Construction on the Sunbelt Hwy. Go in the back door; the card is at the back of the room by a green container.",
+          "set": "Nine1Nine Dancers",
+          "n": 17
+        },
+        {
+          "id": "nine-18",
+          "name": "Georgia (Red)",
+          "county": "lummox-county",
+          "area": "Millport",
+          "where": "On the deck of a trailer home.",
+          "set": "Nine1Nine Dancers",
+          "n": 18
+        },
+        {
+          "id": "nine-19",
+          "name": "Jesenia (Bronze)",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "On top of a big water tank, next to a plastic chair.",
+          "set": "Nine1Nine Dancers",
+          "n": 19
+        },
+        {
+          "id": "nine-jesenia",
+          "name": "Jesenia (Silver)",
+          "county": "mariana-county",
+          "area": "Permit Keys",
+          "where": "Out on the water just north of Permit Keys, where a group of boats is having a party. Take a jet ski out; the card is on the table under the pink umbrella.",
+          "set": "Nine1Nine Dancers",
+          "n": 20
+        },
+        {
+          "id": "nine-21",
+          "name": "Jesenia (Gold)",
+          "county": "vice-dale-county",
+          "area": "Vespucci Island",
+          "where": "In a luxury house, upstairs in the games room.",
+          "set": "Nine1Nine Dancers",
+          "n": 21
+        },
+        {
+          "id": "nine-22",
+          "name": "Clarissa (Bronze)",
+          "county": "vice-city",
+          "area": "Little Cuba",
+          "where": "On the roof of an oddly shaped apartment block, by the sun loungers. The lift goes all the way up.",
+          "set": "Nine1Nine Dancers",
+          "n": 22
+        },
+        {
+          "id": "nine-23",
+          "name": "Clarissa (Silver)",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "On a shelf in the garage of an upmarket house.",
+          "set": "Nine1Nine Dancers",
+          "n": 23
+        },
+        {
+          "id": "nine-24",
+          "name": "Clarissa (Gold)",
+          "county": "mariana-county",
+          "area": "Grassrivers",
+          "where": "At Leonida Industrial Services in Big Pine. Climb the long ladder up the big tower; the card is by a red chair at the top.",
+          "set": "Nine1Nine Dancers",
+          "n": 24
+        },
+        {
+          "id": "nine-25",
+          "name": "Meghan (Bronze)",
+          "county": "vice-city",
+          "area": "Crosstown",
+          "where": "Upstairs in Vice City Pawn, on a shelf in the alarmed storage room.",
+          "set": "Nine1Nine Dancers",
+          "n": 25
+        },
+        {
+          "id": "nine-26",
+          "name": "Meghan (Silver)",
+          "county": "leonard-county",
+          "area": "Vinewood Beach",
+          "where": "At the southern tip of the beach beside the wharf, near a mattress.",
+          "set": "Nine1Nine Dancers",
+          "n": 26
+        },
+        {
+          "id": "nine-27",
+          "name": "Meghan (Gold)",
+          "county": "kelly-county",
+          "area": "South Kelly County",
+          "where": "On top of the three-sided King Gator billboard in the middle of the highway.",
+          "set": "Nine1Nine Dancers",
+          "n": 27
+        },
+        {
+          "id": "nine-28",
+          "name": "Serena (Bronze)",
+          "county": "lummox-county",
+          "area": "Mount Kalaga National Park",
+          "where": "By a red barn at the Kalaga Reservoir, in front of a blue couch.",
+          "set": "Nine1Nine Dancers",
+          "n": 28
+        },
+        {
+          "id": "nine-29",
+          "name": "Serena (Silver)",
+          "county": "lummox-county",
+          "area": "Grayson",
+          "where": "On the beach west of Huck's Pump N Go, on a chair beside a fridge.",
+          "set": "Nine1Nine Dancers",
+          "n": 29
+        },
+        {
           "id": "nine-30",
           "name": "Serena (Gold)",
           "county": "vice-city",
@@ -2133,49 +2425,58 @@
           "n": 30
         },
         {
-          "id": "nine-aimie",
-          "name": "Aimie",
-          "county": "mariana-county",
-          "area": "Key Lento",
-          "where": "Inside The Rusty Bucket, in the toilet stall of The Captain's Log Room.",
+          "id": "nine-31",
+          "name": "Louise (Bronze)",
+          "county": "vice-city",
+          "area": "Salton",
+          "where": "On the roof of a derelict building: up the stairs, then a ladder.",
           "set": "Nine1Nine Dancers",
-          "n": 1
+          "n": 31
         },
         {
-          "id": "nine-georgia",
-          "name": "Georgia",
-          "county": "mariana-county",
-          "area": "Key Lento",
-          "where": "At Steven Strachan Construction on the Sunbelt Hwy. Go in the back door; the card is at the back of the room by a green container.",
+          "id": "nine-32",
+          "name": "Louise (Silver)",
+          "county": "leonard-county",
+          "area": "Lake Leonida",
+          "where": "In a public toilet block at Lake Leonida, on the toilet in the men's room.",
           "set": "Nine1Nine Dancers",
-          "n": 17
+          "n": 32
         },
         {
-          "id": "nine-braelynn",
-          "name": "Braelynn",
+          "id": "nine-33",
+          "name": "Louise (Gold)",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "On the roof of Merlin's Palace Casino, next to a sniper rifle.",
+          "set": "Nine1Nine Dancers",
+          "n": 33
+        },
+        {
+          "id": "nine-34",
+          "name": "Julia (Bronze)",
           "county": "kelly-county",
-          "area": "North Kelly County",
-          "where": "At the Hoffman Observatory. Climb the car scrap on the outside to the platform above, go in, and look on the wooden platform beside the old magazines.",
+          "area": "Wild Hog Point",
+          "where": "At Wild Hog Airfield, in the power room next to the control tower.",
           "set": "Nine1Nine Dancers",
-          "n": 6
+          "n": 34
         },
         {
-          "id": "nine-chrissie",
-          "name": "Chrissie",
-          "county": "kelly-county",
-          "area": "Port Gellhorn",
-          "where": "In a trailer on Baywood Rd, east of Uncle Jack's Liquor. The door is already open; the card is pushed down the back of an armchair.",
+          "id": "nine-35",
+          "name": "Julia (Silver)",
+          "county": "vice-city",
+          "area": "Peacock Bay",
+          "where": "On the upper balcony of Bounty Plaza Mall. Take the spiral staircase marked Employees Only.",
           "set": "Nine1Nine Dancers",
-          "n": 7
+          "n": 35
         },
         {
-          "id": "nine-jesenia",
-          "name": "Jesenia",
-          "county": "mariana-county",
-          "area": "Permit Keys",
-          "where": "Out on the water just north of Permit Keys, where a group of boats is having a party. Take a jet ski out; the card is on the table under the pink umbrella.",
+          "id": "nine-36",
+          "name": "Julia (Gold)",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "At Ocean Beach Apartments: climb the ladder in the alley, then drop onto an apartment patio. The card is next to some magazines.",
           "set": "Nine1Nine Dancers",
-          "n": 20
+          "n": 36
         },
         {
           "id": "ratface-10",
@@ -4166,6 +4467,11 @@
           "label": "PowerPyx: Ed Comics Universe (complete)",
           "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
           "note": "PowerPyx: GTA 6 Ed Comics Universe Collectible Card Set Locations, https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/ (published Nov 30, 2026 23:55 UTC, modified Dec 1, 04:00 UTC). Read Dec 4, 2026 (four fetches; the list order, card numbers and spots matched in every reading): all 36 cards with in-game card number, colour, County > Area and a short spot, listed by proximity; no set reward, no chapter limits, no missable cards and no yellow or phone box spots. Used for every number, name, area and spot. PowerPyx files the city under \"Vice-Dale County\"; ours follow counties.json (Tequesta, Crosstown, Rockridge, La Perle, Bayside, Decor District, Downtown, Peacock Bay = Vice City; Ocean Beach = Vice Beach; Hamlet, South/West Vice-Dale County, Balsero, VCIA = Vice-Dale). New areas: Tola Bay (Mariana, PowerPyx's county; Lost Mines Souvenirs is a Mariana shop in shops.json) and Gellhorn Raceway (Kelly, PowerPyx's county). PowerPyx typos fixed: \"Diangosis\" (card 8) = Diagnosis, \"Ring Wing\" (35) = Right Wing, \"Rat Face\" (31) = Ratface. Existing rows kept: ed-10, ed-16, ed-29, ed-31 have the same numbers and places; ed-femi-bronze = #28 and ed-rightwing-bronze = #34 (both Hauk's own captures; where-lines unchanged; PowerPyx adds that the 247 roof ladder is behind the Marbles burger place). ed-16 now names La Perle Coin Laundry. ed-29: the older reading had the card on the dresser, PowerPyx now has a washing machine, so the object is left out. Left out: which Park Apartments unit holds card 36 (not given), what the Snakepit is, any floor numbers."
+        },
+        {
+          "label": "PowerPyx: Nine1Nine Dancers (complete)",
+          "url": "https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/",
+          "note": "PowerPyx: GTA 6 Nine1Nine Dancers Collectible Card Set Locations (published Dec 3, 2026 12:50 UTC, modified Dec 3 12:57 UTC). Read Dec 5, 2026: all 36 with in-game card number, colour, County > Area and spot, listed by proximity; no set reward, no missable cards, no yellow or phone box spots. Used for every number, colour and new spot. PowerPyx files the city under Vice-Dale County; ours follow counties.json (Rockridge, Tequesta, Tequesta Retreat, La Perle, Little Cuba, Crosstown, Salton, Peacock Bay, Peacock Estates = Vice City; Ocean Beach = Vice Beach; Balsero, Vespucci Island = Vice-Dale). Big Pine (24) filed under Grassrivers as on other cards; MacAlister Gold Mine (9) under Moreau as Top Hooker 15; Kalaga Reservoir (28) under Mount Kalaga National Park; Lake Leonida (32) is a new Leonard County area. PowerPyx names card 17 'Georgina'; Push Square and the other two Georgia cards say Georgia. Existing rows kept with their ids and where-lines (Push Square, matching PowerPyx's spots; Hauk's captures on 1, 17, 20): nine-aimie now says The Rusty Anchor (PowerPyx; the older line said 'The Rusty Bucket'). Left out: Push Square's 'Captain's Log Room' name for the toilet. Trusted source."
         }
       ],
       "faq": [
@@ -4182,7 +4488,7 @@
           "a": "Yes. A pawn shop pays cash for them, and the card stays in your collection, so it still counts toward its set and the 100% checklist."
         }
       ],
-      "updated": "2026-12-04"
+      "updated": "2026-12-05"
     },
     {
       "slug": "waink-locations",
