@@ -47,6 +47,6 @@ Back at the house, hide the leftover package before the visitor arrives. Follow 
 
 ## Meditate with Lucia
 
-Back at the house, Lucia introduces meditation. This is the first meditation in the game, and the mission ends at home once it's done.
+Back at the house, Lucia asks on the balcony whether you want to meditate with her. It's optional. Say yes and the meditation itself happens down on the jetty; the mission ends at home once it's done. This is the first meditation in the game.
 
 > **Note:** This first meditation isn't needed for the [Positive Mental Attitude](/trophies/positive-mental-attitude/) trophy. If you skip it, Learn to Meditate Together comes up in Chapter 2 instead, and doing one of the two opens the other spots.
