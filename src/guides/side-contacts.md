@@ -380,7 +380,7 @@ Freddie is a doomsday prepper with a fortified compound on the **north side of L
 
 <h2 id="kirk">Kirk and the Skunk Ape</h2>
 
-Kirk is a cryptid hunter in the Mariana County swamps, chasing a creature he calls the Skunk Ape, or Mr. Mangrove. His flyers, around Hamlet in Chapter 1, are what get you started. All three jobs happen **at night**, so sleep in a bed to skip ahead if you need to, and bring a flashlight. The strand counts toward **Strangers & Freaks**, and the last job can't happen before Chapter 2. For the other things that go bump in the night, see [aliens and mysteries](/guides/mysteries/).
+Kirk is a cryptid hunter in the Mariana County swamps, chasing a creature he calls the Skunk Ape, or Mr. Mangrove. His flyers, around Hamlet in Chapter 1, are what get you started; one hangs on the wall outside an Ammu-Nation, and in our game it only showed up after [Clean Up After Donnie](/walkthrough/clean-up-after-donnie/). All three jobs happen **at night**, so sleep in a bed to skip ahead if you need to, and bring a flashlight. The strand counts toward **Strangers & Freaks**, and the last job can't happen before Chapter 2. For the other things that go bump in the night, see [aliens and mysteries](/guides/mysteries/).
 
 <ol class="strand">
 <li><div class="strand-h">Search for the Skunk Ape <span class="chip plain">Chapter 1</span> <span class="flag">Night</span></div><span class="strand-pay">$1,000</span><p>Meet Kirk at his truck in the swamp and follow his drone through the woods. When he stops at a nesting site, talk it through, then search the circle he marks: the feeding site in the middle, then the claw marks on a tree a little east of it. The creature bolts and you can't catch it. Look over the effigy hanging at the edge of the woods, then run for Kirk's truck when a huge boar turns up. It always catches you near the truck; Kirk drives it off and pays you.</p></li>
@@ -404,7 +404,7 @@ Billy runs a dirt-bike crew out of the Thrillbilly Mud Club. There are five jobs
 
 <h2 id="kyle">Kyle and McKittrick Farm</h2>
 
-Kyle is a farmer in Kelly County who flies a crop duster. Read one of his flyers on the wall outside the Starlet Motel reception to put his first job on the map. Jason or Lucia can do all three, and the strand counts toward **Strangers & Freaks** whichever way it ends.
+Kyle is a farmer in Kelly County who flies a crop duster. Read one of his flyers on the wall outside the Starlet Motel reception to put his first job on the map. He can also turn up earlier: a Snapmatic post from @McKittrick_Farms in Frogswater, looking for a pilot, can put an optional **Investigate the Pilot** marker on the map as early as Chapter 1. You have to go there during the day. Jason or Lucia can do all three, and the strand counts toward **Strangers & Freaks** whichever way it ends.
 
 <ol class="strand">
 <li><div class="strand-h">Check Out McKittrick Farm <span class="chip plain">Chapter 2</span></div><span class="strand-pay">$400</span><p>Kyle has hurt his hand and needs his fields dusted. Take off from the airstrip east of the motel, pick <b>Spray Chemicals</b> from the weapon wheel (hold L1/LB) and hold R1/RB over the marked field while Kyle drives below. Land and park where you started, then talk to him. He joins your phone contacts.</p></li>
@@ -618,14 +618,14 @@ The first wreck, **Nuestra Señora Del Ocio**, is part of Island Dreams: pick up
 {%- endfor %}
 </div>
 
-> **Note:** Kenton doesn't open all seven at once. The first ones appear soon after Island Dreams, sometimes not until the next in-game day. Clear them and he calls you to **check in with him** at his shop. That leads to three more sites, but they don't show up straight after the visit. The seventh opens after his job in Chapter 3.
+> **Note:** Kenton doesn't open all seven at once. The first ones appear soon after Island Dreams, sometimes not until the next in-game day. Clear them and he calls you to **check in with him** at his shop. That leads to three more sites, which show up shortly after the visit. Consider holding on to the treasure until he's back later in the story: cash beyond what Family Savings carries over is lost at the end of Chapter 1. The seventh opens after his job in Chapter 3.
 
 > **Tip:** All seven are in Mariana County, so dive whatever is open in Chapter 1 while Key Lento is home. Kenton leaves the map when the chapter ends; when he's back later, carry on where you stopped.
 
 <h3 id="kenton-jobs">Kenton's jobs</h3>
 
 <ol class="strand">
-<li><div class="strand-h">Check in with Kenton <span class="chip plain">Chapter 1</span> <span class="flag">Jason</span></div><span class="strand-pay">3 more sites</span><p>Once you've finished the first three sets, Kenton asks Jason to stop by his shop in Key Lento. It's a short scene and nothing more; a while later he gets back in touch and marks the next three dive sites.</p></li>
+<li><div class="strand-h">Check in with Kenton <span class="chip plain">Chapter 1</span> <span class="flag">Jason</span></div><span class="strand-pay">3 more sites</span><p>Once you've finished the first three sets, Kenton asks Jason to stop by his shop in Key Lento. It's a short scene and nothing more; shortly after, he gets back in touch and marks the next three dive sites.</p></li>
 <li><div class="strand-h">His last job <span class="chip plain">Chapter 3</span> <span class="flag">Jason</span></div><span class="strand-pay">Trophy + 7th site</span><p>Kenton isn't around in Chapter 2. Some way into Chapter 3 he contacts Jason again; go to his shop in Key Lento to start. You need at least three sets done and the check-in above. Most of it is underwater, and on the ship you start without your own guns. Finishing it earns <b>This Was No Boat Accident</b> and opens the seventh treasure set.</p>
 <details class="spoiler"><summary><span class="sp-tag">Spoiler</span><span class="sp-what">Step by step</span><span class="sp-hint">Tap to reveal</span></summary><div class="sp-body"><ol>
 <li>Take Kenton's boat out toward Gambit Bay. About halfway the job moves on by itself, and Jason spots a cargo ship through binoculars. The boat pulls up alongside; climb the ladder.</li>

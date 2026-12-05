@@ -70,7 +70,7 @@ sources:
 
 <h2 id="narcotics">Selling narcotics</h2>
 
-You can sell drugs from Chapter 1. [Lab Fees](/walkthrough/lab-fees/) turns **Brian's lockup** into a fence, and after [Clean Up After Donnie](/walkthrough/clean-up-after-donnie/) the **drop behind Donnie's trailer** in Key Lento takes narcotics as well. In Chapter 2, **Dunk's trailer** in Port Gellhorn opens from [Slam Dunk](/walkthrough/slam-dunk/), and Dunk also marks two robbery targets on your map the day after. In Vice City, **Tyrone** starts buying once you've found Charles for him in [Here, Kitty Kitty](/walkthrough/here-kitty-kitty/). Shut down his [Kitty Litter labs](/guides/side-contacts/#kitty-litter-labs) and finish his last job, and he pays his best price for narcotics from then on.
+You can sell drugs from Chapter 1. [Lab Fees](/walkthrough/lab-fees/) turns **Brian's lockup** into a fence, and after [Clean Up After Donnie](/walkthrough/clean-up-after-donnie/) the **drop behind Donnie's trailer** in Key Lento takes narcotics as well. Donnie pays more than Brian, so sell your drugs there. In Chapter 2, **Dunk's trailer** in Port Gellhorn opens from [Slam Dunk](/walkthrough/slam-dunk/), and Dunk also marks two robbery targets on your map the day after. In Vice City, **Tyrone** starts buying once you've found Charles for him in [Here, Kitty Kitty](/walkthrough/here-kitty-kitty/). Shut down his [Kitty Litter labs](/guides/side-contacts/#kitty-litter-labs) and finish his last job, and he pays his best price for narcotics from then on.
 
 <h2 id="jewelry">Selling jewelry and Marked Bills</h2>
 

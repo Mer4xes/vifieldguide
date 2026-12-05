@@ -5,7 +5,7 @@ protagonist: jason
 giver: Donnie
 unlocks: "Donnie's trailer drop (fence)"
 summary: One of Donnie's packages has gone missing from the riverbank. Find out who took it and bring it back to his trailer.
-updated: 2026-12-03
+updated: 2026-12-05
 objectives:
   - Go to the riverbank and look for the package
   - Take the boat down the river
@@ -41,6 +41,8 @@ Go inside the shack and pick up the package. More Kingfishers turn up by boat; t
 ## Drop it at Donnie's
 
 Take the package to Donnie's trailer in Key Lento and leave it in the box behind it.
+
+> **Note:** The mission ends at Donnie's trailer. On the drive there, Brian texts you to meet him at the marina, which is the next story mission.
 
 > **Note:** Activities like races can't be started while you have the package, so deliver it before you do anything else around Hamlet.
 

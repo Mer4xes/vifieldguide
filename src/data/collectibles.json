@@ -1540,6 +1540,14 @@
           "set": "Liberty City Swingers"
         },
         {
+          "id": "swingers-christian-delgado",
+          "name": "Christian Delgado",
+          "county": "mariana-county",
+          "area": "Shoeless Keys",
+          "where": "At the Grassrivers Visitor Center on Old Fort Rd. Easy to grab on the boat trip for Find the Lost Drugs.",
+          "set": "Liberty City Swingers"
+        },
+        {
           "id": "penetrators-7",
           "name": "Alexander Avain (Silver)",
           "county": "vice-city",
@@ -4493,6 +4501,11 @@
           "label": "Hauk's own play (Dec 4, third save)",
           "url": "",
           "note": "Primary source. Found both where GTABase's map puts them: Duke King (Navy Blue, LC Swingers) on the Pollo Diablo roof by the chairs, Christian Yee (Deep Red, LC Wrath) on the bulletin board at the back of the Hamlet 247. Neither is on PowerPyx's Swingers or Wrath pages yet (both WIP). KeenGamer's older line had Christian Yee as Los Santos Pounders; PowerPyx's complete Pounders page has no Christian Yee, so GTABase's set is used."
+        },
+        {
+          "label": "Hauk's own play (Dec 5)",
+          "url": "",
+          "note": "Primary: Christian Delgado (LC Swingers, white, no list number) at the Grassrivers Visitor Center, picked up with Diagnosis and the visitor-centre statue during the Find the Lost Drugs trip."
         }
       ],
       "faq": [
@@ -7767,7 +7780,7 @@
       "description": "Where to find meteorites in GTA 6: one in each of the five Burg underwater facilities, the 80085 safe, loose ones around the Keys, how the Locate Underwater Meteorite entry starts and who buys them.",
       "desc": "Chunks of space rock you pick up and sell to Kenton. Every Burg underwater facility has one, and more lie around the Keys.",
       "unit": "meteorites",
-      "updated": "2026-11-30",
+      "updated": "2026-12-05",
       "note": "This list is still growing: there are more meteorites out on the islands and wrecks than the ones written up here.",
       "how": [
         "A meteorite is a pick-up, like a doubloon: walk or swim up to it and take it. **Kenton buys them** at Island Dreams in Key Lento, the same place you sell his treasure.",
@@ -7865,6 +7878,83 @@
           "county": "mariana-county",
           "area": "Around the Keys",
           "where": "Under the Sunken Fishing Vessel, a short swim north-east of Nuestra Señora de la Noche."
+        },
+        {
+          "id": "burg-5-outside",
+          "name": "Outside Burg Facility 5",
+          "county": "mariana-county",
+          "area": "Around the Keys",
+          "where": "On the sea floor southeast of Burg Facility 5, east of Key Lento."
+        },
+        {
+          "id": "yacht",
+          "name": "Sunken Yacht",
+          "county": "mariana-county",
+          "area": "Around the Keys",
+          "where": "At the Sunken Yacht, on the sea floor by the wreck."
+        },
+        {
+          "id": "fighter-plane",
+          "name": "Sunken Fighter Plane",
+          "county": "mariana-county",
+          "area": "Around the Keys",
+          "where": "At the Sunken Fighter Plane, by the tail of the wreck."
+        },
+        {
+          "id": "sailing-ship",
+          "name": "Wrecked Sailing Ship",
+          "county": "mariana-county",
+          "area": "Around the Keys",
+          "where": "At the Wrecked Sailing Ship, in the coral by the wreck."
+        },
+        {
+          "id": "freighter",
+          "name": "Freighter Wreck",
+          "county": "mariana-county",
+          "area": "Around the Keys",
+          "where": "At the Freighter Wreck, among the wreckage."
+        },
+        {
+          "id": "fishing-boat",
+          "name": "Submerged Fishing Boat",
+          "county": "mariana-county",
+          "area": "Around the Keys",
+          "where": "At the Submerged Fishing Boat, inside the wreck."
+        },
+        {
+          "id": "old-shipwreck",
+          "name": "Old Shipwreck",
+          "county": "mariana-county",
+          "area": "Around the Keys",
+          "where": "At the Old Shipwreck, by the hull."
+        },
+        {
+          "id": "passenger-jet",
+          "name": "Sunken Passenger Jet",
+          "county": "mariana-county",
+          "area": "Around the Keys",
+          "where": "At the Sunken Passenger Jet, under the wreck."
+        },
+        {
+          "id": "submarine",
+          "name": "Wrecked Submarine",
+          "county": "mariana-county",
+          "area": "Around the Keys",
+          "where": "At the Wrecked Submarine, on the sea floor beside the hull."
+        },
+        {
+          "id": "helicopter",
+          "name": "Sunken Helicopter",
+          "county": "mariana-county",
+          "area": "Around the Keys",
+          "where": "At the Sunken Helicopter, under the wreck."
+        },
+        {
+          "id": "wetman-bay-carcass",
+          "name": "Wetman Bay Carcass",
+          "county": "mariana-county",
+          "area": "Wetman Bay",
+          "where": "On the beach by the Wetman Bay Carcass, between the mangroves."
         }
       ],
       "sources": [
@@ -7891,6 +7981,11 @@
           "label": "Hauk's own play (Dec 4, third save)",
           "url": "",
           "note": "Primary source, with captures. Picked up two more on Kenton's first dives: under the Sailboat Wreck near Ocio and under the Sunken Fishing Vessel near de la Noche. GTABase's map has both ('Under sailboat wreck', 'Under the sunken fishing vessel'); directions from its positions."
+        },
+        {
+          "label": "Hauk's own play (Dec 5, third save)",
+          "url": "",
+          "note": "Primary source, with captures: one at each of the ten Keys wrecks he dived (yacht, fighter plane, sailing ship, freighter, fishing boat, old shipwreck, passenger jet, submarine, helicopter, plus the sailboat and fishing vessel already listed), one outside Burg Facility 5 to the southeast, and one by the Wetman Bay Carcass. Where-lines name the wreck only (his words: meteorite at that wreck); the Big Lead's yacht/helicopter/cargo-ship entries agree."
         }
       ]
     },
@@ -8363,6 +8458,14 @@
           "alt": "foiled"
         },
         {
+          "id": "foiled-grassrivers",
+          "name": "Foiled (Grassrivers)",
+          "county": "mariana-county",
+          "area": "Grassrivers",
+          "where": "At the fishing compound in Grassrivers, out on the dock.",
+          "alt": "foiled"
+        },
+        {
           "id": "manly-gaze",
           "name": "Manly Gaze",
           "county": "kelly-county",
@@ -8436,6 +8539,11 @@
           "label": "Hauk's own play (Dec 4, third save)",
           "url": "",
           "note": "Primary source. The party house on Dolphin Dr (Pêche, the Lionel Taber card) can't be entered during Chapter 1."
+        },
+        {
+          "label": "Hauk's own play (Dec 5)",
+          "url": "",
+          "note": "Primary: a copy of Foiled at the Grassrivers fishing compound, which matches Push Square's spot. Added as a second spot (alt) next to PowerPyx's Belville garage."
         }
       ],
       "updated": "2026-12-03"

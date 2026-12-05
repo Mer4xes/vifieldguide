@@ -6,7 +6,7 @@ region: leonida-keys
 giver: Lucia
 unlocks: BuckMe app (bank account)
 summary: Jason tries to open a bank account in Key Lento and ends up with a banking app instead. This is where your money becomes safe to keep.
-updated: 2026-11-18
+updated: 2026-12-05
 objectives:
   - Go to the Fleeca bank in Key Lento
   - Ask about an account, then see the manager
@@ -38,5 +38,7 @@ The app opens on Jason's phone with a $100 welcome bonus in the checking balance
 > **Watch out:** Money in Family Savings can't be taken out again. In return it is protected: you never lose it. Only put in what you won't need to spend.
 
 > **Tip:** Cash in your pocket is lost when you die or get arrested. Deposit it at an ATM; the app's ATM Finder sets a waypoint to the nearest one.
+
+> **Watch out:** Lucia calls about setting up BuckMe while you're out. If the day runs out before you do it, she texts that it has to be done tomorrow, so get it done before a long trip.
 
 > **Tip:** Reaching savings goals in Family Savings raises the checking limit and unlocks discounts.

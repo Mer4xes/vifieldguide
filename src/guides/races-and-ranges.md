@@ -82,7 +82,7 @@ sources:
 <div data-filter-list="rr">
 <div class="stunt-kind rr-sec" data-filter-parent>
 <h2 id="drones">Top Fun drone races</h2>
-<p>Each Top Fun spot has three time trials. <b>Beat the par time on the first two</b> and the third opens; on the third, any finish counts for the checklist. That makes 28 par times you have to beat. Look for them under <b>Map › Activities › Top Fun Drones</b>. A taxi gets you to every spot except Dalton Island. The list runs roughly from south to north.</p>
+<p>Each Top Fun spot has three time trials. <b>Beat the par time on the first two</b> and the third opens; on the third, any finish counts for the checklist. That makes 28 par times you have to beat. Look for them under <b>Map › Activities › Top Fun Drones</b>; a spot shows <i>Entry fee required</i> until you pay its buy-in ($250 at Watson Bay). A taxi gets you to every spot except Dalton Island. The list runs roughly from south to north.</p>
 {%- for l in racesRanges.drones %}
 <div data-filter-parent>
 <p class="stunt-region">{{ l.n }}<span>{{ l.trials.length }}</span></p>

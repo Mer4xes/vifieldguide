@@ -191,7 +191,7 @@
       {
        "k": "kenton-start",
        "tag": "side",
-       "t": "**Start Kenton's dives.** After Island Dreams he calls, usually soon after and sometimes not until the next in-game day, then shows up under a green KR icon in Key Lento. All seven of his treasure sets are in Mariana County, so this is the time to dive. Three open first; also pick up the last of the ten doubloons at Nuestra Señora del Ocio, the Island Dreams wreck; clear them and he calls you to check in at his shop, which leads to three more a while later. The seventh waits until his Chapter 3 job. [The sets and their pieces](/guides/side-contacts/#kenton-treasure). He drops off the map after Chapter 1 and returns later.",
+       "t": "**Start Kenton's dives.** After Island Dreams he calls, usually soon after and sometimes not until the next in-game day, then shows up under a green KR icon in Key Lento. All seven of his treasure sets are in Mariana County, so this is the time to dive. Three open first; also pick up the last of the ten doubloons at Nuestra Señora del Ocio, the Island Dreams wreck; clear them and he calls you to check in at his shop, and the next three sites follow soon after. The seventh waits until his Chapter 3 job. Tip: hold on to the treasure and any meteorites and sell them to Kenton when he's back later in the story, since cash beyond what Family Savings carries over is lost at the end of Chapter 1. [The sets and their pieces](/guides/side-contacts/#kenton-treasure). He drops off the map after Chapter 1 and returns later.",
        "near": [
         "collectible-cards:panic-3",
         "underwater-discoveries:ocio",
@@ -225,7 +225,7 @@
       {
        "k": "shirley-scooter",
        "tag": "limited",
-       "t": "**Steal the Scooter.** Optional, and only exists in Chapter 1. It doesn't open straight after Get Shirley's Rum: Shirley gets back in touch later, around the time of the Coming Home errands."
+       "t": "**Steal the Scooter.** Optional, and only exists in Chapter 1. It doesn't open straight after Get Shirley's Rum: Shirley gets back in touch later. In our game it opened the day after Buck Me."
       }
      ]
     },
@@ -260,30 +260,40 @@
       {
        "k": "cal-fishing",
        "tag": "collect",
-       "t": "**Cal's fishing challenge.** It's on the map after Coming Home: take a boat to Cal's spot in Gambit Bay and land a stoplight parrotfish over 2 lbs for Baited My Tackle and a Focus boost. [Cal's challenge](/guides/side-contacts/#cal)."
+       "t": "**Cal's fishing challenge.** It's on the map after Coming Home: Cal's spot is north of Key Lento in the Shoeless Keys, a long boat ride from home, so it can wait until you're out that way. Land a stoplight parrotfish over 2 lbs for Baited My Tackle and a Focus boost. [Cal's challenge](/guides/side-contacts/#cal)."
       },
       {
        "c": "survival:angler"
       },
       {
        "m": 12,
-       "n": "Lucia's call can come later in the day, so Clean Up After Donnie can go first."
+       "n": "Lucia calls about it while you're out, and if the day runs out she texts that it has to be done tomorrow, so do it before a long trip. Her call can also come later in the day, so Clean Up After Donnie can go first."
       },
       {
        "m": 13,
        "near": [
         "waink-locations:landmark-badger",
         "collectible-cards:delights-thelma"
-       ]
+       ],
+       "n": "Ends at Donnie's trailer. On the way there Brian texts you to meet him at the marina: that's Down to Earth, so the rest can wait."
+      },
+      {
+       "k": "investigate-pilot",
+       "tag": "note",
+       "t": "**Investigate the Pilot.** A Snapmatic post from @McKittrick_Farms in Frogswater can put this optional marker on your map in Chapter 1 (\"come back during the day\"). It's Kyle's crop-duster farm in Kelly County, far from the Keys, so leave it for now. [Kyle's jobs](/guides/side-contacts/#kyle)."
       },
       {
        "k": "lost-drugs",
        "tag": "side",
-       "t": "**Find the Lost Drugs.** Optional, Jason. Cal calls a while after you've dropped the first package at Donnie's trailer: four search zones in the Mariana County swamps, then drop the packages at Donnie's trailer. In the Burned Houses zone, shoot the Cocaine Flamingo where the boat crew turns up. [Step by step](/guides/optional-jobs/#lost-drugs).",
+       "t": "**Find the Lost Drugs.** Optional, Jason. Cal texts a while after you've dropped the first package at Donnie's trailer: four search zones in the Mariana County swamps, then drop the packages at Donnie's trailer. In the Burned Houses zone, shoot the Cocaine Flamingo where the boat crew turns up. The Grassrivers Visitor Center is on the way, with a card on the roof and one by the lockers. [Step by step](/guides/optional-jobs/#lost-drugs).",
        "near": [
         "cocaine-flamingos:grassrivers-burned-houses",
         "collectible-cards:delights-thelma",
-        "waink-locations:landmark-badger"
+        "waink-locations:landmark-badger",
+        "collectible-cards:hearts-10",
+        "collectible-cards:ed-9",
+        "collectible-cards:swingers-christian-delgado",
+        "waink-locations:sculpture-4"
        ]
       },
       {
