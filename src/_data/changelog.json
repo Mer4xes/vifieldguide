@@ -9,6 +9,7 @@
     "site": "Site"
   },
   "entries": [
+    {"date": "2026-12-05", "kind": "route", "title": "Photos right in the 100% route", "text": "Collectibles on the route that have our own in-game photos now show a small camera button. Tap it to see the map, the spot and a close-up without leaving the route; the photos only load when you ask for them.", "url": "/guides/100-percent-route/"},
     {
       "date": "2026-12-05",
       "kind": "route",

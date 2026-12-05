@@ -107,7 +107,7 @@ This is the whole game as one list. Missions are in story order, and around them
 {%- set m = storyMissions | routeMission(it.m) %}
 {%- set ms = m.t | slugify %}
 {%- set mp = (collections.missions | where("data.slug", ms))[0] %}
-<li data-track-row><label><input class="cb" type="checkbox" data-track="mission:{{ ms }}"><span class="txt">{% if not it.hide %}<b>{{ it.m }}.</b> {% endif %}{% if it.hide %}<b>Mission {{ it.m }}</b>{% elif mp %}<a href="{{ mp.url }}">{{ m.t }}</a>{% else %}{{ m.t }}{% endif %}{% if m.optional %} <span class="need">optional</span>{% endif %}{% if it.n %}<small>{{ it.n | md | safe }}</small>{% endif %}</span><span class="goal rt rt-mission">Mission</span></label></li>
+<li data-track-row><label><input class="cb" type="checkbox" data-track="mission:{{ ms }}"><span class="txt">{% if not it.hide %}<b>{{ it.m }}.</b> {% endif %}{% if it.hide %}<b>Mission {{ it.m }}</b>{% elif mp %}<a href="{{ mp.url }}">{{ m.t }}</a>{% else %}{{ m.t }}{% endif %}{% if m.optional %} <span class="need">optional</span>{% endif %}{% if it.n %}<small>{{ it.n | md | safe }}</small>{% endif %}</span><span class="goal rt rt-mission">Mission</span></label>{% if i.shots %}<button type="button" class="rshot" data-shots="{% for sh in i.shots %}{{ sh.src }}{% if not loop.last %}|{% endif %}{% endfor %}" data-name="{{ i.name }}" aria-label="Show photos of {{ i.name }}" title="Photos">📷<span>{{ i.shots.length }}</span></button>{% endif %}</li>
 {%- elif it.area %}
 {%- set k = (db.collectibles.routeCounties | where("slug", it.area))[0] %}
 {%- if k and k.items.length %}
@@ -119,7 +119,7 @@ This is the whole game as one list. Missions are in story order, and around them
 <p class="rarea-h">{{ a.name }} <span>{{ a.items.length }}</span></p>
 <ul class="track">
 {%- for i in a.items %}
-<li data-track-row{% if i.box %} data-box="{{ i.id }}"{% endif %}><label><input class="cb" type="checkbox" data-track="col:{{ i.type }}:{{ i.id }}" aria-label="Mark {{ i.name }} found"><span class="txt"><b>{{ i.name }}</b> <span class="rarea-kind">{{ i.typeName }}{% if i.set and i.set != i.typeName %} · {{ i.set }}{% endif %}</span>{% if i.missable %} <span class="miss">Missable · {{ i.missable }}</span>{% endif %}{% if i.box %} <span class="boxtag">Random box</span>{% endif %}<small>{{ i.where | md | safe }}</small></span></label></li>
+<li data-track-row{% if i.box %} data-box="{{ i.id }}"{% endif %}><label><input class="cb" type="checkbox" data-track="col:{{ i.type }}:{{ i.id }}" aria-label="Mark {{ i.name }} found"><span class="txt"><b>{{ i.name }}</b> <span class="rarea-kind">{{ i.typeName }}{% if i.set and i.set != i.typeName %} · {{ i.set }}{% endif %}</span>{% if i.missable %} <span class="miss">Missable · {{ i.missable }}</span>{% endif %}{% if i.box %} <span class="boxtag">Random box</span>{% endif %}<small>{{ i.where | md | safe }}</small></span></label>{% if i.shots %}<button type="button" class="rshot" data-shots="{% for sh in i.shots %}{{ sh.src }}{% if not loop.last %}|{% endif %}{% endfor %}" data-name="{{ i.name }}" aria-label="Show photos of {{ i.name }}" title="Photos">📷<span>{{ i.shots.length }}</span></button>{% endif %}</li>
 {%- endfor %}
 </ul>
 {%- endfor %}
@@ -129,15 +129,15 @@ This is the whole game as one list. Missions are in story order, and around them
 {%- endif %}
 {%- elif it.c %}
 {%- set c = challenges | routeChallenge(it.c) %}
-<li data-track-row><label><input class="cb" type="checkbox" data-track="chal:{{ c.catId }}:{{ c.id }}"><span class="txt"><b>{{ c.name }}:</b> {{ c.req }}{% if it.n %}<small>{{ it.n | md | safe }}</small>{% endif %}</span><span class="goal rt rt-challenge">Challenge</span></label></li>
+<li data-track-row><label><input class="cb" type="checkbox" data-track="chal:{{ c.catId }}:{{ c.id }}"><span class="txt"><b>{{ c.name }}:</b> {{ c.req }}{% if it.n %}<small>{{ it.n | md | safe }}</small>{% endif %}</span><span class="goal rt rt-challenge">Challenge</span></label>{% if i.shots %}<button type="button" class="rshot" data-shots="{% for sh in i.shots %}{{ sh.src }}{% if not loop.last %}|{% endif %}{% endfor %}" data-name="{{ i.name }}" aria-label="Show photos of {{ i.name }}" title="Photos">📷<span>{{ i.shots.length }}</span></button>{% endif %}</li>
 {%- else %}
-<li data-track-row><label><input class="cb" type="checkbox" data-track="{{ it.track or ('route:' + it.k) }}"><span class="txt">{{ it.t | md | safe }}{% if it.g %} <span class="need">{{ it.g }}</span>{% endif %}</span><span class="goal rt rt-{{ it.tag }}">{{ {"side":"Side job","limited":"Limited","collect":"Collect","trophy":"Trophy","save":"Save","note":"Heads-up"}[it.tag] }}</span></label></li>
+<li data-track-row><label><input class="cb" type="checkbox" data-track="{{ it.track or ('route:' + it.k) }}"><span class="txt">{{ it.t | md | safe }}{% if it.g %} <span class="need">{{ it.g }}</span>{% endif %}</span><span class="goal rt rt-{{ it.tag }}">{{ {"side":"Side job","limited":"Limited","collect":"Collect","trophy":"Trophy","save":"Save","note":"Heads-up"}[it.tag] }}</span></label>{% if i.shots %}<button type="button" class="rshot" data-shots="{% for sh in i.shots %}{{ sh.src }}{% if not loop.last %}|{% endif %}{% endfor %}" data-name="{{ i.name }}" aria-label="Show photos of {{ i.name }}" title="Photos">📷<span>{{ i.shots.length }}</span></button>{% endif %}</li>
 {%- endif %}
 {%- if it.near %}
 <li class="rnear"><p class="rnear-h">While you're here</p>
 <ul class="track">
 {%- for i in db.collectibles | routeNear(it.near) %}
-<li data-track-row{% if i.box %} data-box="{{ i.id }}"{% endif %}><label><input class="cb" type="checkbox" data-track="col:{{ i.type }}:{{ i.id }}" data-route-dup aria-label="Mark {{ i.name }} found"><span class="txt"><b>{{ i.name }}</b> <span class="rarea-kind">{{ i.typeName }}{% if i.set and i.set != i.typeName %} · {{ i.set }}{% endif %} · {{ i.area }}</span>{% if i.box %} <span class="boxtag">Random box</span>{% endif %}<small>{{ i.where | md | safe }}</small></span></label></li>
+<li data-track-row{% if i.box %} data-box="{{ i.id }}"{% endif %}><label><input class="cb" type="checkbox" data-track="col:{{ i.type }}:{{ i.id }}" data-route-dup aria-label="Mark {{ i.name }} found"><span class="txt"><b>{{ i.name }}</b> <span class="rarea-kind">{{ i.typeName }}{% if i.set and i.set != i.typeName %} · {{ i.set }}{% endif %} · {{ i.area }}</span>{% if i.box %} <span class="boxtag">Random box</span>{% endif %}<small>{{ i.where | md | safe }}</small></span></label>{% if i.shots %}<button type="button" class="rshot" data-shots="{% for sh in i.shots %}{{ sh.src }}{% if not loop.last %}|{% endif %}{% endfor %}" data-name="{{ i.name }}" aria-label="Show photos of {{ i.name }}" title="Photos">📷<span>{{ i.shots.length }}</span></button>{% endif %}</li>
 {%- endfor %}
 </ul></li>
 {%- endif %}

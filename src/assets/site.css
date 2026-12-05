@@ -1611,3 +1611,9 @@ html.tipbar-off .tipbar{display:none}
 .trophy-shot img{width:100%;height:auto;border-radius:12px;display:block;cursor:zoom-in}
 .trophy-shot figcaption{font:12px/1.4 "Space Mono",monospace;color:var(--mute,#9aa);margin-top:6px}
 .veh-shots{margin-top:12px}
+/* 100% route: photo button on collectible rows (opens the lightbox, images load on tap) */
+.route li:has(> .rshot){position:relative}
+.rshot{position:absolute;right:6px;top:8px;display:inline-flex;align-items:center;gap:3px;padding:4px 8px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:inherit;font:12px/1 "Space Mono",monospace;cursor:pointer}
+.rshot span{opacity:.75}
+.rshot:hover,.rshot:focus-visible{border-color:var(--cyan,#4ff);background:rgba(79,255,255,.12)}
+.route li:has(> .rshot) > label{padding-right:58px}

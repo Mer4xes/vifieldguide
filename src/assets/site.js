@@ -319,6 +319,26 @@ document.addEventListener("click", (e) => {
   };
   const close = () => { lb.classList.remove("open"); document.body.style.overflow = ""; if (last) last.focus?.(); };
   const step = (d) => { i = (i + d + set.length) % set.length; show(); };
+  // Route photo buttons: open a set of images that aren't on the page (loaded only on tap).
+  window.vfgZoom = (els, at, from) => {
+    set = els; i = at || 0; last = from || null;
+    show(); lb.classList.add("open"); document.body.style.overflow = "hidden";
+    lb.querySelector(".lb-x").focus();
+  };
+  const LBL = { map: "Map", place: "Where it is", close: "Close-up" };
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest(".rshot[data-shots]");
+    if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    const els = b.dataset.shots.split("|").map((src) => {
+      const k = (src.match(/-(map|place|close)\.webp$/) || [])[1];
+      const im = document.createElement("img");
+      im.dataset.full = src; im.alt = b.dataset.name + (k ? ": " + LBL[k].toLowerCase() : "");
+      im.dataset.credit = (k ? LBL[k] + " · " : "") + "Image: captured in-game";
+      return im;
+    });
+    window.vfgZoom(els, 0, b);
+  }, true);
   document.addEventListener("DOMContentLoaded", () => document.body.appendChild(lb));
   document.addEventListener("click", (e) => {
     const img = e.target.closest("img[data-zoom]");
