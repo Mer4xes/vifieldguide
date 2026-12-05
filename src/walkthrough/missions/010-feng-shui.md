@@ -4,9 +4,9 @@ chapter: Chapter 1
 protagonist: jason
 region: leonida-keys
 giver: Cal
-unlocks: "Coming Home, Cal's fishing challenge"
+unlocks: Coming Home
 summary: A night in with Cal before Lucia comes home. Move some furniture and play some games.
-updated: 2026-11-22
+updated: 2026-12-05
 objectives:
   - Grab a beer and sit with Cal
   - Rearrange the living room
@@ -16,9 +16,12 @@ sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-feng-shui-meet-cal-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "PowerPyx: Catch A Bigger Fish", url: "https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/", note: "Requires Feng Shui; Cal texts Jason afterwards. Nov 22, 2026." }
   - { label: "nettoge (Japanese)", url: "https://nettoge.com/gta6-mission-feng-shui/", note: "Mission notes from launch-day streams. Nov 18, 2026." }
+  - { label: "Hauk's own play", url: "", note: "Dec 4, 2026, third save: Cal is at the house after Island Dreams; the four house repairs are open from the first free roam after Gone Fishing, cost nothing and took from 13:00 to 20:26 in-game; Cal says something different if the bedroom wall is fixed; Cal's fishing challenge had no map icon after Feng Shui and showed up after Coming Home." }
 ---
 
-A text after **Island Dreams** marks Jason's house. Go inside to start. It is a relaxed one with no way to fail.
+A text after **Island Dreams** marks Jason's house, where Cal is waiting. Go inside to start. It is a relaxed one with no way to fail.
+
+> **Tip:** Fix up the house first. The four repairs around Jason's house are open from your first free roam after Gone Fishing and cost nothing, but all four together take most of an in-game day. Cal has a different line if the bedroom wall is fixed.
 
 ## Beer and the couch
 
@@ -40,4 +43,4 @@ A top-down shooter on a timer. You can't win this one either. Play until the tim
 
 > **Spoiler:** The next morning the prison calls about Lucia's release, which leads straight into **Coming Home**.
 
-> **Note:** Afterwards Cal texts Jason a fishing dare in Gambit Bay. It's the one that earns **Baited My Tackle**; see [Cal's fishing challenge](/guides/side-contacts/#cal).
+> **Note:** Cal's fishing dare in Gambit Bay, the one that earns **Baited My Tackle**, shows up later, after **Coming Home**. See [Cal's fishing challenge](/guides/side-contacts/#cal).

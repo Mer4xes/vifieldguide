@@ -8,7 +8,7 @@ summary: Who the side contacts are, what they want from Jason and Lucia, where y
 order: 4
 glow: violet
 spoilerFree: true
-updated: 2026-12-03
+updated: 2026-12-05
 labs:
   - { id: story, area: "La Perle", n: 1, where: "The first lab, the one Tyrone sends you to: a trailer in the trailer park giving off pink smoke, with guards outside." }
   - { id: laperle-2, area: "La Perle", n: 2, where: "The trailer park across the road from Zenon's Pawn Shop, an Ammu-Nation in the southwest of La Perle. Guards wait at the front, so slip round the back." }
@@ -41,7 +41,7 @@ tldr:
   - "The fences on this page are also how you turn stolen goods into money. See [fences](/guides/fences/)."
 faq:
   - q: "How do you get Baited My Tackle in GTA 6?"
-    a: "After Feng Shui in Chapter 1, Cal texts Jason a fishing challenge in Gambit Bay. Take a boat to the spot, drop anchor and fish with the Small Saltwater Lure until you land a stoplight parrotfish over 2 lbs, then send it to Cal. The trophy unlocks when you win."
+    a: "In Chapter 1, after Coming Home, Cal's fishing challenge in Gambit Bay is on the map. Take a boat to the spot, drop anchor and fish with the Small Saltwater Lure until you land a stoplight parrotfish over 2 lbs, then send it to Cal. The trophy unlocks when you win."
   - q: "How do you increase max stamina in GTA 6?"
     a: "Finish The Final Flush, Dr. Merle's side job. Scan a No Flushers poster in a public bathroom with WAiNK, reply TRUTH to the text, then meet him at Frank's Waffles in Tequesta. When the job ends your maximum stamina goes up for good. It's open in any chapter and counts toward Strangers & Freaks."
   - q: "How do you unlock hurricanes in GTA 6?"
@@ -118,6 +118,9 @@ sources:
   - label: "Hauk's own play"
     url: ""
     note: "Dec 2, 2026, new save: Kenton's first three dive sites weren't there right after Island Dreams and showed up the next in-game day."
+  - label: "Hauk's own play"
+    url: ""
+    note: "Dec 4, 2026, third save: Kenton called shortly after Island Dreams; nine of Ocio's ten doubloons came in the mission, the last one on the first dive afterwards; Cal's fishing challenge had no icon after Feng Shui and appeared after Coming Home."
   - label: "PowerPyx: Randy's Wish List Car Locations"
     url: "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough"
     note: "Read Nov 25, 2026 (published 20:55 UTC). Trusted. Starts after Clonin' Keys, Makin' GS; Map > Robberies > Randy's Wish List; Randy gives one location at a time, cars also spawn randomly; 16 cars listed (no total stated); fixed spots: Vitello Waning Sands mansion right garage (auto objective), Infernus Crosstown police lockup car park 7th floor, stair door code 5270 (auto objective), Windsor Drop/Paragon/Jubilee/RSX/Dubsta Bayside dealership west of Dynamix Fitness, Toros/Growler/Banshee Southside hexagonal showrooms (Banshee = Capitol Offense), Tempesta/Furia/Baller Rialto Islands driveways, Hellfire Capri hotel parking, Jugular Belville locked garage; gas station north of Randy's showroom to repair; damage lowers pay, condition bonus; questline continues with Dale Mamba. Per-car payouts ($3,150-$20,200) not used: Output Lag gives different figures."
@@ -351,7 +354,7 @@ These **don't count**, even where they have a trophy of their own: Cal, Shirley,
 
 > **Note:** Cal also has a one-off night out in Chapter 1, [Ring the Bell!](/guides/optional-jobs/#ring-the-bell). It comes as a text on the way to [Swamped](/walkthrough/swamped/) and is gone once you meet Brian, so it sits with the optional missions.
 
-Cal is Jason's fishing buddy from Key Lento. Once you've finished [Feng Shui](/walkthrough/feng-shui/) in Chapter 1, he texts Jason and dares him to land a bigger fish than his at a spot out in **Gambit Bay**, Mariana County. It is a single job, it's for **Jason**, and beating Cal earns **Baited My Tackle** and a boost to Focus.
+Cal is Jason's fishing buddy from Key Lento. It opens after [Feng Shui](/walkthrough/feng-shui/) in Chapter 1 and is on the map once [Coming Home](/walkthrough/coming-home/) is done: Cal dares Jason to land a bigger fish than his at a spot out in **Gambit Bay**, Mariana County. It is a single job, it's for **Jason**, and beating Cal earns **Baited My Tackle** and a boost to Focus.
 
 <ol class="strand">
 <li><div class="strand-h">Catch a Bigger Fish <span class="chip plain">Chapter 1 on</span> <span class="flag">Jason</span></div><span class="strand-pay">Focus boost + trophy</span><p>You need a boat. If Jason's own isn't at the house, take one: the docks by the Rusty Anchor usually have a couple of fishing boats tied up. Head to the marked spot, open the vehicle menu and drop the <b>anchor</b> so you stay put. Take the rod out of your weapon wheel (bottom-right slot), keep the basic <b>Small Saltwater Lure</b> on and cast. Cal wants a <b>stoplight parrotfish over 2 lbs</b>: anything smaller doesn't count, so keep casting until one bites. When you land one big enough, send it to Cal (X / A) to win.</p></li>
@@ -594,7 +597,7 @@ Kenton's dives start in [Island Dreams](/walkthrough/island-dreams/). You search
 <li><b>Sell to Kenton.</b> He pays a little for each piece the first time you bring it in, and a lot more once a whole set is in, so finish sets before you cash in. A message tells you when a set is complete, and the menu shows each set under Progress, Collections, Kenton's Treasures.</li>
 </ol>
 
-The first wreck, **Nuestra Señora Del Ocio**, is part of Island Dreams: pick up its 10 doubloons to clear it from the map. It doesn't count toward the seven. Kenton marks his other sites with purple chest icons, and each icon shows how many pieces you still need there. The seven sets below are the ones Kenton pays for. The first five are shipwrecks that also count as underwater discoveries; the last two are open dive sites with no wreck, and they don't.
+The first wreck, **Nuestra Señora Del Ocio**, is part of Island Dreams: pick up its 10 doubloons to clear it from the map. Nine are found during the mission; the tenth stays on the seabed, so grab it on your first dive for Kenton. It doesn't count toward the seven. Kenton marks his other sites with purple chest icons, and each icon shows how many pieces you still need there. The seven sets below are the ones Kenton pays for. The first five are shipwrecks that also count as underwater discoveries; the last two are open dive sites with no wreck, and they don't.
 
 <div class="progress" data-progress="kenton:" data-total="7">
 <div class="row"><span class="lab">Kenton sets you've finished</span><span class="pct"><span data-done>0</span> / 7 · <span data-pct>0%</span></span></div>
@@ -615,7 +618,7 @@ The first wreck, **Nuestra Señora Del Ocio**, is part of Island Dreams: pick up
 {%- endfor %}
 </div>
 
-> **Note:** Kenton doesn't open all seven at once. The first three appear the in-game day after Island Dreams, not straight after it. Clear them and he calls you to **check in with him**, which opens three more. The seventh opens after his job in Chapter 3.
+> **Note:** Kenton doesn't open all seven at once. The first ones appear soon after Island Dreams, sometimes not until the next in-game day. Clear them and he calls you to **check in with him**, which opens three more. The seventh opens after his job in Chapter 3.
 
 > **Tip:** All seven are in Mariana County, so dive whatever is open in Chapter 1 while Key Lento is home. Kenton leaves the map when the chapter ends; when he's back later, carry on where you stopped.
 

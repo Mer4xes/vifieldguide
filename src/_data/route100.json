@@ -92,6 +92,11 @@
        "track": "col:magazines-books-comics:body-copy"
       },
       {
+       "k": "house-repairs",
+       "tag": "side",
+       "t": "**Fix up Jason's house.** The four repairs are open from your first free roam and cost nothing, but all four take most of an in-game day. Do them before Feng Shui: Cal has a line about the bedroom wall, and Lucia notices the house in Coming Home."
+      },
+      {
        "c": "sports:basketball-streak",
        "n": "Do it the day you move into Jason's house: the hoop at the bottom of his stairs is right there, so stand still and keep shooting. Save first.",
        "near": [
@@ -141,14 +146,21 @@
        "m": 5,
        "near": [
         "waink-locations:sculpture-whale",
-        "collectible-cards:ratface-27"
+        "collectible-cards:ratface-27",
+        "cocaine-flamingos:kl-decorated-house",
+        "cocaine-flamingos:kl-rocks"
        ]
       },
       {
        "c": "criminal:mugging"
       },
       {
-       "m": 6
+       "m": 6,
+       "near": [
+        "waink-locations:sculpture-7",
+        "cocaine-flamingos:corsair-swamp",
+        "collectible-cards:ed-13"
+       ]
       },
       {
        "m": 7
@@ -156,20 +168,41 @@
       {
        "k": "shirley-rum",
        "tag": "limited",
-       "t": "**Get Shirley's Rum.** Optional, and only exists in Chapter 1."
+       "t": "**Get Shirley's Rum.** Optional, and only exists in Chapter 1.",
+       "near": [
+        "collectible-cards:nine-georgia"
+       ]
       },
       {
-       "m": 8
+       "m": 8,
+       "n": "Aim at the bikers, not Arnold's car: hitting the car can kill him.",
+       "near": [
+        "collectible-cards:penetrators-herbert-orange",
+        "basketball-hoops:kl-surfside-court"
+       ]
       },
       {
-       "m": 9
+       "m": 9,
+       "near": [
+        "collectible-cards:panic-3",
+        "underwater-discoveries:ocio"
+       ]
       },
       {
        "k": "kenton-start",
        "tag": "side",
-       "t": "**Start Kenton's dives.** After Island Dreams he calls, then shows up under a green KR icon in Key Lento. All seven of his treasure sets are in Mariana County, so this is the time to dive. Three open first, the next in-game day rather than straight after the mission; clear them and he calls you to check in, which opens three more. The seventh waits until his Chapter 3 job. [The sets and their pieces](/guides/side-contacts/#kenton-treasure). He drops off the map after Chapter 1 and returns later.",
+       "t": "**Start Kenton's dives.** After Island Dreams he calls, usually soon after and sometimes not until the next in-game day, then shows up under a green KR icon in Key Lento. All seven of his treasure sets are in Mariana County, so this is the time to dive. Three open first; also pick up the last of the ten doubloons at Nuestra Señora del Ocio, the Island Dreams wreck; clear them and he calls you to check in, which opens three more. The seventh waits until his Chapter 3 job. [The sets and their pieces](/guides/side-contacts/#kenton-treasure). He drops off the map after Chapter 1 and returns later.",
        "near": [
-        "collectible-cards:panic-3"
+        "collectible-cards:panic-3",
+        "underwater-discoveries:ocio",
+        "underwater-discoveries:noche",
+        "underwater-discoveries:etica-laxa",
+        "underwater-discoveries:sailboat",
+        "underwater-discoveries:fishing-vessel",
+        "underwater-discoveries:private-jet",
+        "meteorites:sailboat-wreck",
+        "meteorites:fishing-vessel",
+        "meteorites:private-jet"
        ]
       },
       {
@@ -185,17 +218,9 @@
        "t": "**Start the three games on the home TV:** Tenebrae Lux, Street Trash III and Time Jackers Rewind. The console only comes into play when Cal comes over in Feng Shui, where you play the first two; start Time Jackers Rewind on the same TV afterwards. Starting each one counts, and the console is out of reach in Chapter 2."
       },
       {
-       "k": "cal-fishing",
-       "tag": "collect",
-       "t": "**Cal's fishing challenge.** Cal texts Jason after Feng Shui: take a boat to his spot in Gambit Bay and land a stoplight parrotfish over 2 lbs for Baited My Tackle and a Focus boost. [Cal's challenge](/guides/side-contacts/#cal)."
-      },
-      {
-       "c": "survival:angler"
-      },
-      {
        "k": "ch1-errands",
        "tag": "side",
-       "t": "**Optional errands before Coming Home:** Pick up Groceries, Buy Flowers, Buy Lucia a Necklace, Get The Chop, Get Lucia's Clothes, plus the four repairs around Jason's house. Get Lucia's Clothes has an hourglass on the map: it's time-limited, and Andy is at the shop at night too."
+       "t": "**Optional errands before Coming Home:** Pick up Groceries and Buy Flowers near The Wonder Whale, Buy Lucia a Necklace and Get The Chop near the Key Lento Pay 'n' Spray, and Get Lucia's Clothes at Andy's shop past the 247 in north Key Lento. Get Lucia's Clothes has an hourglass on the map: it's time-limited, and Andy is at the shop at night too. Lucia's call only comes the next day, so the errand day is free for anything else in Key Lento."
       },
       {
        "k": "shirley-scooter",
@@ -225,7 +250,20 @@
      "h": "Part B: missions 11 to 19",
      "items": [
       {
-       "m": 11
+       "m": 11,
+       "near": [
+        "collectible-cards:nine-aimie",
+        "collectible-cards:futbol-juarez",
+        "discovered-styles:square-goatee"
+       ]
+      },
+      {
+       "k": "cal-fishing",
+       "tag": "collect",
+       "t": "**Cal's fishing challenge.** It's on the map after Coming Home: take a boat to Cal's spot in Gambit Bay and land a stoplight parrotfish over 2 lbs for Baited My Tackle and a Focus boost. [Cal's challenge](/guides/side-contacts/#cal)."
+      },
+      {
+       "c": "survival:angler"
       },
       {
        "m": 12,

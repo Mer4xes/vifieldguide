@@ -6,7 +6,7 @@ region: leonida-keys
 giver: Brian
 unlocks: Island Dreams
 summary: Brian's broker has stopped answering his calls. Find Arnold and get some answers.
-updated: 2026-11-19
+updated: 2026-12-05
 objectives:
   - Ride with Brian
   - Pick up Cal at the liquor store
@@ -23,6 +23,7 @@ choices:
 sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "nettoge (Japanese)", url: "https://nettoge.com/gta6-mission-hey-arnold/", note: "Mission notes from launch-day streams. Nov 18, 2026." }
+  - { label: "Hauk's own play", url: "", note: "Dec 4, 2026, third save: shooting at Arnold's car during the chase killed him and the car crashed into the water (it happened to be by a stunt jump; Hauk: it can happen anywhere). The mission ends with Jason back home, waking up the next morning." }
 ---
 
 Your first car chase with shooting from the window. It starts at the pool bar in south Key Lento.
@@ -41,6 +42,8 @@ Arnold runs, and gunmen on motorcycles open fire. Hold L1/LB to aim from the car
 
 > **Tip:** The chase takes you over ramps on the bridges. Those count as stunt jumps, and completed ones stay marked on the map.
 
+> **Watch out:** Aim at the bikers, not Arnold's car. Shots that hit his car can kill him and send the car off the road, wherever you are in the chase, and then there is no choice to make at the end.
+
 ## Catch him at the docks
 
 Arnold ditches the car and runs on foot. Follow him to the docks, where it ends.
@@ -48,3 +51,5 @@ Arnold ditches the car and runs on foot. Follow him to the docks, where it ends.
 ## Decide
 
 You choose whether Arnold lives. Either way he does not come back, and nothing else in the game changes.
+
+The mission ends with Jason back at his house, waking up the next morning.

@@ -8,7 +8,7 @@ summary: "Rod, lures and controls, what happens to the fish you catch, how Bret'
 order: 6
 glow: cyan
 spoilerFree: true
-updated: 2026-12-04
+updated: 2026-12-05
 facts:
   - { k: Animals in the log, v: "255", status: Reported }
   - { k: Fish species, v: "35", status: Reported }
@@ -28,7 +28,7 @@ faq:
   - q: "How many fish are there in GTA 6?"
     a: "35 species. They have their own page in the animal log (pause menu, Progress, Animals, Fishing), which also shows your biggest catch. The Pro Angler challenge asks for all of them."
   - q: "When does fishing unlock in GTA 6?"
-    a: "There is nothing to unlock. Once you are in free roam you can fish from a dock, the shore or a boat. Cal's fishing challenge, for the Baited My Tackle trophy, opens after Feng Shui in Chapter 1."
+    a: "There is nothing to unlock. Once you are in free roam you can fish from a dock, the shore or a boat. Cal's fishing challenge, for the Baited My Tackle trophy, shows up after Coming Home in Chapter 1."
   - q: "How do you unlock hunting in GTA 6?"
     a: "Play as Jason. After Coffee Break in Chapter 2, Bret texts him about a hunt in Lummox County called Veteran Hunted. Finish it and Bret starts buying what you hunt and handing out his Target Decks. Lucia can't start it."
   - q: "What are Bret's Target Decks in GTA 6?"

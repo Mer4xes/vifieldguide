@@ -4,9 +4,9 @@ chapter: Chapter 1
 protagonist: jason
 region: leonida-keys
 giver: Lucia
-unlocks: Lucia moves in at Jason's house
+unlocks: "Lucia moves in at Jason's house, Cal's fishing challenge"
 summary: Lucia gets out of prison. Get the house and a few gifts ready, pick her up and take her out for a night at the Rusty Anchor.
-updated: 2026-12-03
+updated: 2026-12-05
 objectives:
   - "Optional: run the errands and fix up Jason's house"
   - Wait for Lucia's call
@@ -27,15 +27,24 @@ sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "Beebom", url: "https://beebom.com/gta-6-coming-home-mission/", note: "Mission guide. Nov 18, 2026." }
   - { label: "Hauk's own play", url: "", note: "Dec 2, 2026, new save: Lucia's clothes errand has an hourglass (time-limited); Andy was there at night." }
+  - { label: "Hauk's own play", url: "", note: "Dec 4-5, 2026, third save: errand spots (groceries and flowers near The Wonder Whale, necklace and haircut near the Key Lento Pay 'n' Spray, Andy's shop past the 247 in north Key Lento); Lucia's call only comes the next day, so the errand day is free; opening the car door for Lucia gives a little extra; optional things to do at the Rusty Anchor (dialogue only); the next morning Lucia is at work before you get control; afterwards Donnie calls (Clean Up After Donnie) and Cal's fishing challenge is on the map; Kenton texted about new dives before Coming Home." }
 ---
 
 Lucia's release date comes in by phone after **Feng Shui**. There is no fail state for most of this one, but what you do before the pickup decides how the relationship between Jason and Lucia starts.
 
 ## Get ready before she's out
 
-You have free time before Lucia calls. There are five optional errands: buy groceries, buy flowers, buy Lucia a necklace, get a haircut ("The Chop") and pick up clothes for her. You can also fix up Jason's house, which Lucia notices when she gets there.
+You have free time before Lucia calls. There are five optional errands: buy groceries, buy flowers, buy Lucia a necklace, get a haircut ("The Chop") and pick up clothes for her. They sit in three spots around Key Lento:
+
+- **Groceries and flowers:** near The Wonder Whale on the Sunbelt Hwy.
+- **Necklace and haircut:** near the Pay 'n' Spray in Key Lento.
+- **Lucia's clothes:** at Andy's shop, past the 247 gas station in the north of Key Lento.
+
+You can also fix up Jason's house, which Lucia notices when she gets there. The repairs are open from the start of Chapter 1 and cost nothing, but they take most of a day, so do them early.
 
 > **Note:** Get Lucia's Clothes shows an hourglass on the map. That marks a time-limited errand, not a closed shop: Andy is at work at night too.
+
+> **Tip:** Lucia's call doesn't come until the next day, so the errand day is yours. Run the errands, then pick up collectibles or do side jobs before you sleep.
 
 > **Tip:** Do all five errands before the pickup and the relationship starts at three of four hearts. You can check it in the Jason and Lucia menu.
 
@@ -49,9 +58,13 @@ A marker shows up at the prison early, but driving there does nothing until Luci
 
 Drive to Hamlet Correctional and talk to the guard at reception. Bring the clothes in the car if you got them.
 
+> **Tip:** Open the car door for Lucia when you get back to the car. It earns a little extra with her.
+
 ## Drinks at the Rusty Anchor
 
 Head to the Rusty Anchor bar in Key Lento and find Cal inside. Buy two beers at the bar (it is $6) and take them out to Lucia. If you brought her clothes, she changes before she comes out.
+
+> **Tip:** There's more to do in the bar if you look around: help Cal swipe through a dating app, do a line with Donnie, dance with the woman with the iguana, take shots, and talk to Andy, Brian and the others. It's all optional and only adds dialogue; none of it changes the story.
 
 ## Dance with Lucia
 
@@ -66,3 +79,5 @@ Mattia challenges Jason to a game of pool. A few shots in, a group of Aviators s
 ## Run for the beach
 
 The police show up. Run with Lucia toward the beach to get away. The night ends back at Jason's house, where Lucia now lives.
+
+The next morning Lucia has already left for work when you get control back. Donnie calls with a problem, which starts **Clean Up After Donnie**, and Cal's fishing challenge is now on the map. Kenton may have texted about new dives too: drop by his shop when you're ready.

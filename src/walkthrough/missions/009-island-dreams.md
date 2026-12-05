@@ -6,7 +6,7 @@ region: leonida-keys
 giver: Kenton
 unlocks: Feng Shui
 summary: Kenton needs a hand taking a bachelor party diving. Bring the metal detector.
-updated: 2026-12-03
+updated: 2026-12-05
 objectives:
   - Take the boat to the dive spot
   - Suit up and dive
@@ -20,13 +20,14 @@ sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "nettoge (Japanese)", url: "https://nettoge.com/gta6-mission-island-dreams/", note: "Mission notes from launch-day streams. Nov 18, 2026." }
   - { label: "Hauk's own play", url: "", note: "Dec 2, 2026, new save: Kenton's first three dive sites opened the next in-game day." }
+  - { label: "Hauk's own play", url: "", note: "Dec 4, 2026, third save: the dive is at Nuestra Señora del Ocio (first underwater discovery); 9 of its 10 doubloons are picked up in the mission, the last one afterwards; the mission ends back at Kenton's dock; this time Kenton called shortly after the mission, not the next day." }
 ---
 
 Your first dive. Kenton runs the Island Dreams shop by the beach; talk to him there to start.
 
 ## Head out
 
-Drive the boat with the three guests to the dive spot.
+Drive the boat with the three guests to the dive spot. The wreck is **Nuestra Señora del Ocio**, which also counts as your first [underwater discovery](/collectibles/underwater-discoveries/).
 
 ## Suit up and dive
 
@@ -50,4 +51,8 @@ One of the guests gets stuck under a grate. Lift it to free them, then escort ev
 
 > **Spoiler:** Whether you save the guest from the shark only changes the dialogue at the end.
 
-> **Note:** Kenton's own treasure dives don't open straight away. The first three dive sites show up the next in-game day. [Kenton's sets](/guides/side-contacts/#kenton-treasure).
+## Back at the dock
+
+The mission ends at Kenton's dock. Nine of the wreck's ten doubloons are found by then; the tenth is still down there, so pick it up on your first treasure dive with Kenton.
+
+> **Note:** Kenton calls with his first dive sites soon after, sometimes not until the next in-game day. [Kenton's sets](/guides/side-contacts/#kenton-treasure).
