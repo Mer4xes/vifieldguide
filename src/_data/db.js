@@ -21,6 +21,10 @@ export default function () {
   const trophies = gate(load("trophies"), "items");
   trophies.counts = { platinum: 0, gold: 0, silver: 0, bronze: 0 };
   for (const t of trophies.items) trophies.counts[t.grade] = (trophies.counts[t.grade] || 0) + 1;
+  // Hauk's in-game capture of the unlock: src/assets/img/shots/trophy/<id>.webp (shown on the trophy page).
+  for (const t of trophies.items) {
+    if (fs.existsSync(new URL(`../assets/img/shots/trophy/${t.id}.webp`, import.meta.url))) t.shot = `/assets/img/shots/trophy/${t.id}.webp`;
+  }
 
   // Collectibles
   const collectibles = gate(load("collectibles"), "types");

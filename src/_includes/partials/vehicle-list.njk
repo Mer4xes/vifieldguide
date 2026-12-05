@@ -43,6 +43,12 @@
           <label class="tr wpn" data-track-row for="veh-{{ c.id }}-{{ vid }}" data-tags="{{ c.id }} {{ c.group }}" data-text="{{ v | lower }} {{ c.n | lower }}"><input class="cb" type="checkbox" id="veh-{{ c.id }}-{{ vid }}" data-track="veh:{{ c.id }}:{{ vid }}" aria-label="Mark {{ v }} found"><div class="body"><div class="name">{{ v }}</div></div></label>
           {%- endfor %}
         </div>
+        {%- set vshots = [] %}{% for v in c.items %}{% set vid = v | replace("’", "") | slugify %}{% if vehShots[vid] %}{% set vshots = (vshots.push({ n: v, src: vehShots[vid] }), vshots) %}{% endif %}{% endfor %}
+        {%- if vshots.length %}
+        <div class="shots veh-shots">
+          {%- for vs in vshots %}<figure><img src="{{ vs.src }}" alt="{{ vs.n }} in GTA 6" loading="lazy" decoding="async" width="640" height="360" data-zoom="veh-{{ c.id }}" data-credit="Image: captured in-game"><figcaption>{{ vs.n }}</figcaption></figure>{% endfor %}
+        </div>
+        {%- endif %}
         {%- if c.items.length < c.count %}<p class="veh-gap">{{ c.count - c.items.length }} more in this class {{ "isn't" if (c.count - c.items.length) == 1 else "aren't" }} named on this page yet.</p>{% endif %}
       </div>
       {%- endif %}

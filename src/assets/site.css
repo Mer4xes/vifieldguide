@@ -1606,3 +1606,8 @@ html.tipbar-off .tipbar{display:none}
 @media (max-width:720px){.how3{grid-template-columns:1fr}}
 .prose .how3{padding-left:0;margin-left:0}
 .xfer{margin-top:28px}
+/* Own captures on trophy pages and under vehicle class grids */
+.trophy-shot{margin:18px 0 6px;max-width:760px}
+.trophy-shot img{width:100%;height:auto;border-radius:12px;display:block;cursor:zoom-in}
+.trophy-shot figcaption{font:12px/1.4 "Space Mono",monospace;color:var(--mute,#9aa);margin-top:6px}
+.veh-shots{margin-top:12px}

@@ -57,6 +57,9 @@
       </div>
     </div>
 
+    {%- if tr.shot %}
+    <figure class="trophy-shot"><img src="{{ tr.shot }}" alt="{{ tr.name }} unlocking in GTA 6" loading="lazy" decoding="async" width="1280" height="720" data-zoom="trophy-{{ tr.id }}" data-credit="Image: captured in-game"><figcaption>The moment it unlocked in our game.</figcaption></figure>
+    {%- endif %}
     <h2 class="sec-h sm">How to get it</h2>
     {%- if tr.how %}
     {%- if tr.hidden %}

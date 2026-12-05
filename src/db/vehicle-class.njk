@@ -60,6 +60,12 @@
       <label class="tr wpn" data-track-row for="vc-{{ c.id }}-{{ vid }}" data-tags="{{ c.id }}" data-text="{{ v | lower }}"><input class="cb" type="checkbox" id="vc-{{ c.id }}-{{ vid }}" data-track="veh:{{ c.id }}:{{ vid }}" aria-label="Mark {{ v }} found"><div class="body"><div class="name">{{ v }}</div></div></label>
       {%- endfor %}
     </div>
+        {%- set vshots = [] %}{% for v in c.items %}{% set vid = v | replace("’", "") | slugify %}{% if vehShots[vid] %}{% set vshots = (vshots.push({ n: v, src: vehShots[vid] }), vshots) %}{% endif %}{% endfor %}
+        {%- if vshots.length %}
+        <div class="shots veh-shots">
+          {%- for vs in vshots %}<figure><img src="{{ vs.src }}" alt="{{ vs.n }} in GTA 6" loading="lazy" decoding="async" width="640" height="360" data-zoom="veh-{{ c.id }}" data-credit="Image: captured in-game"><figcaption>{{ vs.n }}</figcaption></figure>{% endfor %}
+        </div>
+        {%- endif %}
     <p class="nomatch" data-nomatch="vc" hidden>You've found every one listed here.</p>
     {%- if gap > 0 %}<p class="veh-gap">{{ gap }} more in this class {{ "isn't" if gap == 1 else "aren't" }} named on this page yet. {{ "It goes" if gap == 1 else "They go" }} in as soon as we have {{ "it" if gap == 1 else "them" }}.</p>{% endif %}
     <button class="reset" type="button" data-reset="veh:{{ c.id }}:">Reset this class</button>
