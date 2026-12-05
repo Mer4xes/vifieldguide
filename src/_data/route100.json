@@ -297,7 +297,11 @@
        ]
       },
       {
-       "m": 14
+       "m": 14,
+       "n": "The book in Brian's office can be picked up before you board the seaplane with Lucia.",
+       "near": [
+        "magazines-books-comics:cowboys-prayer-kl"
+       ]
       },
       {
        "k": "balcony",
