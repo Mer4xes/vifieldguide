@@ -113,7 +113,7 @@ Keep playing as the character who was taken and sleep at a safehouse. The dream 
 These are jobs from strangers with a strange story behind them. Each is written up in full on the side contacts page, and four of them count toward the **Strangers & Freaks** trophy.
 
 <div class="cards two myst-cards">
-<a class="card link" href="/guides/side-contacts/#kirk"><span class="pin">Chapter 1 · Night</span><h3>The Skunk Ape</h3><p>Kirk hunts a creature in the Mariana County swamps. Three night jobs from his flyers around Hamlet: the search, three tree effigies, and a helicopter hunt for Mr. Mangrove that only Lucia can take on.</p></a>
+<a class="card link" href="/guides/side-contacts/#kirk"><span class="pin">Chapter 1 · Night</span><h3>The Skunk Ape</h3><p>Kirk hunts a creature in the Mariana County swamps. Three night jobs from his flyers around Hamlet: the search, three tree effigies, and a helicopter hunt for Mr. Mangrove, from Chapter 2.</p></a>
 <a class="card link" href="/guides/side-contacts/#alvan"><span class="pin">Chapter 2</span><h3>Gellhorn's missing tourists</h3><p>A missing persons poster in Port Gellhorn leads to three bodies around town and a tip line that is not what it seems. The second part needs both leads.</p></a>
 <a class="card link" href="/guides/side-contacts/#merle"><span class="pin">Any chapter</span><h3>The Final Flush</h3><p>A No Flushers poster leads to Dr. Merle and a very odd experiment. It raises your maximum stamina permanently.</p></a>
 <a class="card link" href="/guides/side-contacts/#freddie"><span class="pin">Any chapter</span><h3>Freddie's bunker</h3><p>Break into a prepper's compound in Leonard County twice. It pays $10,000, and finishing it lets hurricanes into Leonida's weather.</p></a>
