@@ -6,7 +6,7 @@ region: leonida-keys
 giver: Brian
 unlocks: Meditation
 summary: A seaplane run for Brian with Lucia along for the ride. Collect a package, drop it where it needs to go and get home before someone comes to check on Lucia.
-updated: 2026-11-18
+updated: 2026-12-06
 objectives:
   - Clean the boat at Brian's marina
   - Take the seaplane to Bobcat Bay
@@ -47,6 +47,6 @@ Back at the house, hide the leftover package before the visitor arrives. Follow 
 
 ## Meditate with Lucia
 
-Once the mission ends, Lucia introduces meditation at the house. This is the first meditation in the game.
+Back at the house, Lucia introduces meditation. This is the first meditation in the game, and the mission ends at home once it's done.
 
 > **Note:** This first meditation isn't needed for the [Positive Mental Attitude](/trophies/positive-mental-attitude/) trophy. If you skip it, Learn to Meditate Together comes up in Chapter 2 instead, and doing one of the two opens the other spots.
