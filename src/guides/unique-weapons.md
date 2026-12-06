@@ -19,7 +19,7 @@ tldr:
   - "**Unique weapons are named versions of normal guns**, like the *Swamp Bait Akulus* or *Gutterball Moreland 850*. The pause menu counts **127** of them under **Progress › Weapons › Variants**."
   - "**You'll know one when you see it:** the name and icon show in **gold**, and a gold gun marker appears on the map when you're close."
   - "**They can't be modified**, but each comes with its own attachments and finish. Lose one and it's not gone: take it back out of the **weapon locker** at any Ammu-Nation or from your car's trunk."
-  - "**Two can be missed:** [Donnie's H&L .38](#donnies-hl-38) in Don Gone and [Francisco's LMG-6](#franciscos-lmg-6) in VCIA Takedown. Everything else can wait."
+  - "**Three can be missed:** [Donnie's H&L .38](#donnies-hl-38) in Don Gone, [Gil's Kalinga .50](#gils-kalinga-50) in Safe Word and [Francisco's LMG-6](#franciscos-lmg-6) in VCIA Takedown. Everything else can wait."
   - "**Best early grabs:** the [Assassin Nipper .38](#assassin-nipper-38), a silenced pistol you can pick up without a fight, and the three in the Pelican Valley swamp ([Crabshack VF5](#crabshack-vf5), [Swamp Bait Akulus](#swamp-bait-akulus), [Cruel Huntsman's SM-69](#cruel-huntsmans-sm-69))."
 faq:
   - q: "How do you get the CPD Moreland 850 in GTA 6?"

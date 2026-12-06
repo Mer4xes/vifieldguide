@@ -5,7 +5,9 @@ protagonist: lucia
 giver: Vicki
 difficulty: 2
 summary: Jason needs painkillers. A neighbour at the motel offers to help, and the search leads Lucia to Port Gellhorn and into someone else's trouble.
-updated: 2026-11-18
+updated: 2026-12-07
+missables:
+  - "**Vicki's dance.** Go to Delights Cabaret straight after this mission, before the next story mission, and wait for her set. It doesn't come back later."
 objectives:
   - Ask at the motel office about painkillers
   - Buy pills from Vicki in room 10

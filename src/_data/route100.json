@@ -341,6 +341,11 @@
        "t": "**Cal's second fishing round.** After Day Release, buy the lure Cal asks for (Buy Fishing Lure), then catch an Atlantic spadefish heavier than 2.7 kg (about 6 lbs) at his spot in the Leonida Straits, and send Cal a photo of it. [Cal's challenge](/guides/side-contacts/#cal)."
       },
       {
+       "k": "donnie-sell",
+       "tag": "limited",
+       "t": "**Sell your narcotics at Donnie's drop** behind his trailer in Key Lento before Swamped. It pays more than Brian's lockup and stops buying once Swamped is over. [Fences](/guides/fences/)."
+      },
+      {
        "m": 17
       },
       {
@@ -492,6 +497,11 @@
       },
       {
        "m": 26
+      },
+      {
+       "k": "vicki-dance",
+       "tag": "limited",
+       "t": "**Vicki's dance at Delights Cabaret.** Go to the club in Port Gellhorn straight after Girls' Trip, before you start another story mission, and wait for her set. Collecting her pay during the mission isn't the show."
       },
       {
        "k": "pick-up-gun",
@@ -713,6 +723,11 @@
        "t": "**Have at least $15,000 in BuckMe.** The mission won't start without it."
       },
       {
+       "k": "linda-necklace",
+       "tag": "limited",
+       "t": "**Get Lucia's necklace back from Linda.** If Jason bought it in Chapter 1, Lucia leaves it with Linda at the Starlet Motel as collateral for the room. Pay what you owe at the motel reception before the finale: the motel closes for good after this chapter."
+      },
+      {
        "k": "motel",
        "tag": "limited",
        "t": "**Finish what you want to do from the Starlet Motel.** It stops being your home.",
@@ -756,6 +771,11 @@
        "tag": "limited",
        "t": "**Two Pricks in the Bush:** on the table in front of the TV in the Bayside apartment. Missed it? Another copy is in a house on the northwest road in Capri.",
        "track": "col:magazines-books-comics:two-pricks"
+      },
+      {
+       "k": "vanessa-growler",
+       "tag": "limited",
+       "t": "**Vanessa's Growler and a free garage.** The laptop in the Bayside apartment opens with the password Muffins, Queen, 15 (the clues are in the apartment). A message on it gives the code **92665** for a garage next to Auntie's Place in La Perle: the pink Pfister Growler inside and the garage are yours for free. Do it before the chapter ends."
       },
       {
        "k": "console-ch3",
@@ -1084,7 +1104,17 @@
        "m": 56
       },
       {
+       "k": "monty-pistol",
+       "tag": "limited",
+       "t": "**Monty's gold pistol**, in The Missing Link: it lies on the floor of the photo room. Pick it up before you leave with Andrea, or it's gone. [The Missing Link](/walkthrough/the-missing-link/)."
+      },
+      {
        "m": 57
+      },
+      {
+       "k": "gil-kalinga",
+       "tag": "limited",
+       "t": "**Gil's Kalinga .50 and $1,500**, in Safe Word: finish all three stages of the practice safe before you quit out. Leave it unopened and both are gone. [Safe Word](/walkthrough/safe-word/#step-10)."
       },
       {
        "m": 58
@@ -1323,8 +1353,12 @@
        "t": "**Manual save in a slot of its own**, with the preparation missions done."
       },
       {
-       "m": 84,
-       "n": "A unique LMG lies on the ground during the last fight as Jason. Pick it up before you get in the van."
+       "m": 84
+      },
+      {
+       "k": "francisco-lmg",
+       "tag": "limited",
+       "t": "**Francisco's LMG-6**, in VCIA Takedown: it lies on the ground during the last fight. Pick it up as Jason before you get in the van. [Unique weapons](/guides/unique-weapons/#franciscos-lmg-6)."
       },
       {
        "k": "vault-intro",

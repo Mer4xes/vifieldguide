@@ -6,7 +6,9 @@ giver: Andrea
 difficulty: 2
 summary: Raul's crew needs a man called Monty to talk. Lucia goes with Andrea to the party where he holds court, gets him out of there with his people on her heels, and brings him somewhere quiet to answer questions.
 description: "The Missing Link walkthrough for GTA 6: meet Andrea, get through the cockfight crowd to Monty, play along with the photo shoot, cover Andrea on the way out, drive Monty away and get answers at the pool."
-updated: 2026-11-20
+updated: 2026-12-07
+missables:
+  - "**Monty's gold pistol** lies on the floor of the photo room. Pick it up before you leave with Andrea, or it is gone for good."
 objectives:
   - Meet Andrea
   - Follow Andrea to Monty

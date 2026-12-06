@@ -8,7 +8,9 @@ giver: Nicole
 difficulty: 2
 summary: Nicole needs a safe like the bank's to practise on, and one sits in a mansion in Peacock Estates. Jason talks his way in during a film shoot at the pool, Lucia rips the safe out with a winch, and you drag it across town with the police behind you.
 description: "Safe Word (Steal the Practice Safe) walkthrough for GTA 6: get into Gil's mansion in Peacock Estates, find the safe remote, winch the safe out, escape with it swinging behind the truck and crack it at practice for Gil's Kalinga .50 and $1,500."
-updated: 2026-11-20
+updated: 2026-12-07
+missables:
+  - "**Gil's Kalinga .50 and $1,500** are inside the practice safe. Finish all three stages before you quit out, or both are gone."
 objectives:
   - Drive to Gil's mansion
   - Find a way into the mansion
