@@ -57,7 +57,7 @@
     <div class="kcards compact">
       {%- for c in kn.found %}
       <article class="kcard">
-        <div class="kbody"><p class="pin">{{ c.tag }}</p><h3>{{ c.t }}</h3><p>{{ c.d }}</p><p class="kmeta"><span class="chip rum dot">Reported</span>{% if c.u %}<a href="{{ c.u }}">Details →</a>{% endif %}</p></div>
+        <div class="kbody"><p class="pin">{{ c.tag }}</p><h3>{{ c.t }}</h3><p>{{ c.d }}</p><p class="kmeta">{% if c.u %}<a href="{{ c.u }}">Details →</a>{% endif %}</p></div>
       </article>
       {%- endfor %}
     </div>

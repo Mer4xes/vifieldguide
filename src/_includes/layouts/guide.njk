@@ -18,7 +18,7 @@ crumbParent:
     {%- if facts %}
     <div class="facts">
       {%- for f in facts %}
-      <div class="fact"><div class="k">{{ f.k }}</div><div class="v sm">{{ f.v }}</div>{% if f.status %}<span class="chip {% if f.status == 'Confirmed' %}ok{% else %}rum{% endif %} dot">{{ f.status }}</span>{% endif %}</div>
+      <div class="fact"><div class="k">{{ f.k }}</div><div class="v sm">{{ f.v }}</div>{% if f.status == 'Confirmed' %}<span class="chip ok dot">Confirmed</span>{% endif %}</div>
       {%- endfor %}
     </div>
     {%- endif %}

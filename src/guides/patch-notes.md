@@ -56,7 +56,7 @@ sources:
     <span class="patch-v">{{ u.v }}</span>
     <span class="patch-when">{{ u.when }}</span>
     {%- if loop.first %}<span class="chip ok dot">Latest</span>{% endif %}
-    <span class="chip rum dot">{{ u.status }}</span>
+    {%- if u.status == 'Confirmed' %}<span class="chip ok dot">Confirmed</span>{% endif %}
   </div>
   <p class="patch-kind">{{ u.kind }}</p>
   <dl class="patch-sizes">

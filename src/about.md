@@ -22,7 +22,7 @@ The guide is written so you can use it without having the story spoiled.
 ## Accuracy
 
 - **Confirmed** facts come from Rockstar or the official trophy list.
-- **Reported** facts come from a trusted guide source, or from two independent sources that agree, checked before they go up. Steps are written in our own words.
+- Everything else comes from a trusted guide source, or from two independent sources that agree, checked before it goes up. Steps are written in our own words.
 - Leaks, datamined content and rumoured lists are not used.
 
 ## Your progress
