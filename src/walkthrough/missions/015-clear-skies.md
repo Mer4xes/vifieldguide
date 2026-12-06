@@ -3,7 +3,7 @@ title: Clear Skies
 chapter: Chapter 1
 protagonist: jason
 summary: Fly cover for another plane, then a deal goes bad. A flying job that ends with a gunfight and a chase on a bike.
-updated: 2026-11-18
+updated: 2026-12-06
 objectives:
   - Take off in the seaplane from Southwind
   - Protect Pete's plane
@@ -35,4 +35,4 @@ Land and go to the meeting. It is a trap: bikers are waiting, and you have to sh
 
 ## Catch up on a bike
 
-Get on a bike and chase down the others to finish. The story carries on straight into **Building a Life** without a break.
+Get on a bike and chase down the others to finish. The story carries on straight into **Building a Life** without a break, and the day ends back home, putting a coffee table together with Lucia.

@@ -4,7 +4,7 @@ chapter: Chapter 1
 protagonist: both
 region: vice-city
 summary: Jason and Lucia take a day off with Mattia and Kat. A yacht, a jet ski race and the first night out in Vice City.
-updated: 2026-11-30
+updated: 2026-12-06
 missables:
   - "**Lucia's sunglasses.** A couple at the railing by the stairs down on the yacht's middle deck gives them to her for free. They are only there while you look for Mattia."
 objectives:
@@ -53,4 +53,4 @@ The party moves to a club in Vice City.
 
 ## Out of the hotel
 
-The night ends at a hotel, and you have to get out of there in a hurry. Follow the markers.
+The night ends at a hotel, and you have to get out of there in a hurry. Follow the markers. There's no free roam in Vice City yet: the mission ends back in Key Lento, at the 247 station, and Brian calls about the next job as it ends.
