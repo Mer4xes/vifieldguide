@@ -8,7 +8,7 @@ difficulty: 2
 summary: Mattia has an easy pickup for Jason and Lucia. Collect a bag from a locker, then get out when the job turns into a firefight. No free roam from here until Chapter 2.
 updated: 2026-11-18
 prep:
-  - "**Manual save in a separate slot**, made before you talk to Lucia on the beach. Keep it."
+  - "**Manual save in a separate slot**, made before you talk to Lucia to start this mission. Keep it."
   - "**No cash in your pocket.** Anything you carry is lost. Deposit it first, ideally at least $5,000 in Family Savings."
   - "**Done with Jason for now?** After this he is out of action for a long stretch, and the Key Lento house is lost for good."
 objectives:
@@ -25,7 +25,7 @@ sources:
   - { label: "Promptowy (Polish)", url: "https://promptowy.com/gta-6-solucja-tourist-trap", note: "Mission walkthrough. Nov 18, 2026." }
 ---
 
-To start, talk to Lucia on the beach in the south of Key Lento after [Recalibration](/walkthrough/recalibration/). From that conversation on, the story runs straight through the last three missions of Chapter 1 with no free roam until Chapter 2 begins.
+To start, talk to Lucia after [Recalibration](/walkthrough/recalibration/): during the day she is picking up litter on the beach in the south of Key Lento, and you can also start it with her at home. From that conversation on, the story runs straight through the last three missions of Chapter 1 with no free roam until Chapter 2 begins.
 
 ## Up to the lockers
 

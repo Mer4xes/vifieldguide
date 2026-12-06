@@ -31,7 +31,7 @@ sources:
 
 Lucia phones Jason after [Don Gone](/walkthrough/don-gone/), and the mission starts when you get home to her. The mission itself is easy. What comes after it is the reason to slow down.
 
-> **Watch out:** Free roam carries on after this mission. It ends when you talk to Lucia on the beach to start Tourist Trap, so finish the checklist above before that.
+> **Watch out:** Free roam carries on after this mission. It ends when you talk to Lucia to start Tourist Trap, so finish the checklist above before that.
 
 ## Pick up beer
 
