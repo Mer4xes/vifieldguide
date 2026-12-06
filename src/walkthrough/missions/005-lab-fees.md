@@ -5,6 +5,7 @@ protagonist: jason
 region: leonida-keys
 giver: Brian
 unlocks: "Brian's lockup (fence)"
+difficulty: 1
 summary: One of Brian's tenants is behind on rent. Go and collect, one way or another.
 updated: 2026-12-03
 objectives:

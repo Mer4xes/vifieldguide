@@ -4,6 +4,7 @@ chapter: Chapter 1
 protagonist: jason
 giver: Cal (for Brian)
 unlocks: Police scanner app
+difficulty: 2
 summary: Cal has a job for Brian. Get a car out of the police impound in Hamlet without anyone noticing.
 updated: 2026-12-04
 objectives:

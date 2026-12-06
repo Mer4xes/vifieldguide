@@ -5,6 +5,7 @@ protagonist: jason
 region: leonida-keys
 giver: Brian
 unlocks: Hey Arnold!
+difficulty: 1
 summary: Another of Brian's tenants, another excuse not to pay. This time it is a blocked sink.
 updated: 2026-12-03
 objectives:

@@ -5,6 +5,7 @@ protagonist: jason
 region: leonida-keys
 giver: Lucia
 unlocks: BuckMe app (bank account)
+difficulty: 1
 summary: Jason tries to open a bank account in Key Lento and ends up with a banking app instead. This is where your money becomes safe to keep.
 updated: 2026-12-05
 objectives:

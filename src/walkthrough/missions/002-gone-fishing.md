@@ -5,6 +5,7 @@ protagonist: jason
 region: leonida-keys
 giver: Cal
 unlocks: Jason's house in Key Lento
+difficulty: 2
 summary: Jason's first job. He and Cal go out on the water to pick up a drop for Donnie, and it doesn't stay simple for long.
 updated: 2026-12-05
 objectives:

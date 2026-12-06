@@ -2,6 +2,7 @@
 title: What's in the Bag?
 chapter: Chapter 2
 protagonist: lucia
+difficulty: 1
 summary: The opening of Chapter 2. A short scene at the motel where Lucia goes through the bag the two of them got away with.
 updated: 2026-11-18
 objectives:

@@ -4,6 +4,7 @@ chapter: Chapter 1
 protagonist: jason
 giver: Donnie
 unlocks: "Donnie's trailer drop (fence)"
+difficulty: 2
 summary: One of Donnie's packages has gone missing from the riverbank. Find out who took it and bring it back to his trailer.
 updated: 2026-12-05
 objectives:

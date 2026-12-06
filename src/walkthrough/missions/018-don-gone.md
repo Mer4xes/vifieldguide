@@ -3,6 +3,7 @@ title: Don Gone
 chapter: Chapter 1
 protagonist: jason
 region: leonida-keys
+difficulty: 1
 summary: Clear out Donnie's trailer and make his car disappear. Check the trunk first; there is a gun in there you can't get later.
 updated: 2026-11-30
 missables:

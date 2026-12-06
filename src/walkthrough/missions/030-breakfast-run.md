@@ -2,6 +2,7 @@
 title: Breakfast Run
 chapter: Chapter 2
 protagonist: both
+difficulty: 2
 summary: Jason is back on his feet, and the two of them need money fast. A string of quick stick-ups across Kelly County, against the clock.
 updated: 2026-11-18
 objectives:

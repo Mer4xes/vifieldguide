@@ -2,6 +2,7 @@
 title: Clear Skies
 chapter: Chapter 1
 protagonist: jason
+difficulty: 2
 summary: Fly cover for another plane, then a deal goes bad. A flying job that ends with a gunfight and a chase on a bike.
 updated: 2026-12-06
 objectives:

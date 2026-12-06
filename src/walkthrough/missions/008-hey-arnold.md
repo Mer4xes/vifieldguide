@@ -5,6 +5,7 @@ protagonist: jason
 region: leonida-keys
 giver: Brian
 unlocks: Island Dreams
+difficulty: 2
 summary: Brian's broker has stopped answering his calls. Find Arnold and get some answers.
 updated: 2026-12-05
 objectives:

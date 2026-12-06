@@ -5,6 +5,7 @@ protagonist: jason
 region: leonida-keys
 giver: Kenton
 unlocks: Feng Shui
+difficulty: 1
 summary: Kenton needs a hand taking a bachelor party diving. Bring the metal detector.
 updated: 2026-12-05
 objectives:

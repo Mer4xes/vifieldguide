@@ -3,6 +3,7 @@ title: Just a Scratch
 chapter: Chapter 1
 protagonist: jason
 region: leonida-keys
+difficulty: 1
 summary: Jason's Ganado took a beating. Get it fixed at Coastal Auto Care while the first repair is on the house.
 updated: 2026-12-03
 time: Very short

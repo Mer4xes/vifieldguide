@@ -3,6 +3,7 @@ title: Gear Up
 chapter: Chapter 1
 protagonist: jason
 region: leonida-keys
+difficulty: 1
 summary: Jason needs something bigger than a pistol. Buy a long gun at Ammu-Nation, then deal with who is waiting outside.
 updated: 2026-12-03
 objectives:

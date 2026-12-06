@@ -3,6 +3,7 @@ title: Day Release
 chapter: Chapter 1
 protagonist: both
 region: vice-city
+difficulty: 1
 summary: Jason and Lucia take a day off with Mattia and Kat. A yacht, a jet ski race and the first night out in Vice City.
 updated: 2026-12-06
 missables:

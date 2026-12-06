@@ -4,6 +4,7 @@ chapter: Chapter 1
 protagonist: lucia
 giver: Starts the game
 unlocks: Gone Fishing
+difficulty: 1
 summary: The game opens with Lucia behind bars. A quiet prison morning turns into a flashback of the job that put her there.
 updated: 2026-11-18
 objectives:

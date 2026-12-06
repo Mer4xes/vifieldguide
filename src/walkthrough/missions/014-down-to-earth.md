@@ -5,6 +5,7 @@ protagonist: jason
 region: leonida-keys
 giver: Brian
 unlocks: Meditation
+difficulty: 2
 summary: A seaplane run for Brian with Lucia along for the ride. Collect a package, drop it where it needs to go and get home before someone comes to check on Lucia.
 updated: 2026-12-06
 objectives:

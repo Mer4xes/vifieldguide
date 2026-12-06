@@ -5,6 +5,7 @@ protagonist: jason
 region: leonida-keys
 giver: Lucia
 unlocks: "Lucia moves in at Jason's house, Cal's fishing challenge"
+difficulty: 1
 summary: Lucia gets out of prison. Get the house and a few gifts ready, pick her up and take her out for a night at the Rusty Anchor.
 updated: 2026-12-05
 objectives:

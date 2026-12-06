@@ -5,6 +5,7 @@ protagonist: jason
 region: leonida-keys
 giver: Cal
 unlocks: Coming Home
+difficulty: 1
 summary: A night in with Cal before Lucia comes home. Move some furniture and play some games.
 updated: 2026-12-05
 objectives:
