@@ -46,6 +46,6 @@ Take the package to Donnie's trailer in Key Lento and leave it in the box behind
 
 > **Note:** Activities like races can't be started while you have the package, so deliver it before you do anything else around Hamlet.
 
-> **Tip:** The drop behind Donnie's trailer stays open after this mission as a fence. Bring narcotics you find there to sell them. It is one of the better early ways to make money.
+> **Tip:** The drop behind Donnie's trailer stays open after this mission as a fence, and it pays more than Brian's lockup. It closes for good after Swamped, so sell any narcotics you have there before then.
 
 > **Tip:** Dropping the bag off brings up a WAiNK prompt for the Badger R&D Tower across the road, and a collectible card waits at the top of that tower. Both are under *While you're here* on the [100% route](/guides/100-percent-route/).

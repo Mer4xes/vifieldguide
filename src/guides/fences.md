@@ -16,13 +16,13 @@ facts:
   - { k: Marked Bills, v: "$250,000", status: Confirmed }
 tldr:
   - "Stolen goods are only worth something once a **fence** buys them. New fences open as the story goes on, so you can't sell everything everywhere from the start."
-  - "**Cars:** Moses from Chapter 2, Randy from Chapter 3. **Narcotics:** Brian's lockup and Donnie's drop in Chapter 1, Dunk in Chapter 2, Tyrone in Chapter 3. **Jewelry and Marked Bills:** Yasmani in Chapter 3."
+  - "**Cars:** Moses from Chapter 2, Randy from Chapter 3. **Narcotics:** Brian's lockup in Chapter 1 (plus Donnie's drop until Swamped), Dunk in Chapter 2, Tyrone in Chapter 3. **Jewelry and Marked Bills:** Yasmani in Chapter 3."
   - "The [100% checklist](/guides/100-percent-checklist/) counts how much you have fenced, and **Dime on the Dollar** wants $250,000 in Marked Bills laundered."
 faq:
   - q: "Where do you sell stolen cars in GTA 6?"
     a: "To Moses in Port Gellhorn from the Chapter 2 mission Moses, as long as the car has no tracker, and to Randy at his dealership in Balsero from the Chapter 3 mission Car Service."
   - q: "Where do you sell drugs in GTA 6?"
-    a: "Early on at Brian's lockup (from Lab Fees) and the drop behind Donnie's trailer in Key Lento (from Clean Up After Donnie). Dunk's trailer in Port Gellhorn opens in Chapter 2 and Tyrone in Vice City after Here, Kitty Kitty in Chapter 3."
+    a: "Early on at Brian's lockup (from Lab Fees) and, until Swamped, the drop behind Donnie's trailer in Key Lento (from Clean Up After Donnie). Dunk's trailer in Port Gellhorn opens in Chapter 2 and Tyrone in Vice City after Here, Kitty Kitty in Chapter 3."
   - q: "Where do you sell jewelry and marked bills in GTA 6?"
     a: "Yasmani, whose shop is on Ocean Beach, buys them. He gets in touch after the Chapter 3 mission Boobie Time."
   - q: "How much do you need to fence for 100% in GTA 6?"
@@ -57,7 +57,7 @@ sources:
 | Fence | Buys | Where | Opens after |
 |---|---|---|---|
 | **Brian's lockup** | Narcotics | Leonida Keys | [Lab Fees](/walkthrough/lab-fees/), Chapter 1 |
-| **Donnie's drop** | Narcotics | Behind Donnie's trailer, Key Lento | [Clean Up After Donnie](/walkthrough/clean-up-after-donnie/), Chapter 1 |
+| **Donnie's drop** | Narcotics | Behind Donnie's trailer, Key Lento | [Clean Up After Donnie](/walkthrough/clean-up-after-donnie/), Chapter 1; gone after [Swamped](/walkthrough/swamped/) |
 | **Moses** | Cars without a tracker | Port Gellhorn | [Moses](/walkthrough/moses/), Chapter 2 |
 | **Dunk** | Stolen goods, drugs | His trailer, Port Gellhorn | [Slam Dunk](/walkthrough/slam-dunk/), Chapter 2 |
 | **Tyrone** | Stolen goods, drugs | Vice City | [Here, Kitty Kitty](/walkthrough/here-kitty-kitty/), Chapter 3 |
@@ -70,7 +70,7 @@ sources:
 
 <h2 id="narcotics">Selling narcotics</h2>
 
-You can sell drugs from Chapter 1. [Lab Fees](/walkthrough/lab-fees/) turns **Brian's lockup** into a fence, and after [Clean Up After Donnie](/walkthrough/clean-up-after-donnie/) the **drop behind Donnie's trailer** in Key Lento takes narcotics as well. Donnie pays more than Brian, so sell your drugs there. In Chapter 2, **Dunk's trailer** in Port Gellhorn opens from [Slam Dunk](/walkthrough/slam-dunk/), and Dunk also marks two robbery targets on your map the day after. In Vice City, **Tyrone** starts buying once you've found Charles for him in [Here, Kitty Kitty](/walkthrough/here-kitty-kitty/). Shut down his [Kitty Litter labs](/guides/side-contacts/#kitty-litter-labs) and finish his last job, and he pays his best price for narcotics from then on.
+You can sell drugs from Chapter 1. [Lab Fees](/walkthrough/lab-fees/) turns **Brian's lockup** into a fence, and after [Clean Up After Donnie](/walkthrough/clean-up-after-donnie/) the **drop behind Donnie's trailer** in Key Lento takes narcotics as well. Donnie pays more than Brian, so sell your drugs there while you can: the drop closes for good after [Swamped](/walkthrough/swamped/). In Chapter 2, **Dunk's trailer** in Port Gellhorn opens from [Slam Dunk](/walkthrough/slam-dunk/), and Dunk also marks two robbery targets on your map the day after. In Vice City, **Tyrone** starts buying once you've found Charles for him in [Here, Kitty Kitty](/walkthrough/here-kitty-kitty/). Shut down his [Kitty Litter labs](/guides/side-contacts/#kitty-litter-labs) and finish his last job, and he pays his best price for narcotics from then on.
 
 <h2 id="jewelry">Selling jewelry and Marked Bills</h2>
 
