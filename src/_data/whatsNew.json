@@ -1,13 +1,22 @@
 [
   {
+    "date": "2026-12-06",
+    "tag": "Collectibles",
+    "title": "All 18 card sets mapped",
+    "text": "Liberty City Swingers, Penetrators and Wrath are in, so every card set now has its own page with a county plan and a checklist that saves.",
+    "url": "/collectibles/collectible-cards/",
+    "img": "/assets/img/full/act-billiards.webp",
+    "pos": "50% 50%",
+    "cta": "See the set board"
+  },
+  {
     "date": "2026-12-05",
     "tag": "Collectibles",
     "title": "Nine1Nine Dancers: all 36 cards",
-    "text": "The Nine1Nine Dancers set is now mapped card for card, so 15 of the 18 card sets have a full page with a county plan.",
+    "text": "The Nine1Nine Dancers set is now mapped card for card, with a county plan and the climbs to look out for.",
     "url": "/collectibles/collectible-cards/nine1nine-dancers/",
     "img": "/assets/img/full/vice-city-15.webp",
-    "pos": "50% 50%",
-    "cta": "See the set"
+    "pos": "50% 50%"
   },
   {
     "date": "2026-12-04",
@@ -70,24 +79,6 @@
     "text": "Every animal in every deck, where to look, which rifle to bring, what each one pays and the truck you get at the end.",
     "url": "/guides/fishing-and-hunting/#target-decks",
     "img": "/assets/img/full/wl-gator.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-11-29",
-    "tag": "Collectibles",
-    "title": "Ahol Street Art: all 112 by area",
-    "text": "The painted-trash scans around the city in 11 sets, with a checklist by area and the one-off car for finishing them.",
-    "url": "/collectibles/ahol-street-art/",
-    "img": "/assets/img/full/vice-city-07.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-11-29",
-    "tag": "100% route",
-    "title": "A smarter 100% route",
-    "text": "Nearby collectibles listed right where jobs start and end, early challenges moved to your first home, what to spend your first cash on, and card boxes you can log as you open them.",
-    "url": "/guides/100-percent-route/",
-    "img": "/assets/img/full/leonida-keys-01.webp",
     "pos": "50% 50%"
   }
 ]

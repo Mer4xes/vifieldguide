@@ -94,7 +94,7 @@
       {
        "k": "house-repairs",
        "tag": "side",
-       "t": "**Fix up Jason's house.** The four repairs are open from your first free roam and cost nothing, but all four take most of an in-game day. Do them before Feng Shui: Cal has a line about the bedroom wall, and Lucia notices the house in Coming Home."
+       "t": "**Fix up Jason's house.** The four repairs are open from your first free roam and cost nothing, but all four take most of an in-game day. Do them before Feng Shui: Cal has a line about the bedroom wall, and Lucia notices the house in Coming Home. While you're under the house, hang the punching bag from the shed: it's your [Cardio workout](/guides/fitness/#home) until the gyms open."
       },
       {
        "c": "sports:basketball-streak",
@@ -1187,7 +1187,10 @@
        "k": "read-remote",
        "tag": "limited",
        "t": "**Remote Strike:** in the trauma room area of Ajax Gym, Vice Beach. Lucia can get in from Chapter 4.",
-       "track": "col:magazines-books-comics:remote-strike"
+       "track": "col:magazines-books-comics:remote-strike",
+       "near": [
+        "collectible-cards:wrath-11"
+       ]
       },
       {
        "k": "pete",
@@ -1254,7 +1257,10 @@
        "t": "**Finish what needs Jason and Lucia together before the next mission:** Hot Together, Retail Therapy, gym sessions as a pair and the meditations. After Making Gainz they can't be seen together in public until VCIA Takedown is done."
       },
       {
-       "m": 69
+       "m": 69,
+       "near": [
+        "collectible-cards:wrath-11"
+       ]
       },
       {
        "m": 70
@@ -1591,7 +1597,7 @@
        "k": "fr-cards",
        "track": "pct:collectible-card-sets-found",
        "tag": "collect",
-       "t": "**Collectible Card sets.** Don't Touch My Deck unlocks at 3. The [Vice City Flamingos](/collectibles/collectible-cards/vice-city-flamingos/) (24 cards, the Bubblegum cheat), [Right Wing: America's Hero](/collectibles/collectible-cards/right-wing/) (36 cards), [Jack of Hearts Dancers](/collectibles/collectible-cards/jack-of-hearts/) (36), [Vice City Manatees](/collectibles/collectible-cards/vice-city-manatees/) (24) and [Vice City Narcos](/collectibles/collectible-cards/vice-city-narcos/) (24) are fully mapped, five sets, more than the 3 the trophy needs; their spots are already in the county lists above.",
+       "t": "**Collectible Card sets.** Don't Touch My Deck unlocks at 3, and 100% needs 15 of the 18. **All 18 sets are mapped** card for card, each on its own page from the [set board](/collectibles/collectible-cards/), and their spots are already in the county lists above. Three cards have no fixed spot and only turn up in yellow boxes: Top Hooker 1, Delights 5 and Liberty City Swingers 2. If the boxes never give you those, those three sets are the ones to leave out.",
        "g": "15 of 18"
       },
       {

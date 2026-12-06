@@ -865,13 +865,52 @@ document.addEventListener("click", (e) => {
       document.dispatchEvent(new CustomEvent("vfg:route-moved"));
     });
   }));
+  // "While you're here" lists under rows that stay put (missions, Limited, Save) can go on their own (visitor idea,
+  // Dec 6), keyed "near:<row tick key>". Lists with a missable item stay where they are. A moved list says where it came from.
+  const label = (row) => {
+    const t = row.querySelector(".txt");
+    if (!t) return "";
+    const c = t.cloneNode(true);
+    c.querySelectorAll("small, .need").forEach((n) => n.remove());
+    let s = c.textContent;
+    const b = t.querySelector("b");
+    if (b && !row.querySelector(".rt-mission")) s = b.textContent;
+    return s.replace(/\s+/g, " ").trim().replace(/^\d+\.\s*/, "").replace(/[:.,]\s*$/, "").slice(0, 70);
+  };
+  groups.forEach((g) => [...g.querySelectorAll(":scope > ul > li.rnear")].forEach((near) => {
+    const row = near.previousElementSibling;
+    const input = row && row.querySelector(":scope > label > input[data-track]");
+    if (!input || near.querySelector("[data-miss]")) return;
+    const rk = input.getAttribute("data-track");
+    if (rows[rk]) return;
+    const k = "near:" + rk;
+    const head = heads.filter((x) => before(x, near)).pop();
+    const back = head ? head.textContent.split(":")[0] : "its chapter";
+    const mark = document.createComment("near list");
+    near.parentNode.insertBefore(mark, near);
+    const from = document.createElement("p");
+    from.className = "rnear-from";
+    from.textContent = "From " + back + ": " + label(row);
+    near.insertBefore(from, near.firstElementChild ? near.firstElementChild.nextSibling : null);
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "rmove";
+    near.appendChild(btn);
+    rows[k] = { li: near, near: null, mark, btn, back, from, name: "the list near " + label(row) };
+    btn.addEventListener("click", () => {
+      if (moved[k]) delete moved[k]; else moved[k] = 1;
+      save(); place(k); tidy();
+      document.dispatchEvent(new CustomEvent("vfg:route-moved"));
+    });
+  }));
   const place = (k) => {
     const r = rows[k], out = !!moved[k];
     if (out) { ul.appendChild(r.li); if (r.near) ul.appendChild(r.near); }
     else { r.mark.parentNode.insertBefore(r.li, r.mark.nextSibling); if (r.near) r.li.parentNode.insertBefore(r.near, r.li.nextSibling); }
-    r.btn.textContent = out ? "↑ Back to " + r.back : "Later: move to free roam ↓";
-    r.btn.setAttribute("aria-label", (out ? "Move back to " + r.back : "Move to free roam") + ": " + r.li.querySelector(".txt").textContent.trim().slice(0, 80));
+    r.btn.textContent = out ? "↑ Back to " + r.back : (r.from ? "Later: move this list to free roam ↓" : "Later: move to free roam ↓");
+    r.btn.setAttribute("aria-label", (out ? "Move back to " + r.back : "Move to free roam") + ": " + (r.name || r.li.querySelector(".txt").textContent.trim().slice(0, 80)));
     r.li.classList.toggle("is-moved", out);
+    if (r.from) r.from.hidden = !out;
   };
   // A box that has given all its rows away is hidden with its heading; the moved group shows only when it has rows.
   const tidy = () => {

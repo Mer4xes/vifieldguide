@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "types": [
     {
       "slug": "collectible-cards",
@@ -527,6 +527,104 @@
             {
               "q": "Can you miss any Nine1Nine Dancers cards?",
               "a": "No. None of the 36 is tied to a chapter or a mission, so the set can be finished at any time, including after the story."
+            }
+          ]
+        },
+        {
+          "name": "Liberty City Swingers",
+          "slug": "liberty-city-swingers",
+          "size": 24,
+          "title": "Liberty City Swingers cards",
+          "seoTitle": "GTA 6 Liberty City Swingers Card Locations: All 24 Cards",
+          "description": "Where to find the Liberty City Swingers collectible cards in GTA 6 in the in-game list order, with a county plan, the tricky spots and a checklist that saves.",
+          "desc": "24 cards over all seven counties, with six in Mariana County you can grab early. Card 2 only turns up in yellow boxes.",
+          "tips": [
+            "The list follows the in-game order under **Progress, Collections, Collectible Cards**, so the numbers here match the gaps you see in the menu.",
+            "**Card 2** (Garth Buxton) has no fixed spot: the place that gives it is a yellow box, which hands out random loot, so the list here has the other 23.",
+            "Cards 1 to 6 are single cards. Mario Rugama, Duke King and Christian Freeman come in **Silver, Red and Blue**; Blake Balls, Lalo Velasco and Ichiro Yamada in **Bronze, Silver and Gold**. **Every colour is its own card**, so go by the number.",
+            "**Mariana County** has six: Christian Delgado in the Shoeless Keys (5), Duke King at Breakwater Quarry (10), Christian Freeman in a Watson Bay alley (15), two in Capri garages (17 and 21) and card 1 by a bus stop bench. **Card 12** is on the roof of Pollo Diablo in Hamlet, a stop you can already make in Chapter 1.",
+            "**Ambrosia** in Kelly County holds three (11, 18 and 19) and **Ocean Beach** two (6 and 20, the Atlantis Hotel).",
+            "**Card 9** in Belville is in a garage that junk can block: drive a car into it to clear the way. **Card 13** sits on top of the Gellhorn sign and **card 14** on the top level of a Downtown metro station.",
+            "Your ticks here are shared with the [card checklist](/collectibles/collectible-cards/), the county checklists and the [100% route](/guides/100-percent-route/)."
+          ],
+          "faq": [
+            {
+              "q": "How many Liberty City Swingers cards are there in GTA 6?",
+              "a": "24. Liberty City Swingers is one of the 18 card sets (480 cards in all). The numbers on this page follow the in-game list under Progress, Collections, Collectible Cards. Card 2 (Garth Buxton) is not listed with a spot because it only turns up in yellow boxes, which give random loot."
+            },
+            {
+              "q": "When can you finish the Liberty City Swingers set?",
+              "a": "From Chapter 3. Six cards are in Mariana County (open from Chapter 1) and six in Kelly and Lummox County (Chapter 2), but the other eleven are in Vice City, Vice Beach, Vice-Dale and Leonard County, which open in Chapter 3. Card 12 in Hamlet can be picked up in Chapter 1."
+            },
+            {
+              "q": "Can you miss any Liberty City Swingers cards?",
+              "a": "No. None of the 23 fixed spots is tied to a chapter or a mission, so the set can be finished at any time, including after the story. Card 2 only comes from yellow boxes, so keep opening them as you go."
+            }
+          ]
+        },
+        {
+          "name": "Liberty City Penetrators",
+          "slug": "liberty-city-penetrators",
+          "size": 24,
+          "title": "Liberty City Penetrators cards",
+          "seoTitle": "GTA 6 Liberty City Penetrators Card Locations: All 24 Cards",
+          "description": "Where to find all 24 Liberty City Penetrators collectible cards in GTA 6, in the in-game list order, with a county-by-county plan, the break-ins and a checklist that saves.",
+          "desc": "24 cards, most of them in the city: eight in Vice City alone. Three spots are break-ins and one is at the top of a tower in the Keys.",
+          "tips": [
+            "The list follows the in-game order under **Progress, Collections, Collectible Cards**, so the numbers here match the gaps you see in the menu.",
+            "Cards 1 to 6 are single cards. Alexander Avain, Remy Herbert and Rion Yapa come in **Silver, Blue and Orange**; Lev Volkov, Demario Richardson and Noah Marcus in **Bronze, Silver and Gold**. **Every colour is its own card**, so go by the number.",
+            "**Mariana County** has five: Wenyen Deng in Watson Bay (2), two in Capri garages (11 and 17), Remy Herbert on the basketball court in Key Lento (12) and Noah Marcus at the top of a lookout tower (24). **Card 8** is in the back room of the LTD Food Mart in Hamlet, a stop you can already make in Chapter 1.",
+            "**Crosstown** has two (7, right above one of Tyrone's Kitty Litter labs, and 13 under the highway), **Ocean Beach** two (9 and 20) and **Waning Sands** two (3 and 15).",
+            "Three spots are **break-ins**: a house in Little Cuba (4), an apartment in La Perle (16) and a garage in Salton (19). **Card 21** is in the back room of Buck's Jewelry & Pawn in Port Gellhorn.",
+            "Your ticks here are shared with the [card checklist](/collectibles/collectible-cards/), the county checklists and the [100% route](/guides/100-percent-route/)."
+          ],
+          "faq": [
+            {
+              "q": "How many Liberty City Penetrators cards are there in GTA 6?",
+              "a": "24. Liberty City Penetrators is one of the 18 card sets (480 cards in all). The numbers on this page follow the in-game list under Progress, Collections, Collectible Cards."
+            },
+            {
+              "q": "When can you finish the Liberty City Penetrators set?",
+              "a": "From Chapter 3. Five cards are in Mariana County (open from Chapter 1) and one in Kelly County (Chapter 2), but the other eighteen are in Vice City, Vice Beach, Vice-Dale and Leonard County, which open in Chapter 3. Card 8 in Hamlet can be picked up in Chapter 1."
+            },
+            {
+              "q": "Can you miss any Liberty City Penetrators cards?",
+              "a": "No. None of the 24 is tied to a chapter or a mission, so the set can always be finished, including after the story."
+            }
+          ]
+        },
+        {
+          "name": "Liberty City Wrath",
+          "slug": "liberty-city-wrath",
+          "size": 24,
+          "title": "Liberty City Wrath cards",
+          "seoTitle": "GTA 6 Liberty City Wrath Card Locations: All 24 Cards",
+          "description": "Where to find all 24 Liberty City Wrath collectible cards in GTA 6, in the in-game list order, with a county-by-county plan, the safe card and a checklist that saves.",
+          "desc": "24 cards over all seven counties, with a cluster in Ocean Beach. One is locked in a safe and a couple need a climb.",
+          "tips": [
+            "The list follows the in-game order under **Progress, Collections, Collectible Cards**, so the numbers here match the gaps you see in the menu.",
+            "Cards 1 to 6 are single cards. Christian Yee, Anthony Poke II and James Bowery come in **Silver, Red and Blue**; B'ryan Barnett, Robbie Stine and Thien Trinh in **Bronze, Silver and Gold**. **Every colour is its own card**, so go by the number.",
+            "**Mariana County** has three: Dartanyon Pearson in a Key Lento house (3), B'ryan Barnett on a food truck in Bobcat Bight (17) and Thien Trinh at the top of the tower on The Bitehouse roof in Watson Bay (24). **Card 8** is pinned to the bulletin board at the back of the 247 store in Hamlet, a stop you can already make in Chapter 1.",
+            "**Ocean Beach** holds three (7, 9 and 13) and **Washington Beach** two (10 and 11), so do them in one trip. Card 11 is upstairs in **Ajax Gym**.",
+            "**Card 21** is in a safe in a Crosstown house with a dog: the code is on a sticky note by the kitchen door, or blow it open. **Card 18** is on top of the Alpha Sports sign in Rockridge and **card 20** in an office up a ladder in Mount Kalaga National Park.",
+            "Your ticks here are shared with the [card checklist](/collectibles/collectible-cards/), the county checklists and the [100% route](/guides/100-percent-route/)."
+          ],
+          "faq": [
+            {
+              "q": "How many Liberty City Wrath cards are there in GTA 6?",
+              "a": "24. Liberty City Wrath is one of the 18 card sets (480 cards in all). The numbers on this page follow the in-game list under Progress, Collections, Collectible Cards."
+            },
+            {
+              "q": "When can you finish the Liberty City Wrath set?",
+              "a": "From Chapter 3. Three cards are in Mariana County (open from Chapter 1) and three in Kelly and Lummox County (Chapter 2), but the other eighteen are in Vice City, Vice Beach, Vice-Dale and Leonard County, which open in Chapter 3. Card 8 in Hamlet can be picked up in Chapter 1."
+            },
+            {
+              "q": "Where is the Liberty City Wrath safe card?",
+              "a": "Card 21, Robbie Stine (Gold), is in a safe in the bedroom at the end of the hallway of a Crosstown house with a dog. The code is written on a sticky note near the kitchen door; explosives open the safe too."
+            },
+            {
+              "q": "Can you miss any Liberty City Wrath cards?",
+              "a": "No. None of the 24 is tied to a chapter or a mission, so the set can always be finished, including after the story."
             }
           ]
         }
@@ -1537,7 +1635,8 @@
           "county": "vice-dale-county",
           "area": "Hamlet",
           "where": "On the roof of Pollo Diablo, on the air-conditioning unit by the chairs.",
-          "set": "Liberty City Swingers"
+          "set": "Liberty City Swingers",
+          "n": 12
         },
         {
           "id": "swingers-christian-delgado",
@@ -1545,7 +1644,179 @@
           "county": "mariana-county",
           "area": "Shoeless Keys",
           "where": "At the Grassrivers Visitor Center on Old Fort Rd. Easy to grab on the boat trip for Find the Lost Drugs.",
-          "set": "Liberty City Swingers"
+          "set": "Liberty City Swingers",
+          "n": 5
+        },
+        {
+          "id": "swingers-1",
+          "name": "Juan Carlos Garcia",
+          "county": "mariana-county",
+          "area": "Around Mariana County",
+          "where": "Beside the bench at the bus stop.",
+          "set": "Liberty City Swingers",
+          "n": 1
+        },
+        {
+          "id": "swingers-3",
+          "name": "Ricardo Zamudio",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "On the desk next to the radio, just inside the entrance to the market.",
+          "set": "Liberty City Swingers",
+          "n": 3
+        },
+        {
+          "id": "swingers-6",
+          "name": "Steven Kendricks",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "On a rooftop, inside a small tower.",
+          "set": "Liberty City Swingers",
+          "n": 6
+        },
+        {
+          "id": "swingers-7",
+          "name": "Mario Rugama (Silver)",
+          "county": "lummox-county",
+          "area": "Millport",
+          "where": "On a table outside the gas station.",
+          "set": "Liberty City Swingers",
+          "n": 7
+        },
+        {
+          "id": "swingers-8",
+          "name": "Mario Rugama (Red)",
+          "county": "vice-beach",
+          "area": "Washington Beach",
+          "where": "Up on a roof, beside a chair.",
+          "set": "Liberty City Swingers",
+          "n": 8
+        },
+        {
+          "id": "swingers-9",
+          "name": "Mario Rugama (Blue)",
+          "county": "leonard-county",
+          "area": "Belville",
+          "where": "Inside a garage. If junk blocks the way in, ram it clear with a car.",
+          "set": "Liberty City Swingers",
+          "n": 9
+        },
+        {
+          "id": "swingers-10",
+          "name": "Duke King (Silver)",
+          "county": "mariana-county",
+          "area": "Breakwater Quarry",
+          "where": "Inside the smallest of the buildings.",
+          "set": "Liberty City Swingers",
+          "n": 10
+        },
+        {
+          "id": "swingers-11",
+          "name": "Duke King (Red)",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "Inside a garage.",
+          "set": "Liberty City Swingers",
+          "n": 11
+        },
+        {
+          "id": "swingers-13",
+          "name": "Christian Freeman (Silver)",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "On top of the Gellhorn sign.",
+          "set": "Liberty City Swingers",
+          "n": 13
+        },
+        {
+          "id": "swingers-14",
+          "name": "Christian Freeman (Red)",
+          "county": "vice-city",
+          "area": "Downtown",
+          "where": "On a seat on the highest level of the metro station.",
+          "set": "Liberty City Swingers",
+          "n": 14
+        },
+        {
+          "id": "swingers-15",
+          "name": "Christian Freeman (Blue)",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "where": "In the alley that runs behind the houses.",
+          "set": "Liberty City Swingers",
+          "n": 15
+        },
+        {
+          "id": "swingers-16",
+          "name": "Blake Balls (Bronze)",
+          "county": "lummox-county",
+          "area": "Tallaloko",
+          "where": "At the foot of the basketball hoop in a front yard (the front, not the back).",
+          "set": "Liberty City Swingers",
+          "n": 16
+        },
+        {
+          "id": "swingers-17",
+          "name": "Blake Balls (Silver)",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "On a shelf in a garage.",
+          "set": "Liberty City Swingers",
+          "n": 17
+        },
+        {
+          "id": "swingers-18",
+          "name": "Blake Balls (Gold)",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "In the blue house plastered with Buddy Krever ads, in the second bedroom on the right.",
+          "set": "Liberty City Swingers",
+          "n": 18
+        },
+        {
+          "id": "swingers-19",
+          "name": "Lalo Velasco (Bronze)",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "Right beside the TV.",
+          "set": "Liberty City Swingers",
+          "n": 19
+        },
+        {
+          "id": "swingers-20",
+          "name": "Lalo Velasco (Silver)",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "Atlantis Hotel: go in through the black door in the back alley and up to the first floor. The card is on the corner of a low wall in the open-air hallway between the rooms.",
+          "set": "Liberty City Swingers",
+          "n": 20
+        },
+        {
+          "id": "swingers-22",
+          "name": "Ichiro Yamada (Bronze)",
+          "county": "vice-dale-county",
+          "area": "Vespucci Island",
+          "where": "In a garage, next to a trash bag.",
+          "set": "Liberty City Swingers",
+          "n": 22
+        },
+        {
+          "id": "swingers-23",
+          "name": "Ichiro Yamada (Silver)",
+          "county": "vice-city",
+          "area": "Port Vice City",
+          "where": "On a table in the luggage building at the port.",
+          "set": "Liberty City Swingers",
+          "n": 23
+        },
+        {
+          "id": "swingers-24",
+          "name": "Ichiro Yamada (Gold)",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "On the couch in a garage.",
+          "set": "Liberty City Swingers",
+          "n": 24
         },
         {
           "id": "penetrators-7",
@@ -2887,7 +3158,8 @@
           "county": "mariana-county",
           "area": "Riquezas Keys",
           "where": "On the island with the radar dome: climb the rusty lookout tower and the card is at the top.",
-          "set": "Liberty City Penetrators"
+          "set": "Liberty City Penetrators",
+          "n": 24
         },
         {
           "id": "wrath-pearson",
@@ -2913,7 +3185,170 @@
           "county": "vice-dale-county",
           "area": "Hamlet",
           "where": "In the back of the 247 store in Hamlet, pinned to the bulletin board.",
-          "set": "Liberty City Wrath"
+          "set": "Liberty City Wrath",
+          "n": 8
+        },
+        {
+          "id": "wrath-1",
+          "name": "Atonga Alaalatoa",
+          "county": "leonard-county",
+          "area": "Belville",
+          "where": "At the top of the spectator stand.",
+          "set": "Liberty City Wrath",
+          "n": 1
+        },
+        {
+          "id": "wrath-5",
+          "name": "Bruce Goosen",
+          "county": "vice-city",
+          "area": "Port Vice City",
+          "where": "In the changing room.",
+          "set": "Liberty City Wrath",
+          "n": 5
+        },
+        {
+          "id": "wrath-6",
+          "name": "Tayson Briggs",
+          "county": "vice-city",
+          "area": "Salton",
+          "where": "Out on the terrace.",
+          "set": "Liberty City Wrath",
+          "n": 6
+        },
+        {
+          "id": "wrath-7",
+          "name": "Christian Yee (Silver)",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "At the top of the spectator stand.",
+          "set": "Liberty City Wrath",
+          "n": 7
+        },
+        {
+          "id": "wrath-9",
+          "name": "Christian Yee (Blue)",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "In the alley between two buildings: take the stairs up, and the card is under the second staircase.",
+          "set": "Liberty City Wrath",
+          "n": 9
+        },
+        {
+          "id": "wrath-10",
+          "name": "Anthony Poke II (Silver)",
+          "county": "vice-beach",
+          "area": "Washington Beach",
+          "where": "Inside the lifeguard hut.",
+          "set": "Liberty City Wrath",
+          "n": 10
+        },
+        {
+          "id": "wrath-12",
+          "name": "Anthony Poke II (Blue)",
+          "county": "vice-city",
+          "area": "Peacock Bay",
+          "where": "On the steps beside a driveway.",
+          "set": "Liberty City Wrath",
+          "n": 12
+        },
+        {
+          "id": "wrath-13",
+          "name": "James Bowery (Silver)",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "Up a few flights of stairs, next to a glass door.",
+          "set": "Liberty City Wrath",
+          "n": 13
+        },
+        {
+          "id": "wrath-14",
+          "name": "James Bowery (Red)",
+          "county": "vice-dale-county",
+          "area": "Southside",
+          "where": "On the ground beside a bench.",
+          "set": "Liberty City Wrath",
+          "n": 14
+        },
+        {
+          "id": "wrath-15",
+          "name": "James Bowery (Blue)",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "On the hot tub in a garden.",
+          "set": "Liberty City Wrath",
+          "n": 15
+        },
+        {
+          "id": "wrath-16",
+          "name": "B'ryan Barnett (Bronze)",
+          "county": "vice-city",
+          "area": "Crosstown",
+          "where": "On a rooftop, beside a chair.",
+          "set": "Liberty City Wrath",
+          "n": 16
+        },
+        {
+          "id": "wrath-17",
+          "name": "B'ryan Barnett (Silver)",
+          "county": "mariana-county",
+          "area": "Bobcat Bight",
+          "where": "On the food truck.",
+          "set": "Liberty City Wrath",
+          "n": 17
+        },
+        {
+          "id": "wrath-18",
+          "name": "B'ryan Barnett (Gold)",
+          "county": "vice-city",
+          "area": "Rockridge",
+          "where": "On top of the Alpha Sports sign.",
+          "set": "Liberty City Wrath",
+          "n": 18
+        },
+        {
+          "id": "wrath-19",
+          "name": "Robbie Stine (Bronze)",
+          "county": "vice-dale-county",
+          "area": "Catalan Key",
+          "where": "Break into the garage. The card is on the table.",
+          "set": "Liberty City Wrath",
+          "n": 19
+        },
+        {
+          "id": "wrath-21",
+          "name": "Robbie Stine (Gold)",
+          "county": "vice-city",
+          "area": "Crosstown",
+          "where": "In the safe in the house with the dog, in the bedroom at the end of the hallway. The code is on a sticky note by the kitchen door, or blow the safe open with explosives.",
+          "set": "Liberty City Wrath",
+          "n": 21
+        },
+        {
+          "id": "wrath-22",
+          "name": "Thien Trinh (Bronze)",
+          "county": "lummox-county",
+          "area": "Grayson",
+          "where": "On a grave, next to a football.",
+          "set": "Liberty City Wrath",
+          "n": 22
+        },
+        {
+          "id": "wrath-23",
+          "name": "Thien Trinh (Silver)",
+          "county": "kelly-county",
+          "area": "Gellhorn",
+          "where": "Out on the terrace.",
+          "set": "Liberty City Wrath",
+          "n": 23
+        },
+        {
+          "id": "wrath-24",
+          "name": "Thien Trinh (Gold)",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "where": "At the top of the tower on the roof of The Bitehouse.",
+          "set": "Liberty City Wrath",
+          "n": 24
         },
         {
           "id": "corkers-clemmons",
@@ -3452,7 +3887,161 @@
           "county": "mariana-county",
           "area": "Key Lento",
           "where": "In the fenced basketball court behind the Crastenburg Hotel on Surfside Dr, on the ground in a corner.",
-          "set": "Liberty City Penetrators"
+          "set": "Liberty City Penetrators",
+          "n": 12
+        },
+        {
+          "id": "penetrators-1",
+          "name": "Asher Rodriguez",
+          "county": "vice-city",
+          "area": "Tequesta",
+          "where": "On the parking deck of the Fleeca bank building.",
+          "set": "Liberty City Penetrators",
+          "n": 1
+        },
+        {
+          "id": "penetrators-2",
+          "name": "Wenyen Deng",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "where": "Behind the building with the Sports Bar sign, right under the sign.",
+          "set": "Liberty City Penetrators",
+          "n": 2
+        },
+        {
+          "id": "penetrators-3",
+          "name": "D'Angelou Miles",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "On a chair on a third-floor balcony.",
+          "set": "Liberty City Penetrators",
+          "n": 3
+        },
+        {
+          "id": "penetrators-4",
+          "name": "Lamont Berry",
+          "county": "vice-city",
+          "area": "Little Cuba",
+          "where": "On the fridge inside a house you have to break into.",
+          "set": "Liberty City Penetrators",
+          "n": 4
+        },
+        {
+          "id": "penetrators-5",
+          "name": "Dimitri Petrov",
+          "county": "leonard-county",
+          "area": "Belville",
+          "where": "On the bleachers by the basketball court.",
+          "set": "Liberty City Penetrators",
+          "n": 5
+        },
+        {
+          "id": "penetrators-6",
+          "name": "Taylor Blanc",
+          "county": "vice-dale-county",
+          "area": "Southside",
+          "where": "In the office of the gas station.",
+          "set": "Liberty City Penetrators",
+          "n": 6
+        },
+        {
+          "id": "penetrators-9",
+          "name": "Alexander Avain (Orange)",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "On the second floor of an apartment complex, under the couch outside room 16.",
+          "set": "Liberty City Penetrators",
+          "n": 9
+        },
+        {
+          "id": "penetrators-11",
+          "name": "Remy Herbert (Blue)",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "In the garage that has a home gym in it.",
+          "set": "Liberty City Penetrators",
+          "n": 11
+        },
+        {
+          "id": "penetrators-14",
+          "name": "Rion Yapa (Blue)",
+          "county": "vice-beach",
+          "area": "Penmarch Isle",
+          "where": "Round the back of the building, by the staff entrance.",
+          "set": "Liberty City Penetrators",
+          "n": 14
+        },
+        {
+          "id": "penetrators-15",
+          "name": "Rion Yapa (Orange)",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "By the pavilion at the water's edge.",
+          "set": "Liberty City Penetrators",
+          "n": 15
+        },
+        {
+          "id": "penetrators-16",
+          "name": "Lev Volkov (Bronze)",
+          "county": "vice-city",
+          "area": "La Perle",
+          "where": "Break into the third apartment on the second floor of the building.",
+          "set": "Liberty City Penetrators",
+          "n": 16
+        },
+        {
+          "id": "penetrators-17",
+          "name": "Lev Volkov (Silver)",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "Inside a garage.",
+          "set": "Liberty City Penetrators",
+          "n": 17
+        },
+        {
+          "id": "penetrators-18",
+          "name": "Lev Volkov (Gold)",
+          "county": "vice-beach",
+          "area": "Leaf Links",
+          "where": "On the basketball court.",
+          "set": "Liberty City Penetrators",
+          "n": 18
+        },
+        {
+          "id": "penetrators-19",
+          "name": "Demario Richardson (Bronze)",
+          "county": "vice-city",
+          "area": "Salton",
+          "where": "Break into the garage furthest to the right. The card is on a shelf.",
+          "set": "Liberty City Penetrators",
+          "n": 19
+        },
+        {
+          "id": "penetrators-20",
+          "name": "Demario Richardson (Silver)",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "On the roof of the Alpha Sports building.",
+          "set": "Liberty City Penetrators",
+          "n": 20
+        },
+        {
+          "id": "penetrators-22",
+          "name": "Noah Marcus (Bronze)",
+          "county": "vice-dale-county",
+          "area": "Vespucci Island",
+          "where": "On the pool table in a garage.",
+          "set": "Liberty City Penetrators",
+          "n": 22
+        },
+        {
+          "id": "penetrators-23",
+          "name": "Noah Marcus (Silver)",
+          "county": "vice-city",
+          "area": "Tequesta Retreat",
+          "where": "On a table inside the tent.",
+          "set": "Liberty City Penetrators",
+          "n": 23
         },
         {
           "id": "hearts-pricilla-pace",
@@ -4506,6 +5095,11 @@
           "label": "Hauk's own play (Dec 5)",
           "url": "",
           "note": "Primary: Christian Delgado (LC Swingers, white, no list number) at the Grassrivers Visitor Center, picked up with Diagnosis and the visitor-centre statue during the Find the Lost Drugs trip."
+        },
+        {
+          "label": "PowerPyx: Liberty City Swingers, Liberty City Penetrators, Liberty City Wrath (complete)",
+          "url": "https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/",
+          "note": "Read Dec 6, 2026: all three set pages published Dec 5, 00:01-00:03 UTC (modified 00:14), each with 24 cards, in-game numbers, colours and County > Area. Trusted. Swingers #2 Garth Buxton is only given in a phone box (yellow box, random loot) behind the Cellerica warehouse in Belville, so it is left out (actugaming's loose spot in Watson Bay is a single source). Colours: PowerPyx writes Navy Blue / Deep Red for Swingers; Hauk's in-game text for Duke King says Blue, so Red/Blue are used. Area labels mapped to ours: 'Breakwater County' = Breakwater Quarry (Mariana), Ambrosia = Kelly, Vespucci Island = Vice-Dale, Southside/Catalan Key/Gloriana Key = Vice-Dale, Port Vice City = Vice City (as PowerPyx files it), Penmarch Isle = Vice Beach, Swingers #1 has only 'Mariana County'. Kept old rows: swingers-duke-king (#12), swingers-christian-delgado (#5), penetrators-herbert-orange (#12), penetrators-marcus-gold (#24; PowerPyx says Mile Zero Air Station, Hauk's capture shows the tower island), wrath-pearson (#3), wrath-christian-yee (#8: PowerPyx files it under Ocean Beach, but Hauk picked it up from the bulletin board of the Hamlet 247 in Chapter 1, so Hamlet stays). With these, all 18 card sets are mapped."
         }
       ],
       "faq": [
@@ -4522,7 +5116,7 @@
           "a": "Yes. A pawn shop pays cash for them, and the card stays in your collection, so it still counts toward its set and the 100% checklist."
         }
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-06"
     },
     {
       "slug": "waink-locations",

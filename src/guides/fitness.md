@@ -8,7 +8,7 @@ summary: "What Strength, Cardio and Focus do and the quickest way to raise each,
 order: 6
 glow: lime
 spoilerFree: true
-updated: 2026-12-03
+updated: 2026-12-06
 image: /assets/img/full/act-gym.webp
 facts:
   - { k: Stats, v: "3", status: Reported }
@@ -17,7 +17,7 @@ facts:
   - { k: Fitness challenges, v: "10", status: Reported }
 tldr:
   - "**Three stats.** Strength raises maximum health, Cardio raises maximum stamina and Focus makes combat focus (L3 + R3) last longer. Jason and Lucia each have their own."
-  - "**Strength and Cardio come from working out.** Jason's house has weights from the first chapter. For Cardio, run, cycle or swim, or use the treadmills and bikes at a gym."
+  - "**Strength and Cardio come from working out.** Jason's house has weights from the first chapter, and a punching bag for Cardio once you hang it up. Out and about, run, cycle or swim, or use the treadmills and bikes at a gym."
   - "**Focus comes from calm, precise things:** shooting range challenges, golf, pool and fishing. The short beginner challenge at Rodgers Ranch can be repeated as often as you like."
   - "**Finish every workout** or the gains are lost, then have protein to recover sooner. Once a stat has gained all it can for now, rest and come back later."
   - "**Gyms cost a one-time fee** and are all in Vice City. Muscle Sands on Ocean Beach is free. Train as a pair and both of you get the session."
@@ -27,7 +27,7 @@ faq:
   - q: "How do you increase Strength in GTA 6?"
     a: "Work out on weight equipment. Jason's house has weights from Chapter 1, and every gym has more. Bench press, deadlifts, pull-ups and squats all count. Finish the workout, or the gains don't stick."
   - q: "How do you increase Cardio in GTA 6?"
-    a: "Treadmills and exercise bikes at a gym are the best way. Out in the world, running, cycling and swimming raise it too. Jason's house has no cardio equipment."
+    a: "Treadmills and exercise bikes at a gym are the best way. Before you can reach a gym, use the punching bag at Jason's house: it's in the shed under the house, and Jason hangs it up the first time you use it. Running, cycling and swimming raise Cardio too."
   - q: "How do you increase Focus in GTA 6?"
     a: "Play shooting range challenges, golf and pool, or go fishing. The quickest is the Market Range Beginner challenge at Rodgers Ranch in Port Gellhorn, Kelly County: buy the $5 Waiver Pass, play it, quit and start it again."
   - q: "Where do you check your stats in GTA 6?"
@@ -47,10 +47,13 @@ sources:
     note: "Published Nov 18, modified Nov 19, 2026, read Nov 26. Trusted. Three stats: Strength/Health (max health), Cardio/Stamina (max stamina), Focus (max combat focus time, L3+R3). Check in the Jason & Lucia menu (pick a character, scroll down); workout progress in the Fitness App. Finish a workout or gains are lost; protein afterwards speeds recovery (protein shake in your fridge, protein bar at fitness studios). Later you can work out with your partner at fitness studios: the other one finishes their workout automatically. Strength: weights on the terrace of your house in Chapter 1, or fitness studios (membership fee). Cardio: treadmills/bikes at fitness studios best, also running, cycling, swimming. Focus: shooting range challenges best (Rodgers Ranch & Shooting Range, Kelly County, NE edge of Port Gellhorn, $5 waiver pass, Market Range Beginner about 5 s, quit and repeat), golf, pool, fishing. Left out: headshots at the psychopath criminal profile rating raise Focus (criminal profile tiers aren't on the site)."
   - label: "GamesRadar: How to workout in GTA 6 to gain Strength and Cardio fast"
     url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/"
-    note: "Published Nov 20, 2026, read Nov 26. Trusted. Strength improves health, Cardio stamina; working out manages weight and builds muscle (appearance); check the Fitness app; gains stop until you rest, on-screen prompt; protein halves the wait; gym memberships later; Jason has equipment behind his house from the start (lower deck). Strength controls: hold both triggers to lift, release gradually, squeeze fully to repeat; stamina gauge top left, workout ends if it empties; tap X/A for the last reps when prompted; kettlebell swings: let it drop, swing again at the back of the arc. Cardio: running or swimming, notification when maxed. Left out: the punching bag under the house (PowerPyx's gym page says Jason's house has no cardio equipment)."
+    note: "Published Nov 20, 2026, read Nov 26. Trusted. Strength improves health, Cardio stamina; working out manages weight and builds muscle (appearance); check the Fitness app; gains stop until you rest, on-screen prompt; protein halves the wait; gym memberships later; Jason has equipment behind his house from the start (lower deck). Strength controls: hold both triggers to lift, release gradually, squeeze fully to repeat; stamina gauge top left, workout ends if it empties; tap X/A for the last reps when prompted; kettlebell swings: let it drop, swing again at the back of the arc. Cardio: running or swimming, notification when maxed. Punching bag under the house: held back Nov 26 (PowerPyx's gym page says the house has no cardio equipment), added Dec 6 once GTABase and Shacknews described the same bag and a visitor comment confirmed it (PowerPyx's line reads as the house before the bag is hung)."
   - label: "PowerPyx: GTA 6 All Gym Locations (Fitness Centers)"
     url: "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/"
     note: "Published Nov 20, modified Nov 20 16:19 UTC, read Nov 26. Trusted. 9 gyms in Vice City with one-time fees (names and prices in shops.json); pay once, use as often as you like; blue dumbbell icon once the map is uncovered; Map > Activities > Fitness > Gyms; Jason's house has basic equipment but no cardio equipment. Areas from Magic Game World + GamesHorizon, which agree on all nine."
+  - label: "GTABase: How to work out + All activities in Jason's house; Shacknews: How to work out"
+    url: "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6"
+    note: "Read Dec 6, 2026 (GTABase Nov 19, Shacknews Nov 18). Two independent sources next to GamesRadar: a boxing/heavy bag in the shed below Jason's house (GTABase: through the white door downstairs), interact and Jason hangs it up under the house, boxing counts as Cardio; Shacknews calls it the fastest early cardio option. GTABase lists it with the house renovations. A visitor comment (Dec 5) said the same. Left out: whether it trains Strength too."
   - label: "Our own pages"
     url: "/guides/challenges/#fitness"
     note: "Fitness challenges from challenges.json; Personal Best trophy (trophies.json, PowerPyx trophy guide); Making Gainz at Ajax Gym and the no-public-together rule until VCIA Takedown (mission 69, route); shooting ranges (racesRanges.json: each finished or quit challenge raises Focus, $5 Waiver Pass); fishing raises Focus (fishing guide); alien rescue (mysteries) and The Final Flush (side contacts) raise max stats for good."
@@ -89,7 +92,9 @@ Walk up to a machine or a set of weights and follow the prompt. A few rules appl
 
 <h2 id="home">Training at home</h2>
 
-Jason's house has **weights** outside, behind the house, from the first chapter, free to use whenever you like. That covers Strength. There's no cardio equipment at home, so for Cardio go for a run, a bike ride or a swim, or use a gym.
+Jason's house has **weights** outside, behind the house, from the first chapter, free to use whenever you like. That covers Strength.
+
+For **Cardio**, there's a **punching bag** stored in the shed under the house. Pick it up and Jason hangs it beneath the house; after that, a round of boxing on it is a Cardio workout, and the quickest one you have before the gyms open. The rest of the time, go for a run, a bike ride or a swim.
 
 <h2 id="cardio">Cardio out in the world</h2>
 
