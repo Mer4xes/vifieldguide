@@ -5,7 +5,7 @@ protagonist: jason
 region: leonida-keys
 giver: Lucia
 difficulty: 1
-summary: A quiet afternoon with Cal. Buy beer, go fishing by boat and grill the catch. Read the warning first, because Chapter 1's point of no return is right here.
+summary: A quiet afternoon with Cal. Buy beer, go fishing by boat and grill the catch. Read the warning first, because Chapter 1's point of no return comes right after it.
 updated: 2026-11-18
 prep:
   - "**Make a manual save** in a slot of its own and never overwrite it. It is your only way back to Chapter 1 free roam."
@@ -31,7 +31,7 @@ sources:
 
 Lucia phones Jason after [Don Gone](/walkthrough/don-gone/), and the mission starts when you get home to her. The mission itself is easy. What comes after it is the reason to slow down.
 
-> **Watch out:** Do the checklist above **before** you head home to Lucia: free roam in Chapter 1 ends with this mission.
+> **Watch out:** Free roam carries on after this mission. It ends when you talk to Lucia on the beach to start Tourist Trap, so finish the checklist above before that.
 
 ## Pick up beer
 
