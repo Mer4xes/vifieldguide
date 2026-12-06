@@ -21,7 +21,7 @@ sources:
 
 A short one, played as Jason. You met Tyrone in [Dealer's Choice](/walkthrough/dealers-choice/), where he hands over the product for Dre'Quan's deal. Now Jason goes back on his own to ask for more work.
 
-> **Note:** Some guides fold this into the start of Here, Kitty Kitty rather than listing it as a mission of its own.
+> **Note:** This is sometimes counted as the start of Here, Kitty Kitty rather than a mission of its own.
 
 ## Go see Tyrone
 

@@ -22,7 +22,7 @@ faq:
   - q: "How many meditation spots are in GTA 6?"
     a: "18. The Positive Mental Attitude trophy needs all of them, while the 100% checklist only asks for 15."
   - q: "How do cheats work in GTA 6?"
-    a: "Cheats unlock by doing things in the world, for example 50 stunt jumps for unlimited nitrous or 100 workouts for body armor. Two guides say using cheats blocks trophies, so save before you try one."
+    a: "Cheats unlock by doing things in the world, for example 50 stunt jumps for unlimited nitrous or 100 workouts for body armor. Using a cheat can block trophies, so save before you try one."
   - q: "How many gangs are there to rob in GTA 6?"
     a: "Nine. Pest Control needs one illegal operation from each gang, and the 100% checklist wants 39 gang operations in total."
   - q: "How many drone races are in GTA 6?"
@@ -183,7 +183,7 @@ Lures, controls, Bret's hunts and every related challenge are in [fishing, hunti
 
 <h2 id="cheats">Cheats and trophies</h2>
 
-Cheats in GTA 6 are earned in the world, not typed in from the start. Two guides say that using a cheat blocks trophies, though they disagree on the details. Make a manual save before you switch one on.
+Cheats in GTA 6 are earned in the world, not typed in from the start. Using a cheat can block trophies, so make a manual save before you switch one on.
 
 The full list of all 61, with what unlocks each one and the codes we know, is on the [cheats page](/guides/cheats/).
 

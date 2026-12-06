@@ -49,7 +49,7 @@ You can also fix up Jason's house, which Lucia notices when she gets there. The 
 
 > **Tip:** Do all five errands before the pickup and the relationship starts at three of four hearts. You can check it in the Jason and Lucia menu.
 
-> **Watch out:** Buy the necklace. Both guides we checked say it comes back later, in Chapter 2.
+> **Watch out:** Buy the necklace. It comes back later, in Chapter 2.
 
 ## Wait for the call
 

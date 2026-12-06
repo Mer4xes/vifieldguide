@@ -31,7 +31,7 @@ sources:
 
 The second mission of Chapter 3, played as Jason. It starts back at the Jack of Hearts club in Crosstown. Short, with one choice that only changes how the deal plays out.
 
-> **Note:** Whether the Pure route pays $1,500 is still unclear: the walkthroughs we checked contradict themselves on it. We'll add the amount once it's confirmed.
+> **Note:** The Pure route's payout isn't listed here yet.
 
 ## Up to the studio
 

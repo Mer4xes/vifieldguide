@@ -31,7 +31,7 @@ sources:
 
 Lucia phones Jason after [Don Gone](/walkthrough/don-gone/), and the mission starts when you get home to her. The mission itself is easy. What comes after it is the reason to slow down.
 
-> **Watch out:** The guides we checked disagree on exactly when free roam closes: as soon as this mission starts, or right after it ends. Either way, do the checklist above **before** you head home to Lucia.
+> **Watch out:** Do the checklist above **before** you head home to Lucia: free roam in Chapter 1 ends with this mission.
 
 ## Pick up beer
 

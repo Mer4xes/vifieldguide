@@ -724,14 +724,14 @@
   {
    "id": "unsure",
    "n": "Not settled yet",
-   "lede": "Guides disagree on what unlocks this one, so we leave it open until it is checked.",
+   "lede": "What unlocks this one isn't settled yet, so it stays open here.",
    "items": [
     {
      "id": "cycle-weather",
      "name": "Cycle Weather",
      "does": "Changes the weather.",
      "type": "world",
-     "unlock": "Not settled yet: guides disagree on what unlocks it.",
+     "unlock": "Not settled yet.",
      "code": [
       "D",
       "R",

@@ -45,7 +45,7 @@ Backstage, Jason gets a choice.
 
 ## The safe
 
-Open the safe in the office. Story safes show you the code, and both guides we checked report it as **2008**.
+Open the safe in the office. Story safes show you the code; this one is **2008**.
 
 ## Shoot your way out
 

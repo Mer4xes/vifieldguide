@@ -155,7 +155,7 @@ Rockstar says the preload needs up to 212 GB, depending on your console. Free th
 
 ## Updates before launch
 
-Preloaded copies have already received two updates, according to press reports based on console update trackers. Rockstar has not published patch notes for either of them, and it has not said whether a separate day one patch is coming.
+Preloaded copies have already received two updates. Rockstar has not published patch notes for either of them, and it has not said whether a separate day one patch is coming.
 
 - **November 13:** version 1.002, roughly 1 GB on PS5.
 - **From November 16:** version 1.002.001, roughly 600 MB on PS5 and 1.6 GB on Xbox Series X|S. On PS5 it went out in waves and had reached everyone by the morning of November 17, US time.

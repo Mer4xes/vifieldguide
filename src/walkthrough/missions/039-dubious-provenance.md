@@ -95,4 +95,3 @@ Halifax hits Jason with pepper spray, and the game switches to Lucia as he runs 
 
 Search the storage container for about $2,500 in cash and jewellery. A '32 Hustler is parked in there too: keep it or sell it. You also get to decide whether to shoot Halifax or let him go.
 
-> **Note:** Neither guide we checked reports any later effect from shooting or sparing him.

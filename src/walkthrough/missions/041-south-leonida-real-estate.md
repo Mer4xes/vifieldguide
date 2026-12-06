@@ -19,7 +19,7 @@ sources:
 
 Opens after [Mami Knows Best](/walkthrough/mami-knows-best/), once Mia messages Lucia. Head to Mia's office as Lucia to start. Expect a tail, some driving and one proper gunfight at the end.
 
-> **Note:** The mission guides we checked don't agree on where this sits in the chapter. Some put it right after Mami Knows Best, others near the end of Chapter 3. Start it once Mia's message comes in.
+> **Note:** When this one turns up in the chapter can vary. Start it once Mia's message comes in.
 
 ## The house viewing
 
