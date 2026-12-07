@@ -92,11 +92,6 @@
        "track": "col:magazines-books-comics:body-copy"
       },
       {
-       "k": "house-repairs",
-       "tag": "side",
-       "t": "**Fix up Jason's house.** The four repairs are open from your first free roam and cost nothing, but all four take most of an in-game day. Do them before Feng Shui: Cal has a line about the bedroom wall, and Lucia notices the house in Coming Home. While you're under the house, hang the punching bag from the shed: it's your [Cardio workout](/guides/fitness/#home) until the gyms open."
-      },
-      {
        "c": "sports:basketball-streak",
        "n": "Do it the day you move into Jason's house: the hoop at the bottom of his stairs is right there, so stand still and keep shooting. Save first.",
        "near": [
@@ -110,22 +105,6 @@
       {
        "c": "sports:basketball-rookie",
        "n": "Key Lento has nine hoops. Score at Jason's and any two others on the same day; each one also counts toward the 90 hoops for 100%. [Key Lento hoops](/collectibles/basketball-hoops/)."
-      },
-      {
-       "k": "read-rx",
-       "tag": "collect",
-       "t": "**RX Men:** on the magazine rack in the 247 store in Key Lento.",
-       "track": "col:magazines-books-comics:rx-men"
-      },
-      {
-       "k": "pool-rusty",
-       "tag": "collect",
-       "t": "**Pool at The Rusty Anchor,** Key Lento: the bar from the story has a regular opponent too. If nobody's there, come back later. [All seven opponents](/guides/races-and-ranges/#pool).",
-       "near": [
-        "collectible-cards:futbol-juarez",
-        "collectible-cards:nine-aimie",
-        "discovered-styles:square-goatee"
-       ]
       },
       {
        "c": "vehicle:vehicle-discovery",
@@ -165,8 +144,16 @@
         "cocaine-flamingos:kl-decorated-house",
         "cocaine-flamingos:kl-rocks",
         "waink-locations:curiosity-plunge",
-        "magazines-books-comics:dicked-down-kl"
+        "magazines-books-comics:dicked-down-kl",
+        "collectible-cards:penetrators-herbert-orange",
+        "basketball-hoops:kl-surfside-court"
        ]
+      },
+      {
+       "k": "read-rx",
+       "tag": "collect",
+       "t": "**RX Men:** on the magazine rack in the 247 store in Key Lento.",
+       "track": "col:magazines-books-comics:rx-men"
       },
       {
        "c": "criminal:mugging"
@@ -208,7 +195,18 @@
        ]
       },
       {
-       "m": 7
+       "m": 7,
+       "near": [
+        "collectible-cards:nine-aimie",
+        "collectible-cards:futbol-juarez",
+        "discovered-styles:square-goatee",
+        "cocaine-flamingos:kl-hydrant"
+       ]
+      },
+      {
+       "k": "pool-rusty",
+       "tag": "collect",
+       "t": "**Pool at The Rusty Anchor,** Key Lento: the bar from the story has a regular opponent too. If nobody's there, come back later. [All seven opponents](/guides/races-and-ranges/#pool)."
       },
       {
        "k": "shirley-rum",
@@ -220,16 +218,11 @@
       },
       {
        "m": 8,
-       "n": "Aim at the bikers, not Arnold's car: hitting the car can kill him.",
-       "near": [
-        "collectible-cards:penetrators-herbert-orange",
-        "basketball-hoops:kl-surfside-court"
-       ]
+       "n": "Aim at the bikers, not Arnold's car: hitting the car can kill him."
       },
       {
        "m": 9,
        "near": [
-        "collectible-cards:panic-3",
         "underwater-discoveries:ocio"
        ]
       },
@@ -238,8 +231,6 @@
        "tag": "side",
        "t": "**Start Kenton's dives.** After Island Dreams he calls, usually soon after and sometimes not until the next in-game day, then shows up under a green KR icon in Key Lento. All seven of his treasure sets are in Mariana County, so this is the time to dive. Three open first; also pick up the last of the ten doubloons at Nuestra Señora del Ocio, the Island Dreams wreck; clear them and he calls you to check in at his shop, and the next three sites follow soon after. The seventh waits until his Chapter 3 job. Tip: hold on to the treasure and any meteorites and sell them to Kenton when he's back later in the story, since cash beyond what Family Savings carries over is lost at the end of Chapter 1. [The sets and their pieces](/guides/side-contacts/#kenton-treasure). He drops off the map after Chapter 1 and returns later.",
        "near": [
-        "collectible-cards:panic-3",
-        "underwater-discoveries:ocio",
         "underwater-discoveries:noche",
         "underwater-discoveries:etica-laxa",
         "underwater-discoveries:sailboat",
@@ -263,14 +254,14 @@
        "t": "**Start the three games on the home TV:** Tenebrae Lux, Street Trash III and Time Jackers Rewind. The console only comes into play when Cal comes over in Feng Shui, where you play the first two; start Time Jackers Rewind on the same TV afterwards. Starting each one counts, and the console is out of reach in Chapter 2."
       },
       {
+       "k": "house-repairs",
+       "tag": "side",
+       "t": "**Fix up Jason's house.** The four repairs are open from your first free roam and cost nothing, but all four take most of an in-game day. We did them the day after Feng Shui, before the errands: Cal has a line about the bedroom wall, and Lucia notices the house in Coming Home. While you're under the house, hang the punching bag from the shed: it's your [Cardio workout](/guides/fitness/#home) until the gyms open."
+      },
+      {
        "k": "ch1-errands",
        "tag": "side",
        "t": "**Optional errands before Coming Home:** Pick up Groceries and Buy Flowers near The Wonder Whale, Buy Lucia a Necklace and Get The Chop near the Key Lento Pay 'n' Spray, and Get Lucia's Clothes at Andy's shop past the 247 in north Key Lento. Get Lucia's Clothes has an hourglass on the map: it's time-limited, and Andy is at the shop at night too. Lucia's call only comes the next day, so the errand day is free for anything else in Key Lento."
-      },
-      {
-       "k": "shirley-scooter",
-       "tag": "limited",
-       "t": "**Steal the Scooter.** Optional, and only exists in Chapter 1. It doesn't open straight after Get Shirley's Rum: Shirley gets back in touch later. In our game it opened the day after Buck Me."
       }
      ]
     },
@@ -295,24 +286,47 @@
      "h": "Part B: missions 11 to 19",
      "items": [
       {
-       "m": 11,
+       "m": 11
+      },
+      {
+       "k": "kenton-east",
+       "tag": "side",
+       "t": "**Kenton's next sets, east of Key Lento.** After the check-in at his shop the next three sites follow, and the wrecks out east make one long boat day: most have a meteorite lying in or beside them, and Burg Facility 5 has two. Keep the treasure and meteorites for Kenton. [The sets](/guides/side-contacts/#kenton-treasure).",
        "near": [
-        "collectible-cards:nine-aimie",
-        "collectible-cards:futbol-juarez",
-        "discovered-styles:square-goatee"
+        "underwater-discoveries:yacht",
+        "underwater-discoveries:fighter-plane",
+        "underwater-discoveries:sailing-ship",
+        "underwater-discoveries:freighter",
+        "underwater-discoveries:fishing-boat",
+        "underwater-discoveries:old-shipwreck",
+        "underwater-discoveries:passenger-jet",
+        "underwater-discoveries:burg-5",
+        "underwater-discoveries:submarine",
+        "underwater-discoveries:helicopter",
+        "underwater-discoveries:lujuriosa",
+        "underwater-discoveries:cinco-torres",
+        "underwater-discoveries:santa-sierra",
+        "meteorites:yacht",
+        "meteorites:fighter-plane",
+        "meteorites:sailing-ship",
+        "meteorites:freighter",
+        "meteorites:fishing-boat",
+        "meteorites:old-shipwreck",
+        "meteorites:passenger-jet",
+        "meteorites:burg-5",
+        "meteorites:burg-5-outside",
+        "meteorites:submarine",
+        "meteorites:helicopter"
        ]
-      },
-      {
-       "k": "cal-fishing",
-       "tag": "collect",
-       "t": "**Cal's fishing challenge.** It's on the map after Coming Home: Cal's spot is north of Key Lento in the Shoeless Keys, a long boat ride from home, so it can wait until you're out that way. Land a stoplight parrotfish over 2 lbs for Baited My Tackle and a Focus boost. [Cal's challenge](/guides/side-contacts/#cal)."
-      },
-      {
-       "c": "survival:angler"
       },
       {
        "m": 12,
        "n": "Lucia calls about it while you're out, and if the day runs out she texts that it has to be done tomorrow, so do it before a long trip. Her call can also come later in the day, so Clean Up After Donnie can go first."
+      },
+      {
+       "k": "shirley-scooter",
+       "tag": "limited",
+       "t": "**Steal the Scooter.** Optional, and only exists in Chapter 1. It doesn't open straight after Get Shirley's Rum: Shirley gets back in touch later. In our game it opened the day after Buck Me."
       },
       {
        "m": 13,
@@ -338,8 +352,6 @@
        "t": "**Find the Lost Drugs.** Optional, Jason. Cal texts a while after you've dropped the first package at Donnie's trailer: four search zones in the Mariana County swamps, then drop the packages at Donnie's trailer. In the Burned Houses zone, shoot the Cocaine Flamingo where the boat crew turns up. The Grassrivers Visitor Center is on the way, with a card on the roof and one by the lockers. [Step by step](/guides/optional-jobs/#lost-drugs).",
        "near": [
         "cocaine-flamingos:grassrivers-burned-houses",
-        "collectible-cards:delights-thelma",
-        "waink-locations:landmark-badger",
         "collectible-cards:hearts-10",
         "collectible-cards:ed-9",
         "collectible-cards:swingers-christian-delgado",
@@ -372,6 +384,17 @@
        "tag": "note",
        "t": "**The first meditation.** At the end of Down to Earth, Lucia asks on the balcony whether you want to meditate; say yes and it happens down on the jetty. It's optional and isn't needed for Positive Mental Attitude: skip it and Learn to Meditate Together comes up in Chapter 2 instead, which opens the other spots.",
        "track": "col:meditation-spots:jasons-house"
+      },
+      {
+       "k": "cal-fishing",
+       "tag": "collect",
+       "t": "**Cal's fishing challenge.** It's on the map after Coming Home: Cal's spot is north of Key Lento in the Shoeless Keys, a long boat ride from home, so we took it after Down to Earth, with the Underwater Hotel on the way. Land a stoplight parrotfish over 2 lbs for Baited My Tackle and a Focus boost. [Cal's challenge](/guides/side-contacts/#cal).",
+       "near": [
+        "underwater-discoveries:underwater-hotel"
+       ]
+      },
+      {
+       "c": "survival:angler"
       },
       {
        "k": "kirk-effigies",
@@ -420,24 +443,7 @@
       {
        "k": "ring-the-bell",
        "tag": "limited",
-       "t": "**Ring the Bell!** Optional, Jason. On the drive to the marina for Swamped, Cal texts that he's going to The Rusty Anchor: go there before you meet Brian, drink with him, choose Give Ride Home and help him up his stairs. It unlocks the White Rusty Anchor T-Shirt and Cap for sale at the bar; once Swamped starts, both are gone for good. [Step by step](/guides/optional-jobs/#ring-the-bell).",
-       "near": [
-        "collectible-cards:futbol-juarez",
-        "collectible-cards:nine-aimie",
-        "discovered-styles:square-goatee",
-        "cocaine-flamingos:kl-hydrant"
-       ]
-      },
-      {
-       "k": "cal-fishing-2",
-       "tag": "side",
-       "t": "**Cal's second fishing round.** After Day Release, buy the lure Cal asks for (Buy Fishing Lure), then catch an Atlantic spadefish heavier than 2.7 kg (about 6 lbs) at his spot in the Leonida Straits, and send Cal a photo of it. [Cal's challenge](/guides/side-contacts/#cal)."
-      },
-      {
-       "k": "kirk",
-       "tag": "side",
-       "t": "**Help Kirk Find Mr. Mangrove.** Kirk's last job can come up as soon as Day Release is done. Meet him at Cottonmouth Lake at night; you get the Mister Mangrove Laird 350 in the helicopter, and one ending pays $10,000, so spend it before Tourist Trap. Finishing it completes his strand for Strangers & Freaks. [Kirk's strand](/guides/side-contacts/#kirk).",
-       "track": "sf:kirk"
+       "t": "**Ring the Bell!** Optional, Jason. On the drive to the marina for Swamped, Cal texts that he's going to The Rusty Anchor: go there before you meet Brian, drink with him, choose Give Ride Home and help him up his stairs. It unlocks the White Rusty Anchor T-Shirt and Cap for sale at the bar; once Swamped starts, both are gone for good. [Step by step](/guides/optional-jobs/#ring-the-bell)."
       },
       {
        "k": "donnie-sell",
@@ -451,6 +457,17 @@
        "k": "donnie-drugs",
        "tag": "limited",
        "t": "**Donnie's Lost Drugs.** Optional, Jason, after Swamped. Take a boat out to the pink search area off Corsair Key, dive to Donnie's sunken boat and bring the bag to Brian's lockup for $1,200. **Chapter 1 only:** once Tourist Trap starts, the job is gone. [Step by step](/guides/optional-jobs/#donnie-drugs)."
+      },
+      {
+       "k": "cal-fishing-2",
+       "tag": "side",
+       "t": "**Cal's second fishing round.** After Day Release, buy the lure Cal asks for (Buy Fishing Lure), then catch an Atlantic spadefish heavier than 2.7 kg (about 6 lbs) at his spot in the Leonida Straits, and send Cal a photo of it. [Cal's challenge](/guides/side-contacts/#cal)."
+      },
+      {
+       "k": "kirk",
+       "tag": "side",
+       "t": "**Help Kirk Find Mr. Mangrove.** Kirk's last job can come up as soon as Day Release is done. Meet him at Cottonmouth Lake at night; you get the Mister Mangrove Laird 350 in the helicopter, and one ending pays $10,000, so spend it before Tourist Trap. Finishing it completes his strand for Strangers & Freaks. [Kirk's strand](/guides/side-contacts/#kirk).",
+       "track": "sf:kirk"
       },
       {
        "m": 18
