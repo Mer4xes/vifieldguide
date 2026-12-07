@@ -297,6 +297,11 @@
        ]
       },
       {
+       "k": "kirk-ape",
+       "tag": "side",
+       "t": "**Search for the Skunk Ape (Kirk).** His flyers turn up after Clean Up After Donnie: outside the Ammu-Nation from Gear Up and on the notice board by the café at Kenton's marina. Night only, $1,000. [Kirk's strand](/guides/side-contacts/#kirk)."
+      },
+      {
        "m": 14,
        "n": "The book in Brian's office can be picked up before you board the seaplane with Lucia.",
        "near": [
@@ -308,6 +313,11 @@
        "tag": "note",
        "t": "**The first meditation.** At the end of Down to Earth, Lucia asks on the balcony whether you want to meditate; say yes and it happens down on the jetty. It's optional and isn't needed for Positive Mental Attitude: skip it and Learn to Meditate Together comes up in Chapter 2 instead, which opens the other spots.",
        "track": "col:meditation-spots:jasons-house"
+      },
+      {
+       "k": "kirk-effigies",
+       "tag": "side",
+       "t": "**Search for Tree Effigies (Kirk).** He texts after Down to Earth. Three effigies in the swamp, any time of day. [Kirk's strand](/guides/side-contacts/#kirk)."
       },
       {
        "m": 15
@@ -341,6 +351,12 @@
        "t": "**Cal's second fishing round.** After Day Release, buy the lure Cal asks for (Buy Fishing Lure), then catch an Atlantic spadefish heavier than 2.7 kg (about 6 lbs) at his spot in the Leonida Straits, and send Cal a photo of it. [Cal's challenge](/guides/side-contacts/#cal)."
       },
       {
+       "k": "kirk",
+       "tag": "side",
+       "t": "**Help Kirk Find Mr. Mangrove.** Kirk's last job can come up as soon as Day Release is done. Meet him at Cottonmouth Lake at night; you get the Mister Mangrove Laird 350 in the helicopter, and one ending pays $10,000, so spend it before Tourist Trap. Finishing it completes his strand for Strangers & Freaks. [Kirk's strand](/guides/side-contacts/#kirk).",
+       "track": "sf:kirk"
+      },
+      {
        "k": "donnie-sell",
        "tag": "limited",
        "t": "**Sell your narcotics at Donnie's drop** behind his trailer in Key Lento before Swamped. It pays more than Brian's lockup and stops buying once Swamped is over. [Fences](/guides/fences/)."
@@ -369,7 +385,15 @@
       {
        "k": "donnie-stash",
        "tag": "side",
-       "t": "**Donnie's stash.** The photo on the back of his flight schedule points to a hangar in Southwind, across from Mile Zero Air Station. The bag is in the loft at the back; fence it for cash. [Where to look](/walkthrough/don-gone/#step-6)."
+       "t": "**Donnie's stash.** The photo on the back of his flight schedule points to a hangar in Southwind, across from Mile Zero Air Station. The bag is in the loft at the back; fence it for cash. Burg Facilities 1 and 4 and the Riquezas Keys are a short boat ride from here: the Burg 1 safe code is 80085. [Where to look](/walkthrough/don-gone/#step-6).",
+       "near": [
+        "underwater-discoveries:burg-4",
+        "underwater-discoveries:burg-1",
+        "cocaine-flamingos:riquezas-radome",
+        "collectible-cards:penetrators-marcus-gold",
+        "waink-locations:landmark-10",
+        "collectible-cards:hooker-beverly-gold"
+       ]
       },
       {
        "c": "combat:melee-combat"
@@ -1880,12 +1904,6 @@
        "tag": "side",
        "track": "sf:freddie",
        "t": "**Retest Freddie's Defenses (Freddie):** two visits to his compound on Lake Leonida (tunnel first, water tower second). $10,000, switches on hurricane weather, counts toward Strangers & Freaks. [Freddie](/guides/side-contacts/#freddie)."
-      },
-      {
-       "k": "kirk",
-       "tag": "side",
-       "t": "**Kirk:** Search for the Skunk Ape, Search for Tree Effigies, Help Kirk Find Mr. Mangrove (can come up after Day Release). The first and last are at night; the effigies work any time of day. [Kirk's strand](/guides/side-contacts/#kirk).",
-       "track": "sf:kirk"
       },
       {
        "k": "t-master",

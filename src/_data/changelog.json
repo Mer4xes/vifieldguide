@@ -10,6 +10,13 @@
   },
   "entries": [
     {
+      "date": "2026-12-07",
+      "kind": "route",
+      "title": "Chapter 1 of the 100% route follows a full playthrough",
+      "text": "Kirk's three Skunk Ape jobs now sit in Chapter 1 where they turn up, and the Burg facilities and Riquezas Keys are listed as a stop near Donnie's stash in Southwind. Together with the earlier fixes, Chapter 1 now runs in the order we played it.",
+      "url": "/guides/100-percent-route/#chapter-1"
+    },
+    {
       "date": "2026-12-06",
       "kind": "collectibles",
       "title": "Every card set mapped",
@@ -23,7 +30,13 @@
       "text": "Under a mission or a Limited row, the \"While you're here\" collectibles can now be moved to free roam on their own, so you can keep going with the story and pick them up later. The moved list says where it came from, and Back to puts it in its place again.",
       "url": "/guides/100-percent-route/"
     },
-    {"date": "2026-12-05", "kind": "route", "title": "Photos right in the 100% route", "text": "Collectibles on the route that have our own in-game photos now show a small camera button. Tap it to see the map, the spot and a close-up without leaving the route; the photos only load when you ask for them.", "url": "/guides/100-percent-route/"},
+    {
+      "date": "2026-12-05",
+      "kind": "route",
+      "title": "Photos right in the 100% route",
+      "text": "Collectibles on the route that have our own in-game photos now show a small camera button. Tap it to see the map, the spot and a close-up without leaving the route; the photos only load when you ask for them.",
+      "url": "/guides/100-percent-route/"
+    },
     {
       "date": "2026-12-05",
       "kind": "route",
