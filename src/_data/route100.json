@@ -59,7 +59,11 @@
        "m": 1
       },
       {
-       "m": 2
+       "m": 2,
+       "near": [
+        "magazines-books-comics:passion-bc-kl",
+        "basketball-hoops:kl-bend"
+       ]
       },
       {
        "k": "read-ashes",
@@ -137,10 +141,23 @@
        "n": "Keep going after this: the checklist wants 100 animals."
       },
       {
-       "m": 3
+       "m": 3,
+       "near": [
+        "basketball-hoops:kl-dolphin",
+        "basketball-hoops:kl-dolphin-book-swap",
+        "magazines-books-comics:swap-2",
+        "basketball-hoops:kl-waterfront-court",
+        "collectible-cards:narcos-kasey",
+        "collectible-cards:manatees-macklerath-silver",
+        "collectible-cards:panic-3"
+       ]
       },
       {
-       "m": 4
+       "m": 4,
+       "near": [
+        "waink-locations:sculpture-plaque",
+        "basketball-hoops:kl-red-lotus"
+       ]
       },
       {
        "m": 5,
@@ -148,7 +165,9 @@
         "waink-locations:sculpture-whale",
         "collectible-cards:ratface-27",
         "cocaine-flamingos:kl-decorated-house",
-        "cocaine-flamingos:kl-rocks"
+        "cocaine-flamingos:kl-rocks",
+        "waink-locations:curiosity-plunge",
+        "magazines-books-comics:dicked-down-kl"
        ]
       },
       {
@@ -159,7 +178,35 @@
        "near": [
         "waink-locations:sculpture-7",
         "cocaine-flamingos:corsair-swamp",
-        "collectible-cards:ed-13"
+        "collectible-cards:ed-13",
+        "collectible-cards:ed-rightwing-bronze",
+        "basketball-hoops:kl-north",
+        "discovered-styles:red-braided-top-knot",
+        "collectible-cards:swingers-duke-king",
+        "collectible-cards:wrath-christian-yee",
+        "magazines-books-comics:bombazo-hamlet",
+        "magazines-books-comics:special-friends-hamlet",
+        "collectible-cards:corkers-6",
+        "collectible-cards:penetrators-8",
+        "cocaine-flamingos:hamlet-bmx-yard",
+        "collectible-cards:ratface-12",
+        "magazines-books-comics:law-litigation",
+        "collectible-cards:delights-2",
+        "cocaine-flamingos:hamlet-l-house",
+        "basketball-hoops:hamlet-courtyard",
+        "collectible-cards:wrestling-1",
+        "discovered-styles:backyard-wrestling-belt",
+        "discovered-styles:lucia-buzz-cut",
+        "collectible-cards:ed-26",
+        "collectible-cards:rightwing-19",
+        "collectible-cards:corkers-5",
+        "collectible-cards:ed-32",
+        "collectible-cards:narcos-10",
+        "discovered-styles:gothic-garnet",
+        "cocaine-flamingos:hamlet-green-house",
+        "collectible-cards:wrestling-11-alt",
+        "collectible-cards:ratface-3",
+        "waink-locations:landmark-15"
        ]
       },
       {
@@ -178,7 +225,14 @@
        "n": "Aim at the bikers, not Arnold's car: hitting the car can kill him.",
        "near": [
         "collectible-cards:penetrators-herbert-orange",
-        "basketball-hoops:kl-surfside-court"
+        "basketball-hoops:kl-surfside-court",
+        "collectible-cards:ed-femi-bronze",
+        "waink-locations:landmark-9",
+        "waink-locations:curiosity-23",
+        "cocaine-flamingos:abismo-bridge-shore",
+        "collectible-cards:flamingos-8",
+        "discovered-styles:pop-star",
+        "collectible-cards:immigrantasma-abismo"
        ]
       },
       {
@@ -273,7 +327,12 @@
        "m": 13,
        "near": [
         "waink-locations:landmark-badger",
-        "collectible-cards:delights-thelma"
+        "collectible-cards:delights-thelma",
+        "waink-locations:curiosity-christmas",
+        "discovered-styles:sunset-blush",
+        "collectible-cards:wrath-pearson",
+        "magazines-books-comics:trigger-happy",
+        "collectible-cards:ratface-swallow-blue"
        ],
        "n": "Ends at Donnie's trailer. On the way there Brian texts you to meet him at the marina: that's Down to Earth, so the rest can wait."
       },
@@ -293,7 +352,14 @@
         "collectible-cards:hearts-10",
         "collectible-cards:ed-9",
         "collectible-cards:swingers-christian-delgado",
-        "waink-locations:sculpture-4"
+        "waink-locations:sculpture-4",
+        "waink-locations:curiosity-32",
+        "collectible-cards:pounders-19",
+        "waink-locations:curiosity-6",
+        "waink-locations:curiosity-24",
+        "waink-locations:curiosity-16",
+        "collectible-cards:manatees-14",
+        "magazines-books-comics:foiled-grassrivers"
        ]
       },
       {
@@ -305,7 +371,9 @@
        "m": 14,
        "n": "The book in Brian's office can be picked up before you board the seaplane with Lucia.",
        "near": [
-        "magazines-books-comics:cowboys-prayer-kl"
+        "magazines-books-comics:cowboys-prayer-kl",
+        "basketball-hoops:kl-sunset",
+        "collectible-cards:flamingos-2"
        ]
       },
       {
@@ -320,7 +388,22 @@
        "t": "**Search for Tree Effigies (Kirk).** He texts after Down to Earth. Three effigies in the swamp, any time of day. [Kirk's strand](/guides/side-contacts/#kirk)."
       },
       {
-       "m": 15
+       "m": 15,
+       "near": [
+        "collectible-cards:pounders-goldbart-silver",
+        "magazines-books-comics:orca-southwind",
+        "magazines-books-comics:remote-strike-southwind",
+        "basketball-hoops:mar-blue-beach-house",
+        "basketball-hoops:mar-yellow-beach-house",
+        "cocaine-flamingos:goose-key-shed",
+        "cocaine-flamingos:goose-key-pool",
+        "waink-locations:curiosity-25",
+        "collectible-cards:hearts-pricilla-pace",
+        "discovered-styles:freedom-raft",
+        "waink-locations:curiosity-8",
+        "waink-locations:curiosity-30",
+        "cocaine-flamingos:permit-keys-beach-party"
+       ]
       },
       {
        "m": 16
@@ -342,7 +425,8 @@
        "near": [
         "collectible-cards:futbol-juarez",
         "collectible-cards:nine-aimie",
-        "discovered-styles:square-goatee"
+        "discovered-styles:square-goatee",
+        "cocaine-flamingos:kl-hydrant"
        ]
       },
       {
