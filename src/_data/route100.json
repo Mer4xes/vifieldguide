@@ -59,11 +59,7 @@
        "m": 1
       },
       {
-       "m": 2,
-       "near": [
-        "magazines-books-comics:passion-bc-kl",
-        "basketball-hoops:kl-bend"
-       ]
+       "m": 2
       },
       {
        "k": "read-ashes",
@@ -106,7 +102,9 @@
        "near": [
         "basketball-hoops:kl-jason",
         "collectible-cards:panic-lopez",
-        "collectible-cards:educated-woman"
+        "collectible-cards:educated-woman",
+        "magazines-books-comics:passion-bc-kl",
+        "basketball-hoops:kl-bend"
        ]
       },
       {
@@ -225,14 +223,7 @@
        "n": "Aim at the bikers, not Arnold's car: hitting the car can kill him.",
        "near": [
         "collectible-cards:penetrators-herbert-orange",
-        "basketball-hoops:kl-surfside-court",
-        "collectible-cards:ed-femi-bronze",
-        "waink-locations:landmark-9",
-        "waink-locations:curiosity-23",
-        "cocaine-flamingos:abismo-bridge-shore",
-        "collectible-cards:flamingos-8",
-        "discovered-styles:pop-star",
-        "collectible-cards:immigrantasma-abismo"
+        "basketball-hoops:kl-surfside-court"
        ]
       },
       {
@@ -390,6 +381,13 @@
       {
        "m": 15,
        "near": [
+        "collectible-cards:ed-femi-bronze",
+        "waink-locations:landmark-9",
+        "waink-locations:curiosity-23",
+        "cocaine-flamingos:abismo-bridge-shore",
+        "collectible-cards:flamingos-8",
+        "discovered-styles:pop-star",
+        "collectible-cards:immigrantasma-abismo",
         "collectible-cards:pounders-goldbart-silver",
         "magazines-books-comics:orca-southwind",
         "magazines-books-comics:remote-strike-southwind",
@@ -403,7 +401,8 @@
         "waink-locations:curiosity-8",
         "waink-locations:curiosity-30",
         "cocaine-flamingos:permit-keys-beach-party"
-       ]
+       ],
+       "n": "Drive there over Abismo Key and Maroon Key: their collectibles are first in the list below."
       },
       {
        "m": 16
