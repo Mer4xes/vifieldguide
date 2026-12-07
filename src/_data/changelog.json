@@ -11,6 +11,13 @@
   "entries": [
     {
       "date": "2026-12-07",
+      "kind": "collectibles",
+      "title": "All 45 style magazines mapped",
+      "text": "The Discovered Styles list now has every style magazine: Jason's 13 hair and beard styles, Lucia's 15 hair and makeup styles and all 17 tattoo magazines, with a spot for each and filters per group. That is enough for 100% together with any 25 luxury watches.",
+      "url": "/collectibles/discovered-styles/"
+    },
+    {
+      "date": "2026-12-07",
       "kind": "route",
       "title": "Chapter 1 of the 100% route follows a full playthrough",
       "text": "Chapter 1 now follows a full playthrough: each mission lists the collectibles near where it starts or ends, from Hamlet on Unwanted Attention to Southwind and the Permit Keys on Clear Skies. Kirk's three Skunk Ape jobs sit where they turn up, and the Burg facilities and Riquezas Keys are a stop by Donnie's stash.",

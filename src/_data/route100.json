@@ -604,6 +604,18 @@
        "track": "col:collectible-cards:corkers-2"
       },
       {
+       "k": "motel-bryson",
+       "tag": "limited",
+       "t": "**Bryson Powers card:** on top of a washing machine in the motel laundry room. Missed it? The same card (Narcos 1) is in a lifeguard hut on the beach in Vice Beach.",
+       "track": "col:collectible-cards:powers-starlet"
+      },
+      {
+       "k": "motel-pool-style",
+       "tag": "collect",
+       "t": "**Lilac-Brown 90s Beachy Waves (Lucia's hair):** scan the magazine on the floor by the blue chairs at the empty motel pool next to the gym.",
+       "track": "col:discovered-styles:lilac-brown-90s-beachy-waves"
+      },
+      {
        "k": "read-johnsons",
        "tag": "collect",
        "t": "**The Johnsons (Issue 1):** inside Alpha Gas, northeast of the motel.",
@@ -652,7 +664,8 @@
        "near": [
         "collectible-cards:rightwing-7",
         "collectible-cards:hearts-20",
-        "cocaine-flamingos:pg-moses-green-house"
+        "cocaine-flamingos:pg-moses-green-house",
+        "discovered-styles:home-street-home"
        ]
       },
       {
@@ -856,7 +869,6 @@
        "tag": "limited",
        "t": "**Finish what you want to do from the Starlet Motel.** It stops being your home.",
        "near": [
-        "collectible-cards:powers-starlet",
         "collectible-cards:hearts-2",
         "collectible-cards:hearts-36"
        ]
@@ -1803,7 +1815,7 @@
        "k": "fr-styles",
        "track": "pct:discovered-styles",
        "tag": "collect",
-       "t": "**Styles**, and the two playlists.",
+       "t": "**Styles**, and the two playlists. All 45 style magazines are on [the styles list](/collectibles/discovered-styles/); the 34 watches turn up around the map, often inside gang operations.",
        "g": "70 of 79"
       },
       {

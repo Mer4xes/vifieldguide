@@ -3564,6 +3564,7 @@
           "area": "Gellhorn",
           "where": "Starlet Motel laundry room, on top of a washing machine. Pick it up while you live at the motel.",
           "set": "Vice City Narcos",
+          "missable": "Chapter 2 only",
           "alt": "narcos-1"
         },
         {
@@ -9166,15 +9167,18 @@
     {
       "slug": "discovered-styles",
       "name": "Discovered Styles",
-      "desc": "Tattoo designs from magazines, and luxury watches.",
+      "desc": "Style magazines that unlock hair, beards, makeup and tattoos, plus luxury watches.",
       "total": 79,
       "unit": "styles",
       "need": "70",
       "counter": "explore:styles",
       "counterLabel": "Styles discovered",
       "how": [
-        "Styles come in four groups: Jason's magazine tattoos, Lucia's magazine tattoos, shared magazine tattoos and luxury watches.",
-        "Track them under Progress, Collections, Discovered Styles."
+        "There are 79 styles in four groups: 13 magazine styles for Jason (hair and facial hair), 15 for Lucia (hair and makeup), 17 magazine tattoos and 34 luxury watches. Any 70 of them count for 100%.",
+        "Scan a style magazine or poster with the WAiNK app. Hair, beards and makeup then show up at [hair and beauty salons](/guides/shops/#salons), tattoos at [tattoo studios](/guides/shops/#tattoo-studios). Most tattoo magazines give a design to both leads, and a few give each of them a different one.",
+        "Luxury watches are picked up around the map, often inside gang operations, and land in the Accessories part of your wardrobe. They aren't on this list yet.",
+        "All 45 magazine styles are below, so you can reach 70 without hunting every watch: the 45 magazines plus any 25 watches.",
+        "Track them under Progress, Collections, Exploration, Discovered Styles."
       ],
       "items": [
         {
@@ -9183,15 +9187,8 @@
           "county": "mariana-county",
           "area": "Key Lento",
           "who": "Jason",
-          "where": "In the trailer east of The Rusty Anchor. Turn left inside, go into the bedroom and scan the magazine on the bed."
-        },
-        {
-          "id": "sunset-blush",
-          "name": "Sunset Blush (makeup)",
-          "county": "mariana-county",
-          "area": "Key Lento",
-          "who": "Lucia",
-          "where": "In the aqua blue house on Sunset Dr, just north of the Christmas House. Go into the bedroom on the right and scan the magazine on the bed. Going in counts as a break-in."
+          "where": "In the trailer east of The Rusty Anchor. Turn left inside, go into the bedroom and scan the magazine on the bed.",
+          "set": "Jason's magazine styles"
         },
         {
           "id": "red-braided-top-knot",
@@ -9199,7 +9196,116 @@
           "county": "mariana-county",
           "area": "Key Lento",
           "who": "Jason",
-          "where": "On top of the circular building that is closed to trespassers. Scan the poster next to the sun loungers."
+          "where": "On top of the circular building that is closed to trespassers. Scan the poster next to the sun loungers.",
+          "set": "Jason's magazine styles"
+        },
+        {
+          "id": "cowboy-horseshoe-mustache",
+          "name": "Cowboy Horseshoe Mustache (facial hair)",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "who": "Jason",
+          "where": "In the north of Watson Bay, in a brown and green house. Break in, go through to the bedroom at the back and scan the magazine on the white chair in the corner.",
+          "set": "Jason's magazine styles"
+        },
+        {
+          "id": "mutton-chops",
+          "name": "Mutton Chops (facial hair)",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "who": "Jason",
+          "where": "At the Plaza Island Motel. Go in through the reception office door: the magazine is on the table on your right as soon as you step inside.",
+          "set": "Jason's magazine styles"
+        },
+        {
+          "id": "platinum-undercut-mullet",
+          "name": "Platinum Undercut Mullet (hair)",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "who": "Jason",
+          "where": "The house on stilts on Ignatius Rd, in the west of Port Gellhorn. Walk up the stairs and round the walkway to the two sun loungers; the magazine is on the floor there.",
+          "set": "Jason's magazine styles"
+        },
+        {
+          "id": "van-dyke",
+          "name": "Van Dyke (facial hair)",
+          "county": "vice-city",
+          "area": "Decor District",
+          "who": "Jason",
+          "where": "In the middle of the Decor Plaza shopping centre. Climb the spiral staircase to the sculpture at the top; the magazine sits on the ledge beside the fountains.",
+          "set": "Jason's magazine styles"
+        },
+        {
+          "id": "rainbow-leopard-buzz-cut",
+          "name": "Rainbow Leopard Buzz Cut (hair)",
+          "county": "vice-city",
+          "area": "Bayside",
+          "who": "Jason",
+          "where": "In the little park on Delphino Cir, on the outdoor chess tables. Nothing to break into.",
+          "set": "Jason's magazine styles"
+        },
+        {
+          "id": "hipster-mustache",
+          "name": "Hipster Mustache (facial hair)",
+          "county": "vice-city",
+          "area": "Tequesta",
+          "who": "Jason",
+          "where": "Eternity Apartments: follow the signs inside to the lift and ride it up to the Terrace. Step out onto the outdoor walkway and the magazine is on the white sofa right there.",
+          "set": "Jason's magazine styles"
+        },
+        {
+          "id": "green-red-shards-buzz-cut",
+          "name": "Green & Red Shards Buzz Cut (hair)",
+          "county": "vice-dale-county",
+          "area": "Southside",
+          "who": "Jason",
+          "where": "Behind Mrs. B's, west of Phil's Ammu-Nation on El Joven Blvd. Climb the metal stairs in the alley and follow the walkway to its end; the magazine is on the floor.",
+          "set": "Jason's magazine styles"
+        },
+        {
+          "id": "light-blonde-wavy-spikes",
+          "name": "Light Blonde Wavy Spikes (hair)",
+          "county": "vice-dale-county",
+          "area": "Catalan Key",
+          "who": "Jason",
+          "where": "In the back garden of one of the mansions on Catalan Key, on a sun lounger by the pool.",
+          "set": "Jason's magazine styles"
+        },
+        {
+          "id": "lumberjack",
+          "name": "Lumberjack (facial hair)",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "who": "Jason",
+          "where": "In the white trailer on NW 22nd Pl. It is on the couch to your right as you walk in.",
+          "set": "Jason's magazine styles"
+        },
+        {
+          "id": "rose-buzz-cut",
+          "name": "Rose Buzz Cut (hair)",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "who": "Jason",
+          "where": "In the small green building on NW 26th St. Turn left as you go in: the magazine is on the coffee table in front of the TV.",
+          "set": "Jason's magazine styles"
+        },
+        {
+          "id": "blonde-brown-side-part-curtains",
+          "name": "Blonde-Brown Side Part Curtains (hair)",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "who": "Jason",
+          "where": "Go into the Emerald Hotel on Thompson Ave and take the lift to the roof. Follow the path to the pool; the magazine is on the ground at the far end. No break-in needed.",
+          "set": "Jason's magazine styles"
+        },
+        {
+          "id": "sunset-blush",
+          "name": "Sunset Blush (makeup)",
+          "county": "mariana-county",
+          "area": "Key Lento",
+          "who": "Lucia",
+          "where": "In the aqua blue house on Sunset Dr, just north of the Christmas House. Go into the bedroom on the right and scan the magazine on the bed. Going in counts as a break-in.",
+          "set": "Lucia's magazine styles"
         },
         {
           "id": "pop-star",
@@ -9207,45 +9313,17 @@
           "county": "mariana-county",
           "area": "Abismo Key",
           "who": "Lucia",
-          "where": "Near Abismo Key State Park, a little east of the car park. Go round the back of the building: it is on the ground by a chair, in front of the Staff Only door."
+          "where": "Near Abismo Key State Park, a little east of the car park. Go round the back of the building: it is on the ground by a chair, in front of the Staff Only door.",
+          "set": "Lucia's magazine styles"
         },
         {
-          "id": "tower-tarot",
-          "name": "The Tower Tarot (tattoo)",
-          "county": "kelly-county",
-          "area": "North Kelly County",
-          "who": "Jason",
-          "where": "Hoffman Observatory, in the west. Climb the scrapped cars on the outside to the platform, go in, drop to the lower floor and scan the magazine on the mattress."
-        },
-        {
-          "id": "high-priestess-tarot",
-          "name": "The High Priestess Tarot (tattoo)",
-          "county": "kelly-county",
-          "area": "North Kelly County",
-          "who": "Lucia",
-          "where": "Hoffman Observatory, the same magazine on the mattress as The Tower Tarot."
-        },
-        {
-          "id": "freedom-raft",
-          "name": "The Freedom Raft (tattoo)",
+          "id": "high-bun-mymy-clip",
+          "name": "High Bun & MyMy Clip (hair)",
           "county": "mariana-county",
-          "area": "Permit Keys",
+          "area": "Capri",
           "who": "Lucia",
-          "where": "Just north of the little pier at the Beach Party Site, on a raised wooden platform with magazines and chairs. Scan the magazine on the floor."
-        },
-        {
-          "id": "backyard-wrestling-belt",
-          "name": "Backyard Wrestler Belt & Luchadora (tattoo)",
-          "county": "vice-dale-county",
-          "area": "Hamlet",
-          "where": "At the Backyard American Mania wrestling ring behind the green and white house east of Boone Speedway: scan the magazine on the couch under the BAM flag. The Chico Bonez card is on the bleachers right next to it."
-        },
-        {
-          "id": "lucia-buzz-cut",
-          "name": "Ear Web Buzz Cut (hair)",
-          "county": "vice-dale-county",
-          "area": "Hamlet",
-          "where": "At the Backyard American Mania wrestling ring behind the green and white house east of Boone Speedway, on the coffee table. The tattoo magazine and the Chico Bonez card are right next to it."
+          "where": "In a modern house in Capri. Break in and go up to the top floor: the magazine is on a pouffe in front of the window.",
+          "set": "Lucia's magazine styles"
         },
         {
           "id": "gothic-garnet",
@@ -9253,7 +9331,245 @@
           "county": "vice-dale-county",
           "area": "Hamlet",
           "who": "Lucia",
-          "where": "In the building right across the street from the Hamlet police station."
+          "where": "In the building right across the street from the Hamlet police station.",
+          "set": "Lucia's magazine styles"
+        },
+        {
+          "id": "lucia-buzz-cut",
+          "name": "Ear Web Buzz Cut (hair)",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "who": "Lucia",
+          "where": "At the Backyard American Mania wrestling ring behind the green and white house east of Boone Speedway, on the coffee table. The tattoo magazine and the Chico Bonez card are right next to it.",
+          "set": "Lucia's magazine styles"
+        },
+        {
+          "id": "80s-pop-shimmer",
+          "name": "80s Pop Shimmer (makeup)",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "who": "Lucia",
+          "where": "Worn Out Warehouse on NW 17th St. The office opposite the entrance has the magazine on its desk.",
+          "set": "Lucia's magazine styles"
+        },
+        {
+          "id": "rose-high-twin-buns",
+          "name": "Rose High Twin Buns (hair)",
+          "county": "vice-city",
+          "area": "La Perle",
+          "who": "Lucia",
+          "where": "The yellow apartment block on Mirimar Dr. Break into apartment 5 (the dark grey door); the magazine is on the bed at the back.",
+          "set": "Lucia's magazine styles"
+        },
+        {
+          "id": "floral-bun-wavy-framing",
+          "name": "Floral Bun & Wavy Framing (hair)",
+          "county": "vice-city",
+          "area": "Decor District",
+          "who": "Lucia",
+          "where": "At In House in the south of the Decor District. Go round the back and break into the storeroom through the garage door; the magazine is on the floor.",
+          "set": "Lucia's magazine styles"
+        },
+        {
+          "id": "tiger-eyes",
+          "name": "Tiger Eyes (makeup)",
+          "county": "vice-city",
+          "area": "Stockyard",
+          "who": "Lucia",
+          "where": "The Lot 6 building on NE 15th St. Go round the back under I-97, climb the crates to the roof and pick the office lock with the Snap Gun. The magazine is on a table inside.",
+          "set": "Lucia's magazine styles"
+        },
+        {
+          "id": "pixie-cut",
+          "name": "Pixie Cut (hair)",
+          "county": "vice-beach",
+          "area": "Washington Beach",
+          "who": "Lucia",
+          "where": "Albany Hotel on Shorebeach Rd. Use the small side door at the corner of the entrance, take the lift and then the stairs to the roof, and climb two ladders to the shaded sun loungers. It is on the ground next to the small six-sided pool. A parachute by the stairs is the quick way down.",
+          "set": "Lucia's magazine styles"
+        },
+        {
+          "id": "orange-purple-neon-cat-eye",
+          "name": "Orange-Purple Neon Cat Eye (makeup)",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "who": "Lucia",
+          "where": "Luxx Artemis Heights on Koko Blvd: take the east lift up to the Penthouse and walk past the residents to the dining area. The magazine is on the chest of drawers next to the oven.",
+          "set": "Lucia's magazine styles"
+        },
+        {
+          "id": "spiky-bun-framing",
+          "name": "Spiky Bun & Framing (hair)",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "who": "Lucia",
+          "where": "Annabelle Hotel & Suites on Thompson Ave. Go in through the vendor entrance at street level, take the lift to the roof, then the door by the vending machine and the Roof Access stairs. It is on the brown wooden table by the rooftop pool.",
+          "set": "Lucia's magazine styles"
+        },
+        {
+          "id": "diamond-adorned-pink-cat-eye",
+          "name": "Diamond Adorned Pink Cat Eye (makeup)",
+          "county": "leonard-county",
+          "area": "Belville",
+          "who": "Lucia",
+          "where": "The yellow bungalow on Grace Ave with two horses outside. Break in from the back garden; the magazine is on the dining table.",
+          "set": "Lucia's magazine styles"
+        },
+        {
+          "id": "smokey-blue",
+          "name": "Smokey Blue (makeup)",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "who": "Lucia",
+          "where": "At the outdoor pool of the Easy Inn on I-404, on the floor next to a sun lounger.",
+          "set": "Lucia's magazine styles"
+        },
+        {
+          "id": "lilac-brown-90s-beachy-waves",
+          "name": "Lilac-Brown 90s Beachy Waves (hair)",
+          "county": "kelly-county",
+          "area": "Gellhorn",
+          "who": "Lucia",
+          "where": "At the Starlet Motel: the empty pool next to the gym area. It is on the floor by the blue chairs.",
+          "set": "Lucia's magazine styles"
+        },
+        {
+          "id": "freedom-raft",
+          "name": "The Freedom Raft (tattoo)",
+          "county": "mariana-county",
+          "area": "Permit Keys",
+          "who": "Lucia",
+          "where": "Just north of the little pier at the Beach Party Site, on a raised wooden platform with magazines and chairs. Scan the magazine on the floor.",
+          "set": "Magazine tattoos"
+        },
+        {
+          "id": "backyard-wrestling-belt",
+          "name": "Backyard Wrestler Belt & Luchadora (tattoo)",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "At the Backyard American Mania wrestling ring behind the green and white house east of Boone Speedway: scan the magazine on the couch under the BAM flag. The Chico Bonez card is on the bleachers right next to it.",
+          "set": "Magazine tattoos"
+        },
+        {
+          "id": "humanatee-seductive-mermaid",
+          "name": "Humanatee & Seductive Mermaid (tattoo)",
+          "county": "vice-dale-county",
+          "area": "Catalan Key",
+          "where": "In the small warehouse behind the Oceanarium. Go in through the side door, follow the corridor, and the magazine is on the floor next to a chair.",
+          "set": "Magazine tattoos"
+        },
+        {
+          "id": "vice-city-monster-sculpture",
+          "name": "Vice City Monster Sculpture (tattoo)",
+          "county": "vice-beach",
+          "area": "Washington Beach",
+          "where": "Under Flamingo Pkwy, right by the Neptune Rises statue. The magazine is on the ground next to a plastic chair.",
+          "set": "Magazine tattoos"
+        },
+        {
+          "id": "tower-tarot",
+          "name": "The Tower Tarot & The High Priestess Tarot (tattoo)",
+          "county": "kelly-county",
+          "area": "North Kelly County",
+          "who": "Jason",
+          "where": "Hoffman Observatory, in the west of North Kelly County. Climb the scrapped cars on the outside to the platform, go in, drop to the lower floor and scan the magazine on the mattress. It gives Jason The Tower and Lucia The High Priestess.",
+          "set": "Magazine tattoos"
+        },
+        {
+          "id": "men-from-mars-women-from-venus",
+          "name": "Men from Mars & Women from Venus (tattoo)",
+          "county": "kelly-county",
+          "area": "Ambrosia",
+          "where": "In the front garden of the Spaceship House on Cedar St, next to the sun loungers.",
+          "set": "Magazine tattoos"
+        },
+        {
+          "id": "teed-off-dino",
+          "name": "Tee'd Off Dino (tattoo)",
+          "county": "kelly-county",
+          "area": "Frogswater",
+          "where": "At the Dino Golf minigolf course on SR-32. Go behind the painted building to the picnic area; the magazine is on a table.",
+          "set": "Magazine tattoos"
+        },
+        {
+          "id": "bridge-to-enlightenment",
+          "name": "The Bridge to Enlightenment (tattoo)",
+          "county": "kelly-county",
+          "area": "Frogswater",
+          "where": "Under the bridge by the river where Gellhorn meets Frogswater, between two abandoned tents.",
+          "set": "Magazine tattoos"
+        },
+        {
+          "id": "circles-of-hell-skull",
+          "name": "Circles of Hell Skull (tattoo)",
+          "county": "kelly-county",
+          "area": "Gellhorn",
+          "where": "The yellow building on Gellhorn Ave with \"Welcome to Hellhouse\" painted on the wall. Go round the back: the magazine is next to a door.",
+          "set": "Magazine tattoos"
+        },
+        {
+          "id": "home-street-home",
+          "name": "Home Street Home (tattoo)",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "In front of the old blue and white caravan just east of Moses's shop, on the ground before a stack of plastic stools.",
+          "set": "Magazine tattoos"
+        },
+        {
+          "id": "glide-or-die-hovercraft",
+          "name": "Glide or Die Hovercraft (tattoo)",
+          "county": "kelly-county",
+          "area": "Sandbars",
+          "where": "On the southernmost island of the Sandbars, near the Hovercraft Crash: on the shore between two chairs.",
+          "set": "Magazine tattoos"
+        },
+        {
+          "id": "beached-cargo",
+          "name": "Beached Cargo (tattoo)",
+          "county": "lummox-county",
+          "area": "Featherstone Islands",
+          "where": "On the biggest of the Featherstone Islands, in front of the Wreck of the Meerwunder. Go into the blue shipping container; the magazine is at the back.",
+          "set": "Magazine tattoos"
+        },
+        {
+          "id": "wandering-cowboy-cowgirl",
+          "name": "Wandering Cowboy & Wandering Cowgirl (tattoo)",
+          "county": "lummox-county",
+          "area": "Bonanza",
+          "where": "Inside the old church in the north of Bonanza. Blow the door open with a sticky bomb first; the magazine is on the pew to the right of the entrance.",
+          "set": "Magazine tattoos"
+        },
+        {
+          "id": "zombie-deer",
+          "name": "Zombie Deer (tattoo)",
+          "county": "lummox-county",
+          "area": "Grayson",
+          "where": "Under the desk at the back of the Belson Rentals office in Grayson. The building only opens once you have followed the Pet Cemetery mystery with Bombay the cat; go back at night, when the front door is open and the cat sits outside.",
+          "set": "Magazine tattoos"
+        },
+        {
+          "id": "fairyland-forest-gnome",
+          "name": "Fairyland Forest Gnome (tattoo)",
+          "county": "lummox-county",
+          "area": "Southwest Lummox County",
+          "where": "Beside the railway in Southwest Lummox County, on top of a trailer.",
+          "set": "Magazine tattoos"
+        },
+        {
+          "id": "graffiti-point",
+          "name": "Graffiti Point (tattoo)",
+          "county": "lummox-county",
+          "area": "Mount Kalaga National Park",
+          "where": "Climb the lookout tower in the middle of Mount Kalaga National Park. The magazine is in the kitchen corner, across from the door.",
+          "set": "Magazine tattoos"
+        },
+        {
+          "id": "even-death-cant-part-us",
+          "name": "Even Death Can't Part Us & One Life, One Love (tattoo)",
+          "county": "lummox-county",
+          "area": "Mount Kalaga National Park",
+          "where": "South-east of Kalaga Reservoir, at the camp with the heart-shaped bed. The magazine is next to the bed.",
+          "set": "Magazine tattoos"
         }
       ],
       "sources": [
@@ -9281,6 +9597,34 @@
           "label": "Hauk's own play (Dec 4, third save)",
           "url": "",
           "note": "Primary source. Scanned Lucia's Buzz Cut magazine on the coffee table at the Backyard American Mania ring and the Gothic Garnet magazine in the building across from the Hamlet police station, both where GTABase's map puts them (GTABase: 'Lucia Buzz Cut', 'Gothic Garnet ... unlocks the Gothic make-up style for Lucia')."
+        },
+        {
+          "label": "PowerPyx: All Styles, Jason's Magazine Styles, Lucia's Magazine Styles, Magazine Tattoos, Luxury Watches",
+          "url": "https://www.powerpyx.com/gta-6-all-styles-locations/",
+          "note": "Trusted. Read Dec 7, 2026 (all five published Nov 30, 04:30-05:23 UTC). 79 = 13 Jason + 15 Lucia + 17 tattoos + 34 watches, any 70 for 100%; Progress > Collections > Exploration > Discovered Styles; salons / tattoo studios; watches go to the wardrobe's Accessories and are often found in gang operations. Style pages give names by county (locations image-only, apart from a few lines: Emerald Hotel pool, hotel terrace, Albany Hotel side entrance, Luxx east elevator, Annabelle vendor entrance, Neptune statue, Pet Semetary easter egg). Each tattoo pair (The Tower & The High Priestess and so on) is one entry of the 17, so the old high-priestess-tarot row was folded into tower-tarot (ticks moved in site.js). PowerPyx spellings not used where Push Square and GTABase agree on another: Lila-Brown, Smokey/Smoky (Smokey kept: PowerPyx + GTABase), Wave Spikes, Moustache, Circle of Hell, Home Sweet Home, Men Are From Mars. 'Sunset Beach' on PowerPyx = Sunset Blush (Hauk's capture). Watch page is WIP (29/34, several names repeat as variants): not listed yet."
+        },
+        {
+          "label": "Push Square: All Magazine Style Locations",
+          "url": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations",
+          "note": "Trusted. Re-read Dec 7, 2026 (modified Dec 3, 21:50 UTC): all 45 with area, street and spot; used for every new where-line (own words). Tattoo prices and body placements left out. Gothic Garnet (Sequoia Theatre garage) and Ear Web Buzz Cut (white house next to the ring) keep Hauk's own lines. Bridge to Enlightenment's text is cut off on the page; only the bridge and the two tents are used. GTABase map positions (Hauk's notes, Dec 7) agree for Mutton Chops, Cowboy Horseshoe, Green & Red Shards, Light Blonde Wavy Spikes, Platinum Undercut Mullet, Circles of Hell, Smokey Blue, Home Street Home, Bridge to Enlightenment, Tee'd Off Dino (Dino Golf), Tarot, Men From Mars (Spaceship House), Hovercraft, Zombie Deer and Fairyland Forest Gnome (Grayson / Fairy Lane)."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How many styles are there in GTA 6?",
+          "a": "79: 13 magazine styles for Jason, 15 for Lucia, 17 magazine tattoos and 34 luxury watches. Any 70 count toward 100% completion."
+        },
+        {
+          "q": "How do you unlock a style from a magazine?",
+          "a": "Scan the magazine or poster with the WAiNK app on your phone. The style then appears at a hair and beauty salon (hair, beards, makeup) or a tattoo studio (tattoos), where you can buy it."
+        },
+        {
+          "q": "Are the hair and makeup styles shared between Jason and Lucia?",
+          "a": "No, each magazine style belongs to one lead. Jason's 13 show up in his Hair and Facial Hair menus at a salon, Lucia's 15 in her Hair and Makeup menus. Tattoo magazines work for both, sometimes with a different design for each."
+        },
+        {
+          "q": "Which styles need something special to reach?",
+          "a": "Wandering Cowboy & Wandering Cowgirl is behind a church door you have to blow open, Zombie Deer only opens after the Pet Cemetery mystery in Grayson, and a few Vice City ones (Tiger Eyes, Rose High Twin Buns, Floral Bun & Wavy Framing, High Bun & MyMy Clip) mean breaking in."
         }
       ]
     },
