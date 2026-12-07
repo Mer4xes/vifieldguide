@@ -8549,6 +8549,27 @@
           "county": "mariana-county",
           "area": "Wetman Bay",
           "where": "On the beach by the Wetman Bay Carcass, between the mangroves."
+        },
+        {
+          "id": "abismo-key-carcass",
+          "name": "Abismo Key Carcass",
+          "county": "mariana-county",
+          "area": "Abismo Key",
+          "where": "On the sand right next to the Abismo Key Carcass, on the southern shore of the island."
+        },
+        {
+          "id": "derelict-spy-vessel",
+          "name": "Derelict Spy Vessel",
+          "county": "mariana-county",
+          "area": "Permit Keys",
+          "where": "On the beach by the Derelict Spy Vessel, at the southern tip of the island."
+        },
+        {
+          "id": "mile-zero-north",
+          "name": "North tip of Mile Zero Air Station",
+          "county": "mariana-county",
+          "area": "Mile Zero Air Station",
+          "where": "Among the mangroves on the northern tip of the Mile Zero Air Station island, close to the shore."
         }
       ],
       "sources": [
@@ -8564,7 +8585,7 @@
         },
         {
           "label": "Hauk's own in-game captures and notes (Nov 29)",
-          "note": "Primary: Burg 5 (right of the computer, next to some mushrooms), Downed Private Jet (back part of the plane), next to the Goose Key Carcass. Shots in src/assets/img/shots/col/meteorites/."
+          "note": "Primary: Burg 5 (right of the computer, next to some mushrooms), Downed Private Jet (back part of the plane), next to the Goose Key Carcass. Shots in src/assets/img/shots/col/meteorites/. Dec 7 (third save): by the Abismo Key Carcass (GTABase lists a fragment there too), on the beach by the Derelict Spy Vessel (Permit Keys), among the mangroves on the north tip of Mile Zero Air Station; shots for Burg 1 (safe) and Burg 4."
         },
         {
           "label": "The Big Lead: collectibles guide",
