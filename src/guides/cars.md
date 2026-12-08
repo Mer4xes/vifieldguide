@@ -3,12 +3,12 @@ title: Cars and personal vehicles
 headline: Steal It, Keep It, Get It Back
 kicker: Cars
 seoTitle: "GTA 6 Cars Guide: Personal Vehicles, Trackers, Scooter Bros, Nitrous and the Impound"
-description: "How cars work in GTA 6: stealing with the Slim Jim and Key Cloner, what Standard and Advanced Trackers mean, registering a personal vehicle, Scooter Bros deliveries, getting a car out of the impound and keeping a stolen one safe."
+description: "How cars work in GTA 6: stealing with the Slim Jim and Key Cloner, what Standard and Advanced Trackers mean, registering a personal vehicle, Scooter Bros, the impound, and handy driving controls like turn signals and leaving the engine running."
 summary: Getting into a car, what its tracker means, how to make it yours, and how Scooter Bros brings it back when it's lost, wrecked or impounded.
 order: 4
 glow: cyan
 spoilerFree: true
-updated: 2026-12-03
+updated: 2026-12-08
 facts:
   - { k: Personal vehicle, v: "One each for Jason and Lucia", status: Reported }
   - { k: First registered car, v: "Chapter 2, Moses", status: Reported }
@@ -34,9 +34,16 @@ faq:
     a: "A **Standard Tracker** means you can't modify the car until it's registered to you. An **Advanced Tracker**, common on high-end cars, also tells the police where you are unless you're driving fast. Moses only buys cars with no tracker at all."
   - q: "How do you use nitrous in GTA 6?"
     a: "Have Nitrous Boost fitted at a mod shop (Performance, then Boost, $5,000), then hold the throttle fully down and press the left stick (L3 on PS5, LS on Xbox). A blue ring by the engine and fuel gauges shows how much is left. It drains in a few seconds and refills on its own."
+  - q: "How do you use turn signals in GTA 6?"
+    a: "Tap left or right on the D-pad while driving. The signal turns itself off after the turn, or when you tap the same side again. Holding D-pad left instead opens the radio menu, where the right stick works the windows, the roof and the hazard lights."
+  - q: "How do you leave a car with the engine running in GTA 6?"
+    a: "Double-tap Triangle (PS5) or Y (Xbox) to step out and leave it running, ready for a getaway. It works on boats too, where the boat keeps going while you walk around the deck."
   - q: "Can you keep a stolen car without registering it?"
     a: "Yes, but only while it survives. The map marks the last unowned car you left. Park it in a space outside a safehouse or in a garage to keep it; if it's destroyed, it's gone with everything in the trunk."
 sources:
+  - label: "GamesRadar: 15 things GTA 6 doesn't tell you can do with your car"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/"
+    note: "Trusted. Read Dec 8, 2026 (published Dec 1): controls section. Classic-layout buttons, flipping off and cursing at drivers, and the passenger first-person view left out."
   - label: "Hauk's own play"
     url: ""
     note: "Dec 3, 2026, new save: calling Joey repairs a damaged car automatically and for free."
@@ -150,6 +157,26 @@ Few cars come with nitrous fitted, but any [mod shop](/guides/shops/#mod-shops) 
 - **A blue ring** next to the engine and fuel gauges shows the charge. It empties in a few seconds, so use it in short bursts, and it fills up again on its own.
 - **One that comes fitted:** the Declasse Yosemite 1500 pickup Moses asks for in Chapter 2 ([Moses's jobs](/guides/side-contacts/#moses)). Worth keeping instead of selling.
 - After the story, 50 stunt jumps unlock the **Unlimited Nitrous** [cheat](/guides/cheats/).
+
+<h2 id="controls">Handy driving controls</h2>
+
+A few things the game never stops to explain. Buttons are for the default control layout.
+
+| What | PS5 | Xbox |
+|---|---|---|
+| **Turn signals.** They switch off by themselves after the turn, or tap the same side again. | Tap D-pad left / right | Tap D-pad left / right |
+| **Radio on or off.** Works for headphones on foot too. | Double-tap D-pad left | Double-tap D-pad left |
+| **Windows, roof and hazard lights.** Open the radio menu, then pick with the right stick. | Hold D-pad left, right stick up | Hold D-pad left, right stick up |
+| **Headlights.** Each tap moves to the next setting. | Tap Circle | Tap B |
+| **Hold the speed limit.** Press the trigger only to its first resistance point; push past it for full speed. | Half-press R2 | PS5 only |
+| **Duck behind the wheel** in a car that isn't moving. The police can still spot a car that has heat. | Hold Circle | Hold B |
+| **Get out and leave the engine running,** for a quick getaway. On a boat it keeps your course and speed while you walk the deck. | Double-tap Triangle | Double-tap Y |
+| **Climb into the back seat** instead of the driver's seat. | Hold Triangle by a rear door | Hold Y by a rear door |
+| **Talk to people** without getting out. | Hold D-pad up | Hold D-pad up |
+| **Slam the door into someone** (or kick out on a motorbike). | Square | X |
+| **Slide over the hood.** Run at the car and press the button. | Cross | A |
+
+> **Tip:** Unconscious people and bodies fit in the trunk. You can't take them into a safehouse.
 
 <h2 id="trophies">Trophies and challenges</h2>
 

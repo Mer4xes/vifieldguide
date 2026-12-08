@@ -1052,17 +1052,17 @@
       {
        "k": "laperle-posters",
        "tag": "collect",
-       "t": "**Three posters in La Perle** for the first playlist. Scan them with WAiNK: by the cashier in Aunt Zola's Soul Food, on the table by the door in TWA Ponya Tattoo, and on the counter in Drip Drops."
+       "t": "**Three flyers in La Perle** for The Sniper of La Perle mixtape. Scan them with WAiNK: on the noticeboard left of the door in Aunt Zola's Soul Food, on the low table just inside Twa Ponya Tattoo, and behind the clerk's screen on the counter in Drip Drops."
       },
       {
        "k": "jack-hearts",
        "tag": "collect",
-       "t": "**Jack of Hearts club, Crosstown:** the fourth poster is on a crate in the eastern recording booth upstairs, and High Rollerz (Issue 37) is in the hallway west of the booths."
+       "t": "**Jack of Hearts club, Crosstown,** once the chapter lets you walk around the club: the fourth flyer is on the flight case at the back of the first recording studio on the left upstairs, and High Rollerz (Issue 37) is in the hallway west of the booths. The mixtape then plays from On Demand, with the podcasts."
       },
       {
        "k": "vault-poster",
        "tag": "collect",
-       "t": "**The Vault nightclub, Downtown:** the red poster inside the entrance completes the second playlist.",
+       "t": "**The Vault nightclub, Downtown:** scan the poster at the top of the stairs inside the main entrance to add The Vault Radio to the radio wheel.",
        "track": "col:unique-playlists:vault"
       },
       {
@@ -1731,6 +1731,12 @@
        "tag": "collect",
        "t": "**WAiNK locations.** Also earns You WAiNKer! Most landmarks, curiosities and sculptures are [mapped by county](/collectibles/waink-locations/).",
        "g": "100"
+      },
+      {
+       "k": "peewees-prize",
+       "tag": "side",
+       "t": "**Peewees Grand Prize.** Find Mr Enigma's sponsored post on Snapmatic, scan the four Peewees billboards (one each in Mariana, Vice-Dale, Leonard and Lummox) and read the clue texts. Then ask the manager at Peewees in Belville for the prize: a Peewee's Calorie Maxxing T-shirt and cap. The billboards also count as WAiNK scans. [How the puzzle works](/collectibles/waink-locations/#faq).",
+       "near": ["waink-locations:peewees-mariana", "waink-locations:peewees-vice-dale", "waink-locations:peewees-leonard", "waink-locations:peewees-lummox"]
       },
       {
        "k": "fr-med",

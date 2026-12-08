@@ -5130,6 +5130,7 @@
       "how": [
         "Open WAiNK on your phone, point it at the spot and scan.",
         "There are **31 landmarks**, **35 curiosities**, **23 sculptures** and **4 Peewees billboards**, plus the **No Flusher tags** sprayed around town (utility markings). Any 100 count.",
+        "**The Peewees billboards** are a puzzle too. Mr Enigma's sponsored post on Snapmatic starts it, each billboard scan sends you a clue by text, and once all four are scanned the letters left uncovered by the black chickens point you to one Peewees restaurant. The answer is in the FAQ below.",
         "The same app scans cars (for the vehicle count) and posters (for the [unique playlists](/collectibles/unique-playlists/)).",
         "[Ahol Street Art](/collectibles/ahol-street-art/) is scanned with WAiNK too, but those 112 pieces don't count toward the 100 here.",
         "Track them under Progress, Collections, WAiNK Locations."
@@ -5928,7 +5929,7 @@
         {
           "label": "Push Square: sculpture, curiosity and Peewees billboard pages",
           "url": "https://www.pushsquare.com/guides/gta-6-peewees-billboard-locations-and-grand-prize-puzzle-solution",
-          "note": "Trusted. Read Nov 26, 2026 (sculptures and curiosities modified Nov 21, 12 each; Peewees published Nov 21). Where-lines added for sculpture 4 and curiosities 4, 6, 8, 16, 20, 23, 24, 30, 32; the four Peewees billboards are new rows. Hunt starts from Mr Enigma's sponsored Snapmatic post; reward is a Peewees T-shirt and cap. Push Square puts Dead Sharks and the Noflusher Homestead in Grassrivers, PowerPyx in Wetman Bay: area kept as PowerPyx."
+          "note": "Trusted. Read Nov 26, 2026 (sculptures and curiosities modified Nov 21, 12 each; Peewees published Nov 21). Where-lines added for sculpture 4 and curiosities 4, 6, 8, 16, 20, 23, 24, 30, 32; the four Peewees billboards are new rows. Hunt starts from Mr Enigma's sponsored Snapmatic post; reward is a Peewees T-shirt and cap. Push Square puts Dead Sharks and the Noflusher Homestead in Grassrivers, PowerPyx in Wetman Bay: area kept as PowerPyx. Re-read the Peewees page Dec 8 (published Nov 21, no update): puzzle answer Belville, map index Food & Drink > Fast Food > Peewees - Belville, manager > Collect Prize, Peewee's Calorie Maxxing T-shirt and cap. Now on the page (how-line, FAQ) and a free-roam route row."
         },
         {
           "label": "Hauk's own in-game captures and notes (Nov 29, Keys round)",
@@ -5941,7 +5942,25 @@
           "note": "Primary source. Scanned the Pelican Valley Observation Tower just north of Marshland Animal Park (Hauk's words)."
         }
       ],
-      "updated": "2026-11-26"
+      "updated": "2026-12-08",
+      "faq": [
+        {
+          "q": "How many WAiNK locations do you need in GTA 6?",
+          "a": "Any 100. There are 31 landmarks, 35 curiosities, 23 sculptures and 4 Peewees billboards, plus the No Flusher tags, and every one of them counts toward the same 100 and the You WAiNKer! trophy."
+        },
+        {
+          "q": "What is the Peewees Grand Prize answer in GTA 6?",
+          "a": "Belville. On each billboard two black chickens cover some letters, and the letters you can still read spell the place. Mark Peewees - Belville from the map index (Food & Drink, Fast Food), go inside, talk to the manager and pick Collect Prize. You get a Peewee's Calorie Maxxing T-shirt and baseball cap."
+        },
+        {
+          "q": "How do you start the Peewees billboard puzzle?",
+          "a": "Look through Snapmatic on your phone for Mr Enigma's sponsored post, then scan the four billboards with WAiNK: one each in Mariana, Vice-Dale, Leonard and Lummox County. Every scan brings a text with a clue, and the billboards show under Progress, Collections, WAiNK Locations, Peewees Billboards."
+        },
+        {
+          "q": "Do Ahol Street Art scans count as WAiNK locations?",
+          "a": "No. The 112 Ahol pieces are scanned with the same app but have their own list and don't add to the 100. See [Ahol Street Art](/collectibles/ahol-street-art/)."
+        }
+      ]
     },
     {
       "slug": "1010-murals",
@@ -9631,14 +9650,17 @@
     {
       "slug": "unique-playlists",
       "name": "Unique Playlists",
-      "desc": "Two music playlists you unlock by scanning posters.",
+      "desc": "Two hidden pieces of music you unlock by scanning posters and flyers with WAiNK: The Vault Radio station and The Sniper of La Perle mixtape.",
       "total": 2,
       "unit": "playlists",
       "need": "2",
       "counter": "explore:playlists",
       "counterLabel": "Unique playlists",
       "how": [
-        "Scan the right posters with WAiNK to add a playlist.",
+        "Scan the right poster or flyers with WAiNK (hold up on the D-pad) to unlock each one.",
+        "**The Vault Radio** takes one poster in The Vault nightclub. It joins the radio stations: hold left on the D-pad and pick it from the wheel.",
+        "**The Sniper of La Perle** takes four flyers: three in shops in La Perle and one upstairs in the Jack of Hearts club. It's a mixtape, so look for it under **On Demand** with the podcasts, not with the radio stations.",
+        "The Jack of Hearts flyer can only be reached once Chapter 3 lets you walk around the club freely.",
         "Track them under Progress, Collections, Exploration, Unique Playlists."
       ],
       "items": [
@@ -9647,40 +9669,40 @@
           "name": "Aunt Zola's Soul Food",
           "county": "vice-city",
           "area": "La Perle",
-          "where": "Scan the poster by the cashier.",
-          "set": "First playlist (4 posters)"
+          "where": "On the noticeboard to your left as you walk in, next to the ATM.",
+          "set": "The Sniper of La Perle"
         },
         {
           "id": "ponya",
-          "name": "TWA Ponya Tattoo",
+          "name": "Twa Ponya Tattoo",
           "county": "vice-city",
           "area": "La Perle",
-          "where": "Scan the poster on the table beside the entrance.",
-          "set": "First playlist (4 posters)"
+          "where": "On the low table just inside the entrance, to your right.",
+          "set": "The Sniper of La Perle"
         },
         {
           "id": "drip-drops",
           "name": "Drip Drops",
           "county": "vice-city",
           "area": "La Perle",
-          "where": "Scan the poster on the counter next to the clerk.",
-          "set": "First playlist (4 posters)"
+          "where": "On the counter, tucked behind the clerk's computer screen, straight ahead from the door.",
+          "set": "The Sniper of La Perle"
         },
         {
           "id": "jack-hearts",
           "name": "Jack of Hearts club",
           "county": "vice-city",
           "area": "Crosstown",
-          "where": "Upstairs, in the eastern recording booth: scan the poster on a crate.",
-          "set": "First playlist (4 posters)"
+          "where": "Upstairs, through reception and into the first recording studio on the left. The flyer is on the flight case at the back of the room (the one with a fan on top).",
+          "set": "The Sniper of La Perle"
         },
         {
           "id": "vault",
           "name": "The Vault nightclub",
           "county": "vice-city",
           "area": "Downtown",
-          "where": "Scan the red poster just inside the entrance.",
-          "set": "Second playlist (1 poster)"
+          "where": "Go in through the main entrance and up the stairs: the poster is straight ahead at the top.",
+          "set": "The Vault Radio"
         }
       ],
       "sources": [
@@ -9688,8 +9710,37 @@
           "label": "PowerPyx",
           "url": "https://www.powerpyx.com/?p=373924",
           "note": "5 posters, read Nov 20, 2026."
+        },
+        {
+          "label": "Push Square",
+          "url": "https://www.pushsquare.com/guides/gta-6-unique-playlist-locations",
+          "note": "Trusted. Read Dec 8, 2026 (published Nov 23): names The Vault radio station and The Sniper of La Perle mixtape, a spot for each scan, On Demand/podcasts."
+        },
+        {
+          "label": "GamesRadar",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secret-radio-stations/",
+          "note": "Trusted. Read Dec 8, 2026 (published Dec 2): agrees with Push Square on every spot; Jack of Hearts flyer needs Chapter 3 free movement in the club. Where-lines now follow these two (PowerPyx had Zola's poster 'by the cashier' and the Vault poster 'inside the entrance'). Whether they count for 100% isn't stated by either, so the FAQ doesn't claim it."
         }
-      ]
+      ],
+      "faq": [
+        {
+          "q": "How do you unlock the secret radio station in GTA 6?",
+          "a": "Go to The Vault nightclub in Downtown Vice City, climb the stairs inside the main entrance and scan the poster at the top with WAiNK. The Vault Radio then shows up on the radio wheel."
+        },
+        {
+          "q": "Where is The Sniper of La Perle in GTA 6?",
+          "a": "Scan four flyers with WAiNK: in Aunt Zola's Soul Food, Twa Ponya Tattoo and Drip Drops in La Perle, and upstairs in the Jack of Hearts club in Crosstown. The mixtape then plays from On Demand, next to the podcasts, rather than from the radio wheel."
+        },
+        {
+          "q": "Why can't I get the Jack of Hearts flyer?",
+          "a": "The upstairs studios are only open once Chapter 3 lets you move around the club on your own. Come back then, or after the story."
+        },
+        {
+          "q": "Do the unique playlists count for 100% in GTA 6?",
+          "a": "Yes. Both are on the [100% checklist](/guides/100-percent-checklist/) as Unique playlists completed, 2 of 2. Five scans cover both, so pick them up while you're in La Perle, Crosstown and Downtown anyway."
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "slug": "basketball-hoops",
