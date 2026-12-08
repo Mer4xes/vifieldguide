@@ -8,7 +8,7 @@ giver: Raul
 difficulty: 1
 summary: Raul needs one of the airport's catering trucks. Sneak across a rooftop, steal a truck without the workers seeing you and drive it out to Rockridge, then help pack the bags back at the planning room. Short and quiet.
 description: "Fully Catered (Steal a Catering Truck) walkthrough for GTA 6: climb onto the roof at the VCIA catering depot from the right-hand side, drop down left of the middle truck, steal it with the Slim Jim, drive it to the Rockridge drop-off and fill the bags with fake cash."
-updated: 2026-11-22
+updated: 2026-12-08
 objectives:
   - Steal a Plane & Simple catering truck
   - Deliver the catering truck to the drop-off
@@ -29,6 +29,8 @@ sources:
 ---
 
 A [VCIA Takedown](/walkthrough/#chapter-4) job from [Raul](/characters/raul-bautista/), for [Jason](/characters/jason-duval/) or [Lucia](/characters/lucia-caminos/). It's open once [Power Play](/walkthrough/power-play/) is done; Raul usually calls a little after [Close Surveillance](/walkthrough/close-surveillance/) and [Delivery Method](/walkthrough/delivery-method/). Head to the marker at **VCIA**. There's no shooting in this one.
+
+> **Note:** If this mission shows up twice in your mission list, or the game crashes when you finish it, install update [01.003.001](/guides/patch-notes/#v01-003-001) (December 8), which fixes both, then restart the game.
 
 > **Note:** In this part of Chapter 4 several missions are open at the same time, for Jason and for Lucia. The order you get them in can be different from ours.
 

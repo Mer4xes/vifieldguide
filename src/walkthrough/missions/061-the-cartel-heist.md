@@ -8,7 +8,7 @@ giver: Raul
 difficulty: 3
 summary: Everything Raul's crew has been building towards. Blow the cell towers, take Sinfrontera National Bank, crack the cartel's vault and then get the money, Nicole and yourselves out of downtown Vice City with half the police force behind you.
 description: "The Cartel Heist walkthrough for GTA 6: the cell tower timer, taking the lobby for a Professional rating, the vault floor, cracking and looting the vault, holding off SWAT, getting Nicole out and the bus escape on the freeway. $120,000 and the Break the Bank trophy."
-updated: 2026-11-20
+updated: 2026-12-08
 prepLede: "This is the last mission of Chapter 3, and some Chapter 3 things don't carry over into the next chapter."
 prep:
   - "**Make a manual save** in a slot of its own, so you can come back to Chapter 3 free roam."
@@ -59,6 +59,8 @@ sources:
 ---
 
 The job that ends Chapter 3. [Raul](/characters/raul-bautista/) briefs the crew at the planning room in Stockyard once [Hidden Charges](/walkthrough/hidden-charges/) and every other Chapter 3 mission are done. The bank is Sinfrontera National, where the cartel La Polilla Negra keeps its money, and both [Jason](/characters/jason-duval/) and [Lucia](/characters/lucia-caminos/) are in it, with the game switching between them.
+
+> **Note:** If the explosives are missing from the van after you died during the mission, install update [01.003.001](/guides/patch-notes/#v01-003-001) (December 8), which fixes it, then restart the game.
 
 > **Note:** How well the prep went shows up here. Crates kept in [Company Property](/walkthrough/company-property/) became charges in Hidden Charges, and every charge is extra time in the bank. The safe cracking is the one you practised in [Safe Word](/walkthrough/safe-word/).
 

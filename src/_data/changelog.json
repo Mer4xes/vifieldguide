@@ -11,6 +11,13 @@
   "entries": [
     {
       "date": "2026-12-08",
+      "kind": "update",
+      "title": "Update 01.003.001 patch notes",
+      "text": "The third patch since launch, in plain words: three story missions that could get stuck, autosaves, Wanted levels and a handful of smaller fixes. The affected mission pages say what to do if you were stuck.",
+      "url": "/guides/patch-notes/#v01-003-001"
+    },
+    {
+      "date": "2026-12-08",
       "kind": "guide",
       "title": "Handy driving controls in the cars guide",
       "text": "The cars guide has a new table of driving controls the game doesn't explain: turn signals, the radio menu for windows, roof and hazards, leaving the engine running, ducking behind the wheel and more, with PS5 and Xbox buttons.",

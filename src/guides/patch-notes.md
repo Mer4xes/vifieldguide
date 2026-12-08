@@ -2,26 +2,30 @@
 title: Patch notes and updates
 headline: Every Update and What It Fixed
 kicker: Updates
-seoTitle: "GTA 6 Patch Notes: Update 01.003.000 (Nov 30) and Every Update So Far"
-description: "All GTA 6 updates in one place: version 01.003.000 (Title Update 930.087.001) from November 30 and its long list of fixes (progress blockers, weather, crashes, stunt jumps, BuckMe interest), 01.002.002 from November 23, download sizes on PS5 and Xbox, and how to check your version."
+seoTitle: "GTA 6 Patch Notes: Update 01.003.001 (Dec 8) and Every Update So Far"
+description: "All GTA 6 updates in one place: version 01.003.001 from December 8 (Fully Catered, Power Play and The Cartel Heist fixes, autosave, Wanted levels), the big 01.003.000 from November 30, 01.002.002 from November 23, download sizes on PS5 and Xbox, and how to check your version."
 summary: The latest GTA 6 version, what each update changed, how big it is on PS5 and Xbox, and which parts of this guide it touches.
 order: 1
 glow: cyan
 spoilerFree: true
-updated: 2026-11-30
+updated: 2026-12-08
 facts:
-  - { k: Latest version, v: "01.003.000", status: Reported }
-  - { k: Released, v: "Nov 30, 2026", status: Reported }
-  - { k: PS5 download, v: "About 1.2 GB", status: Reported }
-  - { k: Xbox download, v: "About 2.3 GB", status: Reported }
+  - { k: Latest version, v: "01.003.001", status: Reported }
+  - { k: Released, v: "Dec 8, 2026", status: Reported }
+  - { k: PS5 download, v: "Under 1 GB", status: Reported }
+  - { k: Xbox download, v: "About 1.8 GB", status: Reported }
 tldr:
-  - "**Version 01.003.000** (Rockstar calls it Title Update 930.087.001) started rolling out on **Monday, November 30**, on PS5 and Xbox Series X|S. It is the biggest update since launch: well over a hundred fixes."
-  - "The big ones: **progress blockers** in every chapter and in optional jobs, story missions that didn't appear, **weather and the clock getting stuck**, more **crashes and black screens**, **stunt jumps that didn't count**, wrong **Progress menu** entries and **no interest on BuckMe**."
-  - "Stuck on a mission or a side job that won't start? **Install the update first**, then restart the game."
-  - "It rolls out in three waves on PS5, a few hours apart, so you may get it later than others."
+  - "**Version 01.003.001** (1.0.3.1 on Xbox) started rolling out on **Tuesday, December 8**, on PS5 and Xbox Series X|S. It is a small fix patch after the big 01.003.000 of November 30."
+  - "It fixes three missions that could stop the story: **Fully Catered** listed twice and crashing at the end, **Power Play** photos and the whiteboard, and the explosives vanishing from the van in **The Cartel Heist** after a death."
+  - "Also: **autosaves** that didn't work properly, **Wanted levels**, getting **stuck in Joey's Mod Shop**, falling through the map with the phone out and invisible characters."
+  - "Stuck on one of those missions? **Install the update first**, then restart the game. It rolls out in waves on PS5, so you may get it later than others."
 faq:
   - q: "What is the latest GTA 6 update?"
-    a: "Version 01.003.000, which Rockstar calls Title Update 930.087.001. It started rolling out on November 30, 2026, and is about 1.2 GB on PS5 and about 2.3 GB on Xbox Series X|S. It is the second update since the game came out and the biggest so far."
+    a: "Version 01.003.001 (1.0.3.1 on Xbox). It started rolling out on December 8, 2026, and is under 1 GB on PS5 and about 1.8 GB on Xbox Series X|S. It is the third update since launch and a small one; the big update before it was 01.003.000 on November 30."
+  - q: "What does GTA 6 update 01.003.001 fix?"
+    a: "Three missions that could stop the story (Fully Catered showing up twice and crashing when you finished it, being unable to take the photos or flip the whiteboard in Power Play, and the explosives missing from the van after dying in The Cartel Heist), plus autosaves, Wanted levels not applied properly, getting stuck in Joey's Mod Shop, falling through the map while using the phone, invisible or merged characters, the heat haze effect, objects popping in, Store page links and text in several languages."
+  - q: "Is the Fully Catered bug fixed in GTA 6?"
+    a: "Yes. Update 01.003.001 on December 8 fixes the catering truck mission appearing twice in the mission list and crashing the game when you complete it. The November 30 update only cleared it with a restart. Install the update, then restart the game."
   - q: "What does GTA 6 update 01.003.000 fix?"
     a: "Well over a hundred things. The headline fixes are progress blockers in every chapter and in optional jobs, story missions that didn't show up, the catering truck job appearing twice, weather and the time of day getting stuck, crashes and black screens, sound problems, the Xbox frame rate after resuming, GPS routes, missing Ultimate Edition items in shops, stunt jumps that didn't count, wrong Progress menu entries and BuckMe balances not earning interest. The rest cover animations, partners, people in the world, police, shops, activities, graphics, vehicles and menus."
   - q: "Does the November 30 update fix stunt jumps not counting?"
@@ -111,7 +115,8 @@ Rockstar hasn't said anything about this workaround, and there's no word on Xbox
 
 If you got stuck before, these are worth another try after updating:
 
-- **A mission or an optional job wouldn't start or got stuck.** 01.003.000 fixes progress blockers in every chapter. Restart the game after updating, then check the [walkthrough](/walkthrough/) and the [optional jobs](/guides/optional-jobs/) for what should come next.
+- **A mission or an optional job wouldn't start or got stuck.** 01.003.001 fixes Fully Catered, Power Play and The Cartel Heist, and 01.003.000 fixes progress blockers in every chapter. Restart the game after updating, then check the [walkthrough](/walkthrough/) and the [optional jobs](/guides/optional-jobs/) for what should come next.
+- **You got stuck in Joey's Mod Shop, or your Wanted level behaved oddly.** Both are fixed in 01.003.001.
 - **A stunt jump didn't count.** Try it again after updating; the [stunts checklist](/guides/stunts/) lists every one.
 - **The Progress menu looked wrong**, so a count on the [100% checklist](/guides/100-percent-checklist/) didn't match. Look again after updating.
 - **Your BuckMe balance earned no interest.** It does now; the [money guide](/guides/money/) explains the accounts.

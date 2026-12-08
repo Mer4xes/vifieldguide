@@ -8,7 +8,7 @@ giver: Kordell
 difficulty: 3
 summary: Lucia drives for Kordell's crew on a roadside job while Jason slips into their building to photograph the plans Raul wants. Quiet work first, then a long running gunfight with the police and a getaway down the highway.
 description: "Power Play (Help Kordell's Crew) walkthrough for GTA 6: get into the crew's building as Jason, find the heist plans on the back of the whiteboard, block the road with cones as Lucia, cover the crew, fight up through the construction site, jump to the highway and lose the cops."
-updated: 2026-11-25
+updated: 2026-12-08
 objectives:
   - Ask the receptionist about Kordell
   - Go to Kordell
@@ -45,6 +45,8 @@ sources:
 ---
 
 A [VCIA Takedown](/walkthrough/#chapter-4) job that you play from both sides. [Lucia](/characters/lucia-caminos/) is there to help Kordell's crew pull off a roadside job, while [Jason](/characters/jason-duval/) uses the time to sneak into their building and photograph what they're really planning. It opens after [Child's Play](/walkthrough/#chapter-4) and starts with Lucia at the crew's base in Salton.
+
+> **Note:** If you can't take the photos the mission asks for, or can't flip the whiteboard, install update [01.003.001](/guides/patch-notes/#v01-003-001) (December 8), which fixes it, then restart the game.
 
 > **Note:** In this part of Chapter 4 several missions are open at the same time, for Jason and for Lucia. The order you get them in can be different from ours.
 

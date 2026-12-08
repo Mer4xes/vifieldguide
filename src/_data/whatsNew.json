@@ -1,13 +1,22 @@
 [
   {
+    "date": "2026-12-08",
+    "tag": "Update",
+    "title": "Update 01.003.001 is out",
+    "text": "A small fix patch: three story missions that could get stuck, autosaves, Wanted levels and getting trapped in a mod shop, in plain words.",
+    "url": "/guides/patch-notes/#v01-003-001",
+    "img": "/assets/img/full/feat-heat.webp",
+    "pos": "50% 50%",
+    "cta": "Read the patch notes"
+  },
+  {
     "date": "2026-12-06",
     "tag": "Collectibles",
     "title": "All 18 card sets mapped",
     "text": "Liberty City Swingers, Penetrators and Wrath are in, so every card set now has its own page with a county plan and a checklist that saves.",
     "url": "/collectibles/collectible-cards/",
     "img": "/assets/img/full/act-billiards.webp",
-    "pos": "50% 50%",
-    "cta": "See the set board"
+    "pos": "50% 50%"
   },
   {
     "date": "2026-12-05",
@@ -70,15 +79,6 @@
     "text": "Where the space rocks are, how the underwater labs tie in, the safe code and who pays for them. Plus our own photos for the Keys.",
     "url": "/collectibles/meteorites/",
     "img": "/assets/img/full/act-scuba.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-11-29",
-    "tag": "Hunting",
-    "title": "All 15 of Bret's Target Decks",
-    "text": "Every animal in every deck, where to look, which rifle to bring, what each one pays and the truck you get at the end.",
-    "url": "/guides/fishing-and-hunting/#target-decks",
-    "img": "/assets/img/full/wl-gator.webp",
     "pos": "50% 50%"
   }
 ]

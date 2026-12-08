@@ -2,6 +2,105 @@
  "note": "GTA 6 updates, newest first. Versions use the PS5 form (01.002.002). `notes` = what Rockstar's notes list, in our words. `status`: Reported unless read on Rockstar's own page. `src` is our record only and is never shown.",
  "items": [
   {
+   "id": "01-003-001",
+   "v": "01.003.001",
+   "date": "2026-12-08",
+   "when": "Tue, Dec 8, 2026",
+   "kind": "Third update after launch: a small fix patch",
+   "sizes": [
+    {
+     "p": "PS5",
+     "s": "Under 1 GB"
+    },
+    {
+     "p": "Xbox Series X|S",
+     "s": "About 1.8 GB"
+    }
+   ],
+   "rollout": "In stages through the day, on PS5 in waves, so it may reach you later than others. On Xbox the version shows as 1.0.3.1.",
+   "status": "Reported",
+   "hasNotes": true,
+   "notes": [
+    {
+     "t": "Catering truck job fixed for good",
+     "d": "The catering truck mission could still show up twice in the mission list and crash the game when you finished it. The last update only offered a restart; this one fixes it.",
+     "links": [
+      {
+       "u": "/walkthrough/fully-catered/",
+       "l": "Fully Catered"
+      }
+     ]
+    },
+    {
+     "t": "Photos and the whiteboard in Power Play",
+     "d": "You sometimes couldn't photograph the items the mission asks for, or flip the whiteboard, so the mission couldn't go on.",
+     "links": [
+      {
+       "u": "/walkthrough/power-play/",
+       "l": "Power Play"
+      }
+     ]
+    },
+    {
+     "t": "Explosives missing after a death in The Cartel Heist",
+     "d": "If you died during the mission, the bags of explosives could be gone from the van when you tried again.",
+     "links": [
+      {
+       "u": "/walkthrough/the-cartel-heist/",
+       "l": "The Cartel Heist"
+      }
+     ]
+    },
+    {
+     "t": "Autosave",
+     "d": "Autosaves that didn't work as they should are improved. Keep making your own manual saves anyway.",
+     "links": [
+      {
+       "u": "/guides/beginner-tips/",
+       "l": "How saving works"
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "h": "Bugs, graphics and menus",
+     "items": [
+      "Wanted levels that weren't applied the way they should be",
+      "Getting stuck inside Joey's Mod Shop",
+      "Falling through the map while using the phone",
+      "Player characters merging into each other or turning invisible",
+      "The heat haze effect looking wrong",
+      "Objects popping in as they switch detail levels",
+      "Wrong links on Store page tiles",
+      "Text problems in several languages"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "label": "PlayStation LifeStyle: GTA 6 PS5 update 1.003.001 rolling out, patch notes released",
+     "url": "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes",
+     "note": "Dec 8, 2026 11:24 UTC, read Dec 8 (summary). 1.003.001, under 1 GB on PS5, phased rollout. Three headline mission fixes (Fully Catered twice + crash, Power Play photos/whiteboard, Cartel Heist explosive bags after death) and nine general fixes."
+    },
+    {
+     "label": "Vice: GTA 6 update 1.003.001 is live today",
+     "url": "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/",
+     "note": "Dec 8, 2026 06:05. Same notes; 1.0.3.1 on Xbox; Nov 30 update only gave a restart workaround for Fully Catered. Links Rockstar Support, slug says 930.087.001 (doesn't match), so no title update number is shown."
+    },
+    {
+     "label": "TrueAchievements: GTA 6 update fixes multiple progression blockers and autosave issues",
+     "url": "https://www.trueachievements.com/news/gta-6-update-patch-notes-december-8-2026",
+     "note": "Dec 8, 2026 (search extract only; trusted). Same fixes (Joey's Mod Shop, phone clipping, invisible models)."
+    },
+    {
+     "label": "pro-gamer.gg + rockstaractu.com",
+     "url": "https://pro-gamer.gg/gta-6-update-1-003-001-december-8-patch-notes-ps5-xbox/",
+     "note": "Dec 8 search extracts. Xbox 1.77 GB on both (shown as about 1.8 GB). PS5 612 MB only on pro-gamer (shown as under 1 GB, as PSLS says). Title update numbers disagree (930.087.001 vs 930.087.018), left out."
+    }
+   ]
+  },
+  {
    "id": "01-003-000",
    "v": "01.003.000",
    "tu": "930.087.001",
