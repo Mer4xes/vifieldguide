@@ -629,7 +629,7 @@
       {
        "k": "missing-tourists",
        "tag": "side",
-       "t": "**Gellhorn's Missing Tourists.** Look at a missing tourists poster (Starlet Motel reception, or outside the 24/7 south of Delights), check the three lockers in the building north of Moses's shop, then find and report the three bodies around Port Gellhorn. Jason or Lucia. [The case](/guides/side-contacts/#alvan)."
+       "t": "**Gellhorn's Missing Tourists: the poster.** Look at the missing tourists poster in the Starlet Motel reception (or outside the 24/7 south of Delights) to open the case. The lockers and the three bodies are all in Port Gellhorn, so they come later in this chapter, on the rounds below. Jason or Lucia. [The case](/guides/side-contacts/#alvan)."
       },
       {
        "m": 26
@@ -649,6 +649,16 @@
        "n": "Gets you the [Slim Jim](/guides/equipment/#slim-jim) for quiet car theft."
       },
       {
+       "k": "tourists-lockers",
+       "tag": "side",
+       "t": "**Missing tourists: the lockers.** In the run-down building just north of Moses's shop: keep left to the back room and look at all three lockers. If the shutter is down, crawl in through the gap in the north-east corner. [The case](/guides/side-contacts/#alvan)."
+      },
+      {
+       "k": "tourist-keeble",
+       "tag": "side",
+       "t": "**Missing tourists: Susanne Keeble.** The unmarked junkyard right next to the Port Gellhorn Pay 'n' Spray: climb the fence and open the trunk of the pink car, then report it. [The case](/guides/side-contacts/#alvan)."
+      },
+      {
        "k": "t-on-the-spot",
        "track": "trophy:on-the-spot",
        "tag": "trophy",
@@ -656,6 +666,16 @@
       },
       {
        "m": 28
+      },
+      {
+       "k": "tourist-murray",
+       "tag": "side",
+       "t": "**Missing tourists: Patrick Murray.** The abandoned trailer park by the water tower in north Port Gellhorn: in the one trailer you can enter, under the loose floorboards. You're up there for the Crawler anyway. [The case](/guides/side-contacts/#alvan)."
+      },
+      {
+       "k": "tourist-miller",
+       "tag": "side",
+       "t": "**Missing tourists: Donald Miller.** The small pond on the edge of Port Gellhorn with a car sunk in the middle, next to the twisted tree from the locker photo. Wade out and check the car. With all three reported, the meeting comes up after Coffee Break. [The case](/guides/side-contacts/#alvan)."
       },
       {
        "k": "moses-cars",
@@ -799,7 +819,7 @@
       {
        "k": "aliens",
        "tag": "side",
-       "t": "**The alien secret.** Go alone after 2 AM to the dirt roads north-west of the Starlet Motel and look for an abandoned car with flashing lights. The dream and the rescue south of Hamlet can wait, but the reward (more maximum health, stamina and focus for both leads) helps with everything after. [Step by step](/guides/mysteries/#aliens).",
+       "t": "**The alien secret.** Go alone in the evening or at night to the dirt roads north-west of the Starlet Motel and look for an abandoned car with flashing lights. We found it around 7 PM; if it isn't there, try another night. The dream and the rescue south of Hamlet can wait, but the reward (more maximum health, stamina and focus for both leads) helps with everything after. [Step by step](/guides/mysteries/#aliens).",
        "track": "myst:alien-rescue"
       },
       {
@@ -1736,7 +1756,12 @@
        "k": "peewees-prize",
        "tag": "side",
        "t": "**Peewees Grand Prize.** Find Mr Enigma's sponsored post on Snapmatic, scan the four Peewees billboards (one each in Mariana, Vice-Dale, Leonard and Lummox) and read the clue texts. Then ask the manager at Peewees in Belville for the prize: a Peewee's Calorie Maxxing T-shirt and cap. The billboards also count as WAiNK scans. [How the puzzle works](/collectibles/waink-locations/#faq).",
-       "near": ["waink-locations:peewees-mariana", "waink-locations:peewees-vice-dale", "waink-locations:peewees-leonard", "waink-locations:peewees-lummox"]
+       "near": [
+        "waink-locations:peewees-mariana",
+        "waink-locations:peewees-vice-dale",
+        "waink-locations:peewees-leonard",
+        "waink-locations:peewees-lummox"
+       ]
       },
       {
        "k": "fr-med",

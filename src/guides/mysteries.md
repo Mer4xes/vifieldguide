@@ -13,16 +13,16 @@ image: /assets/img/full/grassrivers-08.webp
 facts:
   - { k: Parts, v: "3", status: Reported }
   - { k: Starts, v: "Chapter 2", status: Reported }
-  - { k: Time, v: "After 2 AM", status: Reported }
+  - { k: Time, v: "Evening or night", status: Reported }
   - { k: Reward, v: "Health, stamina, focus", status: Reported }
 tldr:
-  - "**The abduction:** from Chapter 2, go alone to the dirt roads north-west of the Starlet Motel in Kelly County after 2 AM. Look for a car at the roadside with its doors open and lights flashing, follow the trail into the woods, help the woman and go back for her car. That pops the hidden trophy **The Truth Is Out There**."
+  - "**The abduction:** from Chapter 2, go alone to the dirt roads north-west of the Starlet Motel in Kelly County in the evening or at night (we found it around 7 PM). Look for a car at the roadside with its doors open and lights flashing, follow the trail into the woods, help the woman and go back for her car. That pops the hidden trophy **The Truth Is Out There**."
   - "**The dream:** sleep at a safehouse with the same character until a strange dream starts. Get through the egg room, read **your own keypad code** from the lines above it, solve the light panel, then carry the milk from the left room to the machine in the right room. Never go through the middle door."
   - "**The rescue:** the Earth in the dream shows a fenced compound with a tall radio tower **south of Hamlet**. Ram the gate, go down to the keypad, use the dream code and do the same panel and milk again. Have full health before you pick the alien up, then run for the lift."
   - "**The reward** is a permanent rise in maximum **health, stamina and focus** for both Jason and Lucia. There's no ray gun and no UFO to fly."
 faq:
   - q: "How do you get abducted by aliens in GTA 6?"
-    a: "From Chapter 2, go to the dirt roads north-west of the Starlet Motel in Kelly County after 2 AM, on your own. Find the car parked at the roadside with its doors open and lights flashing (if it isn't there, leave and come back another night), follow the trail of clothes into the woods to the blue light, talk to the woman and agree to fetch her car. On the way back to it you're taken. You wake up three in-game days later."
+    a: "From Chapter 2, go to the dirt roads north-west of the Starlet Motel in Kelly County in the evening or at night, on your own (we found it around 7 PM). Find the car parked at the roadside with its doors open and lights flashing (if it isn't there, leave and come back another night), follow the trail of clothes into the woods to the blue light, talk to the woman and agree to fetch her car. On the way back to it you're taken. You wake up three in-game days later."
   - q: "What is the alien keypad code in GTA 6?"
     a: "There isn't one code for everybody: it's different in each game. In the dream, look at the four groups of light bars above the keypad and count the bars in each group from left to right; that gives your four digits. Write them down, because the same code opens the real door later."
   - q: "Where is the alien in GTA 6?"
@@ -39,7 +39,7 @@ faq:
     a: "It's a strand of night jobs for Kirk, a cryptid hunter in the Mariana County swamps. Look for his flyers around Hamlet in Chapter 1. The third job comes in Chapter 2, and the strand counts toward Strangers & Freaks."
 sources:
   - { label: "GamesRadar: How to get abducted and find aliens in GTA 6", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-alien-mission-abduction/", note: "Read Nov 25, 2026 (published Nov 25). Port Gellhorn, night; car with doors open and lights flashing; trail of clothes, Focus; return to the woman's car = abduction; same character sleeps for the dream (a day or two); egg room crouched; solar system, Earth shows the place; keypad code from the lines, random per player (author 3214); light panel, each button cycles the lights either side (author: green); left milk, right machine, middle kills; radio tower just above Shoeless Keys, ram the gate, door round the side, stairs, keypad, lift, tape on the table; full health before picking the alien up (poison gas), run to the lift; permanent health, stamina, focus; car impounded at the police station nearest home. Trusted source." }
-  - { label: "Game Rant: abduction + alien rescue (two pages)", url: "https://gamerant.com/gta-6-aliens-mysterious-location-area-51-code/", note: "Read Nov 25, 2026 (Nov 19). Also /gta-6-ufo-aliens-location-truth-is-out-there-trophy/. East Port Gellhorn, Kelly County, ~2 AM; trophy The Truth Is Out There; wake 3 days later, partner calls; white room, black door; egg room crouch, stay left; count the lines; panel 'blue' and 4-3-4-3-1 (not used: GamesRadar says green and random); south of Hamlet; ram gate; gas, run to the lift; health/stamina/focus; soldiers, UFO destroys them, thanks; no sci-fi weapons. Playnews' page is a translation of the same text (not counted)." }
+  - { label: "Game Rant: abduction + alien rescue (two pages)", url: "https://gamerant.com/gta-6-aliens-mysterious-location-area-51-code/", note: "Hauk found the car around 7 PM (Dec 8), so the 2 AM time in the sources is not a requirement. Read Nov 25, 2026 (Nov 19). Also /gta-6-ufo-aliens-location-truth-is-out-there-trophy/. East Port Gellhorn, Kelly County, ~2 AM; trophy The Truth Is Out There; wake 3 days later, partner calls; white room, black door; egg room crouch, stay left; count the lines; panel 'blue' and 4-3-4-3-1 (not used: GamesRadar says green and random); south of Hamlet; ram gate; gas, run to the lift; health/stamina/focus; soldiers, UFO destroys them, thanks; no sci-fi weapons. Playnews' page is a translation of the same text (not counted)." }
   - { label: "KeenGamer: Alien Dreams walkthrough", url: "https://www.keengamer.com/articles/guides/gta-6-alien-dreams-walkthrough-ufo-abduction/", note: "Read Nov 25, 2026 (Nov 23). Chapter 2+, alone, NW of the Starlet Motel after 2 AM; clothes to the blue beam; three days, partner calls; sleep at a safehouse as the same character; egg room crouch, left; Earth = fenced compound by a tall radio tower; four groups of bars, count left to right, code varies; three doors; south of Hamlet; gate; double doors; lift; audio recordings; gas; both characters get the boost; UFO, government personnel, thank-you; no ray gun or UFO." }
   - { label: "Beebom: Alien Dreams quest", url: "https://beebom.com/gta-6-alien-dreams-quest-permanent-stat-buffs/", note: "Read Nov 25, 2026 (Nov 23). Near the Starlet Motel after 2 AM, alone; clothes; three days later; sleep as the abducted character, may take several nights; egg room crouch; light-bar code; south of Hamlet; gate; same code; permanent max health, stamina, focus." }
   - { label: "Hold To Reset + Gfinity Esports (abduction, save the alien)", url: "https://holdtoreset.com/gta-6-alien-abduction-dream-and-alien-rescue-guide/", note: "Read Nov 25, 2026 (Nov 21-24). Chapter 2, NW/W of the Starlet Motel after 2 AM; car may not be there, come back; trophy on abduction; dream random when sleeping; count lines, code varies; left milk, right machine, middle kills; gas; boost for both. Gfinity: alone (won't trigger with both), after 2 AM, three days pass, both characters get the boost. Panel colour and button order disagree across sources, so the page gives neither." }
@@ -57,7 +57,7 @@ The strangest thing in Leonida isn't on any map. It starts with a car left by th
 
 <div class="trophies chal-list lab-list">
 {%- for c in [
-  ["alien-abduction","1. The abduction","Kelly County, after 2 AM","Find the car, follow the trail, get taken. The hidden trophy pops here.","#abduction","Trophy"],
+  ["alien-abduction","1. The abduction","Kelly County, at night","Find the car, follow the trail, get taken. The hidden trophy pops here.","#abduction","Trophy"],
   ["alien-dream","2. The dream","Any safehouse bed","Sleep as the same character until the dream starts. Note your keypad code.","#dream","Code"],
   ["alien-rescue","3. The rescue","South of Hamlet","Break into the radio tower compound and carry the alien out.","#rescue","Stat boost"]
 ] %}
@@ -71,7 +71,7 @@ The strangest thing in Leonida isn't on any map. It starts with a car left by th
 
 <ol class="cheat-steps">
 <li><b>Wait for Chapter 2.</b> Once the Starlet Motel in Kelly County is your base, the dirt roads and trails <b>north-west of the motel</b>, out towards Port Gellhorn, are where it happens.</li>
-<li><b>Go alone, after 2 AM.</b> Leave your partner behind: it won't start with both of you there. Sleep or wait until after 2 AM, then drive the back roads.</li>
+<li><b>Go alone, after dark.</b> Leave your partner behind: it won't start with both of you there. We found the car around 7 PM; if it isn't there, leave and come back another night.</li>
 <li><b>Find the abandoned car.</b> It's pulled over with its doors open and its lights flashing. It doesn't turn up every night: if it isn't there, drive off, and come back another night.</li>
 <li><b>Follow the trail.</b> Clothes are dropped along a path into the woods. Use your flashlight and Focus and keep following them to a bright blue light between the trees.</li>
 <li><b>Help the woman.</b> Talk to her and agree to bring her car up for her.</li>
