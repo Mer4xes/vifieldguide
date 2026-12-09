@@ -10,6 +10,13 @@
   },
   "entries": [
     {
+      "date": "2026-12-10",
+      "kind": "route",
+      "title": "Photos on more route stops",
+      "text": "Stops on the 100% route that aren't collectibles, like the missing tourists case, a weapon pickup or a golf course, can now show our own in-game photos too. Every row that isn't a mission, a limited item or a save can be moved to free roam, including trophies that appear twice on the route.",
+      "url": "/guides/100-percent-route/#chapter-2"
+    },
+    {
       "date": "2026-12-09",
       "kind": "guide",
       "title": "A how-to tip for every challenge",

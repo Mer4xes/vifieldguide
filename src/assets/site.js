@@ -845,11 +845,16 @@ document.addEventListener("click", (e) => {
   free.parentNode.insertBefore(h, at);
   free.parentNode.insertBefore(box, at);
   const rows = {};
+  const seen = {};
   groups.forEach((g) => [...g.querySelectorAll(":scope > ul > li[data-track-row]")].forEach((li) => {
     if (li.querySelector(".rt-mission, .rt-limited, .rt-save")) return;
     const input = li.querySelector(":scope > label > input[data-track]");
     if (!input) return;
-    const k = input.getAttribute("data-track");
+    // The same tick key can sit on several rows (a trophy started in one chapter and finished later):
+    // the second and later rows move on their own key "<key>#<n>" so each button moves its own row.
+    const k0 = input.getAttribute("data-track");
+    seen[k0] = (seen[k0] || 0) + 1;
+    const k = seen[k0] > 1 ? k0 + "#" + seen[k0] : k0;
     const head = heads.filter((x) => before(x, li)).pop();
     const near = li.nextElementSibling && li.nextElementSibling.classList.contains("rnear") ? li.nextElementSibling : null;
     const mark = document.createComment("route row");

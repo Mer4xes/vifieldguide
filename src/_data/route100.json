@@ -658,6 +658,12 @@
        "t": "**Pick Up A Gun.** Optional, Lucia. Buy a gun at Gellhorn Outfitters in Port Gellhorn, or take one out of the gun locker. [Optional jobs](/guides/optional-jobs/#pick-up-gun)."
       },
       {
+       "k": "sticky-bombs-pg",
+       "track": "wpn:explosives:sticky-bomb",
+       "tag": "collect",
+       "t": "**Sticky bombs in Port Gellhorn.** Pick them up on the rounds here; the photos show the spot. They count for the [weapons list](/weapons/), and Kingpin Bowling and A Classic Blitz Play need them later."
+      },
+      {
        "k": "black-moth-kamacho",
        "tag": "side",
        "t": "**Black Moth Kamacho, Watson Bay: take it before Moses.** An off-road truck with a winch, good for Kelly County's back roads and for pulling ATMs. It's parked in the garage of a guarded house in Watson Bay: slip in through the fence by the water, stay out of sight to the garage and drive off. Drive it into Moses's garage for the mission and make it the car you register there, so you don't pay the $29,000 it costs to register later."
