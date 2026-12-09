@@ -31,6 +31,8 @@ Opens after [Girls' Trip](/walkthrough/girls-trip/). This is the car-theft tutor
 
 Bring any car to Moses's garage in Port Gellhorn and drive inside to start.
 
+> **Tip:** Bring the car you want to keep. The Black Moth Kamacho from a guarded house in Watson Bay is a good pick: an off-road truck with a winch that costs $29,000 to register later. Slip in through the fence by the water, stay out of sight to the garage and drive it here before you start.
+
 ## Follow Moses
 
 Follow Moses on foot to a lot nearby.
