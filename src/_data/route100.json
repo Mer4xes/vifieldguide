@@ -632,17 +632,35 @@
        "t": "**Gellhorn's Missing Tourists: the poster.** Look at the missing tourists poster in the Starlet Motel reception (or outside the 24/7 south of Delights) to open the case. The lockers and the three bodies are all in Port Gellhorn, so they come later in this chapter, on the rounds below. Jason or Lucia. [The case](/guides/side-contacts/#alvan)."
       },
       {
-       "m": 26
+       "m": 26,
+       "n": "Ends at Dunk's trailer. Before you leave, shoot the rope holding the sofa up in the tree in front of it and sit on the sofa: that's the [Couch Potato Mustang .357](/guides/unique-weapons/#couch-potato-mustang-357). Kyle texts about his next job right after this mission.",
+       "near": [
+        "collectible-cards:flamingos-1",
+        "cocaine-flamingos:pg-purple-trailer",
+        "basketball-hoops:pg-trailers",
+        "collectible-cards:ed-10",
+        "collectible-cards:hearts-20",
+        "collectible-cards:narcos-12",
+        "cocaine-flamingos:pg-avery-inn"
+       ]
       },
       {
        "k": "vicki-dance",
        "tag": "limited",
-       "t": "**Vicki's dance at Delights Cabaret.** Go to the club in Port Gellhorn straight after Girls' Trip, before you start another story mission, and wait for her set. Collecting her pay during the mission isn't the show."
+       "t": "**Vicki's dance at Delights Cabaret.** Go to the club in Port Gellhorn straight after Girls' Trip, before you start another story mission, and wait for her set. Collecting her pay during the mission isn't the show.",
+       "near": [
+        "collectible-cards:delights-3"
+       ]
       },
       {
        "k": "pick-up-gun",
        "tag": "side",
        "t": "**Pick Up A Gun.** Optional, Lucia. Buy a gun at Gellhorn Outfitters in Port Gellhorn, or take one out of the gun locker. [Optional jobs](/guides/optional-jobs/#pick-up-gun)."
+      },
+      {
+       "k": "black-moth-kamacho",
+       "tag": "side",
+       "t": "**Black Moth Kamacho, Watson Bay.** An off-road truck with a winch, good for Kelly County's back roads and for pulling ATMs. It's parked in the garage of a guarded house in Watson Bay: slip in through the fence by the water, stay out of sight to the garage and drive off. Registering it costs $29,000."
       },
       {
        "m": 27,
@@ -711,7 +729,7 @@
       {
        "k": "kyle-2",
        "tag": "side",
-       "t": "**Collect Chemicals for Kyle.** He texts about a day after the first job."
+       "t": "**Collect Chemicals for Kyle.** His text came straight after Girls' Trip, about a day after the first job."
       },
       {
        "c": "criminal:mugging-spree"
