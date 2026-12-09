@@ -1622,3 +1622,11 @@ html.tipbar-off .tipbar{display:none}
 .rshot span{opacity:.75}
 .rshot:hover,.rshot:focus-visible{border-color:var(--cyan,#4ff);background:rgba(79,255,255,.12)}
 .route li:has(> .rshot) > label{padding-right:58px}
+
+/* challenges: a short "How" line under each challenge, with a toggle to hide them */
+.chal-how{display:block;margin-top:6px;font-size:13.5px;line-height:1.5;color:var(--muted)}
+.chal-how b{color:var(--cyan);font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:4px}
+.chal-howbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:14px 0 4px;font-size:13px;color:var(--muted)}
+.chal-howtoggle{font-family:var(--mono);font-size:12px;background:none;border:1px solid var(--line);color:var(--muted);padding:7px 12px;border-radius:8px;cursor:pointer}
+.chal-howtoggle:hover{color:var(--fg);border-color:var(--faint)}
+.chal-list.hide-how .chal-how{display:none}

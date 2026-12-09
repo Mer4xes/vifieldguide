@@ -1314,3 +1314,24 @@ document.addEventListener("click", (e) => {
     try { localStorage.setItem("vfg.tipbar.v1", "1"); } catch (e) {}
   });
 })();
+
+/* challenges: show or hide the "How" lines (a display preference, kept in this browser) */
+(function () {
+  var b = document.querySelector("[data-howtoggle]");
+  var list = document.querySelector(".chal-list");
+  if (!b || !list) return;
+  function set(hide) {
+    list.classList.toggle("hide-how", hide);
+    b.setAttribute("aria-pressed", hide ? "false" : "true");
+    b.textContent = hide ? "Show the tips" : "Hide the tips";
+  }
+  var hide = false;
+  try { hide = localStorage.getItem("vfg.chalhow.v1") === "0"; } catch (e) {}
+  set(hide);
+  b.addEventListener("click", function (e) {
+    e.preventDefault();
+    hide = !list.classList.contains("hide-how");
+    set(hide);
+    try { localStorage.setItem("vfg.chalhow.v1", hide ? "0" : "1"); } catch (e2) {}
+  });
+})();

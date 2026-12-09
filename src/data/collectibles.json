@@ -9912,8 +9912,8 @@
           "id": "mar-jackals-field",
           "name": "Jackal's Track and Football Field",
           "county": "mariana-county",
-          "area": "Around Mariana County",
-          "where": "Beside the Jackal's Track and Football Field, near a parked white pickup."
+          "area": "Capri",
+          "where": "In the northwest parking lot of the Jackal's Track and Football Field, on its own post by the grass, near a parked pickup."
         },
         {
           "id": "mar-yellow-open-garage",
@@ -10435,6 +10435,11 @@
           "label": "Hauk's own in-game captures and notes (Nov 29, Keys round)",
           "url": "",
           "note": "Primary source: Hauk's captures (Google Drive folder 'bilder', 88 files) and his own location notes for Abismo Key, Maroon Key, Goose Key, Permit Keys, Shoeless Keys, Riquezas Keys and the sea around the Keys. Where-lines for new rows use his words. His two Goose Key hoops stand at neighbouring dead ends by the docks; they are the two beach-house rows that sit next to each other in the source list (mar-yellow-beach-house = his hoop 1, mar-blue-beach-house = his hoop 2), both moved to area Goose Key. Mariana stays 18 (Hauk, Nov 30)."
+        },
+        {
+          "label": "gta6map.io + gta6location.org (Dec 9)",
+          "url": "https://gta6map.io/location/basketball",
+          "note": "Jackal's Track and Football Field hoop is in Capri (gta6map.io: hoop 49, Mariana County, Capri, northwest parking lot of the field; gta6location: the Jackals stadium is in southeast Capri). A visitor comment (Chris, Dec 8) pointed it out: northwest corner, just left of the entrance. Moved from 'Around Mariana County' to Capri."
         }
       ],
       "updated": "2026-11-26"

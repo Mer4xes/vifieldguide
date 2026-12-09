@@ -10,6 +10,20 @@
   },
   "entries": [
     {
+      "date": "2026-12-09",
+      "kind": "guide",
+      "title": "A how-to tip for every challenge",
+      "text": "All 80 challenges now come with a short line on the quickest way to get them done, from the five skyscrapers and the fourteen Road Trip towns to the Train Jump spot. A button hides the tips again if you only want the checklist.",
+      "url": "/guides/challenges/#list"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "guide",
+      "title": "Dunk's robbery tips",
+      "text": "Side contacts has a new section on Dunk's robbery tips in Port Gellhorn: where his first two stashes are, what to take and where to sell it, with ticks that save.",
+      "url": "/guides/side-contacts/#dunk"
+    },
+    {
       "date": "2026-12-08",
       "kind": "update",
       "title": "Update 01.003.001 patch notes",

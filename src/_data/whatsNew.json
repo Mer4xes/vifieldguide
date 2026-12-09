@@ -1,13 +1,22 @@
 [
   {
+    "date": "2026-12-09",
+    "tag": "Guide",
+    "title": "Tips for all 80 challenges",
+    "text": "Every challenge now has a short how-to line, so the hard ones on the way to 70 are easier to plan.",
+    "url": "/guides/challenges/",
+    "img": "/assets/img/full/act-gym.webp",
+    "pos": "50% 50%",
+    "cta": "See the challenges"
+  },
+  {
     "date": "2026-12-08",
     "tag": "Update",
     "title": "Update 01.003.001 is out",
     "text": "A small fix patch: three story missions that could get stuck, autosaves, Wanted levels and getting trapped in a mod shop, in plain words.",
     "url": "/guides/patch-notes/#v01-003-001",
     "img": "/assets/img/full/feat-heat.webp",
-    "pos": "50% 50%",
-    "cta": "Read the patch notes"
+    "pos": "50% 50%"
   },
   {
     "date": "2026-12-06",
@@ -61,24 +70,6 @@
     "text": "The biggest GTA 6 patch so far: progress blockers, stuck weather, crashes, stunt jumps that didn't count and well over a hundred other fixes, in plain words.",
     "url": "/guides/patch-notes/",
     "img": "/assets/img/full/feat-storm.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-11-30",
-    "tag": "Collectibles",
-    "title": "All 36 Right Wing cards",
-    "text": "The whole Right Wing: America's Hero set in list order with a county plan, plus every magazine title and where to read the ones you missed.",
-    "url": "/collectibles/collectible-cards/right-wing/",
-    "img": "/assets/img/full/port-gellhorn-03.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-11-30",
-    "tag": "Collectibles",
-    "title": "Meteorites and the Burg safe",
-    "text": "Where the space rocks are, how the underwater labs tie in, the safe code and who pays for them. Plus our own photos for the Keys.",
-    "url": "/collectibles/meteorites/",
-    "img": "/assets/img/full/act-scuba.webp",
     "pos": "50% 50%"
   }
 ]

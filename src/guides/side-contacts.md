@@ -8,7 +8,7 @@ summary: Who the side contacts are, what they want from Jason and Lucia, where y
 order: 4
 glow: violet
 spoilerFree: true
-updated: 2026-12-05
+updated: 2026-12-09
 labs:
   - { id: story, area: "La Perle", n: 1, where: "The first lab, the one Tyrone sends you to: a trailer in the trailer park giving off pink smoke, with guards outside." }
   - { id: laperle-2, area: "La Perle", n: 2, where: "The trailer park across the road from Zenon's Pawn Shop, an Ammu-Nation in the southwest of La Perle. Guards wait at the front, so slip round the back." }
@@ -166,6 +166,12 @@ sources:
   - label: "PowerPyx: All Strangers & Freaks side missions (Nov 24 update)"
     url: "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
     note: "Re-read Nov 24, 2026 (modified Nov 24 01:46 UTC). 8 strands needed. Counts: Dr. Merle (The Final Flush), Freddie (Retest Freddie's Defenses), Kirk, Kyle, Alvan, Yago, Pilot Pete. Doesn't count: Shirley, Cal, Moses, Billy, Andy, Yasmani, Tyrone, Eddie Acosta, Shayna. No label: Kenton, Bret, Randy, Dunk, Papa Audacity (Unknown Stuntman). Unfinished strands stay available after the story unless marked missable. Trusted source."
+  - label: "PowerPyx: Dunk's Robbery Tips Locations"
+    url: "https://www.powerpyx.com/gta-6-dunks-robbery-tips-locations/"
+    note: "Published/modified Dec 7, 2026, read Dec 9. Trusted. 3 tips, optional, Lucia or Jason, Map > Robberies (bag icon) > Dunk's Robbery Tips, collect narcotics and sell to Dunk. Scattered Pines 4 crystal meth (3 back, 1 fridge); Lost Vista 4 pills (2 living-room table, 2 bed), more enemies; Starlet Motel Room 08 (4 meth, guard outside, two junkies). PowerPyx says the tips come by text late in Chapter 3, while its Slam Dunk page (and GTABase via Hauk's route notes) has two marked the day after Slam Dunk: the page says first two after Slam Dunk, third later. Third spot left out: GamesHorizon, gta6bugs and gtaforever give a 247 gas station (crystal, office and storage safes) instead of the motel room."
+  - label: "GamesHorizon / gta6bugs / gtaforever: Dunk's Robbery Tips"
+    url: "https://gameshorizon.com/guides/gta-6-dunks-robbery-tips-locations/"
+    note: "Read Dec 9, 2026. Cross-checks: Scattered Pines south of Port Gellhorn (crystal; armed dealers, gta6bugs: kitchen cabinet + back room); Lost Vista west of Port Gellhorn, pills on table by the TV and bed, many armed dealers; sell the stash bag at Dunk's trailer; either character (gtaforever); hostile + police (gta6bugs). gtaforever's 'counts for Strangers & Freaks' contradicts PowerPyx's S&F hub (Dunk unlabelled; our page lists eight without him)."
   - label: "PowerPyx: Catch A Bigger Fish (Cal)"
     url: "https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/"
     note: "Second round (Buy Fishing Lure after Day Release; Leonida Straits; Atlantic spadefish over 2.7 kg) from Hauk's own play, Dec 6. Read Nov 22, 2026 (published/modified Nov 19, full page text). Mariana County > Gambit Bay, giver Cal, requires Feng Shui (Ch1), Jason, reward Focus increase + Baited My Tackle. Steal a boat (Jason's boat gone after Ch1; docks near The Rusty Anchor), anchor from the vehicle menu, rod in bottom-right slot, Small Saltwater Lure, stoplight parrotfish over 2 lbs, send to Cal with X/A. Author's reply in comments: disappears for a while in the story, comes back, doable after the story. Only Cal entry in PowerPyx's side-mission list. Trusted source."
@@ -307,7 +313,7 @@ sources:
 | **Tyrone Russo** | Drug fence; wants a Kitty Litter operation shut down | Chapter 3, the missions [Tyrone](/walkthrough/tyrone/) and [Here, Kitty Kitty](/walkthrough/here-kitty-kitty/) ([labs and last job](#tyrone)) | Spin On This! (hidden) |
 | **Randy Kozlov** | Car fence with an export list | Chapter 3, [Car Service](/walkthrough/car-service/); his own jobs start with *Steal the Zorrusso for Randy* | Supply & Demand (hidden) |
 | **Yasmani Cabrera** | Fence for jewelry and bills; robbery tips | Chapter 3, [Yasmani's Jewelry Jobs](#yasmani) after [Boobie Time](/walkthrough/boobie-time/), then his [ATM jobs](#yasmani-atm) and [later tips](#yasmani-jobs) up to the bank vaults | |
-| **Dunk Porter** | Drug fence; robbery tips | Chapter 2, [Girls' Trip](/walkthrough/girls-trip/); fence from [Slam Dunk](/walkthrough/slam-dunk/) | |
+| **Dunk Porter** | Drug fence; [robbery tips](#dunk) | Chapter 2, [Girls' Trip](/walkthrough/girls-trip/); fence and tips from [Slam Dunk](/walkthrough/slam-dunk/) | Doesn't count toward Strangers & Freaks |
 | **Pete Wozniak** (Pilot Pete) | Flies drug drops; hands his plane over to Jason | Chapter 4, a phone call to Jason early in the chapter ([his jobs](#pete)) | Counts toward Strangers & Freaks |
 | **Andy** | Cellerica, a wellness group selling vape sticks | Chapter 3, a call to Lucia, then an address in Belville ([the jobs](#andy)) | Road to Rehabilitation (hidden) |
 | **Billy** | Dirt-bike races and jobs | Chapter 2, [Thrillbillies](/walkthrough/thrillbillies/) after [Coffee Break](/walkthrough/coffee-break/) ([his jobs](#billy)) | The Lone Rider (hidden) |
@@ -425,6 +431,24 @@ Three tourists went missing in Port Gellhorn more than twenty years ago, and the
 </ol>
 
 > **Tip:** The motel poster disappears from reach once you leave the Starlet Motel at the end of Chapter 2, but the strand itself isn't missable: the poster in town still starts it, and like other unfinished strands it stays open after the story.
+
+<h2 id="dunk">Dunk's robbery tips</h2>
+
+Dunk Porter, the fence in the trailer in Port Gellhorn, also knows where other dealers keep their stash. His tips are optional robberies for **Jason or Lucia**: break in, take the drugs and bring them back to him. The day after [Slam Dunk](/walkthrough/slam-dunk/) he marks the first two on your map, and a third comes later by text. Open tips are listed on the map under **Robberies**, as *Dunk's Robbery Tips*. You don't need them for **Strangers & Freaks**.
+
+<div class="progress" data-progress="dunk:" data-total="2">
+<div class="row"><span class="lab">Dunk's first two tips</span><span class="pct"><span data-done>0</span> / 2 · <span data-pct>0%</span></span></div>
+<div class="bar"><i></i></div>
+</div>
+
+<div class="trophies chal-list lab-list">
+<label class="tr" data-track-row for="dunk-pines"><input class="cb" type="checkbox" id="dunk-pines" data-track="dunk:scattered-pines"><div class="body"><div class="name">Scattered Pines</div><div class="desc"><b>Crystal meth, south of Port Gellhorn.</b> A dealer's trailer holds four packages: three in the back room and one in the kitchen. The dealers are armed and start shooting once you're inside, so have a gun ready.</div></div></label>
+<label class="tr" data-track-row for="dunk-vista"><input class="cb" type="checkbox" id="dunk-vista" data-track="dunk:lost-vista"><div class="body"><div class="name">Lost Vista</div><div class="desc"><b>Pills, in the trailer park west of Port Gellhorn.</b> This one has far more armed guards, so clear them out or slip past with Focus first. The pills are in four packages: two on the living-room table by the TV and two on the bed. While you're in the park, the <a href="/collectibles/magazines-books-comics/">Dicked Down in Deep Space</a> magazine is in one of the trailers.</div></div></label>
+</div>
+
+**Selling.** Drive back to Dunk's trailer and sell the stash bag to him like any other narcotics; the [fences guide](/guides/fences/) has who pays what. Expect a fight at both, so park a getaway car close by before you go in.
+
+> **Note:** Where the third tip sends you isn't listed here yet; it gets its own row once it is.
 
 <h2 id="moses">Moses and his car jobs</h2>
 

@@ -88,7 +88,7 @@ Walk up to a machine or a set of weights and follow the prompt. A few rules appl
 | Last reps | Tap **X** (**A** on Xbox) fast when the prompt shows |
 | Kettlebell swings | Squeeze both triggers to swing up, let go, and start the next swing when the bell is as far back between the legs as it goes |
 
-> **Tip:** **Balanced Workout** wants every type of gym equipment in one day. Do it at a gym, because the weights at home don't include treadmills or bikes.
+> **Tip:** **Balanced Workout** wants every type of gym equipment in one day, and two of them are only in two places: tire flips in the Pegassi penthouse and the EZ bar on Ajax Gym's trauma floor, which Jason can't use. So it's a job for Lucia late in the game: sleep in the penthouse until midnight, use every machine there, then finish at Ajax. More tips on the [challenges page](/guides/challenges/#fitness).
 
 <h2 id="home">Training at home</h2>
 

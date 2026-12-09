@@ -698,9 +698,14 @@
        "m": 29
       },
       {
+       "k": "dunk-tips",
+       "tag": "side",
+       "t": "**Dunk's robbery tips.** The day after Slam Dunk he marks two dealer stashes to rob: crystal meth in a trailer at Scattered Pines, south of Port Gellhorn, and pills at the Lost Vista trailer park, west of town (more guards). Sell the drugs back to him; a third tip comes later. [Dunk's tips](/guides/side-contacts/#dunk)."
+      },
+      {
        "k": "read-dicked",
        "tag": "collect",
-       "t": "**Dicked Down in Deep Space:** in a trailer at Lost Vista, the robbery spot Dunk marks, northwest of the Port Gellhorn Station garage.",
+       "t": "**Dicked Down in Deep Space:** in a trailer at Lost Vista, the spot of Dunk's pill tip, northwest of the Port Gellhorn Station garage.",
        "track": "col:magazines-books-comics:dicked-down"
       },
       {

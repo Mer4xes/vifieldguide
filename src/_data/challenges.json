@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-12-09",
  "total": 80,
  "trophy": 50,
  "pct": 70,
@@ -8,6 +8,11 @@
    "label": "PowerPyx: GTA 6 all challenges guide",
    "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
    "note": "All 80 challenges and requirements, Progress > Challenges, available from the start. Nov 18-19, 2026. Trusted source."
+  },
+  {
+   "label": "PowerPyx: GTA 6 all challenges guide (Dec 7 edition)",
+   "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+   "note": "Republished Dec 7, 2026 (modified 10:42 UTC), read Dec 9. Trusted. Methods for all 80 used for the 'how' lines in our own words. Left out: Throttled as '2 miles' (Magic Game World and our older text say 2 minutes), Big Fish via Cal's 4th/5th rounds, large lures only after Cal's job, BuckMe Premium 'at the start of Chapter 4' (beginner tips says Chapter 3), Pro Angler 'Recalibration' intro mission, Golf Rookie time limit typo."
   }
  ],
  "categories": [
@@ -18,52 +23,62 @@
     {
      "id": "speed-kills",
      "name": "Speed Kills",
-     "req": "Take down 3 enemies inside 30 seconds."
+     "req": "Take down 3 enemies inside 30 seconds.",
+     "how": "Comes by itself in the first big story shootouts, where enemies arrive in groups."
     },
     {
      "id": "melee-combat",
      "name": "Melee Combat",
-     "req": "Kill or knock out 5 enemies in a row with melee attacks, without dying."
+     "req": "Kill or knock out 5 enemies in a row with melee attacks, without dying.",
+     "how": "Pick a robbery spot with a few guards, take the baseball bat from your trunk and put on body armor. Knocking out guards from behind before they notice you is the easy way."
     },
     {
      "id": "explosive-combat",
      "name": "Explosive Combat",
-     "req": "Kill or injure 3 enemies with a single explosive."
+     "req": "Kill or injure 3 enemies with a single explosive.",
+     "how": "Usually happens in the late story missions that hand you a rocket or grenade launcher: hit a car carrying three or more enemies."
     },
     {
      "id": "headshots",
      "name": "Headshots",
-     "req": "Land 4 headshot kills in one use of combat focus."
+     "req": "Land 4 headshot kills in one use of combat focus.",
+     "how": "Fill up your Focus first (eat, drink, or wash your face or shower), then open Focus (L3 + R3) on a tight group of guards with a handgun. A higher Focus level gives you a shot or two to spare."
     },
     {
      "id": "drive-bys",
      "name": "Drive-Bys",
-     "req": "Kill 5 enemies from a vehicle within 1 minute, without getting out."
+     "req": "Kill 5 enemies from a vehicle within 1 minute, without getting out.",
+     "how": "You don't have to move. Drive into a guarded robbery spot, let them see you and shoot from the seat, going for the head. An SMG in the sidearm slot is easier than a pistol."
     },
     {
      "id": "stealth-sniping",
      "name": "Stealth Sniping",
-     "req": "Kill 7 enemies who haven't spotted you with a scoped sniper rifle, without dying or being arrested."
+     "req": "Kill 7 enemies who haven't spotted you with a scoped sniper rifle, without dying or being arrested.",
+     "how": "Only kills count, not leg shots, and they don't have to come in one go as long as you stick with the rifle. A suppressed rifle at the Industrial Weed Grow in north Mariana County, picking off guards on the walkways and the ground floor, works well."
     },
     {
      "id": "incendiary",
      "name": "Incendiary",
-     "req": "Kill or injure 5 enemies with fire within 15 seconds."
+     "req": "Kill or injure 5 enemies with fire within 15 seconds.",
+     "how": "Molotovs can't be bought, only found. One room at the Manatee Motel robbery spot in Grassrivers has a box of them; take them to a group of enemies, such as the guards at Nova Auto Junkyard, and throw from cover."
     },
     {
      "id": "revolver-headshots",
      "name": "Revolver Headshots",
-     "req": "Get 6 headshot kills with a revolver without reloading or switching weapons."
+     "req": "Get 6 headshot kills in a row with a revolver, without reloading or switching weapons.",
+     "how": "Use Focus so no shot misses (Adrenaline refills it). You can put the revolver away between groups and carry on somewhere else, as long as you don't reload or switch guns."
     },
     {
      "id": "long-range-sniping",
      "name": "Long-Range Sniping",
-     "req": "Kill 3 enemies within 10 seconds with a scoped sniper rifle from 300 ft or more."
+     "req": "Kill 3 enemies within 10 seconds with a scoped sniper rifle from 300 ft or more.",
+     "how": "At the Industrial Weed Grow, three guards stand together just inside the south gate where the road splits. Climb the round towers on the north-east side, make sure nobody has raised the alarm, then open Focus and drop all three."
     },
     {
      "id": "high-explosive",
      "name": "High Explosive",
-     "req": "Kill or injure 8 enemies with explosives within 20 seconds, without taking damage."
+     "req": "Kill or injure 8 enemies with explosives within 20 seconds, without taking damage.",
+     "how": "Rarely happens in the story. Grenades, sticky bombs or a grenade launcher (once Ammu-Nation stocks them) on a big group at a large robbery spot does it; keep your distance so you take no damage."
     }
    ]
   },
@@ -74,54 +89,64 @@
     {
      "id": "mugging",
      "name": "Mugging",
-     "req": "Rob 5 pedestrians."
+     "req": "Rob 5 pedestrians.",
+     "how": "Point a gun at people in the street, or rob the customers crouching on the floor during a jewelry store or bank job."
     },
     {
      "id": "stick-ups",
      "name": "Stick Ups",
-     "req": "Hold up 3 stores in a single in-game day, without dying or being arrested."
+     "req": "Hold up 3 stores in a single in-game day, without dying or being arrested.",
+     "how": "Three stores close together in one day, for example with your partner along; it lines up with the Retail Therapy trophy."
     },
     {
      "id": "carjacking",
      "name": "Carjacking",
      "req": "In one day, carjack 3 vehicles and drive each to a Pay 'n' Spray, without dying or being arrested.",
-     "u": "/guides/shops/#pay-n-spray"
+     "u": "/guides/shops/#pay-n-spray",
+     "how": "The cars must be taken from drivers, not parked ones. Other cars you sell in between don't spoil it."
     },
     {
      "id": "mugging-spree",
      "name": "Mugging Spree",
-     "req": "Take $500 in cash off pedestrians in one day, without dying or being arrested."
+     "req": "Take $500 in cash off pedestrians in one day, without dying or being arrested.",
+     "how": "Rob the customers during jewelry store and bank jobs and the $500 comes quickly. Sleep until midnight first so you have the whole day."
     },
     {
      "id": "cop-car-theft",
      "name": "Cop Car Theft",
-     "req": "Stay wanted for 5 minutes while driving a stolen police vehicle."
+     "req": "Stay wanted for 5 minutes while driving a stolen police vehicle.",
+     "how": "Vice City is good for it. Keep it at three stars or less: don't hit people or shoot at the police, and keep turning corners. If the stars turn grey, slow down so the police find you again. It pops as soon as the five minutes are up."
     },
     {
      "id": "cop-weapon-theft",
      "name": "Cop Weapon Theft",
-     "req": "Grab a weapon from the trunk of 5 different police vehicles, without dying or being arrested."
+     "req": "Grab a weapon from the trunk of 5 different police vehicles, without dying or being arrested.",
+     "how": "Police and fire stations (shield icon) have cars parked outside. Open the side door with the Slim Jim so the alarm stays off, take the gun from the trunk and move on to the next car."
     },
     {
      "id": "stick-up-spree",
      "name": "Stick Up Spree",
-     "req": "Hold up 2 stores in each of the 5 counties within 20 minutes, without dying or being arrested."
+     "req": "Hold up 2 stores in each of the 5 counties within 20 minutes, without dying or being arrested.",
+     "how": "Only take the till at gas stations and restaurants; skip the back rooms. A fast bike and a tight loop help: Ambrosia, Millport, Waning Sands, two stores in Vice City, then Capri or Key Lento. It counts once you leave the last area after the Criminal Rating appears."
     },
     {
      "id": "cop-tow",
      "name": "Cop Tow",
-     "req": "Tow a police vehicle with someone inside for 1 mile without stopping."
+     "req": "Tow a police vehicle with someone inside for 1 mile without stopping.",
+     "how": "Steal a tow truck, or use your own truck with a winch. Back up to a police car with an officer inside, hook it and keep driving without stopping."
     },
     {
      "id": "carjacking-spree",
      "name": "Carjacking Spree",
      "req": "Within 30 minutes, register or respray stolen vehicles from 10 different manufacturers at a Pay 'n' Spray, without dying or being arrested.",
-     "u": "/guides/shops/#pay-n-spray"
+     "u": "/guides/shops/#pay-n-spray",
+     "how": "Parked cars count here. Vice City has plenty of cars and Pay 'n' Sprays close together; steal near one, and check the maker at the top of each car's stats so you don't bring the same one twice."
     },
     {
      "id": "carjacking-pro",
      "name": "Carjacking Pro",
-     "req": "Make $100,000 in one day selling stolen vehicles to a fence or a Pay 'n' Spray, without dying or being arrested."
+     "req": "Make $100,000 in one day selling stolen vehicles to a fence or a Pay 'n' Spray, without dying or being arrested.",
+     "how": "Randy's wish list pays the most per car. If that is done, sell expensive cars from Vice City and Vice Beach at different Pay 'n' Sprays, and keep them clean and away from the police."
     }
    ]
   },
@@ -133,57 +158,67 @@
      "id": "waink-locations",
      "name": "WAiNK Locations",
      "req": "Scan 4 landmarks, curiosities or sculptures with WAiNK.",
-     "u": "/collectibles/waink-locations/"
+     "u": "/collectibles/waink-locations/",
+     "how": "Pops early on the way to the 100 WAiNK scans for 100%."
     },
     {
      "id": "skyscrapers",
      "name": "Skyscrapers",
-     "req": "Get to the top of the 5 tallest skyscrapers in Vice-Dale County."
+     "req": "Get to the top of the 5 tallest skyscrapers in Vice-Dale County.",
+     "how": "Easiest with a helicopter late in the story or after it. The five: the Pegassi Residences helipad in Tequesta Retreat; the tower east of Grand Majestic Gym in Tequesta; the tower east of Mamma Cita's Cafe in Downtown; the tower south-east of Jack of Hearts in Bayside (stand on the AC units); and the helipad of the tower south-east of the Aichi Condominiums Outdoor Gym in Washington Beach. Two of them have no lift to the roof, so fly."
     },
     {
      "id": "collectible-cards",
      "name": "Collectible Cards",
      "req": "Find 3 collectible cards in each of the 5 counties.",
-     "u": "/collectibles/collectible-cards/"
+     "u": "/collectibles/collectible-cards/",
+     "how": "Comes on the way to the 15 card sets for 100%."
     },
     {
      "id": "encyclopedia",
      "name": "Encyclopedia",
      "req": "Discover 100 animals, vehicles and weapons.",
-     "u": "/guides/activities-and-collectibles/#study-and-scan"
+     "u": "/guides/activities-and-collectibles/#study-and-scan",
+     "how": "Fills up by itself as you scan vehicles and weapons and study animals."
     },
     {
      "id": "underwater-discoveries",
      "name": "Underwater Discoveries",
      "req": "Find and explore 25 unusual sights on the ocean floor.",
-     "u": "/collectibles/underwater-discoveries/"
+     "u": "/collectibles/underwater-discoveries/",
+     "how": "All 33 are part of 100%, so this comes on the way."
     },
     {
      "id": "rail-tour",
      "name": "Rail Tour",
      "req": "In one day, ride a train for 1 mile in each of the 5 counties, without skipping the ride.",
-     "u": "/guides/shops/#train-stations"
+     "u": "/guides/shops/#train-stations",
+     "how": "Get on the Amloco Railway at Port Gellhorn or Waning Sands and stay on. It goes round the whole map in about eight in-game hours, roughly half an hour of real time, so you can leave it running."
     },
     {
      "id": "underwater-treasures",
      "name": "Underwater Treasures",
      "req": "Find 85 underwater treasures.",
-     "u": "/guides/activities-and-collectibles/#underwater"
+     "u": "/guides/activities-and-collectibles/#underwater",
+     "how": "Kenton's treasure sets get you part of the way; pick up the doubloons at the other underwater discoveries for the rest."
     },
     {
      "id": "black-hole-wrecks",
      "name": "Black Hole Wrecks",
-     "req": "Find all 11 black hole wrecks."
+     "req": "Find all 11 black hole wrecks.",
+     "how": "They lie at the bottom of deep holes in the sea floor and need diving gear. Visiting all 33 underwater discoveries covers them."
     },
     {
      "id": "road-trip",
      "name": "Road Trip",
-     "req": "Visit every city and town in Leonida in one day, only leaving the vehicle to refuel."
+     "req": "Visit every city and town in Leonida in one day, only leaving the vehicle to refuel.",
+     "how": "Fourteen places: Southwind, Key Lento, Hamlet, Watson Bay, Capri, Vice City, Vice Beach, Waning Sands, Belville, Ambrosia, Port Gellhorn, Grayson, Bonanza and Millport. Crossing into each one's map area is enough. Take a tough car or truck, since repairs at the pump only fix part of the damage."
     },
     {
      "id": "helipad-flyovers",
      "name": "Helipad Flyovers",
-     "req": "Fly over all 41 helipads in Vice City and Vice Beach at 100 ft or lower, within 10 minutes."
+     "req": "Fly over all 41 helipads in Vice City and Vice Beach at 100 ft or lower, within 10 minutes.",
+     "how": "The map shows 43 helipads (an H in a circle), so you can miss two. Fly low and almost straight over each: Tequesta and Downtown have 12 each, Peacock Bay and Washington Beach 5, Tequesta Retreat, Crosstown and Ocean Beach 2, Southside, Rockridge and Dalton Island 1."
     }
    ]
   },
@@ -195,55 +230,65 @@
      "id": "gym-member",
      "name": "Gym Member",
      "req": "Join any gym.",
-     "u": "/guides/fitness/#gyms"
+     "u": "/guides/fitness/#gyms",
+     "how": "Muscle Sands is free to join."
     },
     {
      "id": "foot-travel",
      "name": "Foot Travel",
-     "req": "Walk 5 miles in one day."
+     "req": "Walk 5 miles in one day.",
+     "how": "The Waning Sands Run covers about half of it, so do the two together."
     },
     {
      "id": "pro-cyclist",
      "name": "Pro Cyclist",
-     "req": "Cycle 15 miles in one day."
+     "req": "Cycle 15 miles in one day.",
+     "how": "The Southwind Cycle covers about three quarters of it."
     },
     {
      "id": "pro-swimmer",
      "name": "Pro Swimmer",
-     "req": "Swim 3 miles in one day."
+     "req": "Swim 3 miles in one day.",
+     "how": "The Tequesta Swim covers a bit under half of it."
     },
     {
      "id": "balanced-workout",
      "name": "Balanced Workout",
      "req": "Use every type of gym equipment in one day.",
-     "u": "/guides/fitness/#workouts"
+     "u": "/guides/fitness/#workouts",
+     "how": "Only possible late, as Lucia: tire flips are only in the Pegassi penthouse and the EZ bar only on Ajax Gym's trauma floor, where Jason can't go. Sleep in the penthouse until night so the day starts at midnight, do everything there, then finish at Ajax."
     },
     {
      "id": "strength-regime",
      "name": "Strength Regime",
      "req": "Keep Jason and Lucia both at Strength Level 4 for 5 days in a row.",
-     "u": "/guides/fitness/#workouts"
+     "u": "/guides/fitness/#workouts",
+     "how": "Train together at a gym so both of you level up at once. At level 4 you can skip a couple of workout windows without dropping, so you don't need to train every day."
     },
     {
      "id": "cardio-regime",
      "name": "Cardio Regime",
      "req": "Keep Jason and Lucia both at Cardio Level 4 for 5 days in a row.",
-     "u": "/guides/fitness/#workouts"
+     "u": "/guides/fitness/#workouts",
+     "how": "Works like Strength Regime: train together and keep both at level 4 for five days."
     },
     {
      "id": "waning-sands-run",
      "name": "Waning Sands Run",
-     "req": "Go on foot from the gate of the Tip pier to Waning Sands within 13 minutes, without taking damage."
+     "req": "Go on foot from the gate of the Tip pier to Waning Sands within 13 minutes, without taking damage.",
+     "how": "Start at the gate of the Tip in south-east Ocean Beach with full stamina, mix sprinting and jogging and stay on the pavement. It ends a little past the middle of the drawbridge into Waning Sands; about 10 to 12 minutes."
     },
     {
      "id": "tequesta-swim",
      "name": "Tequesta Swim",
-     "req": "Swim from Tequesta Retreat to Starfish Island within 15 minutes."
+     "req": "Swim from Tequesta Retreat to Starfish Island within 15 minutes.",
+     "how": "There's no way across the middle, so swim along the east side of Waxman Island and under the bridge. Mix fast and slow strokes; about 10 minutes."
     },
     {
      "id": "southwind-cycle",
      "name": "Southwind Cycle",
-     "req": "Ride a bicycle from Williams Guest House to Chicky's Tiki Bar in Southwind within 22 minutes, without falling off."
+     "req": "Ride a bicycle from Williams Guest House to Chicky's Tiki Bar in Southwind within 22 minutes, without falling off.",
+     "how": "Use a road bike, not a mountain bike: an Endurex Aerobike stands under a roof behind a house east of Ledford Motorcycle Workshop. Follow the route along the highway and watch for cars merging; about 20 minutes."
     }
    ]
   },
@@ -255,60 +300,70 @@
      "id": "vehicle-modder",
      "name": "Vehicle Modder",
      "req": "Buy 5 modifications at a mod shop.",
-     "u": "/guides/shops/#mod-shops"
+     "u": "/guides/shops/#mod-shops",
+     "how": "Any five upgrades count, of any kind."
     },
     {
      "id": "grocery-shopper",
      "name": "Grocery Shopper",
      "req": "Spend more than $250 at convenience or liquor stores in one day.",
-     "u": "/guides/shops/#convenience-stores"
+     "u": "/guides/shops/#convenience-stores",
+     "how": "Buy Pindayho Beer six-packs ($20) at a liquor store, drop them and buy more: 13 packs make $260."
     },
     {
      "id": "well-armed",
      "name": "Well Armed",
      "req": "Buy 3 sidearms and 3 longarms at Ammu-Nation.",
-     "u": "/guides/shops/#ammu-nation"
+     "u": "/guides/shops/#ammu-nation",
+     "how": "Any six guns will do: three sidearms and three longarms."
     },
     {
      "id": "well-groomed",
      "name": "Well Groomed",
      "req": "Spend more than $1,000 at barbers, hairdressers or salons.",
-     "u": "/guides/shops/#salons"
+     "u": "/guides/shops/#salons",
+     "how": "You pay every time you change style, so swap back and forth between two looks until you pass $1,000."
     },
     {
      "id": "stylishly-armed",
      "name": "Stylishly Armed",
      "req": "Buy cosmetic upgrades for 5 sidearms and 5 longarms at Ammu-Nation.",
-     "u": "/guides/shops/#ammu-nation"
+     "u": "/guides/shops/#ammu-nation",
+     "how": "In Ammu-Nation, use Modify > Cosmetics on each gun: a palette, a part colour or a wrap all count."
     },
     {
      "id": "well-dressed",
      "name": "Well Dressed",
      "req": "Spend more than $5,000 on clothes.",
-     "u": "/guides/shops/#clothing-stores"
+     "u": "/guides/shops/#clothing-stores",
+     "how": "Clothes are bought once, so spread it over several shops. Ferruccio Tucci in Ocean Beach has pieces over $2,000."
     },
     {
      "id": "custom-ride",
      "name": "Custom Ride",
      "req": "Spend more than $20,000 in one visit to a mod shop.",
-     "u": "/guides/shops/#mod-shops"
+     "u": "/guides/shops/#mod-shops",
+     "how": "Take an expensive car and buy Pro Build > Full Kit, which charges everything in one go."
     },
     {
      "id": "heavily-armed",
      "name": "Heavily Armed",
      "req": "Spend more than $50,000 at Ammu-Nation in total.",
-     "u": "/guides/shops/#ammu-nation"
+     "u": "/guides/shops/#ammu-nation",
+     "how": "Ammo alone won't get there; buying weapons and variants does."
     },
     {
      "id": "serious-modder",
      "name": "Serious Modder",
      "req": "Spend more than $125,000 at mod shops in total.",
-     "u": "/guides/shops/#mod-shops"
+     "u": "/guides/shops/#mod-shops",
+     "how": "Comes with upgrading expensive cars late in the game."
     },
     {
      "id": "nest-egg",
      "name": "Nest Egg",
-     "req": "Have $1,500,000 in your BuckMe checking account."
+     "req": "Have $1,500,000 in your BuckMe checking account.",
+     "how": "The account limit has to be raised first with BuckMe Premium (up to $2 million). Large bank vaults pay the most. Do it before you spend on the other shopping challenges."
     }
    ]
   },
@@ -320,53 +375,63 @@
      "id": "basketball-rookie",
      "name": "Basketball Rookie",
      "req": "Score at 3 different hoops in one day.",
-     "u": "/guides/activities-and-collectibles/#pool-golf-basketball"
+     "u": "/guides/activities-and-collectibles/#pool-golf-basketball",
+     "how": "The two courts under the highway between Salton and Tequesta have four hoops in one place."
     },
     {
      "id": "golf-rookie",
      "name": "Golf Rookie",
-     "req": "Play 18 holes at King Gator or Frontier Adventure Golf within 30 minutes, finishing 3 under par or better."
+     "req": "Play 18 holes at King Gator or Frontier Adventure Golf within 30 minutes, finishing 3 under par or better.",
+     "how": "Learn the course first, then play it again for the score. Doing it on the course you'll play first for Golf Pro saves time."
     },
     {
      "id": "basketball-streak",
      "name": "Basketball Streak",
-     "req": "Make 10 shots in a row within 2 minutes."
+     "req": "Make 10 shots in a row within 2 minutes.",
+     "how": "Any hoop with free-throw markings. Stand in the marked area, aim at the middle of the square on the backboard and let go when the outer circle meets the pink one; there's time to fetch the rebounds."
     },
     {
      "id": "pool-streak",
      "name": "Pool Streak",
-     "req": "Win games of pool at 3 different places in one day, without losing or quitting."
+     "req": "Win games of pool at 3 different places in one day, without losing or quitting.",
+     "how": "Use the pool opponents from the 100% checklist or your partner at any free table. Reloading a save after a loss doesn't count."
     },
     {
      "id": "basketball-tour",
      "name": "Basketball Tour",
-     "req": "Score a shot in every county."
+     "req": "Score a shot in every county.",
+     "how": "Comes on the way to the hoops for 100%."
     },
     {
      "id": "golf-pro",
      "name": "Golf Pro",
-     "req": "Play 18 holes at King Gator and at Frontier Adventure Golf in the same day, at par or better on both."
+     "req": "Play 18 holes at King Gator and at Frontier Adventure Golf in the same day, at par or better on both.",
+     "how": "Play the course you did for Golf Rookie first, then the other one the same day."
     },
     {
      "id": "triple-bank",
      "name": "Triple Bank",
-     "req": "Bounce the cue ball off 3 cushions before potting a ball."
+     "req": "Bounce the cue ball off 3 cushions before potting a ball.",
+     "how": "Try it in any game when a ball sits close to a pocket."
     },
     {
      "id": "basketball-pro",
      "name": "Basketball Pro",
      "req": "Score at all 100 hoops in Leonida.",
-     "u": "/guides/activities-and-collectibles/#pool-golf-basketball"
+     "u": "/guides/activities-and-collectibles/#pool-golf-basketball",
+     "how": "The 100% checklist already needs 90 hoops, so this is only the last ten."
     },
     {
      "id": "8-ball-break",
      "name": "8-Ball Break",
-     "req": "Win a game of pool by potting the 8-ball on the break."
+     "req": "Win a game of pool by potting the 8-ball on the break.",
+     "how": "Mostly luck. Place the cue ball off to one side, aim at one of the two balls behind the front of the triangle and break at full power. If it fails, put the cue back on the rack and pick it up again to restart."
     },
     {
      "id": "double-hole-in-one",
      "name": "Double Hole In One",
-     "req": "Get two holes in one back to back in the same round at King Gator or Frontier Adventure Golf."
+     "req": "Get two holes in one back to back in the same round at King Gator or Frontier Adventure Golf.",
+     "how": "Keep trying on whichever of the two courses you like best once the other golf challenges are done."
     }
    ]
   },
@@ -377,56 +442,66 @@
     {
      "id": "alligator-kills",
      "name": "Alligator Kills",
-     "req": "Kill 3 wild alligators."
+     "req": "Kill 3 wild alligators.",
+     "how": "Gators live in swamps and by the water all over Leonida, and Bret's Target Decks ask for some anyway."
     },
     {
      "id": "big-fish",
      "name": "Big Fish",
-     "req": "Catch a fish weighing 20 lb or more."
+     "req": "Catch a fish weighing 20 lb or more.",
+     "how": "Use the large lures: bigger lures hook bigger fish."
     },
     {
      "id": "marksman",
      "name": "Marksman",
      "req": "Win a medal at both shooting ranges in one day.",
-     "u": "/guides/activities-and-collectibles/#shooting-ranges"
+     "u": "/guides/activities-and-collectibles/#shooting-ranges",
+     "how": "Take one of the easy early events at each range for a quick medal, then go to the other range the same day."
     },
     {
      "id": "catch-of-the-day",
      "name": "Catch of the Day",
-     "req": "Catch 3 fish with every type of lure in one day."
+     "req": "Catch 3 fish with every type of lure in one day.",
+     "how": "Buy all four lure types first, then do a round at a freshwater spot and a saltwater spot."
     },
     {
      "id": "zoologist",
      "name": "Zoologist",
      "req": "Study 20 animal species through binoculars.",
-     "u": "/guides/activities-and-collectibles/#study-and-scan"
+     "u": "/guides/activities-and-collectibles/#study-and-scan",
+     "how": "Bret's Target Decks cover most of it; picking up an animal you've hunted also adds it."
     },
     {
      "id": "angler",
      "name": "Angler",
-     "req": "Catch 4 different species of fish within 6 minutes."
+     "req": "Catch 4 different species of fish within 6 minutes.",
+     "how": "Freshwater spots are quicker, because you cast and reel over shorter distances. Switching lures now and then brings different species."
     },
     {
      "id": "pro-marksman",
      "name": "Pro Marksman",
-     "req": "Earn gold in 3 different shooting range events in a row, without failing or quitting.",
-     "u": "/guides/activities-and-collectibles/#shooting-ranges"
+     "req": "Earn gold in 3 Master-difficulty shooting range events in a row, without failing or quitting.",
+     "u": "/guides/activities-and-collectibles/#shooting-ranges",
+     "how": "It has to be three Master-difficulty events, which only some events have. Do it after the gold medals for 100%, on the three you found easiest."
     },
     {
      "id": "hunting-spree",
      "name": "Hunting Spree",
-     "req": "Kill a boar, a rattlesnake and a panther within 15 minutes, without taking damage from people or animals."
+     "req": "Kill a boar, a rattlesnake and a panther within 15 minutes, without taking damage from people or animals.",
+     "how": "Bret's hunting area in north Kelly County (Target Deck 5) has boars, and a black panther often turns up north of the road near the hunting stand; rattlesnakes can appear in the woods there. Watch for charging boars and bears."
     },
     {
      "id": "pro-angler",
      "name": "Pro Angler",
-     "req": "Catch every species of fish."
+     "req": "Catch every species of fish.",
+     "how": "You need every lure type to catch them all."
     },
     {
      "id": "legendary-hunter",
      "name": "Legendary Hunter",
      "req": "Kill all 8 unique animals.",
-     "u": "/guides/side-contacts/#bret"
+     "u": "/guides/side-contacts/#bret",
+     "how": "Three come in Bret's last three Target Decks; he texts Jason about the other five."
     }
    ]
   },
@@ -438,54 +513,64 @@
      "id": "vehicle-discovery",
      "name": "Vehicle Discovery",
      "req": "Discover 6 different vehicles. Scanning them with WAiNK counts.",
-     "u": "/guides/activities-and-collectibles/#study-and-scan"
+     "u": "/guides/activities-and-collectibles/#study-and-scan",
+     "how": "Comes on its own: driving a vehicle or scanning it with WAiNK both count."
     },
     {
      "id": "wheelie",
      "name": "Wheelie",
-     "req": "Hold a wheelie for 0.25 miles."
+     "req": "Hold a wheelie for 0.25 miles.",
+     "how": "Dirt bikes are steadier than road bikes. Pull the wheelie on a long straight road and hold it."
     },
     {
      "id": "winning-streak",
      "name": "Winning Streak",
      "req": "Win 3 races: one in a muscle car, one in a sports car and one in a supercar.",
-     "u": "/guides/activities-and-collectibles/#races"
+     "u": "/guides/activities-and-collectibles/#races",
+     "how": "The wins don't have to be in a row. Check the class of each car, then win one race in each."
     },
     {
      "id": "throttled",
      "name": "Throttled",
-     "req": "Stay above 100 mph in a motor vehicle for 2 minutes."
+     "req": "Stay above 100 mph in a motor vehicle for 2 minutes.",
+     "how": "A bike makes it easier to weave through traffic. Pick a long, mostly straight highway, such as the one through Waning Sands."
     },
     {
      "id": "drawbridge-jump",
      "name": "Drawbridge Jump",
-     "req": "Clear a drawbridge by more than 100 ft three times, without getting out of the vehicle."
+     "req": "Clear a drawbridge by more than 100 ft three times, without getting out of the vehicle.",
+     "how": "Use the bridge between Bayside and Washington Beach, which has long straights on both sides. Raise it yourself from the console in the building on its north-east corner (knock out the worker), about halfway up, then jump it three times. A bike helps."
     },
     {
      "id": "top-speed",
      "name": "Top Speed",
-     "req": "Hit 175 mph in a car, truck or motorbike."
+     "req": "Hit 175 mph in a car, truck or motorbike.",
+     "how": "You need a fast car or bike with full performance upgrades. Get up to speed on a long straight and then use the boost."
     },
     {
      "id": "train-landing",
      "name": "Train Landing",
-     "req": "Land a plane on a moving train without wrecking it."
+     "req": "Land a plane on a moving train without wrecking it.",
+     "how": "Take a plane from the airfield south of Hamlet to the line between Southside and Capri. A westbound train is easier, with fewer bridges. Come in from behind, match its speed, touch down on the roof and stop."
     },
     {
      "id": "oceanarium-jump",
      "name": "Oceanarium Jump",
-     "req": "Jump from an aircraft at 0.5 miles up or higher and parachute into the orca or dolphin tank at the Vice City Oceanarium, without dying."
+     "req": "Jump from an aircraft at 0.5 miles up or higher and parachute into the orca or dolphin tank at the Vice City Oceanarium, without dying.",
+     "how": "Hover a helicopter straight above the Oceanarium on Catalan Key, just below the height limit (altitude shows at the bottom left of the minimap). Free-fall most of the way, open the chute late and aim for the big middle tank."
     },
     {
      "id": "rally-winner",
      "name": "Rally Winner",
      "req": "Win 3 races in a row in one day at Thrillbilly Mud Club, Gellhorn International Raceway and Boone Speedway, without quitting or restarting.",
-     "u": "/guides/activities-and-collectibles/#races"
+     "u": "/guides/activities-and-collectibles/#races",
+     "how": "You can retry the first race, but once it's won the other two must be won without a restart. Do Gellhorn International Raceway first (hardest), then Thrillbilly Mud Club, then Boone Speedway."
     },
     {
      "id": "train-jump",
      "name": "Train Jump",
-     "req": "Jump a motorbike 75 ft or more and land on a moving train, twice within 20 minutes."
+     "req": "Jump a motorbike 75 ft or more and land on a moving train, twice within 20 minutes.",
+     "how": "Wait on the mountain above the Manifest Canyon name on the map, where the line runs into a tunnel below. Aim for the oncoming train on the left track; slow time in the air with L3 + R3. Trains pass about every five minutes."
     }
    ]
   }
