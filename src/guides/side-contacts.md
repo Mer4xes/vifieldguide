@@ -8,7 +8,7 @@ summary: Who the side contacts are, what they want from Jason and Lucia, where y
 order: 4
 glow: violet
 spoilerFree: true
-updated: 2026-12-09
+updated: 2026-12-10
 labs:
   - { id: story, area: "La Perle", n: 1, where: "The first lab, the one Tyrone sends you to: a trailer in the trailer park giving off pink smoke, with guards outside." }
   - { id: laperle-2, area: "La Perle", n: 2, where: "The trailer park across the road from Zenon's Pawn Shop, an Ammu-Nation in the southwest of La Perle. Guards wait at the front, so slip round the back." }
@@ -169,6 +169,9 @@ sources:
   - label: "PowerPyx: Dunk's Robbery Tips Locations"
     url: "https://www.powerpyx.com/gta-6-dunks-robbery-tips-locations/"
     note: "Published/modified Dec 7, 2026, read Dec 9. Trusted. 3 tips, optional, Lucia or Jason, Map > Robberies (bag icon) > Dunk's Robbery Tips, collect narcotics and sell to Dunk. Scattered Pines 4 crystal meth (3 back, 1 fridge); Lost Vista 4 pills (2 living-room table, 2 bed), more enemies; Starlet Motel Room 08 (4 meth, guard outside, two junkies). PowerPyx says the tips come by text late in Chapter 3, while its Slam Dunk page (and GTABase via Hauk's route notes) has two marked the day after Slam Dunk: the page says first two after Slam Dunk, third later. Third spot left out: GamesHorizon, gta6bugs and gtaforever give a 247 gas station (crystal, office and storage safes) instead of the motel room."
+  - label: "GTA Boom: Dunk's Starlet Motel tip"
+    url: "https://www.gtaboom.com/gta-6-dunk-starlet-motel-robbery-tip-79b6"
+    note: "Read Dec 10, 2026 (Dec 3). A Chapter 3 tip by text from Dunk: Room 8 at the Starlet Motel, four crystal bags (two kitchen counter, two bathroom), people inside, sell the crystal. Agrees with PowerPyx, so the Starlet Motel tip is now on the page as the Chapter 3 one. GamesHorizon/gta6bugs/gtaforever's 247 gas station tip is still left out (no trusted source). Single-source: 'only room not sealed off', two people outside."
   - label: "GamesHorizon / gta6bugs / gtaforever: Dunk's Robbery Tips"
     url: "https://gameshorizon.com/guides/gta-6-dunks-robbery-tips-locations/"
     note: "Read Dec 9, 2026. Cross-checks: Scattered Pines south of Port Gellhorn (crystal; armed dealers, gta6bugs: kitchen cabinet + back room); Lost Vista west of Port Gellhorn, pills on table by the TV and bed, many armed dealers; sell the stash bag at Dunk's trailer; either character (gtaforever); hostile + police (gta6bugs). gtaforever's 'counts for Strangers & Freaks' contradicts PowerPyx's S&F hub (Dunk unlabelled; our page lists eight without him)."
@@ -434,21 +437,20 @@ Three tourists went missing in Port Gellhorn more than twenty years ago, and the
 
 <h2 id="dunk">Dunk's robbery tips</h2>
 
-Dunk Porter, the fence in the trailer in Port Gellhorn, also knows where other dealers keep their stash. His tips are optional robberies for **Jason or Lucia**: break in, take the drugs and bring them back to him. The day after [Slam Dunk](/walkthrough/slam-dunk/) he marks the first two on your map, and a third comes later by text. Open tips are listed on the map under **Robberies**, as *Dunk's Robbery Tips*. You don't need them for **Strangers & Freaks**.
+Dunk Porter, the fence in the trailer in Port Gellhorn, also knows where other dealers keep their stash. His tips are optional robberies for **Jason or Lucia**: break in, take the drugs and bring them back to him. The day after [Slam Dunk](/walkthrough/slam-dunk/) he marks the first two on your map, and late in Chapter 3 a text from him adds a third. Open tips are listed on the map under **Robberies**, as *Dunk's Robbery Tips*. You don't need them for **Strangers & Freaks**.
 
-<div class="progress" data-progress="dunk:" data-total="2">
-<div class="row"><span class="lab">Dunk's first two tips</span><span class="pct"><span data-done>0</span> / 2 · <span data-pct>0%</span></span></div>
+<div class="progress" data-progress="dunk:" data-total="3">
+<div class="row"><span class="lab">Dunk's tips</span><span class="pct"><span data-done>0</span> / 3 · <span data-pct>0%</span></span></div>
 <div class="bar"><i></i></div>
 </div>
 
 <div class="trophies chal-list lab-list">
 <label class="tr" data-track-row for="dunk-pines"><input class="cb" type="checkbox" id="dunk-pines" data-track="dunk:scattered-pines"><div class="body"><div class="name">Scattered Pines</div><div class="desc"><b>Crystal meth, south of Port Gellhorn.</b> A dealer's trailer holds four packages: three in the back room and one in the kitchen. The dealers are armed and start shooting once you're inside, so have a gun ready.</div></div></label>
 <label class="tr" data-track-row for="dunk-vista"><input class="cb" type="checkbox" id="dunk-vista" data-track="dunk:lost-vista"><div class="body"><div class="name">Lost Vista</div><div class="desc"><b>Pills, in the trailer park west of Port Gellhorn.</b> This one has far more armed guards, so clear them out or slip past with Focus first. The pills are in four packages: two on the living-room table by the TV and two on the bed. While you're in the park, the <a href="/collectibles/magazines-books-comics/">Dicked Down in Deep Space</a> magazine is in one of the trailers.</div></div></label>
+<label class="tr" data-track-row for="dunk-motel"><input class="cb" type="checkbox" id="dunk-motel" data-track="dunk:starlet-motel"><div class="body"><div class="name">Starlet Motel, Room 8</div><div class="desc"><b>Crystal meth, Chapter 3.</b> The last tip sends you back to the old motel. Knock out the man guarding the door of Room 8, then have a gun ready: two people inside open fire as you walk in. Two packages are on the kitchen counter and two in the bathroom.</div></div></label>
 </div>
 
-**Selling.** Drive back to Dunk's trailer and sell the stash bag to him like any other narcotics; the [fences guide](/guides/fences/) has who pays what. Expect a fight at both, so park a getaway car close by before you go in.
-
-> **Note:** Where the third tip sends you isn't listed here yet; it gets its own row once it is.
+**Selling.** Drive back to Dunk's trailer and sell the stash bag to him like any other narcotics; the [fences guide](/guides/fences/) has who pays what. Expect a fight at each one, so park a getaway car close by before you go in.
 
 <h2 id="moses">Moses and his car jobs</h2>
 

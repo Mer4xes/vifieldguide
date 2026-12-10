@@ -2,13 +2,13 @@
 title: Mysteries and Secrets
 headline: Aliens, the Skunk Ape and Leonida's Other Mysteries
 kicker: Secrets
-seoTitle: "GTA 6 Aliens, UFO and Secrets: Abduction, Alien Dream and Rescue Guide"
-description: "How to find the aliens in GTA 6: where and when the UFO abduction happens, how to trigger the alien dream, how to read your own keypad code, where the alien is held and the permanent health, stamina and focus reward. Plus the Skunk Ape, the missing tourists and Leonida's other secrets."
-summary: The alien secret from the roadside abduction to the rescue, step by step, with a checklist that saves. Then the Skunk Ape, the missing tourists and the other strange jobs worth hunting down.
+seoTitle: "GTA 6 Aliens, UFO, Pet Cemetery and Secrets: Step by Step"
+description: "How to find the aliens in GTA 6: where and when the UFO abduction happens, how to trigger the alien dream, how to read your own keypad code, where the alien is held and the permanent health, stamina and focus reward. Plus the ghost cat and the Pet Cemetery in Grayson (Zombie Deer tattoo), the Skunk Ape, the missing tourists and Leonida's other secrets."
+summary: The alien secret from the roadside abduction to the rescue, step by step, with a checklist that saves. Then the ghost cat of Grayson and its Pet Cemetery, the Skunk Ape, the missing tourists and the other strange jobs worth hunting down.
 order: 4
 glow: violet
 spoilerFree: true
-updated: 2026-11-30
+updated: 2026-12-10
 image: /assets/img/full/grassrivers-08.webp
 facts:
   - { k: Parts, v: "3", status: Reported }
@@ -20,6 +20,7 @@ tldr:
   - "**The dream:** sleep at a safehouse with the same character until a strange dream starts. Get through the egg room, read **your own keypad code** from the lines above it, solve the light panel, then carry the milk from the left room to the machine in the right room. Never go through the middle door."
   - "**The rescue:** the Earth in the dream shows a fenced compound with a tall radio tower **south of Hamlet**. Ram the gate, go down to the keypad, use the dream code and do the same panel and milk again. Have full health before you pick the alien up, then run for the lift."
   - "**The reward** is a permanent rise in maximum **health, stamina and focus** for both Jason and Lucia. There's no ray gun and no UFO to fly."
+  - "**The ghost cat:** in Grayson (Lummox County), spot the black cat twice, then follow it at night from an office north-east of the bait shop to the [Pet Cemetery](#pet-cemetery). It opens the **Zombie Deer** tattoo magazine and the Pet Cemetery curiosity."
 faq:
   - q: "How do you get abducted by aliens in GTA 6?"
     a: "From Chapter 2, go to the dirt roads north-west of the Starlet Motel in Kelly County in the evening or at night, on your own (we found it around 7 PM). Find the car parked at the roadside with its doors open and lights flashing (if it isn't there, leave and come back another night), follow the trail of clothes into the woods to the blue light, talk to the woman and agree to fetch her car. On the way back to it you're taken. You wake up three in-game days later."
@@ -35,6 +36,12 @@ faq:
     a: "It doesn't come on the first night every time. Keep playing as the character who was abducted and sleep at a safehouse again; it can take a few nights."
   - q: "Which trophy do you get for the UFO in GTA 6?"
     a: "The Truth Is Out There, a hidden bronze trophy. It pops when you're abducted at the end of the first part, so you don't need the dream or the rescue for it."
+  - q: "How do you do the Pet Cemetery easter egg in GTA 6?"
+    a: "Go to Grayson in Lummox County and find the black cat twice (it hangs around the bait shop and the bike shop, and vanishes when you get close). After dark it waits outside an office north-east of the bait shop. Go in, scan the magazine under the desk with WAiNK, then follow the cat south into the woods to the Pet Cemetery, scan the altar in the middle and light the one unlit candle in the circle."
+  - q: "How do you get the Zombie Deer tattoo in GTA 6?"
+    a: "It is a magazine tattoo inside the office north-east of the bait shop in Grayson, under the desk. The building is shut until you have seen the black ghost cat twice around town; then go back at night, when the cat sits outside and the door is open, and scan the magazine with WAiNK."
+  - q: "Where is the Pet Cemetery in GTA 6?"
+    a: "In the woods just south of Grayson, Lummox County: a clearing of small pet headstones around an altar. Scanning the altar with WAiNK logs the Pet Cemetery curiosity, and that works even if you walk there without the cat."
   - q: "Is the Skunk Ape real in GTA 6?"
     a: "It's a strand of night jobs for Kirk, a cryptid hunter in the Mariana County swamps. Look for his flyers around Hamlet in Chapter 1. The third job comes in Chapter 2, and the strand counts toward Strangers & Freaks."
 sources:
@@ -43,6 +50,9 @@ sources:
   - { label: "KeenGamer: Alien Dreams walkthrough", url: "https://www.keengamer.com/articles/guides/gta-6-alien-dreams-walkthrough-ufo-abduction/", note: "Read Nov 25, 2026 (Nov 23). Chapter 2+, alone, NW of the Starlet Motel after 2 AM; clothes to the blue beam; three days, partner calls; sleep at a safehouse as the same character; egg room crouch, left; Earth = fenced compound by a tall radio tower; four groups of bars, count left to right, code varies; three doors; south of Hamlet; gate; double doors; lift; audio recordings; gas; both characters get the boost; UFO, government personnel, thank-you; no ray gun or UFO." }
   - { label: "Beebom: Alien Dreams quest", url: "https://beebom.com/gta-6-alien-dreams-quest-permanent-stat-buffs/", note: "Read Nov 25, 2026 (Nov 23). Near the Starlet Motel after 2 AM, alone; clothes; three days later; sleep as the abducted character, may take several nights; egg room crouch; light-bar code; south of Hamlet; gate; same code; permanent max health, stamina, focus." }
   - { label: "Hold To Reset + Gfinity Esports (abduction, save the alien)", url: "https://holdtoreset.com/gta-6-alien-abduction-dream-and-alien-rescue-guide/", note: "Read Nov 25, 2026 (Nov 21-24). Chapter 2, NW/W of the Starlet Motel after 2 AM; car may not be there, come back; trophy on abduction; dream random when sleeping; count lines, code varies; left milk, right machine, middle kills; gas; boost for both. Gfinity: alone (won't trigger with both), after 2 AM, three days pass, both characters get the boost. Panel colour and button order disagree across sources, so the page gives neither." }
+  - { label: "Game Rant: Grayson ghost cat's Pet Cemetery", url: "https://gamerant.com/gta-6-black-ghost-cat-grayson-pet-cemetery-sematary-easter-egg/", note: "Read Dec 10, 2026 (published Nov 24). Black Bombay cat in Grayson; spot it in two places (bait shop, bike shop, Pay 'n' Spray), it vanishes with a meow; daylight easier; sleep to refresh; locked building NE of the bait shop opens with the cat inside; WAiNK the magazine under the table = Zombie Deer (Jason); follow the cat to the Pet Cemetery; WAiNK the central altar = curiosity; at night the candles are lit and you can light the last one. Says the cat can trigger at various times (Mobalytics, Hold To Reset and Push Square say the office is a night step: kept as night). Pay 'n' Spray spot is Game Rant only (left out)." }
+  - { label: "Mobalytics: Pet Cemetery easter egg", url: "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-pet-cemetery-easter-egg", note: "Read Dec 10, 2026 (updated Dec 2). Pet Cemetery south of Grayson, Lummox County; WAiNK = one of 35 curiosities; meet the cat twice in Grayson, it vanishes; at night the cat sits outside the (previously shut) office; scan inside = Zombie Deer; follow the cat to the cemetery; candle circle around a dead cat, interact for a secret cutscene. Calls it Benson Real Estate Office (Push Square: Belson Rentals), so the page doesn't name the building." }
+  - { label: "Hold To Reset: Pet Cemetery easter egg", url: "https://holdtoreset.com/where-to-find-the-pet-cemetery-easter-egg-in-gta-6/", note: "Read Dec 10, 2026 (Dec 4, updated Dec 9). Grayson, SW Lummox on San Malo Bay, cemetery in the woods south of town near SR-73; cat twice by the bait shop and bike shop, daylight easier, sleep to reset; office NE of the bait shop at night (9 PM+), cat outside; magazine under the desk = Jason's Zombie Deer; cat waits for you; ghost warning sign; scan the altar (works without the cat); light the one unlit candle around the dead cat on the stone. Single-source details left out: 9 PM, the cat's name and what you can do with it afterwards, no cash reward, SR-73." }
   - { label: "Other mysteries", url: "/guides/side-contacts/", note: "Skunk Ape, missing tourists, The Final Flush and Freddie's bunker are summarised from side contacts (its sources are listed there)." }
 ---
 
@@ -107,6 +117,38 @@ Keep playing as the character who was taken and sleep at a safehouse. The dream 
 <details class="spoiler"><summary><span class="sp-tag">Spoiler</span><span class="sp-what">What happens when you get outside</span><span class="sp-hint">Tap to reveal</span></summary><div class="sp-body"><p>The UFO comes back and lifts the alien away. Armed government agents close in around you, until the ship returns, blows up their vehicles and flashes a thank-you before it leaves for good.</p></div></details>
 
 > **Tip:** Stack it with [The Final Flush](/guides/side-contacts/#merle): Dr. Merle's job raises your maximum stamina for good as well, and it can be done in any chapter.
+
+<h2 id="pet-cemetery">The ghost cat and the Pet Cemetery</h2>
+
+Grayson, the little town on San Malo Bay in Lummox County, has a black cat that isn't quite there. Find it a couple of times and it leads you to a shut office in town and then out to a pet cemetery in the woods. Along the way you pick up a magazine tattoo for your [styles](/collectibles/discovered-styles/) and a [WAiNK curiosity](/collectibles/waink-locations/). There's no marker for any of it.
+
+<div class="progress" data-progress-in="#pet-list">
+<div class="row"><span class="lab">Ghost cat</span><span class="pct"><span data-done>0</span> / 3 · <span data-pct>0%</span></span></div>
+<div class="bar"><i></i></div>
+</div>
+
+<div class="trophies chal-list lab-list" id="pet-list">
+{%- for c in [
+  ["pet-deer","col:discovered-styles:zombie-deer","1. Zombie Deer tattoo","The office in Grayson, at night","Scan the magazine under the desk once the cat has opened the door.","Style"],
+  ["pet-altar","col:waink-locations:curiosity-19","2. Pet Cemetery curiosity","The woods south of Grayson","Scan the altar in the middle of the graves.","WAiNK"],
+  ["pet-candle","petcem:candle","3. The last candle","The same clearing","Light the one candle in the circle that isn't burning.","Scene"]
+] %}
+<label class="tr" data-track-row for="myst-{{ c[0] }}"><input class="cb" type="checkbox" id="myst-{{ c[0] }}" data-track="{{ c[1] }}"><div class="body"><div class="name">{{ c[2] }}</div><div class="desc"><b>{{ c[3] }}.</b> {{ c[4] }}</div></div><div class="side"><span class="need">{{ c[5] }}</span></div></label>
+{%- endfor %}
+</div>
+
+> **Note:** The first two ticks are the same ones as on the collectible lists, so ticking them here also ticks them there.
+
+<ol class="cheat-steps">
+<li><b>Find the cat twice.</b> Walk or drive slowly around Grayson and listen for a meow. The black cat turns up by the <b>bait shop</b> and near the <b>bike shop</b>. Walk up to it and it vanishes. You need to have seen it in two places, in either order. It is easier to spot in daylight; if it won't show, sleep and come back.</li>
+<li><b>Go back after dark.</b> The cat now sits outside an office <b>north-east of the bait shop</b> that was locked before, and the door is open.</li>
+<li><b>Scan the magazine.</b> Inside is a room full of strange ritual leftovers. The magazine is under the desk: scan it with WAiNK for the <b>Zombie Deer</b> tattoo.</li>
+<li><b>Follow the cat.</b> Step outside and go after it, south out of town into the woods, until you reach a clearing full of small headstones.</li>
+<li><b>Scan the altar.</b> The stone altar in the middle of the graves is the <b>Pet Cemetery</b> curiosity. This scan also works if you find the clearing on your own, without the cat.</li>
+<li><b>Light the last candle.</b> Candles stand in a ring around a dead cat on a flat stone, and one of them is out. Light it and a short secret scene plays.</li>
+</ol>
+
+> **Tip:** Grayson has other things to pick up while you're there: check the [Lummox County checklist](/collectibles/area/lummox-county/).
 
 <h2 id="more">More of Leonida's mysteries</h2>
 

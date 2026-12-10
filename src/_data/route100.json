@@ -724,7 +724,7 @@
       {
        "k": "dunk-tips",
        "tag": "side",
-       "t": "**Dunk's robbery tips.** The day after Slam Dunk he marks two dealer stashes to rob: crystal meth in a trailer at Scattered Pines, south of Port Gellhorn, and pills at the Lost Vista trailer park, west of town (more guards). Sell the drugs back to him; a third tip comes later. [Dunk's tips](/guides/side-contacts/#dunk)."
+       "t": "**Dunk's robbery tips.** The day after Slam Dunk he marks two dealer stashes to rob: crystal meth in a trailer at Scattered Pines, south of Port Gellhorn, and pills at the Lost Vista trailer park, west of town (more guards). Sell the drugs back to him; the third tip comes late in Chapter 3. [Dunk's tips](/guides/side-contacts/#dunk)."
       },
       {
        "k": "read-dicked",
@@ -1262,6 +1262,15 @@
        "k": "mall-rats",
        "tag": "side",
        "t": "**Mall Rats.** Billy's next job arrives during this chapter."
+      },
+      {
+       "k": "dunk-motel",
+       "tag": "side",
+       "track": "dunk:starlet-motel",
+       "t": "**Dunk's last tip.** A text from Dunk sends you back to the Starlet Motel: knock out the guard at Room 8, deal with the two inside and take the four packages of crystal (kitchen counter and bathroom), then sell them to him. [Dunk's tips](/guides/side-contacts/#dunk).",
+       "near": [
+        "discovered-styles:lilac-brown-90s-beachy-waves"
+       ]
       },
       {
        "c": "criminal:carjacking-spree",
@@ -1877,6 +1886,16 @@
        "tag": "collect",
        "t": "**Styles**, and the two playlists. All 45 style magazines are on [the styles list](/collectibles/discovered-styles/); the 34 watches turn up around the map, often inside gang operations.",
        "g": "70 of 79"
+      },
+      {
+       "k": "pet-cemetery",
+       "tag": "side",
+       "track": "petcem:candle",
+       "t": "**The ghost cat of Grayson.** Spot the black cat twice around town (bait shop, bike shop), go back after dark to the office north-east of the bait shop, then follow the cat south to the Pet Cemetery and light the last candle. It opens the Zombie Deer tattoo and the Pet Cemetery curiosity. [Step by step](/guides/mysteries/#pet-cemetery).",
+       "near": [
+        "discovered-styles:zombie-deer",
+        "waink-locations:curiosity-19"
+       ]
       },
       {
        "k": "t-goodtime",

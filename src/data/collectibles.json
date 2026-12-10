@@ -5528,6 +5528,7 @@
           "name": "Pet Cemetery",
           "county": "lummox-county",
           "area": "Grayson",
+          "where": "In the woods just south of Grayson: scan the altar in the middle of the clearing of small pet headstones. You can scan it without the ghost cat, which leads here as part of the [Pet Cemetery mystery](/guides/mysteries/#pet-cemetery).",
           "set": "Curiosities",
           "n": 19
         },
@@ -9563,7 +9564,7 @@
           "name": "Zombie Deer (tattoo)",
           "county": "lummox-county",
           "area": "Grayson",
-          "where": "Under the desk at the back of the Belson Rentals office in Grayson. The building only opens once you have followed the Pet Cemetery mystery with Bombay the cat; go back at night, when the front door is open and the cat sits outside.",
+          "where": "Under the desk in the office north-east of the bait shop in Grayson. The building only opens once you have seen Bombay, the black ghost cat, twice around town; go back at night, when the door is open and the cat sits outside. The steps are in the [Pet Cemetery guide](/guides/mysteries/#pet-cemetery).",
           "set": "Magazine tattoos"
         },
         {
