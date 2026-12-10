@@ -23,6 +23,7 @@ rewards:
 sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "Promptowy (Polish)", url: "https://promptowy.com/gta-6-solucja-tourist-trap", note: "Mission walkthrough. Nov 18, 2026." }
+  - { label: "Visitor comment", url: "", note: "Dec 9, 2026: a reader got the 'many dead' criminal profile popup after this shootout, against our old note that the police kills don't count. No source settles it, so the note was removed (Dec 10)." }
 ---
 
 To start, talk to Lucia after [Recalibration](/walkthrough/recalibration/): during the day she is picking up litter on the beach in the south of Key Lento, and you can also start it with her at home. From that conversation on, the story runs straight through the last three missions of Chapter 1 with no free roam until Chapter 2 begins.
@@ -40,8 +41,6 @@ Walk the bag back to the car.
 ## Fight back as Lucia
 
 As Lucia, shoot your way out of the building.
-
-> **Note:** The police you kill in this shootout don't count against your criminal profile. It is part of the story.
 
 ## To the boat
 

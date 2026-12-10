@@ -7,7 +7,7 @@ giver: Brian
 unlocks: Island Dreams
 difficulty: 2
 summary: Brian's broker has stopped answering his calls. Find Arnold and get some answers.
-updated: 2026-12-05
+updated: 2026-12-10
 objectives:
   - Ride with Brian
   - Pick up Cal at the liquor store
@@ -19,12 +19,13 @@ choices:
   - q: "What happens to Arnold?"
     spoiler: true
     options:
-      - { pick: "Spare him", result: "He does not come back, and nothing else in the game changes." }
-      - { pick: "Don't spare him", result: "The same: he is gone either way, and nothing else changes." }
+      - { pick: "Spare him", result: "Arnold walks away and the mission ends." }
+      - { pick: "Don't spare him", result: "Arnold dies and the mission ends." }
 sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "nettoge (Japanese)", url: "https://nettoge.com/gta6-mission-hey-arnold/", note: "Mission notes from launch-day streams. Nov 18, 2026." }
   - { label: "Hauk's own play", url: "", note: "Dec 4, 2026, third save: shooting at Arnold's car during the chase killed him and the car crashed into the water (it happened to be by a stunt jump; Hauk: it can happen anywhere). The mission ends with Jason back home, waking up the next morning." }
+  - { label: "Choice outcome", url: "", note: "Dec 10, 2026: two visitor comments (Nov 29, Dec 9) say a spared Arnold sends $10,000 in Chapter 4, as KeenGamer, noobfeed and thephrasemaker do, while PowerPyx says nothing changes. Sources disagree, so the page no longer claims either way." }
 ---
 
 Your first car chase with shooting from the window. It starts at the pool bar in south Key Lento.
