@@ -11,6 +11,13 @@
   "entries": [
     {
       "date": "2026-12-11",
+      "kind": "route",
+      "title": "Challenge tips right on the route",
+      "text": "Every challenge on the 100% route now has a \"How to do it\" tip you can open under the row, the same advice as on the challenges page. The ten challenges we suggest skipping have theirs too, in case you swap one back in.",
+      "url": "/guides/100-percent-route/"
+    },
+    {
+      "date": "2026-12-11",
       "kind": "guide",
       "title": "Unique Snapmatic animals",
       "text": "Fishing and hunting has a new section on the one-off animals Bret texts Jason about: a black bear, a buck with huge antlers, three big gators and more, with where to look and what each pays. A checklist tracks all nine and shares its ticks with the Target Decks.",

@@ -1630,3 +1630,16 @@ html.tipbar-off .tipbar{display:none}
 .chal-howtoggle{font-family:var(--mono);font-size:12px;background:none;border:1px solid var(--line);color:var(--muted);padding:7px 12px;border-radius:8px;cursor:pointer}
 .chal-howtoggle:hover{color:var(--fg);border-color:var(--faint)}
 .chal-list.hide-how .chal-how{display:none}
+
+/* 100% route: challenge tips under the row (Dec 11) */
+.track .rtip{margin:-4px 15px 11px 49px;font-size:14px}
+.track .rtip summary{cursor:pointer;color:var(--cyan);font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;list-style:none;display:inline-block}
+.track .rtip summary::-webkit-details-marker{display:none}
+.track .rtip summary::before{content:"+ "}
+.track .rtip[open] summary::before{content:"\2013 "}
+.track .rtip p{margin:6px 0 0;color:var(--muted);line-height:1.55}
+.track .rtip p a{color:var(--cyan);white-space:nowrap}
+.track .is-done + .rtip,.track li.is-done .rtip{opacity:.6}
+td .rtip{margin-top:6px;font-size:13.5px}
+td .rtip summary{cursor:pointer;color:var(--cyan);font-family:var(--mono);font-size:11px;text-transform:uppercase}
+td .rtip p{margin:6px 0 0;color:var(--muted)}

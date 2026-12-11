@@ -148,7 +148,7 @@ export default function (eleventyConfig) {
     const [cat, id] = String(key).split(":");
     const c = ((challenges && challenges.categories) || []).find((x) => x.id === cat);
     const i = c && c.items.find((x) => x.id === id);
-    return i ? { name: i.name, req: i.req, cat: c.n, catId: c.id, id: i.id } : null;
+    return i ? { name: i.name, req: i.req, how: i.how, u: i.u, cat: c.n, catId: c.id, id: i.id } : null;
   });
   eleventyConfig.addFilter("faqld", (faq) => JSON.stringify({
     "@context": "https://schema.org", "@type": "FAQPage",

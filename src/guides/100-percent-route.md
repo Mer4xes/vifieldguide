@@ -130,7 +130,7 @@ This is the whole game as one list. Missions are in story order, and around them
 {%- elif it.c %}
 {%- set c = challenges | routeChallenge(it.c) %}
 {%- set rs = routeShots[it.c | replace(":", "-")] %}{%- set rn = c.name %}
-<li data-track-row><label><input class="cb" type="checkbox" data-track="chal:{{ c.catId }}:{{ c.id }}"><span class="txt"><b>{{ c.name }}:</b> {{ c.req }}{% if it.n %}<small>{{ it.n | md | safe }}</small>{% endif %}</span><span class="goal rt rt-challenge">Challenge</span></label>{% if rs %}<button type="button" class="rshot" data-shots="{% for sh in rs %}{{ sh.src }}{% if not loop.last %}|{% endif %}{% endfor %}" data-name="{{ rn }}" aria-label="Show photos of {{ rn }}" title="Photos">📷<span>{{ rs.length }}</span></button>{% endif %}</li>
+<li data-track-row><label><input class="cb" type="checkbox" data-track="chal:{{ c.catId }}:{{ c.id }}"><span class="txt"><b>{{ c.name }}:</b> {{ c.req }}{% if it.n %}<small>{{ it.n | md | safe }}</small>{% endif %}</span><span class="goal rt rt-challenge">Challenge</span></label>{% if c.how %}<details class="rtip"><summary>How to do it</summary><p>{{ c.how | md | safe }}{% if c.u %} <a href="{{ c.u }}">More →</a>{% endif %}</p></details>{% endif %}{% if rs %}<button type="button" class="rshot" data-shots="{% for sh in rs %}{{ sh.src }}{% if not loop.last %}|{% endif %}{% endfor %}" data-name="{{ rn }}" aria-label="Show photos of {{ rn }}" title="Photos">📷<span>{{ rs.length }}</span></button>{% endif %}</li>
 {%- else %}
 {%- set rs = routeShots[it.k] %}{%- set rn = (it.t.split("**")[1] or "this stop") | replace(".", "") | replace(":", "") %}
 <li data-track-row><label><input class="cb" type="checkbox" data-track="{{ it.track or ('route:' + it.k) }}"><span class="txt">{{ it.t | md | safe }}{% if it.g %} <span class="need">{{ it.g }}</span>{% endif %}</span><span class="goal rt rt-{{ it.tag }}">{{ {"side":"Side job","limited":"Limited","collect":"Collect","trophy":"Trophy","save":"Save","note":"Heads-up"}[it.tag] }}</span></label>{% if rs %}<button type="button" class="rshot" data-shots="{% for sh in rs %}{{ sh.src }}{% if not loop.last %}|{% endif %}{% endfor %}" data-name="{{ rn }}" aria-label="Show photos of {{ rn }}" title="Photos">📷<span>{{ rs.length }}</span></button>{% endif %}</li>
@@ -157,7 +157,7 @@ You need 70 of the 80. Going by their requirements, these ten look like the heav
 |---|---|---|
 {%- for s in route100.skip %}
 {%- set c = challenges | routeChallenge(s.c) %}
-| {{ c.name }} | {{ c.req }} | {{ s.why }} |
+| {{ c.name }} | {{ c.req }}{% if c.how %}<details class="rtip"><summary>How to do it</summary><p>{{ c.how | md | safe }}</p></details>{% endif %} | {{ s.why }} |
 {%- endfor %}
 
 <h2 id="skip">What else you can skip</h2>
