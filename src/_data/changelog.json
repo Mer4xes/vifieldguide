@@ -12,6 +12,13 @@
     {
       "date": "2026-12-11",
       "kind": "route",
+      "title": "Chapter 1 stops in walking order",
+      "text": "The \"While you're here\" lists in Chapter 1 now follow the order we actually played them in, round by round: Jason's street, the east side, the whale, north Key Lento, Hamlet, the wreck dives and the Keys west of home. No more doubling back between Hamlet and Key Lento.",
+      "url": "/guides/100-percent-route/#chapter-1"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "route",
       "title": "Challenge tips right on the route",
       "text": "Every challenge on the 100% route now has a \"How to do it\" tip you can open under the row, the same advice as on the challenges page. The ten challenges we suggest skipping have theirs too, in case you swap one back in.",
       "url": "/guides/100-percent-route/"

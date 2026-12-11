@@ -97,9 +97,9 @@
        "near": [
         "basketball-hoops:kl-jason",
         "collectible-cards:panic-lopez",
+        "basketball-hoops:kl-bend",
         "collectible-cards:educated-woman",
-        "magazines-books-comics:passion-bc-kl",
-        "basketball-hoops:kl-bend"
+        "magazines-books-comics:passion-bc-kl"
        ]
       },
       {
@@ -121,19 +121,20 @@
        "m": 3,
        "near": [
         "basketball-hoops:kl-dolphin",
-        "basketball-hoops:kl-dolphin-book-swap",
         "magazines-books-comics:swap-2",
+        "basketball-hoops:kl-dolphin-book-swap",
+        "collectible-cards:panic-3",
+        "cocaine-flamingos:kl-house-corner",
         "basketball-hoops:kl-waterfront-court",
         "collectible-cards:narcos-kasey",
-        "collectible-cards:manatees-macklerath-silver",
-        "collectible-cards:panic-3"
+        "collectible-cards:manatees-macklerath-silver"
        ]
       },
       {
        "m": 4,
        "near": [
-        "waink-locations:sculpture-plaque",
-        "basketball-hoops:kl-red-lotus"
+        "basketball-hoops:kl-red-lotus",
+        "waink-locations:sculpture-plaque"
        ]
       },
       {
@@ -141,12 +142,12 @@
        "near": [
         "waink-locations:sculpture-whale",
         "collectible-cards:ratface-27",
-        "cocaine-flamingos:kl-decorated-house",
-        "cocaine-flamingos:kl-rocks",
         "waink-locations:curiosity-plunge",
+        "cocaine-flamingos:kl-rocks",
+        "cocaine-flamingos:kl-decorated-house",
         "magazines-books-comics:dicked-down-kl",
-        "collectible-cards:penetrators-herbert-orange",
-        "basketball-hoops:kl-surfside-court"
+        "basketball-hoops:kl-surfside-court",
+        "collectible-cards:penetrators-herbert-orange"
        ]
       },
       {
@@ -154,6 +155,16 @@
        "tag": "collect",
        "t": "**RX Men:** on the magazine rack in the 247 store in Key Lento.",
        "track": "col:magazines-books-comics:rx-men"
+      },
+      {
+       "k": "north-kl",
+       "tag": "collect",
+       "t": "**On the way to Unwanted Attention: north Key Lento.** Unwanted Attention starts at the car park by the Triangler Sculpture, past the north end of town, so sweep the north of Key Lento first: the poster on the round building, the 247 gas station and the hoop by the last house on Ocean Sound Rd.",
+       "near": [
+        "discovered-styles:red-braided-top-knot",
+        "collectible-cards:ed-rightwing-bronze",
+        "basketball-hoops:kl-north"
+       ]
       },
       {
        "c": "criminal:mugging"
@@ -164,9 +175,6 @@
         "waink-locations:sculpture-7",
         "cocaine-flamingos:corsair-swamp",
         "collectible-cards:ed-13",
-        "collectible-cards:ed-rightwing-bronze",
-        "basketball-hoops:kl-north",
-        "discovered-styles:red-braided-top-knot",
         "collectible-cards:swingers-duke-king",
         "collectible-cards:wrath-christian-yee",
         "magazines-books-comics:bombazo-hamlet",
@@ -198,8 +206,8 @@
        "m": 7,
        "near": [
         "collectible-cards:nine-aimie",
-        "collectible-cards:futbol-juarez",
         "discovered-styles:square-goatee",
+        "collectible-cards:futbol-juarez",
         "cocaine-flamingos:kl-hydrant"
        ]
       },
@@ -231,13 +239,13 @@
        "tag": "side",
        "t": "**Start Kenton's dives.** After Island Dreams he calls, usually soon after and sometimes not until the next in-game day, then shows up under a green KR icon in Key Lento. All seven of his treasure sets are in Mariana County, so this is the time to dive. Three open first; also pick up the last of the ten doubloons at Nuestra Señora del Ocio, the Island Dreams wreck; clear them and he calls you to check in at his shop, and the next three sites follow soon after. The seventh waits until his Chapter 3 job. Tip: hold on to the treasure and any meteorites and sell them to Kenton when he's back later in the story, since cash beyond what Family Savings carries over is lost at the end of Chapter 1. [The sets and their pieces](/guides/side-contacts/#kenton-treasure). He drops off the map after Chapter 1 and returns later.",
        "near": [
-        "underwater-discoveries:noche",
-        "underwater-discoveries:etica-laxa",
         "underwater-discoveries:sailboat",
-        "underwater-discoveries:fishing-vessel",
-        "underwater-discoveries:private-jet",
         "meteorites:sailboat-wreck",
+        "underwater-discoveries:noche",
+        "underwater-discoveries:fishing-vessel",
         "meteorites:fishing-vessel",
+        "underwater-discoveries:etica-laxa",
+        "underwater-discoveries:private-jet",
         "meteorites:private-jet"
        ]
       },
@@ -294,29 +302,29 @@
        "t": "**Kenton's next sets, east of Key Lento.** After the check-in at his shop the next three sites follow, and the wrecks out east make one long boat day: most have a meteorite lying in or beside them, and Burg Facility 5 has two. Keep the treasure and meteorites for Kenton. [The sets](/guides/side-contacts/#kenton-treasure).",
        "near": [
         "underwater-discoveries:yacht",
-        "underwater-discoveries:fighter-plane",
-        "underwater-discoveries:sailing-ship",
-        "underwater-discoveries:freighter",
-        "underwater-discoveries:fishing-boat",
-        "underwater-discoveries:old-shipwreck",
-        "underwater-discoveries:passenger-jet",
-        "underwater-discoveries:burg-5",
-        "underwater-discoveries:submarine",
-        "underwater-discoveries:helicopter",
-        "underwater-discoveries:lujuriosa",
-        "underwater-discoveries:cinco-torres",
-        "underwater-discoveries:santa-sierra",
         "meteorites:yacht",
+        "underwater-discoveries:fighter-plane",
         "meteorites:fighter-plane",
+        "underwater-discoveries:sailing-ship",
         "meteorites:sailing-ship",
+        "underwater-discoveries:freighter",
         "meteorites:freighter",
+        "underwater-discoveries:fishing-boat",
         "meteorites:fishing-boat",
+        "underwater-discoveries:old-shipwreck",
         "meteorites:old-shipwreck",
+        "underwater-discoveries:passenger-jet",
         "meteorites:passenger-jet",
+        "underwater-discoveries:burg-5",
         "meteorites:burg-5",
         "meteorites:burg-5-outside",
+        "underwater-discoveries:submarine",
         "meteorites:submarine",
-        "meteorites:helicopter"
+        "underwater-discoveries:helicopter",
+        "meteorites:helicopter",
+        "underwater-discoveries:santa-sierra",
+        "underwater-discoveries:lujuriosa",
+        "underwater-discoveries:cinco-torres"
        ]
       },
       {
@@ -351,18 +359,19 @@
        "tag": "side",
        "t": "**Find the Lost Drugs.** Optional, Jason. Cal texts a while after you've dropped the first package at Donnie's trailer: four search zones in the Mariana County swamps, then drop the packages at Donnie's trailer. In the Burned Houses zone, shoot the Cocaine Flamingo where the boat crew turns up. The Grassrivers Visitor Center is on the way, with a card on the roof and one by the lockers. [Step by step](/guides/optional-jobs/#lost-drugs).",
        "near": [
-        "cocaine-flamingos:grassrivers-burned-houses",
-        "collectible-cards:hearts-10",
-        "collectible-cards:ed-9",
-        "collectible-cards:swingers-christian-delgado",
-        "waink-locations:sculpture-4",
         "waink-locations:curiosity-32",
+        "cocaine-flamingos:grassrivers-burned-houses",
         "collectible-cards:pounders-19",
         "waink-locations:curiosity-6",
         "waink-locations:curiosity-24",
+        "meteorites:wetman-bay-carcass",
         "waink-locations:curiosity-16",
         "collectible-cards:manatees-14",
-        "magazines-books-comics:foiled-grassrivers"
+        "collectible-cards:hearts-10",
+        "magazines-books-comics:foiled-grassrivers",
+        "waink-locations:sculpture-4",
+        "collectible-cards:ed-9",
+        "collectible-cards:swingers-christian-delgado"
        ]
       },
       {
@@ -376,7 +385,8 @@
        "near": [
         "magazines-books-comics:cowboys-prayer-kl",
         "basketball-hoops:kl-sunset",
-        "collectible-cards:flamingos-2"
+        "collectible-cards:flamingos-2",
+        "collectible-cards:hooker-drake-silver"
        ]
       },
       {
@@ -404,26 +414,28 @@
       {
        "m": 15,
        "near": [
-        "collectible-cards:ed-femi-bronze",
-        "waink-locations:landmark-9",
-        "waink-locations:curiosity-23",
         "cocaine-flamingos:abismo-bridge-shore",
+        "waink-locations:curiosity-23",
+        "meteorites:abismo-key-carcass",
+        "waink-locations:landmark-9",
+        "collectible-cards:ed-femi-bronze",
         "collectible-cards:flamingos-8",
         "discovered-styles:pop-star",
         "collectible-cards:immigrantasma-abismo",
-        "collectible-cards:pounders-goldbart-silver",
         "magazines-books-comics:orca-southwind",
         "magazines-books-comics:remote-strike-southwind",
-        "basketball-hoops:mar-blue-beach-house",
+        "collectible-cards:pounders-goldbart-silver",
         "basketball-hoops:mar-yellow-beach-house",
+        "basketball-hoops:mar-blue-beach-house",
         "cocaine-flamingos:goose-key-shed",
         "cocaine-flamingos:goose-key-pool",
         "waink-locations:curiosity-25",
+        "meteorites:goose-key-carcass",
+        "waink-locations:curiosity-8",
         "collectible-cards:hearts-pricilla-pace",
         "discovered-styles:freedom-raft",
-        "waink-locations:curiosity-8",
-        "waink-locations:curiosity-30",
-        "cocaine-flamingos:permit-keys-beach-party"
+        "cocaine-flamingos:permit-keys-beach-party",
+        "waink-locations:curiosity-30"
        ],
        "n": "Drive there over Abismo Key and Maroon Key: their collectibles are first in the list below."
       },
@@ -488,7 +500,10 @@
        "t": "**Donnie's stash.** The photo on the back of his flight schedule points to a hangar in Southwind, across from Mile Zero Air Station. The bag is in the loft at the back; fence it for cash. Burg Facilities 1 and 4 and the Riquezas Keys are a short boat ride from here: the Burg 1 safe code is 80085. [Where to look](/walkthrough/don-gone/#step-6).",
        "near": [
         "underwater-discoveries:burg-4",
+        "meteorites:burg-4",
         "underwater-discoveries:burg-1",
+        "meteorites:burg-1-safe",
+        "meteorites:burg-1-below",
         "cocaine-flamingos:riquezas-radome",
         "collectible-cards:penetrators-marcus-gold",
         "waink-locations:landmark-10",
