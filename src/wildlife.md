@@ -8,7 +8,7 @@ description: "GTA 6 has more than 170 animal species, legendary animals to track
 summary: Leonida is the most alive map Rockstar has built. More than 170 animal species, rare and legendary animals to find, and weather that rolls across the map.
 glow: cyan
 image: /assets/img/full/wl-swamp.webp
-updated: 2026-11-24
+updated: 2026-12-11
 facts:
   - { k: Animal species, v: "170+", status: Confirmed }
   - { k: Bird types, v: "60+", status: Confirmed }
@@ -17,7 +17,7 @@ facts:
 tldr:
   - "**The game is out.** The in-game animal log has **255 entries**. How to study animals, fish and hunt is in [fishing, hunting and the animal log](/guides/fishing-and-hunting/). This page keeps what Rockstar showed before launch."
   - "Leonida has **over 170 animal species**, including more than 60 birds and over 30 land mammals, plus fish and reptiles. Some have never appeared in a Rockstar game before."
-  - "Like Red Dead Redemption 2, some animals are **Rare, Discoverable or Legendary**. Rockstar is keeping the legendary ones secret."
+  - "Like Red Dead Redemption 2, some animals are **Rare, Discoverable or Legendary**. Bret's clues lead Jason to the unique ones: [where to find them](/guides/fishing-and-hunting/#unique-animals)."
   - "Weather is **local**: one part of the map can be sunny while a storm hits the next. **Tropical storms and hurricanes** are in. Hurricanes switch on once you finish [Freddie's side job](/guides/side-contacts/#freddie)."
 sections:
   - title: Animals Rockstar has named
@@ -36,7 +36,7 @@ sections:
       - { t: Reef life, img: /assets/img/misc/wl-reef.webp, full: /assets/img/full/wl-reef.webp, d: "Sharks of several species, whales, rays, turtles and jellyfish, each with its own way of moving.", status: Confirmed, src: Game Informer }
       - { t: Sea turtles, img: /assets/img/misc/wl-turtle.webp, full: /assets/img/full/wl-turtle.webp, d: "Seen on the reefs in the official screenshots.", status: Confirmed, src: Rockstar screenshots }
   - title: Rare, Discoverable and Legendary
-    lede: "Some animals are tracked in tiers, much like Red Dead Redemption 2. Rockstar would not say which animals are legendary because it wants them to be a surprise. When we find them, they go here with locations."
+    lede: "Some animals are tracked in tiers, much like Red Dead Redemption 2. Rockstar would not say which animals are legendary before launch. In the game, Bret texts Jason clues to nine unique animals; where each one lives is on [fishing and hunting](/guides/fishing-and-hunting/#unique-animals)."
     list:
       - "Animals have distinct looks such as iridescence, bioluminescence and translucency."
       - "Fur and feathers react to the world: they get wet in the rain and matted when dirty."

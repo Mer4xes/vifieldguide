@@ -3,12 +3,12 @@ title: Fishing, hunting and the animal log
 headline: Fishing, Hunting and the Animal Log
 kicker: Activities
 seoTitle: "GTA 6 Fishing and Hunting Guide: Lures, Controls, All 35 Fish and the 255-Animal Log"
-description: "How fishing and hunting work in GTA 6: where to buy lures, the fishing controls, why every fish goes back, Bret's hunts and clean kills, all 15 of his Target Decks with every animal and payout, and how to study all 255 animals in the Progress log, with every related challenge and trophy to tick off."
+description: "How fishing and hunting work in GTA 6: where to buy lures, the fishing controls, why every fish goes back, Bret's hunts and clean kills, all 15 of his Target Decks with every animal and payout, the unique Snapmatic animals, and how to study all 255 animals in the Progress log, with every related challenge and trophy to tick off."
 summary: "Rod, lures and controls, what happens to the fish you catch, how Bret's hunting works, and how to fill the animal log, with a tick list for every fishing and hunting challenge and trophy."
 order: 6
 glow: cyan
 spoilerFree: true
-updated: 2026-12-05
+updated: 2026-12-11
 facts:
   - { k: Animals in the log, v: "255", status: Reported }
   - { k: Fish species, v: "35", status: Reported }
@@ -39,11 +39,22 @@ faq:
     a: "Each deck pays cash, from about $885 for the first to about $18,250 for the last, and some add gear: the Wortham W-22 (deck 1), a set of Killtelligence hunting clothes (deck 4) and the Shrewsbury SMS-01 sniper rifle (deck 9). The fifteenth deck also gives Bret's Rebel, an off-road truck that stays parked at his shop if you don't register it."
   - q: "Where are the unique animals for the last Target Decks?"
     a: "Decks 13 to 15 each want one unique animal. The panther is on Belpoint Island, west of Capri, reached by boat or helicopter. The coyote is in the fields north of the big houses above Belville, usually by the ditch water on the east side. The white fox is in the field between the highway and the Emerald Springs amusement park, often by the small ponds near the highway."
+  - q: "Where are the legendary animals in GTA 6?"
+    a: "Bret texts Jason clues to unique Snapmatic animals, and each one only appears once you have its clue. Besides the panther, coyote and white fox from his last three Target Decks, there's a black bear south of Hamlet, a huge reptile between Wetman Bay and Cottonmouth Lake, an alligator on the Leaf Links golf course, a wild boar at Wild Hog Point, an alligator in Buckskin Swamp and a big-antlered buck on the coast northeast of Grayson. They don't appear in the rain."
   - q: "Why hasn't Bret sent me a Target Deck?"
     a: "The text doesn't always come straight after Veteran Hunted. Play as Jason on his own for a while; if nothing arrives, save and reload while you are alone as Jason, or drive off and use the SM-69 Bret gave you."
   - q: "How do you add animals to the log in GTA 6?"
     a: "Get close, or use binoculars from far away, aim at the animal and hold R1/RB until the meter fills. Its species name comes up and it goes into Progress, Animals. Once studied, friendly animals can be petted too."
 sources:
+  - label: "PowerPyx: All Unique Snapmatic Animal Locations (Legendary Animals)"
+    url: "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/"
+    note: "Published/modified Nov 30, 2026, read Dec 11. Trusted. 9 unique animals, not needed for 100% or a trophy; the animal only spawns once you have Bret's clue; all gone in rainy weather. Panther (Belpoint Island), Coyote (farms north of Belville) and White Fox (north Emerald Springs, Howe Dairy) are Target Decks 13-15. Others: Black Bear south of Hamlet ($6,800-12,000), Alligator between Wetman Bay and Cottonmouth Lake ($16,250-28,250, too heavy, photo), Golf Course Alligator at Leaf Links 4th hole pond, early morning, police ($14,250-25,000), Wild Boar Wild Hog Point south of the old radar dish ($10,500-18,250), Swamp Alligator deep in Buckskin Swamp, mudbanks by the sunken shack ($7,900-13,750), Buck on the coast NE of Grayson ($6,400-11,250). Its weapon advice (scoped Mediator for most) and its 'complete the decks first' unlock are left out: Game Rant and PC Gamer say SM-69 and random texts. Its counties for the bear (Mariana) and golf course (Vice-Dale) don't match our area data, so no county is shown for those. Sunken shack and Howe Dairy not used."
+  - label: "Game Rant: All Legendary Snapmatic Animals in GTA 6"
+    url: "https://gamerant.com/gta-6-all-snapmatic-animal-locations-legendary-animals/"
+    note: "Nov 30, 2026, read Dec 11. 10 animals, clues by text from Bret (three tied to decks 13-15). Places agree with PowerPyx for all nine; it calls the Wetman Bay/Cottonmouth Lake one a crocodile (PowerPyx: alligator), so the site says 'huge reptile'. Its tenth, Karkinos on the Wetman Bay shore, is single-source and left out. Says no reward beyond Bret's cash (no amounts)."
+  - label: "PC Gamer: unique black bear and unique buck"
+    url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/"
+    note: "Both Dec 2, 2026, read Dec 11. Trusted. Bear: loop road just south of Hamlet, red rope round its neck and a dart, smallish, boars nearby, $6,800-12,000. Buck (pcgamer.com/.../gta-6-legendary-animals-unique-buck/): Bret's clue northeast of Grayson between water and highway, found right along the coastline, huge antlers, Bret picks it up, $6,400-11,250. Both say SM-69. PowerPyx says to drive the buck to the shop yourself, so delivery for it isn't stated."
   - label: "Hauk's own play"
     url: ""
     note: "Dec 4, 2026, second save: a yellow box next to the two men fishing by the Marshland Boat Ride in the animal park."
@@ -184,6 +195,37 @@ A Target Deck is a shopping list from Bret: a few species, each with its own sea
 </div>
 
 > **Note:** The amounts are what a deck pays for Pristine animals, rounded; Good ones pay less. All 15 come to about $94,460, and the last deck adds Bret's Rebel, which waits at his shop if you don't register it.
+
+<h3 id="unique-animals">Unique Snapmatic animals</h3>
+
+Besides the three in his last decks, Bret texts Jason a clue now and then about another **unique animal** somewhere in Leonida, a one-off beast that stands out from the rest of its kind. Each one only turns up **once you have its clue**, so searching before the text arrives is wasted time. They aren't needed for 100%, but they pay well, and the **Legendary Hunter** challenge wants 8 of them.
+
+- **No map icon.** The clue gives an area, nothing more. Search it slowly, and use Focus (L3+R3) for scent trails and the red spots.
+- **Not in the rain.** These animals stay away in wet weather. If one won't show, sleep and come back on a dry day.
+- **One clean shot.** What each one pays falls in the range given below, and as with every hunt, a cleaner kill is worth more.
+
+<div class="progress" data-progress-in="#unique-list">
+<div class="row"><span class="lab">Unique animals taken</span><span class="pct"><span data-done>0</span> / 9 · <span data-pct>0%</span></span></div>
+<div class="bar"><i></i></div>
+</div>
+
+<div class="trophies chal-list" id="unique-list">
+{%- for u in [
+  ["legend:black-bear","South of Hamlet","Hamlet","A <b>black bear</b> on the loop of dirt road just south of Hamlet, the only bear in that patch. It is smaller than you'd expect, easy to mix up with the big boars around it: look for the <b>red rope round its neck</b> and a dart in its side. Pays about $6,800 to $12,000."],
+  ["legend:wetman-reptile","Wetman Bay to Cottonmouth Lake","Mariana County","A huge reptile on the mangrove shore between Wetman Bay and Cottonmouth Lake. It is far too heavy to carry, so photograph it where it falls. Pays about $16,250 to $28,250."],
+  ["legend:golf-gator","Leaf Links golf course","North of Vice City","An <b>alligator</b> living by the water on the Leaf Links course; the pond by the 4th green is the place to start, early in the morning. Shooting on a golf course draws the police, so take the photo and leave. Pays about $14,250 to $25,000."],
+  ["legend:wild-boar","Wild Hog Point","Kelly County","A <b>wild boar</b> around the old airstrip and radar station south of Port Gellhorn; the muddy brush just south of the radar dish is a good place to look. Pays about $10,500 to $18,250."],
+  ["legend:swamp-gator","Buckskin Swamp","Kelly County","An <b>alligator</b> deep in Buckskin Swamp, around the middle of it. Work the shallow mudbanks and photograph the body. Pays about $7,900 to $13,750."],
+  ["legend:buck","Coast northeast of Grayson","Lummox County","A <b>buck with massive antlers</b> between the highway and the sea northeast of Grayson. Bret's clue points inland, but it is often right by the waterline, so start along the coast and work your way in. Pays about $6,400 to $11,250."],
+  ["deck:13","Belpoint Island (Target Deck 13)","Mariana County","The unique <b>panther</b>. It is Bret's thirteenth deck: <a href=\"#target-decks\">see the deck</a>."],
+  ["deck:14","North of Belville (Target Deck 14)","Leonard County","The unique <b>coyote</b>. It is Bret's fourteenth deck: <a href=\"#target-decks\">see the deck</a>."],
+  ["deck:15","Emerald Springs (Target Deck 15)","Kelly County","The unique <b>white fox</b>. It is Bret's last deck: <a href=\"#target-decks\">see the deck</a>."]
+] %}
+<label class="tr" data-track-row for="ua-{{ loop.index }}"><input class="cb" type="checkbox" id="ua-{{ loop.index }}" data-track="{{ u[0] }}"><div class="body"><div class="name">{{ u[1] }}</div><div class="desc"><b>{{ u[2] }}.</b> {{ u[3] | safe }}</div></div><div class="side"><span class="pin">1 animal</span></div></label>
+{%- endfor %}
+</div>
+
+> **Note:** Nine unique animals are known, while Legendary Hunter asks for 8. Which of the nine the challenge leaves out isn't known yet, so take them all if you want the challenge. Bret's text for each one has to arrive first; the order they come in isn't fixed.
 
 > **Watch out:** **Hunting Spree** wants a boar, a rattlesnake and a panther within 15 minutes, without taking a hit from people or animals. Go in with full health and armour.
 

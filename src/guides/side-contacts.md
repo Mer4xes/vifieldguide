@@ -8,7 +8,7 @@ summary: Who the side contacts are, what they want from Jason and Lucia, where y
 order: 4
 glow: violet
 spoilerFree: true
-updated: 2026-12-10
+updated: 2026-12-11
 labs:
   - { id: story, area: "La Perle", n: 1, where: "The first lab, the one Tyrone sends you to: a trailer in the trailer park giving off pink smoke, with guards outside." }
   - { id: laperle-2, area: "La Perle", n: 2, where: "The trailer park across the road from Zenon's Pawn Shop, an Ammu-Nation in the southwest of La Perle. Guards wait at the front, so slip round the back." }
@@ -29,7 +29,7 @@ labs:
   - { id: tequesta-1, area: "Tequesta", where: "Upstairs in the C-shaped motel on the east side, west of the Vice Seven Condominiums gym. Snap Gun or break the door, and watch for a thrown beaker." }
   - { id: vicedale-1, area: "Vice-Dale", where: "The trailer park behind the Arrow Gas station on the edge of the airport: the trailer in the middle, in through the east window. No cook here, just a squatter." }
 facts:
-  - { k: Strangers & Freaks, v: "8 strands", status: Confirmed }
+  - { k: Strangers & Freaks, v: "8 strands (9 count)", status: Confirmed }
   - { k: Counting strands known, v: "8 of 8", status: Reported }
   - { k: Contact trophies, v: "7", status: Confirmed }
   - { k: Kitty Litter labs for Spin On This, v: "15", status: Reported }
@@ -37,7 +37,7 @@ facts:
   - { k: Kenton's treasure sets, v: "7, 5 needed for 100%", status: Reported }
 tldr:
   - "Side contacts run their own strands of jobs alongside the story. Several of them end with a **hidden trophy** for the final mission."
-  - "**Strangers & Freaks** (silver) needs 8 strands for strangers across Leonida. All eight that count are known now, with a [tracker](#strangers-and-freaks) for them; not every contact on this page is a stranger."
+  - "**Strangers & Freaks** (silver) needs 8 strands for strangers across Leonida. Nine strands count, so you can skip one; there's a [tracker](#strangers-and-freaks) for them; not every contact on this page is a stranger."
   - "The fences on this page are also how you turn stolen goods into money. See [fences](/guides/fences/)."
 faq:
   - q: "How do you get Baited My Tackle in GTA 6?"
@@ -49,7 +49,11 @@ faq:
   - q: "How do you get into Freddie's bunker in GTA 6?"
     a: "The first time, use the loader on the east side to push the container off a hidden staircase and take the tunnel. On the second visit the tunnel is sealed, so climb the northeast water tower to its first level and jump onto the building inside. Watch for proximity mines (a red light and a beep) and shoot the drones from the roof."
   - q: "How many Strangers & Freaks are there in GTA 6?"
-    a: "The trophy asks for 8 mission strands for strangers, and eight are known to count: Kirk, Kyle, Gellhorn's missing tourists, Yago, Pilot Pete, Dr. Merle, Freddie and Papa Audacity (the Unknown Stuntman). Finish the last job of each and the trophy pops."
+    a: "The trophy asks for 8 mission strands for strangers, and nine count: Kirk, Kyle, Gellhorn's missing tourists, Yago, Pilot Pete, Dr. Merle, Freddie, Papa Audacity (the Unknown Stuntman) and the Dodos Rising activists. Finish the last job of any eight and the trophy pops."
+  - q: "How do you start the Dodos Rising missions in GTA 6?"
+    a: "Find one of their protests and agree to give your details: Noah's group on the road south of the airport in Southside (the chimp sanctuary) or Rosebud outside the Vice City Oceanarium on Catalan Key (the orca). They get in touch within a day. Do both of those jobs and Twin Flames opens, then Dodo, Rise! in Emerald Springs, which ends the strand. It's open in any chapter and counts toward Strangers & Freaks."
+  - q: "Where is the Sprunk machine in Dodo, Rise!?"
+    a: "At the fruit market Jeff stops at on the way to the watchtower. The dodo turns down everything on the stalls; a can of Sprunk from the vending machine is what it wants."
   - q: "How do you start The Unknown Stuntman in GTA 6?"
     a: "In Chapter 3, go to the park at the south end of Ocean Beach (a poster in the Bayside apartment lobby points there) and talk to Papa Audacity in his white suit. Fix the gas canister on his ramp, light the fuse on his bike, then give your details to the AudaCity engineer. Jason or Lucia can do it."
   - q: "How do you beat x50 in Trial by Tire in GTA 6?"
@@ -166,6 +170,18 @@ sources:
   - label: "PowerPyx: All Strangers & Freaks side missions (Nov 24 update)"
     url: "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
     note: "Re-read Nov 24, 2026 (modified Nov 24 01:46 UTC). 8 strands needed. Counts: Dr. Merle (The Final Flush), Freddie (Retest Freddie's Defenses), Kirk, Kyle, Alvan, Yago, Pilot Pete. Doesn't count: Shirley, Cal, Moses, Billy, Andy, Yasmani, Tyrone, Eddie Acosta, Shayna. No label: Kenton, Bret, Randy, Dunk, Papa Audacity (Unknown Stuntman). Unfinished strands stay available after the story unless marked missable. Trusted source."
+  - label: "PowerPyx: All Strangers & Freaks side missions (Dec 10 update)"
+    url: "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+    note: "Modified Dec 10, 2026, read Dec 11. Trusted. Adds Dodos Rising (Protesters, any chapter, counts: Bring Out the Chimp, Sisters of the Sea, Twin Flames, Dodo Rise) and Scarlet (Scarlet Sun, any chapter, doesn't count). Now labels Kenton and Dunk as don't count; Bret and Randy still unlabelled. So nine strands count for an 8-strand trophy."
+  - label: "PowerPyx: Dodos Rising walkthroughs (Bring Out the Chimp, Sisters of the Sea, Twin Flames, Dodo Rise)"
+    url: "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/"
+    note: "All published Nov 25, 2026, read Dec 11. Trusted. Chimp: protesters on the road south of VCIA in Southside, Noah, details, contact within a day, start by the river in NW Southside, boat, guards (grab = Professional bonus), photos of monkeys and chimps, forklift the cage to the boat, Jason or Lucia, no reward listed. Orca (gta-6-sisters-of-the-sea-help-free-the-orca-walkthrough): Rosebud at the Oceanarium protest on Catalan Key, details, spot south of the buildings, night, crystal in the tank (optional, keep it), vending-machine guard, scare workers off the truck by firing in the air, drop-off on Corsair Key (not used: far from the city and GTA Boom says waterfront), police, Rosebud's Speedo van can be kept. Twin Flames (gta-6-twin-flames-shut-down-the-fracking-site-walkthrough): needs both, Tyler, Watson Bay, fracking site SE of it, gate guard, emergency button on the red building, valves, drill button, lift the pipe off Steve and carry him out. Dodo Rise: after Twin Flames, message, Emerald Springs park, island, egg in the glass building, airboat to Jeff's trailer, watchtower, fruit market, Sprunk, biker, vet in Capri, Mutandis agents, visitor center lot, top of the watchtower, $5,000. Its 'only Lucia can start it' (Dodo Rise) and 'Lucia can start' (Twin Flames) are left out: its other pages say Jason or Lucia and no other source gives a lock; the page tells readers to try the other character instead."
+  - label: "ComicBook.com: How to find GTA 6's animal liberation missions"
+    url: "https://comicbook.com/gaming/feature/how-to-find-gta-6s-animal-liberation-missions-which-are-some-of-the-funniest-in-the-game/"
+    note: "Dec 8, 2026, read Dec 11. Same order and names, Noah and Rosebud recruit you, texts follow, first ones in any order, Twin Flames needs Chimp + Sea, Dodo Rise from Emerald Springs, Mutandis, Sprunk exhibit; declining a job may stop the chain. Left out: a Chapter 3 freeway protest with a bear (single source), and its claim that a choice in Twin Flames changes the ending (PowerPyx just has you carry Steve out)."
+  - label: "GTA Boom: Sisters of the Sea walkthrough"
+    url: "https://www.gtaboom.com/gta-6-sisters-of-the-sea-walkthrough-6567"
+    note: "Dec 6, 2026, read Dec 11. Details given at the Oceanarium protest, text, meet at the van in the parking lot, optional crystal in the round manatee pool, guard by the vending machines, orca truck by the crane, Rosebud climbs on the back, waterfront drop-off, police chase. Agrees with PowerPyx."
   - label: "PowerPyx: Dunk's Robbery Tips Locations"
     url: "https://www.powerpyx.com/gta-6-dunks-robbery-tips-locations/"
     note: "Published/modified Dec 7, 2026, read Dec 9. Trusted. 3 tips, optional, Lucia or Jason, Map > Robberies (bag icon) > Dunk's Robbery Tips, collect narcotics and sell to Dunk. Scattered Pines 4 crystal meth (3 back, 1 fridge); Lost Vista 4 pills (2 living-room table, 2 bed), more enemies; Starlet Motel Room 08 (4 meth, guard outside, two junkies). PowerPyx says the tips come by text late in Chapter 3, while its Slam Dunk page (and GTABase via Hauk's route notes) has two marked the day after Slam Dunk: the page says first two after Slam Dunk, third later. Third spot left out: GamesHorizon, gta6bugs and gtaforever give a 247 gas station (crystal, office and storage safes) instead of the motel room."
@@ -328,15 +344,16 @@ sources:
 | **Dr. Merle** | The No Flushers, a group that won't flush | Any chapter, a No Flushers poster in a public bathroom ([his one job](#merle)) | Counts toward Strangers & Freaks |
 | **Freddie** | Doomsday prepper with a bunker on Lake Leonida | Any chapter, his compound in North Leonard County ([his one job](#freddie)) | Counts toward Strangers & Freaks |
 | **Papa Audacity** | Stuntman with his own AudaCity brand and DacityCoin | Chapter 3, the park at the south end of Ocean Beach ([his jobs](#audacity)) | Counts toward Strangers & Freaks |
+| **Dodos Rising** | Animal-rights activists: Noah, Rosebud, Tyler and friends | Any chapter, their protests in Southside and outside the Oceanarium ([their jobs](#dodos)) | Counts toward Strangers & Freaks |
 
-<nav class="strand-jump" aria-label="Jump to a strand"><span class="lab">Jump to</span>{% for j in [["cal","Cal"],["merle","Dr. Merle"],["freddie","Freddie"],["kirk","Kirk"],["billy","Billy"],["kyle","Kyle"],["alvan","Missing tourists"],["moses","Moses"],["yago","Yago"],["audacity","Papa Audacity"],["andy","Andy"],["yasmani","Yasmani"],["pete","Pilot Pete"],["kenton","Kenton"],["randy","Randy"],["tyrone","Tyrone"],["eddie","Eddie"],["bret","Bret"]] %}<a class="chip plain" href="#{{ j[0] }}">{{ j[1] }}</a>{% endfor %}</nav>
+<nav class="strand-jump" aria-label="Jump to a strand"><span class="lab">Jump to</span>{% for j in [["cal","Cal"],["merle","Dr. Merle"],["freddie","Freddie"],["dodos","Dodos Rising"],["kirk","Kirk"],["billy","Billy"],["kyle","Kyle"],["alvan","Missing tourists"],["moses","Moses"],["yago","Yago"],["audacity","Papa Audacity"],["andy","Andy"],["yasmani","Yasmani"],["pete","Pilot Pete"],["kenton","Kenton"],["randy","Randy"],["tyrone","Tyrone"],["eddie","Eddie"],["bret","Bret"]] %}<a class="chip plain" href="#{{ j[0] }}">{{ j[1] }}</a>{% endfor %}</nav>
 
 <h2 id="strangers-and-freaks">Strangers & Freaks</h2>
 
-The silver **Strangers & Freaks** trophy asks you to finish 8 mission strands for strangers across Leonida. Not every side job counts: a strand only adds to the trophy when you finish its **last** job, and plenty of contacts, fences above all, don't count at all. All eight strands that count are known. Tick them off here as you finish them; the ticks are saved on this device and shared with the [100% route](/guides/100-percent-route/).
+The silver **Strangers & Freaks** trophy asks you to finish 8 mission strands for strangers across Leonida. Not every side job counts: a strand only adds to the trophy when you finish its **last** job, and plenty of contacts, fences above all, don't count at all. **Nine** strands count, so you can leave one out. Tick them off here as you finish them; the ticks are saved on this device and shared with the [100% route](/guides/100-percent-route/).
 
-<div class="progress" data-progress="sf:" data-total="8">
-<div class="row"><span class="lab">Counting strands done</span><span class="pct"><span data-done>0</span> / 8 · <span data-pct>0%</span></span></div>
+<div class="progress" data-progress="sf:" data-total="9">
+<div class="row"><span class="lab">Strands done (8 needed)</span><span class="pct"><span data-done>0</span> / 9 · <span data-pct>0%</span></span></div>
 <div class="bar"><i></i></div>
 </div>
 
@@ -349,15 +366,16 @@ The silver **Strangers & Freaks** trophy asks you to finish 8 mission strands fo
   ["audacity","Papa Audacity, the Unknown Stuntman","Chapter 3","Six stunt jobs around Vice City, from a bike ramp in Ocean Beach to a rooftop pool. Pays out in a Sandking truck and DacityCoin cash.","#audacity"],
   ["pete","Pilot Pete's flying jobs","Chapter 4","Jason only: Pete's plane, then three timed delivery runs.","#pete"],
   ["merle","Dr. Merle: The Final Flush","Any chapter","One job, started from a No Flushers poster. It raises your maximum stamina for good.","#merle"],
-  ["freddie","Freddie: Retest Freddie's Defenses","Any chapter","Break into a prepper's compound in Leonard County twice. Pays $10,000 and switches hurricanes on.","#freddie"]
+  ["freddie","Freddie: Retest Freddie's Defenses","Any chapter","Break into a prepper's compound in Leonard County twice. Pays $10,000 and switches hurricanes on.","#freddie"],
+  ["dodos","Dodos Rising: the activists","Any chapter","Four jobs for a band of animal-rights protesters: a chimp, an orca, a fracking site and a dodo egg.","#dodos"]
 ] %}
 <label class="tr" data-track-row for="sf-{{ c[0] }}"><input class="cb" type="checkbox" id="sf-{{ c[0] }}" data-track="sf:{{ c[0] }}"><div class="body"><div class="name">{% if c[4] %}<a href="{{ c[4] }}">{{ c[1] }}</a>{% else %}{{ c[1] }}{% endif %}</div><div class="desc"><b>{{ c[2] }}.</b> {{ c[3] }}</div></div><div class="side"><span class="need">Counts</span></div></label>
 {%- endfor %}
 </div>
 
-Those eight are enough for the trophy, so you don't need Kenton's dives, Bret's hunting decks, Randy's wish list or Dunk's robbery tips for it; finish them for their own rewards.
+Any eight of those nine are enough for the trophy, so you don't need Kenton's dives, Bret's hunting decks, Randy's wish list or Dunk's robbery tips for it; finish them for their own rewards.
 
-These **don't count**, even where they have a trophy of their own: Cal, Shirley, [Moses](#moses), [Billy](#billy), [Andy](#andy), [Yasmani](#yasmani), [Tyrone](#tyrone), [Eddie Acosta](#eddie) and Shayna's one-off call (This Is a Free Call From…). Unless a job is marked missable, a strand you haven't finished is still there after the story.
+These **don't count**, even where they have a trophy of their own: Cal, Shirley, [Kenton](#kenton), [Moses](#moses), [Billy](#billy), [Andy](#andy), [Yasmani](#yasmani), [Tyrone](#tyrone), [Dunk](#dunk), [Eddie Acosta](#eddie), Scarlet's one-off reading (Scarlet Sun) and Shayna's one-off call (This Is a Free Call From…). Unless a job is marked missable, a strand you haven't finished is still there after the story.
 
 <h2 id="cal">Cal's fishing challenge</h2>
 
@@ -386,6 +404,17 @@ Freddie is a doomsday prepper with a fortified compound on the **north side of L
 <ol class="strand">
 <li><div class="strand-h">First visit: the tunnel <span class="chip plain">Any chapter</span> <span class="flag">No marker</span></div><span class="strand-pay">Unlocks the job</span><p>Skip the front gate and go round to the <b>east side</b>, where shipping containers sit next to a loader. Get in the loader and shove the lone container on the ground out of the way to uncover a staircase, then follow the tunnel under the fence. The yard is mined: a <b>red light and a beep</b> mean a proximity mine, so walk round them or shoot them from a distance. As you near the bunker, two explosive drones lift off its roof; shoot them down before they reach you. Talk to Freddie on the <b>intercom</b>. He's impressed and says he'll be in touch.</p></li>
 <li><div class="strand-h">Retest Freddie's Defenses <span class="flag">Counts</span></div><span class="strand-pay">$10,000 + hurricanes</span><p>A few in-game days later Freddie messages you to come back. The tunnel is sealed this time. Climb the <b>water tower</b> at the northeast corner of the fence to its first level and drop onto the building inside. Same mines as before, and more drones near the bunker: two, then three. Focus helps you pick them off. Use the <b>bunker door</b>, and Freddie comes out to give you the tour, with a call to take on his podcast along the way. A hurricane rolls in and he seals the place up: stay or leave, either one finishes the job, and his $10,000 follows.</p></li>
+</ol>
+
+<h2 id="dodos">Dodos Rising, the activists</h2>
+
+**Dodos Rising** is a group of animal-rights and green activists who will happily break a law or two for the cause. Their four jobs are open **in any chapter** and the strand counts toward **Strangers & Freaks**; it ends with **Dodo, Rise!**. You join by talking to them at one of their protests and agreeing to give them your details; they get in touch **within a day**. The first two jobs can be done in either order, and turning down a job they offer can stall the strand, so say yes. If a marker won't start with one character, try the other.
+
+<ol class="strand">
+<li><div class="strand-h">Bring Out the Chimp <span class="chip plain">Any chapter</span></div><span class="strand-pay">Opens Twin Flames (with the orca)</span><p>The protesters stand on the road <b>south of the airport in Southside</b>, against a chimp sanctuary. Talk to their leader, <b>Noah</b>, and give him your details. When he calls, meet him by the river in the <b>northwest corner of Southside</b>. After a boat ride, follow him through the sanctuary and knock out the guards in your way with melee; grabbing them is the clean way to do it. Take phone photos of the monkeys and then the chimps when he asks. At the end, get in the <b>forklift</b>, slide the forks under the chimp's cage, lift it and drive it behind Noah back to the boat.</p></li>
+<li><div class="strand-h">Sisters of the Sea <span class="chip plain">Any chapter</span></div><span class="strand-pay">Rosebud's crystal, if you dive for it</span><p>The second protest is outside the <b>Vice City Oceanarium</b> on Catalan Key. Talk to <b>Rosebud</b>, who is sitting on the ground, and give her your details. When she texts, meet her at her van south of the buildings. Wait for night and follow her in; deal with the first guard and stay low in the bushes she points out. At the <b>manatee pool</b> she asks you to dive for her crystal: it's optional, the crystal lies on the bottom almost straight below where you go in (Focus picks it out) and she lets you keep it. Sneak past the guard at the vending machines, then take the <b>orca truck</b> outside from the workers loading it, wait for Rosebud to climb on and drive to the drop-off. The police turn up near the end, so lose them. Her van is yours to take afterwards if you want it.</p></li>
+<li><div class="strand-h">Twin Flames <span class="chip plain">After both</span></div><span class="strand-pay">Opens Dodo, Rise!</span><p>Once the chimp and the orca are done, <b>Tyler</b> gets in touch: meet him in <b>Watson Bay</b>, Mariana County. Drive his truck to the fracking site southeast of town and talk your way past the gate guard. Inside, set off the alarm with the emergency button on the side of the red building, then follow Tyler and turn the valves he points to: the one on the black pipe with the red stripe, then the second from the left of the four on the lower pink pipe. Climb to the top platform and hit the button to pull the drill up. Back on the road, Steve is pinned under a pipe: lift it off him and carry him out of the gate.</p></li>
+<li><div class="strand-h">Dodo, Rise! <span class="flag">Counts</span></div><span class="strand-pay">$5,000</span><p>The leader messages you to meet a contact in the park at <b>Emerald Springs</b>, Kelly County. Find the "asset" on the island in the middle of the park (follow the green arrows), knock out the guards at the glass building and break its locked door to steal the <b>egg</b>. Take the airboat through the swamp to <b>Jeff</b>'s trailer, then set off with the dodo for the watchtower. On the way you stop at a fruit market: the dodo turns down everything on the stalls but drinks a <b>Sprunk</b> from the machine. A biker snatches it; shoot him and pick the bag back up. Jeff drives you to a vet in <b>Capri</b>, where you have to fight your way free, and then agents of the biotech firm <b>Mutandis</b> chase you back. Hold them off in the visitor centre car park, climb to the top of the watchtower and hand over the dodo. That ends the strand.</p></li>
 </ol>
 
 <h2 id="kirk">Kirk and the Skunk Ape</h2>
@@ -771,5 +800,7 @@ Eddie is a one-off. You first run into him at the Y Hotel pool in Chapter 4, in 
 Bret's hunting business hands out Target Decks, hunts for specific animals. The 100% checklist needs all 15, and **Fair Game** is for a unique animal he asks for. All 15 decks, with every animal, where to look, the right rifle and what each pays, are on [fishing and hunting](/guides/fishing-and-hunting/#target-decks). The last one also gives Bret's Rebel, an off-road truck.
 
 Jason meets him in Chapter 2: after [Coffee Break](/walkthrough/coffee-break/) Bret texts Jason about a deer hunt in Lummox County, *Veteran Hunted*. Go alone. It pays $500 and a unique hunting rifle, the Killtelligence SM-69, and opens more hunting jobs.
+
+He also texts Jason clues to **unique Snapmatic animals**, one-off beasts that pay well and count for the Legendary Hunter challenge: [where all nine are](/guides/fishing-and-hunting/#unique-animals).
 
 How hunting, clean kills and selling to Bret work is in [fishing, hunting and the animal log](/guides/fishing-and-hunting/#hunting). See the [trophy list](/trophies/) for the full set, and [activities and collectibles](/guides/activities-and-collectibles/) for fences, robberies and everything else that counts toward 100%.

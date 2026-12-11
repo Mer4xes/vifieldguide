@@ -2031,7 +2031,7 @@
        "k": "fr-decks",
        "track": "pct:brets-target-decks",
        "tag": "collect",
-       "t": "**Bret's Target Decks**, as Jason. Bret texts each deck after you hand in the last. The last three are single unique animals in Mariana, Leonard and Kelly County. [All 15, animal by animal](/guides/fishing-and-hunting/#target-decks).",
+       "t": "**Bret's Target Decks**, as Jason. Bret texts each deck after you hand in the last. The last three are single unique animals in Mariana, Leonard and Kelly County. [All 15, animal by animal](/guides/fishing-and-hunting/#target-decks). His texts also point to six more unique animals (not needed for 100%): [where they are](/guides/fishing-and-hunting/#unique-animals).",
        "g": "15 of 15"
       }
      ]
@@ -2082,7 +2082,7 @@
        "k": "t-strangers",
        "track": "trophy:strangers-and-freaks",
        "tag": "trophy",
-       "t": "**Strangers & Freaks:** 8 strands, and all eight that count are known: Kirk, Kyle, the missing tourists, Yago, Papa Audacity, Pilot Pete, Dr. Merle and Freddie. Cal, Shirley, Moses, Billy, Andy, Yasmani, Tyrone, Eddie and Shayna don't. [Strand tracker](/guides/side-contacts/#strangers-and-freaks)."
+       "t": "**Strangers & Freaks:** 8 strands, and nine count, so you can skip one: Kirk, Kyle, the missing tourists, Yago, Papa Audacity, Pilot Pete, Dr. Merle, Freddie and Dodos Rising. Cal, Shirley, Kenton, Moses, Billy, Andy, Yasmani, Tyrone, Dunk, Eddie, Scarlet and Shayna don't. [Strand tracker](/guides/side-contacts/#strangers-and-freaks)."
       },
       {
        "k": "sf-merle",
@@ -2095,6 +2095,16 @@
        "tag": "side",
        "track": "sf:freddie",
        "t": "**Retest Freddie's Defenses (Freddie):** two visits to his compound on Lake Leonida (tunnel first, water tower second). $10,000, switches on hurricane weather, counts toward Strangers & Freaks. [Freddie](/guides/side-contacts/#freddie)."
+      },
+      {
+       "k": "sf-dodos",
+       "tag": "side",
+       "track": "sf:dodos",
+       "t": "**Dodos Rising (the activists):** give your details at their protests south of the airport in Southside (the chimp) and outside the Oceanarium on Catalan Key (the orca), then Twin Flames in Watson Bay and Dodo, Rise! in Emerald Springs. Open in any chapter, counts toward Strangers & Freaks. [Their four jobs](/guides/side-contacts/#dodos).",
+       "near": [
+        "collectible-cards:manatees-21",
+        "discovered-styles:humanatee-seductive-mermaid"
+       ]
       },
       {
        "k": "t-master",
