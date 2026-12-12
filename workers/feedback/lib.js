@@ -30,8 +30,9 @@ export async function db(env) {
       d.prepare("CREATE INDEX IF NOT EXISTS comments_page ON comments(page, status)"),
       d.prepare("CREATE INDEX IF NOT EXISTS comments_iph_day ON comments(iph, day)"),
     ]);
-    // Replies from the site (Hauk) to a comment, added Dec 12. ADD COLUMN fails once the column exists: that's fine.
-    for (const col of ["reply TEXT", "reply_ts INTEGER"]) {
+    // Replies from the site (Hauk) to a comment, added Dec 12. `reply` is shown under the comment;
+    // `reply_draft` is a draft that only the admin page shows until Hauk publishes it. ADD COLUMN fails once the column exists: that's fine.
+    for (const col of ["reply TEXT", "reply_ts INTEGER", "reply_draft TEXT"]) {
       try { await d.prepare(`ALTER TABLE comments ADD COLUMN ${col}`).run(); } catch (e) {}
     }
     ready = true;

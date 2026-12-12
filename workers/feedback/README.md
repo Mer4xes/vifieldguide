@@ -55,8 +55,9 @@ Every page with the rating band, except the home page, also ends with a comment 
   (0 = waiting, 1 = shown), the same browser and daily IP codes as the votes, day, time. No email, no raw IP.
 - **Moderation:** `https://vifieldguide.com/api/comments/admin?key=<FEEDBACK_ADMIN_KEY>`.
   Waiting comments have Approve and Delete; shown ones have Delete. An approved comment is on its page within a minute.
-- **Replies:** every comment on the moderation page has a reply field. "Approve" saves the reply with it; shown comments
-  have "Save reply" (empty text removes the reply). The reply shows under the comment as "The VI Field Guide"
+- **Replies:** every comment on the moderation page has a reply field. "Approve" publishes the reply with it; shown comments
+  have "Publish reply" (empty text removes the reply) and "Save as draft". Drafts live in `reply_draft` and are never
+  shown on the site; the field shows the draft with a "Draft, not shown yet" label until it is published. The reply shows under the comment as "The VI Field Guide"
   with a "Site reply" tag. Stored in `reply` and `reply_ts` on the same row (added on first use with ALTER TABLE).
   Add `&format=json` for raw data.
 - Spam guards: nothing is public before approval, hidden honeypot field, forms sent within 3 seconds are dropped,
