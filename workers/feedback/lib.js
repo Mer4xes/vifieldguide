@@ -30,6 +30,10 @@ export async function db(env) {
       d.prepare("CREATE INDEX IF NOT EXISTS comments_page ON comments(page, status)"),
       d.prepare("CREATE INDEX IF NOT EXISTS comments_iph_day ON comments(iph, day)"),
     ]);
+    // Replies from the site (Hauk) to a comment, added Dec 12. ADD COLUMN fails once the column exists: that's fine.
+    for (const col of ["reply TEXT", "reply_ts INTEGER"]) {
+      try { await d.prepare(`ALTER TABLE comments ADD COLUMN ${col}`).run(); } catch (e) {}
+    }
     ready = true;
   }
   return d;
@@ -136,6 +140,10 @@ export function sameKey(a, b) {
 }
 
 export async function shownComments(d, page) {
-  const r = await d.prepare("SELECT id, name, body, ts FROM comments WHERE page = ? AND status = 1 ORDER BY ts ASC LIMIT 200").bind(page).all();
-  return (r.results || []).map((c) => ({ id: c.id, name: c.name, body: c.body, ts: c.ts }));
+  const r = await d.prepare("SELECT id, name, body, ts, reply, reply_ts FROM comments WHERE page = ? AND status = 1 ORDER BY ts ASC LIMIT 200").bind(page).all();
+  return (r.results || []).map((c) => {
+    const o = { id: c.id, name: c.name, body: c.body, ts: c.ts };
+    if (c.reply) { o.reply = c.reply; o.replyTs = c.reply_ts || c.ts; }
+    return o;
+  });
 }

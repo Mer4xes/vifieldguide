@@ -1643,3 +1643,7 @@ html.tipbar-off .tipbar{display:none}
 td .rtip{margin-top:6px;font-size:13.5px}
 td .rtip summary{cursor:pointer;color:var(--cyan);font-family:var(--mono);font-size:11px;text-transform:uppercase}
 td .rtip p{margin:6px 0 0;color:var(--muted)}
+/* Site replies under visitor comments (Dec 12) */
+.cmt-reply{margin-top:12px;margin-left:clamp(8px,3vw,22px);padding:10px 14px;border-left:3px solid var(--pink);background:rgba(255,62,154,.07);border-radius:0 10px 10px 0}
+.cmt-reply .cmt-meta b{color:var(--pink)}
+.cmt-tag{font-family:var(--mono);font-size:11px;color:var(--cyan);border:1px solid currentColor;border-radius:999px;padding:1px 7px}

@@ -1216,7 +1216,19 @@ document.addEventListener("click", (e) => {
       const t = document.createElement("time"); t.dateTime = new Date(c.ts).toISOString(); t.textContent = day(c.ts);
       meta.append(who, t);
       const text = document.createElement("p"); text.className = "cmt-text"; text.textContent = c.body;
-      li.append(meta, text); list.append(li);
+      li.append(meta, text);
+      if (c.reply) {
+        // Hauk's answer, set on the moderation page (/api/comments/admin).
+        const rep = document.createElement("div"); rep.className = "cmt-reply";
+        const rm = document.createElement("p"); rm.className = "cmt-meta";
+        const rb = document.createElement("b"); rb.textContent = "The VI Field Guide";
+        const tag = document.createElement("span"); tag.className = "cmt-tag"; tag.textContent = "Site reply";
+        const rt = document.createElement("time"); rt.dateTime = new Date(c.replyTs || c.ts).toISOString(); rt.textContent = day(c.replyTs || c.ts);
+        rm.append(rb, tag, rt);
+        const rx = document.createElement("p"); rx.className = "cmt-text"; rx.textContent = c.reply;
+        rep.append(rm, rx); li.append(rep);
+      }
+      list.append(li);
     });
     count.textContent = items.length ? String(items.length) : "";
     empty.hidden = items.length > 0;
