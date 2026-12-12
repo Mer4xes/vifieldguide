@@ -107,7 +107,7 @@ For **Cardio**, there's a **punching bag** stored in the shed under the house. P
 Focus has no gym equipment. Raise it with:
 
 1. **Shooting range challenges.** Every challenge you finish or quit raises Focus. The quickest is **Market Range Beginner** at **Rodgers Ranch** on the north-east edge of Port Gellhorn, Kelly County: buy the **$5 Waiver Pass** from the clerk, play the short challenge, quit, and start it again. Repeat as often as you like. All the ranges are on [races and ranges](/guides/races-and-ranges/#ranges).
-2. **Golf** and **pool**. Playing either raises it too. Pool opponents are listed on [races and ranges](/guides/races-and-ranges/#pool).
+2. **Golf** and **pool**. Playing either raises it too; in golf it's every hole at par or better, and [Dino Golf Challenge](/guides/golf-and-video-games/#mini-golf) is free. Pool opponents are listed on [races and ranges](/guides/races-and-ranges/#pool).
 3. **Fishing.** Every fish you land raises Focus. See [fishing](/guides/fishing-and-hunting/#fishing).
 
 <h2 id="gyms">All nine gyms</h2>

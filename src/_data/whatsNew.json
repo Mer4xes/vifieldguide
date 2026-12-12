@@ -1,13 +1,22 @@
 [
   {
+    "date": "2026-12-12",
+    "tag": "Guide",
+    "title": "Golf, mini golf and video games",
+    "text": "All five courses with prices and par, the golf controls, and where to play every in-game video game.",
+    "url": "/guides/golf-and-video-games/",
+    "img": "/assets/img/full/act-minigolf.webp",
+    "pos": "50% 50%",
+    "cta": "Read the guide"
+  },
+  {
     "date": "2026-12-09",
     "tag": "Guide",
     "title": "Tips for all 80 challenges",
     "text": "Every challenge now has a short how-to line, so the hard ones on the way to 70 are easier to plan.",
     "url": "/guides/challenges/",
     "img": "/assets/img/full/act-gym.webp",
-    "pos": "50% 50%",
-    "cta": "See the challenges"
+    "pos": "50% 50%"
   },
   {
     "date": "2026-12-08",
@@ -62,14 +71,5 @@
     "url": "/collectibles/collectible-cards/jack-of-hearts/",
     "img": "/assets/img/full/vice-city-12.webp",
     "pos": "50% 75%"
-  },
-  {
-    "date": "2026-11-30",
-    "tag": "Update",
-    "title": "Update 01.003.000 is out",
-    "text": "The biggest GTA 6 patch so far: progress blockers, stuck weather, crashes, stunt jumps that didn't count and well over a hundred other fixes, in plain words.",
-    "url": "/guides/patch-notes/",
-    "img": "/assets/img/full/feat-storm.webp",
-    "pos": "50% 50%"
   }
 ]

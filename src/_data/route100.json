@@ -1930,6 +1930,11 @@
        ]
       },
       {
+       "k": "scarlet",
+       "tag": "side",
+       "t": "**Scarlet's aura reading, also in Grayson.** Say yes to a reading at the psychic's spot on the main road; a few in-game days later she asks you back for Scarlet Sun (go alone, Jason or Lucia). No pay and it doesn't count toward Strangers & Freaks, so only for the completionist. [Scarlet](/guides/side-contacts/#scarlet)."
+      },
+      {
        "k": "t-goodtime",
        "track": "trophy:the-goodtime-state",
        "tag": "trophy",
@@ -1977,7 +1982,7 @@
      "items": [
       {
        "c": "sports:golf-pro",
-       "n": "King Gator is in Buckskin Swamp, Frontier in Waning Sands. The third, Dino Golf Challenge, is in Frogswater. Any two cover the checklist."
+       "n": "King Gator is in Buckskin Swamp, Frontier in Waning Sands; only these two count for the golf challenges. The third, Dino Golf Challenge, is free and in Frogswater. Any two of the three cover the checklist. [Golf guide](/guides/golf-and-video-games/)."
       },
       {
        "c": "sports:golf-rookie"
@@ -1997,6 +2002,20 @@
        "near": [
         "collectible-cards:pounders-11"
        ]
+      },
+      {
+       "k": "fr-golf",
+       "track": "pct:mini-golf-locations-played",
+       "tag": "collect",
+       "t": "**Mini golf rounds.** Finish a round at King Gator (Buckskin Swamp) and Frontier (Waning Sands): the golf challenges above count only there, so the same rounds do both. Dino Golf Challenge in Frogswater is free and counts too. [Golf guide](/guides/golf-and-video-games/#mini-golf).",
+       "g": "2 of 3"
+      },
+      {
+       "k": "fr-games",
+       "track": "pct:video-games-played",
+       "tag": "collect",
+       "t": "**Video games played.** Start each of the four once: Tenebrae Lux, Street Trash III and Time Jackers: Rewind on the console by the TV at home, and Bang For Your Buck on an arcade cabinet (one is outside Bargain World in Port Gellhorn). [Video games](/guides/golf-and-video-games/#video-games).",
+       "g": "4 of 4"
       }
      ]
     },
@@ -2148,7 +2167,7 @@
        "k": "t-stick",
        "track": "trophy:stick-fiddler",
        "tag": "trophy",
-       "t": "**Stick Fiddler:** beat every level of one game, on the home TV or a Bang For Your Buck cabinet."
+       "t": "**Stick Fiddler:** beat every level of one game, on the home TV or a Bang For Your Buck cabinet (one is outside Bargain World in Port Gellhorn). The home console can't be used in Chapter 2. [Video games](/guides/golf-and-video-games/#video-games)."
       },
       {
        "k": "t-tank",

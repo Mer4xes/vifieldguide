@@ -8,7 +8,7 @@ summary: Who the side contacts are, what they want from Jason and Lucia, where y
 order: 4
 glow: violet
 spoilerFree: true
-updated: 2026-12-11
+updated: 2026-12-12
 labs:
   - { id: story, area: "La Perle", n: 1, where: "The first lab, the one Tyrone sends you to: a trailer in the trailer park giving off pink smoke, with guards outside." }
   - { id: laperle-2, area: "La Perle", n: 2, where: "The trailer park across the road from Zenon's Pawn Shop, an Ammu-Nation in the southwest of La Perle. Guards wait at the front, so slip round the back." }
@@ -176,6 +176,9 @@ sources:
   - label: "PowerPyx: Dodos Rising walkthroughs (Bring Out the Chimp, Sisters of the Sea, Twin Flames, Dodo Rise)"
     url: "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/"
     note: "All published Nov 25, 2026, read Dec 11. Trusted. Chimp: protesters on the road south of VCIA in Southside, Noah, details, contact within a day, start by the river in NW Southside, boat, guards (grab = Professional bonus), photos of monkeys and chimps, forklift the cage to the boat, Jason or Lucia, no reward listed. Orca (gta-6-sisters-of-the-sea-help-free-the-orca-walkthrough): Rosebud at the Oceanarium protest on Catalan Key, details, spot south of the buildings, night, crystal in the tank (optional, keep it), vending-machine guard, scare workers off the truck by firing in the air, drop-off on Corsair Key (not used: far from the city and GTA Boom says waterfront), police, Rosebud's Speedo van can be kept. Twin Flames (gta-6-twin-flames-shut-down-the-fracking-site-walkthrough): needs both, Tyler, Watson Bay, fracking site SE of it, gate guard, emergency button on the red building, valves, drill button, lift the pipe off Steve and carry him out. Dodo Rise: after Twin Flames, message, Emerald Springs park, island, egg in the glass building, airboat to Jeff's trailer, watchtower, fruit market, Sprunk, biker, vet in Capri, Mutandis agents, visitor center lot, top of the watchtower, $5,000. Its 'only Lucia can start it' (Dodo Rise) and 'Lucia can start' (Twin Flames) are left out: its other pages say Jason or Lucia and no other source gives a lock; the page tells readers to try the other character instead."
+  - label: "PowerPyx: Scarlet Sun (Return to Scarlet)"
+    url: "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/"
+    note: "Published Nov 25, 2026, read Dec 12. Trusted. Scarlet, a spirit medium on the main road in Grayson (Lummox County); any chapter; Meet Scarlet first; Jason or Lucia; after a few in-game days she sends results and suggests a second reading; go alone; objective 'Sit on the chair'; she leaves, quest done; no reward. Left out: stealing $30 from her tip jar."
   - label: "ComicBook.com: How to find GTA 6's animal liberation missions"
     url: "https://comicbook.com/gaming/feature/how-to-find-gta-6s-animal-liberation-missions-which-are-some-of-the-funniest-in-the-game/"
     note: "Dec 8, 2026, read Dec 11. Same order and names, Noah and Rosebud recruit you, texts follow, first ones in any order, Twin Flames needs Chimp + Sea, Dodo Rise from Emerald Springs, Mutandis, Sprunk exhibit; declining a job may stop the chain. Left out: a Chapter 3 freeway protest with a bear (single source), and its claim that a choice in Twin Flames changes the ending (PowerPyx just has you carry Steve out)."
@@ -345,8 +348,9 @@ sources:
 | **Freddie** | Doomsday prepper with a bunker on Lake Leonida | Any chapter, his compound in North Leonard County ([his one job](#freddie)) | Counts toward Strangers & Freaks |
 | **Papa Audacity** | Stuntman with his own AudaCity brand and DacityCoin | Chapter 3, the park at the south end of Ocean Beach ([his jobs](#audacity)) | Counts toward Strangers & Freaks |
 | **Dodos Rising** | Animal-rights activists: Noah, Rosebud, Tyler and friends | Any chapter, their protests in Southside and outside the Oceanarium ([their jobs](#dodos)) | Counts toward Strangers & Freaks |
+| **Scarlet** | Psychic who reads auras | Any chapter, her spot on the main road in Grayson, Lummox County ([her one job](#scarlet)) | Doesn't count toward Strangers & Freaks |
 
-<nav class="strand-jump" aria-label="Jump to a strand"><span class="lab">Jump to</span>{% for j in [["cal","Cal"],["merle","Dr. Merle"],["freddie","Freddie"],["dodos","Dodos Rising"],["kirk","Kirk"],["billy","Billy"],["kyle","Kyle"],["alvan","Missing tourists"],["moses","Moses"],["yago","Yago"],["audacity","Papa Audacity"],["andy","Andy"],["yasmani","Yasmani"],["pete","Pilot Pete"],["kenton","Kenton"],["randy","Randy"],["tyrone","Tyrone"],["eddie","Eddie"],["bret","Bret"]] %}<a class="chip plain" href="#{{ j[0] }}">{{ j[1] }}</a>{% endfor %}</nav>
+<nav class="strand-jump" aria-label="Jump to a strand"><span class="lab">Jump to</span>{% for j in [["cal","Cal"],["merle","Dr. Merle"],["freddie","Freddie"],["dodos","Dodos Rising"],["kirk","Kirk"],["billy","Billy"],["kyle","Kyle"],["alvan","Missing tourists"],["moses","Moses"],["yago","Yago"],["audacity","Papa Audacity"],["andy","Andy"],["yasmani","Yasmani"],["pete","Pilot Pete"],["kenton","Kenton"],["randy","Randy"],["tyrone","Tyrone"],["eddie","Eddie"],["scarlet","Scarlet"],["bret","Bret"]] %}<a class="chip plain" href="#{{ j[0] }}">{{ j[1] }}</a>{% endfor %}</nav>
 
 <h2 id="strangers-and-freaks">Strangers & Freaks</h2>
 
@@ -375,7 +379,7 @@ The silver **Strangers & Freaks** trophy asks you to finish 8 mission strands fo
 
 Any eight of those nine are enough for the trophy, so you don't need Kenton's dives, Bret's hunting decks, Randy's wish list or Dunk's robbery tips for it; finish them for their own rewards.
 
-These **don't count**, even where they have a trophy of their own: Cal, Shirley, [Kenton](#kenton), [Moses](#moses), [Billy](#billy), [Andy](#andy), [Yasmani](#yasmani), [Tyrone](#tyrone), [Dunk](#dunk), [Eddie Acosta](#eddie), Scarlet's one-off reading (Scarlet Sun) and Shayna's one-off call (This Is a Free Call From…). Unless a job is marked missable, a strand you haven't finished is still there after the story.
+These **don't count**, even where they have a trophy of their own: Cal, Shirley, [Kenton](#kenton), [Moses](#moses), [Billy](#billy), [Andy](#andy), [Yasmani](#yasmani), [Tyrone](#tyrone), [Dunk](#dunk), [Eddie Acosta](#eddie), [Scarlet's one-off reading](#scarlet) (Scarlet Sun) and Shayna's one-off call (This Is a Free Call From…). Unless a job is marked missable, a strand you haven't finished is still there after the story.
 
 <h2 id="cal">Cal's fishing challenge</h2>
 
@@ -793,6 +797,15 @@ Eddie is a one-off. You first run into him at the Y Hotel pool in Chapter 4, in 
 <ol class="strand">
 <li><div class="strand-h">Attend Eddie Acosta's Party <span class="chip plain">Chapter 4</span></div><span class="strand-pay">$0, or −$50,000</span><p>Head to the marker in the middle of Vice City. Walking into the lobby calls Eddie; wait for him by the elevator, then head up to the roof. What happens up there decides whether this job costs you money.</p>
 <details class="spoiler"><summary><span class="sp-tag">Spoiler</span><span class="sp-what">What Eddie wants, and how to get out</span><span class="sp-hint">Tap to reveal</span></summary><div class="sp-body"><p>Eddie locks you out on the roof and asks for $50,000 for a crypto "investment". Pay and he lets you back in, and all you get is a worthless NFT picture. Don't pay. His door is bulletproof, so shooting at it won't help: take the bike on the roof, ride flat out over the solar panels to jump to the next building and take the elevator down there. If you left him alone, he is waiting by the elevator in the lobby and you can scare him off; if you shot at him, he has already run.</p></div></details></li>
+</ol>
+
+<h2 id="scarlet">Scarlet's aura reading</h2>
+
+Scarlet is a psychic with a spot on the main road through Grayson, Lummox County. She can be met in any chapter, by Jason or Lucia. Her strand is one follow-up reading; it doesn't count toward **Strangers & Freaks** and pays nothing.
+
+<ol class="strand">
+<li><div class="strand-h">Meet Scarlet <span class="chip plain">Any chapter</span></div><p>Stop at her spot in Grayson and say yes to an aura reading. Either lead can do it.</p></li>
+<li><div class="strand-h">Scarlet Sun <span class="chip plain">A few days later</span></div><span class="strand-pay">$0</span><p>A few in-game days after the first reading, Scarlet sends you her results and asks you back for another. Go to her alone, as Jason or Lucia, and sit in the chair when she asks. She leaves once the reading is done, and that ends her strand.</p></li>
 </ol>
 
 <h2 id="bret">Bret and hunting</h2>

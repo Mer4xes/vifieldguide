@@ -382,7 +382,8 @@
      "id": "golf-rookie",
      "name": "Golf Rookie",
      "req": "Play 18 holes at King Gator or Frontier Adventure Golf within 30 minutes, finishing 3 under par or better.",
-     "how": "Learn the course first, then play it again for the score. Doing it on the course you'll play first for Golf Pro saves time."
+     "how": "Learn the course first, then play it again for the score. Doing it on the course you'll play first for Golf Pro saves time.",
+     "u": "/guides/golf-and-video-games/#challenges"
     },
     {
      "id": "basketball-streak",
@@ -406,7 +407,8 @@
      "id": "golf-pro",
      "name": "Golf Pro",
      "req": "Play 18 holes at King Gator and at Frontier Adventure Golf in the same day, at par or better on both.",
-     "how": "Play the course you did for Golf Rookie first, then the other one the same day."
+     "how": "Play the course you did for Golf Rookie first, then the other one the same day.",
+     "u": "/guides/golf-and-video-games/#challenges"
     },
     {
      "id": "triple-bank",
@@ -431,7 +433,8 @@
      "id": "double-hole-in-one",
      "name": "Double Hole In One",
      "req": "Get two holes in one back to back in the same round at King Gator or Frontier Adventure Golf.",
-     "how": "Keep trying on whichever of the two courses you like best once the other golf challenges are done."
+     "how": "Keep trying on whichever of the two courses you like best once the other golf challenges are done.",
+     "u": "/guides/golf-and-video-games/#challenges"
     }
    ]
   },

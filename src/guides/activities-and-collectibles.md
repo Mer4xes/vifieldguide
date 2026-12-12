@@ -135,11 +135,11 @@ Four games are playable inside GTA 6:
 - **Time Jackers: Rewind**, a twin-stick shooter
 - **Bang For Your Buck**, a light-gun hunting game
 
-The first three are on the console at home ([Feng Shui](/walkthrough/feng-shui/) introduces two of them). Bang For Your Buck is only on arcade cabinets. **Stick Fiddler** needs one arcade game completed, and the 100% checklist wants all 4 played.
+The first three are on the console at home ([Feng Shui](/walkthrough/feng-shui/) introduces two of them); it can't be used during Chapter 2. Bang For Your Buck is only on arcade cabinets. **Stick Fiddler** needs every level of one game, and the 100% checklist wants all 4 started once. Where to play each: [video games](/guides/golf-and-video-games/#video-games).
 
 <h2 id="pool-golf-basketball">Pool, mini golf and basketball</h2>
 
-The 100% checklist wants 5 of the 7 pool opponents beaten (look in bars), 2 of the 3 mini golf courses played (**Dino Golf Challenge**, **Frontier Adventure Golf** and **King Gator Adventure Golf**) and 90 of the 100 basketball hoops. **Master of None** asks you to try each of 9 activity types once, and these are among the easiest to tick off.
+The 100% checklist wants 5 of the 7 pool opponents beaten (look in bars), 2 of the 3 mini golf courses played (**Dino Golf Challenge**, **Frontier Adventure Golf** and **King Gator Adventure Golf**; prices, par and the two full-size courses are in the [golf guide](/guides/golf-and-video-games/)) and 90 of the 100 basketball hoops. **Master of None** asks you to try each of 9 activity types once, and these are among the easiest to tick off.
 
 <h2 id="challenges">Challenges</h2>
 
