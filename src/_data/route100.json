@@ -820,6 +820,23 @@
        "m": 34
       },
       {
+       "k": "north-kelly-loop",
+       "tag": "collect",
+       "t": "**North Kelly and Manifest Canyon loop after Twist Wrist.** Billy's job leaves you in north Frogswater: head north past the Hoffman Observatory and hoop 95 at Avery Allen Aviation, then west through Manifest Canyon (Three Needles, the cave, the treehouse camp, the apple orchard) and up to the monument. The North Kelly County Railroad, Manifest Canyon Trail East and West and Manifest Canyon stunt jumps sit on the same loop; the challenges on stunt jumps aren't needed. Bunch Farms is a stick up on the way.",
+       "near": [
+        "waink-locations:landmark-hoffman",
+        "collectible-cards:nine-braelynn",
+        "discovered-styles:tower-tarot",
+        "collectible-cards:hooker-13",
+        "collectible-cards:nine-8",
+        "collectible-cards:wrestling-9",
+        "waink-locations:landmark-6",
+        "magazines-books-comics:manly-gaze",
+        "collectible-cards:pounders-23",
+        "waink-locations:sculpture-23"
+       ]
+      },
+      {
        "c": "vehicle:wheelie",
        "n": "You keep the Sanchez from Billy's job."
       }
