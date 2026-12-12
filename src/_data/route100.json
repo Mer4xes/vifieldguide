@@ -739,7 +739,7 @@
       {
        "k": "dunk-tips",
        "tag": "side",
-       "t": "**Dunk's robbery tips.** The day after Slam Dunk he marks two dealer stashes to rob: crystal meth in a trailer at Scattered Pines, south of Port Gellhorn, and pills at the Lost Vista trailer park, west of town (more guards). Sell the drugs back to him; the third tip comes late in Chapter 3. [Dunk's tips](/guides/side-contacts/#dunk)."
+       "t": "**Dunk's robbery tips.** The day after Slam Dunk he marks two dealer stashes to rob: crystal meth in a trailer at Scattered Pines, south of Port Gellhorn, and pills at the Lost Vista trailer park, west of town (more guards). Sell the drugs back to him; the third, at the 247 in Emerald Springs, is open in late Chapter 2, and a fourth comes in Chapter 3. [Dunk's tips](/guides/side-contacts/#dunk)."
       },
       {
        "k": "read-dicked",
@@ -835,6 +835,18 @@
         "collectible-cards:pounders-23",
         "waink-locations:sculpture-23"
        ]
+      },
+      {
+       "k": "dunk-247",
+       "track": "dunk:emerald-springs-247",
+       "tag": "side",
+       "t": "**Dunk's tip at the 247 in Emerald Springs.** On the way south to Ambrosia. Press the button behind the till to open the back room; three armed men are inside. Take the crystal for Dunk and the cash on the table and in the safe. It also clears the Gas Station Meth Front operation. [Dunk's tips](/guides/side-contacts/#dunk)."
+      },
+      {
+       "k": "kyle-3",
+       "tag": "side",
+       "t": "**Buddy?** Kyle's last job can already be open after Twist Wrist. Go to McKittrick Farm in Frogswater and look for him; the police have closed off the area. Only one of the two endings pays. His strand counts toward Strangers & Freaks. [Kyle's jobs](/guides/side-contacts/#kyle).",
+       "track": "sf:kyle"
       },
       {
        "c": "vehicle:wheelie",
@@ -1249,12 +1261,6 @@
        "track": "trophy:a-classic-blitz-play",
        "tag": "trophy",
        "t": "**A Classic Blitz Play:** rob an armored truck and escape. Block one, put a sticky bomb on the back door and lose the heat. Yasmani's shop sells sticky bombs once his jobs are done."
-      },
-      {
-       "k": "kyle-3",
-       "tag": "side",
-       "t": "**Buddy?** Kyle's last text comes around the middle of the chapter. His strand counts toward Strangers & Freaks.",
-       "track": "sf:kyle"
       }
      ]
     },
