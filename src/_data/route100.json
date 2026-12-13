@@ -916,13 +916,17 @@
         "collectible-cards:futbol-27",
         "discovered-styles:graffiti-point",
         "waink-locations:landmark-18",
+        "waink-locations:landmark-19",
+        "waink-locations:curiosity-11",
+        "collectible-cards:rightwing-20",
+        "waink-locations:curiosity-18",
         "waink-locations:peewees-lummox"
        ]
       },
       {
        "k": "grayson-loop",
        "tag": "collect",
-       "t": "**Grayson.** Come in from the east past the gnome trailer and Fairy Lane, take the mobile home south of town, then work through the centre. Scan the Pet Cemetery altar now; the rest of that mystery (and the Zombie Deer magazine it unlocks) is for later, at night. Finish at the north edge of town, then pick up Moses's Vamos on the way out.",
+       "t": "**Grayson.** Come in from the east past the gnome trailer and Fairy Lane, take the mobile home south of town, then work through the centre. Scan the Pet Cemetery altar now. The Animal Crackers races at Grayson start right here too, so race them while you're in town; the rest of that mystery (and the Zombie Deer magazine it unlocks) is for later, at night. Finish at the north edge of town, then pick up Moses's Vamos on the way out.",
        "near": [
         "discovered-styles:fairyland-forest-gnome",
         "waink-locations:curiosity-9",
