@@ -11,14 +11,14 @@
     { "label": "Rockstar: edition contents (editionItems.json)", "url": "https://www.rockstargames.com/VI", "note": "Paradise Garage in Watson Bay (Ultimate Edition, with the '67 Vapid Dominator Buggy) and the Shore Court garage near Ocean Beach (Vintage Vice City Pack, with the '55 Vapid Stanier), both with a weapon locker and a stash for fencing." }
   ],
   "groups": [
-    { "id": "buy", "n": "Bought in the Vice City Real Estate app", "lede": "8 garages · $160,000 · Little Boxes" },
+    { "id": "buy", "n": "Bought in the Vice City Real Estate app", "lede": "8 garages · Little Boxes" },
     { "id": "story", "n": "Given by the story", "lede": "4 garages · free" },
     { "id": "reward", "n": "Rewards", "lede": "2 garages · free" },
     { "id": "bonus", "n": "Edition bonuses", "lede": "2 garages · only with that edition or pack" }
   ],
   "items": [
-    { "id": "mitchell-auto-center", "group": "buy", "name": "Mitchell Auto Center", "price": 4000, "spots": 1, "county": "Kelly County", "area": "Middle of Kelly County, east of Port Gellhorn", "note": "The cheapest of the eight." },
-    { "id": "persistence-road", "group": "buy", "name": "Persistence Road Garage", "price": 7600, "spots": 1, "county": "Leonard County", "area": "Western Belville, north of Vice City" },
+    { "id": "mitchell-auto-center", "group": "buy", "name": "Mitchell Auto Center", "price": 5000, "spots": 1, "county": "Kelly County", "area": "Middle of Kelly County, east of Port Gellhorn", "note": "The cheapest of the eight." },
+    { "id": "persistence-road", "group": "buy", "name": "Persistence Road Garage", "price": 9500, "spots": 1, "county": "Leonard County", "area": "Western Belville, north of Vice City" },
     { "id": "7th-avenue", "group": "buy", "name": "7th Avenue Garage", "price": 12000, "spots": 1, "county": "Vice-Dale County", "area": "Just east of Vice City International Airport" },
     { "id": "store-n-bolt", "group": "buy", "name": "Store n' Bolt", "price": 16800, "spots": 1, "county": "Kelly County", "area": "Northern Ambrosia" },
     { "id": "wyatt-motors", "group": "buy", "name": "Wyatt Motors", "price": 21600, "spots": 1, "county": "Kelly County", "area": "Central Ambrosia, next to the Pay 'n' Spray" },

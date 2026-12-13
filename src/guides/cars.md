@@ -181,5 +181,5 @@ A few things the game never stops to explain. Buttons are for the default contro
 <h2 id="trophies">Trophies and challenges</h2>
 
 - **[On the Spot](/trophies/on-the-spot/):** register 10 vehicles in the Scooter Bros app. Each needs a free garage space. With the Ultimate Edition, [Wyman's restored classics](/guides/classic-cars/) can be registered too.
-- **[Little Boxes](/trophies/little-boxes/):** buy all 8 garage properties ($160,000, [list and prices](/guides/garages/)), which also gives you the space for On the Spot.
+- **[Little Boxes](/trophies/little-boxes/):** buy all 8 garage properties ([list and prices](/guides/garages/)), which also gives you the space for On the Spot.
 - **Carjacking Spree** and **Carjacking Pro** are car challenges: register or respray stolen cars from 10 makers in 30 minutes, and make $100,000 in a day selling stolen cars. See [challenges](/guides/challenges/#criminal).

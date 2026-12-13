@@ -3,7 +3,7 @@ title: Garages
 headline: Every Garage, Price and Parking Space
 kicker: Cars
 seoTitle: "GTA 6 Garages: All Locations, Prices and Parking Spaces"
-description: "Every GTA 6 garage: the 8 you buy in the Vice City Real Estate app ($160,000 for Little Boxes), the 4 the story gives you, the Southside Storage and Domestic Timbers rewards and the two edition bonus garages, with areas, prices and spaces."
+description: "Every GTA 6 garage: the 8 you buy in the Vice City Real Estate app (all eight for Little Boxes), the 4 the story gives you, the Southside Storage and Domestic Timbers rewards and the two edition bonus garages, with areas, prices and spaces."
 summary: All 16 garages in one list. The eight you buy for Little Boxes, cheapest first, the four the story hands you, the secret one behind a keypad, Randy's thank-you garage and the two that come with an edition, with where each one is and how many cars it holds.
 order: 4
 glow: violet
@@ -11,12 +11,11 @@ spoilerFree: true
 updated: 2026-11-26
 facts:
   - { k: To buy, v: "8", status: Reported }
-  - { k: All 8 cost, v: "$160,000", status: Reported }
   - { k: Free, v: "6 + 2 bonus", status: Reported }
   - { k: Spaces in all, v: "18 + 2 outside", status: Reported }
   - { k: Buy them in, v: "Vice City Real Estate", status: Reported }
 tldr:
-  - "**Eight garages are for sale** in the **Vice City Real Estate** app, which Lucia gets soon after [Daily Driver](/walkthrough/daily-driver/) in Chapter 2. They cost **$160,000** together, from $4,000 to $40,000, and each holds one car. Buying all eight earns [Little Boxes](/trophies/little-boxes/)."
+  - "**Eight garages are for sale** in the **Vice City Real Estate** app, which Lucia gets soon after [Daily Driver](/walkthrough/daily-driver/) in Chapter 2. Prices run from $5,000 to about $40,000, and each holds one car. Buying all eight earns [Little Boxes](/trophies/little-boxes/)."
   - "**The story gives you four more:** Port Gellhorn Station after Daily Driver, Thompson Court after Company Cars, and NE 15th Street and Pegassi Residences after mission 91 in Chapter 5. They hold one, two, two and three cars."
   - "**Southside Storage** is the reward for photographing all five [1010 Murals](/collectibles/1010-murals/). The keypad code is **1010**, and the 1010 Cheetah is waiting inside."
   - "**Domestic Timbers** in Balsero is Randy's thank-you once his car jobs are done, with Raul's old Pegassi Tempesta parked inside. [Randy's jobs](/guides/side-contacts/#randy-jobs)."
@@ -26,10 +25,10 @@ faq:
     a: "14 for everyone: 8 you buy in the Vice City Real Estate app, 4 the story gives you, Southside Storage (the reward for the 1010 Murals) and Domestic Timbers (the reward for finishing Randy's car jobs). The Ultimate Edition adds Paradise Garage in Watson Bay and the Vintage Vice City Pack adds the Shore Court garage near Ocean Beach."
   - q: "How do you buy a garage in GTA 6?"
     a: "Through the Vice City Real Estate app on the phone. It's installed shortly after the Chapter 2 mission Daily Driver, when Moses also gives Lucia a garage in Port Gellhorn for free. All eight garages for sale are listed in the app."
-  - q: "How much do all the garages cost in GTA 6?"
-    a: "$160,000 for the eight you can buy: Mitchell Auto Center $4,000, Persistence Road $7,600, 7th Avenue $12,000, Store n' Bolt $16,800, Wyatt Motors $21,600, Vela Rota Drive $24,000, Bonita Court $34,000 and Atlantic Court $40,000."
+  - q: "How much do the garages cost in GTA 6?"
+    a: "Mitchell Auto Center $5,000, Persistence Road $9,500, 7th Avenue $12,000, Store n' Bolt $16,800, Wyatt Motors $21,600, Vela Rota Drive $24,000, Bonita Court $34,000 and Atlantic Court $40,000."
   - q: "What is the cheapest garage in GTA 6?"
-    a: "Mitchell Auto Center in the middle of Kelly County, east of Port Gellhorn, at $4,000. Persistence Road in western Belville is next at $7,600."
+    a: "Mitchell Auto Center in the middle of Kelly County, east of Port Gellhorn, at $5,000. Persistence Road in western Belville is next at $9,500."
   - q: "How do you get the Little Boxes trophy in GTA 6?"
     a: "Buy all eight garages that are for sale in the Vice City Real Estate app. The free story garages and the bonus garages don't count, and you need $160,000 in all."
   - q: "What is the code for the Southside Storage garage in GTA 6?"
