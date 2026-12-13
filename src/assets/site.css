@@ -1653,3 +1653,4 @@ td .rtip p{margin:6px 0 0;color:var(--muted)}
 .track .rguide:hover{text-decoration:underline}
 .track li.is-done .rguide{opacity:.6}
 @media (max-width:520px){.track .rguide{margin-left:42px}}
+.gangop-list > .shots{grid-column:1/-1;margin-top:-2px;margin-bottom:6px}

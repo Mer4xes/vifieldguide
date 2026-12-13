@@ -73,6 +73,7 @@ sources:
 <div class="trophies chal-list gangop-list rob-list">
 {%- for s in c.spots %}
 <label class="tr" data-track-row id="{{ c.id }}-{{ s.id }}" for="wy-{{ c.id }}-{{ s.id }}"><input class="cb" type="checkbox" id="wy-{{ c.id }}-{{ s.id }}" data-track="wyman:{{ c.id }}:{{ s.id }}" aria-label="Mark {{ c.name }} scrap {{ loop.index }} scanned"><div class="body"><div class="name">{{ loop.index }}. {{ s.name }}</div><div class="desc"><b>{{ s.area }}{% if s.county %} · {{ s.county }}{% endif %}.</b> {{ s.where }}</div></div><div class="side"><span class="need">Scan</span></div></label>
+{%- set wshots = routeShots["wyman-" + c.id + "-" + s.id] %}{% if wshots %}{% set i = { id: "wyman-" + c.id + "-" + s.id, name: c.name + " scrap " + loop.index, shots: wshots } %}{% set wsh %}{% include "partials/shots.njk" %}{% endset %}{{ wsh | replace("\n", "") | safe }}{% endif %}
 {%- endfor %}
 <label class="tr wy-done" data-track-row for="wy-{{ c.id }}-done"><input class="cb" type="checkbox" id="wy-{{ c.id }}-done" data-track="wyman:{{ c.id }}:done" aria-label="Mark {{ c.name }} collected"><div class="body"><div class="name">{{ c.name }} collected</div><div class="desc">{% if c.spots.length %}Wyman texts once the work is done. Pay him through BuckMe, then pick the car up at the scrapyard marker.{% else %}Wait for Wyman's call, pay his fee through BuckMe and pick the car up at the scrapyard.{% endif %}</div></div><div class="side"><span class="need">{% if c.fee %}{{ c.fee | usd }}{% else %}Fee{% endif %}</span></div></label>
 </div>
