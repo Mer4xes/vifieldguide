@@ -902,7 +902,7 @@
       {
        "k": "lummox-kalaga",
        "tag": "collect",
-       "t": "**Mount Kalaga National Park, east to west.** From Bret's, go south round the reservoir, then west past Redshaw's Gas & General Store (Right Wing on the notice board; the Animal Crackers race at Redshaw is here too) and up to the lookout tower on Forest Mill Rd. Jutting Cliff counts once for each character, so meditate there now as Jason and come back with Lucia. Then cross the mountain towards Grayson.",
+       "t": "**Mount Kalaga National Park, east to west.** From Bret's, go south round the reservoir, then west past Redshaw's Gas & General Store (Right Wing on the notice board; the Animal Crackers race at Redshaw is here too) and up to the lookout tower on Forest Mill Rd. Jutting Cliff counts once for each character, so meditate there now as Jason and come back with Lucia. On the way up Mount Kalaga, the Kalaga Cycling Trial starts at a bridge northwest of the peak: one of the race challenges, and a flamingo sits in the cave under that bridge. Then cross the mountain towards Grayson. The Lovers and Watch Guard logbooks you pass are readable but don't count as magazines or books.",
        "near": [
         "magazines-books-comics:1159",
         "discovered-styles:even-death-cant-part-us",
@@ -912,6 +912,7 @@
         "collectible-cards:rightwing-kalaga",
         "collectible-cards:hearts-malena-kalaga",
         "meditation-spots:jutting-cliff-1",
+        "cocaine-flamingos:kalaga-cycling-cave",
         "collectible-cards:futbol-27",
         "discovered-styles:graffiti-point",
         "waink-locations:landmark-18",
