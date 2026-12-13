@@ -286,7 +286,8 @@
        "k": "t-gunslinger",
        "track": "trophy:gunslinger",
        "tag": "trophy",
-       "t": "**Gunslinger:** take down 5 enemies in one use of combat focus."
+       "t": "**Gunslinger:** take down 5 enemies in one use of combat focus.",
+       "guide": "/trophies/gunslinger/"
       }
      ]
     },
@@ -706,7 +707,8 @@
        "k": "t-on-the-spot",
        "track": "trophy:on-the-spot",
        "tag": "trophy",
-       "t": "**On the Spot:** register 10 vehicles in the Scooter Bros app. At Moses, respray and then register. You need a free garage space for each, and early on only cars without a tracker are accepted. [How registering works](/guides/cars/#personal)."
+       "t": "**On the Spot:** register 10 vehicles in the Scooter Bros app. At Moses, respray and then register. You need a free garage space for each, and early on only cars without a tracker are accepted. [How registering works](/guides/cars/#personal).",
+       "guide": "/guides/cars/#personal"
       },
       {
        "m": 28
@@ -736,7 +738,8 @@
        "k": "t-boxes-start",
        "track": "trophy:little-boxes",
        "tag": "trophy",
-       "t": "**Little Boxes:** the garages are sold through the Vice City Real Estate app from here. There are 8 to buy, $160,000 in all; the cheapest is Mitchell Auto Center ($4,000), just east of Port Gellhorn. [Every garage](/guides/garages/)."
+       "t": "**Little Boxes:** the garages are sold through the Vice City Real Estate app from here. There are 8 to buy, $160,000 in all; the cheapest is Mitchell Auto Center ($4,000), just east of Port Gellhorn. [Every garage](/guides/garages/).",
+       "guide": "/guides/garages/"
       },
       {
        "m": 29
@@ -958,7 +961,8 @@
        "k": "t-hot",
        "track": "trophy:hot-together",
        "tag": "trophy",
-       "t": "**Hot Together:** lose a 4 star wanted level together. Call your partner from the phone first. The train tunnel north of Ambrosia is an easy place to shake the police."
+       "t": "**Hot Together:** lose a 4 star wanted level together. Call your partner from the phone first. The train tunnel north of Ambrosia is an easy place to shake the police.",
+       "guide": "/trophies/hot-together/"
       },
       {
        "c": "criminal:cop-car-theft",
@@ -1299,13 +1303,15 @@
        "k": "t-sneakthief",
        "track": "trophy:sneakthief",
        "tag": "trophy",
-       "t": "**Sneakthief:** rob a jewelry store without being detected. Use the Snap Gun on a back door, find the note with the safe code in the back room and empty the safe. Richardson Jewelry is a good one for it."
+       "t": "**Sneakthief:** rob a jewelry store without being detected. Use the Snap Gun on a back door, find the note with the safe code in the back room and empty the safe. Richardson Jewelry is a good one for it.",
+       "guide": "/trophies/sneakthief/"
       },
       {
        "k": "t-retail",
        "track": "trophy:retail-therapy",
        "tag": "trophy",
-       "t": "**Retail Therapy:** rob 3 shops back-to-back with your partner without losing your wanted level. The three jewelry stores in the north of Vice City are close enough together. If it doesn't unlock after the third, rob a fourth."
+       "t": "**Retail Therapy:** rob 3 shops back-to-back with your partner without losing your wanted level. The three jewelry stores in the north of Vice City are close enough together. If it doesn't unlock after the third, rob a fourth.",
+       "guide": "/trophies/retail-therapy/"
       },
       {
        "m": 47
@@ -1354,7 +1360,8 @@
        "k": "t-blitz",
        "track": "trophy:a-classic-blitz-play",
        "tag": "trophy",
-       "t": "**A Classic Blitz Play:** rob an armored truck and escape. Block one, put a sticky bomb on the back door and lose the heat. Yasmani's shop sells sticky bombs once his jobs are done."
+       "t": "**A Classic Blitz Play:** rob an armored truck and escape. Block one, put a sticky bomb on the back door and lose the heat. Yasmani's shop sells sticky bombs once his jobs are done.",
+       "guide": "/trophies/a-classic-blitz-play/"
       }
      ]
     },
@@ -1476,13 +1483,15 @@
        "k": "t-boxes",
        "track": "trophy:little-boxes",
        "tag": "trophy",
-       "t": "**Little Boxes:** start buying the garage properties. [Prices and areas](/guides/garages/#compare)."
+       "t": "**Little Boxes:** start buying the garage properties. [Prices and areas](/guides/garages/#compare).",
+       "guide": "/guides/garages/#compare"
       },
       {
        "k": "t-treat",
        "track": "trophy:treat-yo-self",
        "tag": "trophy",
-       "t": "**Treat Yo Self:** all of this spending counts toward the $100,000."
+       "t": "**Treat Yo Self:** all of this spending counts toward the $100,000.",
+       "guide": "/trophies/treat-yo-self/"
       }
      ]
     },
@@ -1701,7 +1710,8 @@
        "k": "t-max",
        "track": "trophy:maximum-withdrawal",
        "tag": "trophy",
-       "t": "**Maximum Withdrawal:** rob 5 vaults. The checklist wants all 8."
+       "t": "**Maximum Withdrawal:** rob 5 vaults. The checklist wants all 8.",
+       "guide": "/trophies/maximum-withdrawal/"
       },
       {
        "m": 85
@@ -1806,35 +1816,40 @@
        "track": "pct:bank-jobs-fully-completed",
        "tag": "collect",
        "t": "**Bank jobs:** cash drawer and safe at all 14 small banks, plus the 8 large ones. [Tick list](/guides/robberies/#banks).",
-       "g": "22 of 22"
+       "g": "22 of 22",
+       "guide": "/guides/robberies/#banks"
       },
       {
        "k": "fr-vaults",
        "track": "pct:vaults-hit",
        "tag": "collect",
        "t": "**Vaults.** [The eight banks](/guides/robberies/#vaults).",
-       "g": "8 of 8"
+       "g": "8 of 8",
+       "guide": "/guides/robberies/#vaults"
       },
       {
        "k": "fr-payday",
        "track": "pct:payday-loan-jobs-fully-completed",
        "tag": "collect",
        "t": "**Payday loans:** counter and back-room safe. [Tick list](/guides/robberies/#payday).",
-       "g": "7 of 7"
+       "g": "7 of 7",
+       "guide": "/guides/robberies/#payday"
       },
       {
        "k": "fr-smash",
        "track": "pct:smash-n-grabs-fully-completed",
        "tag": "collect",
        "t": "**Smash 'N' Grabs:** display cases and the back-room safe; one of the 35 can be skipped. [Tick list](/guides/robberies/#smash).",
-       "g": "34 of 35"
+       "g": "34 of 35",
+       "guide": "/guides/robberies/#smash"
       },
       {
        "k": "fr-stick",
        "track": "pct:stick-ups-fully-completed",
        "tag": "collect",
        "t": "**Stick ups.**",
-       "g": "50 of 91"
+       "g": "50 of 91",
+       "guide": "/guides/activities-and-collectibles/#robberies"
       },
       {
        "k": "fr-fence",
@@ -1860,7 +1875,8 @@
        "track": "pct:gang-operations-cleared",
        "tag": "collect",
        "t": "**Gang operations.** One from each of the nine gangs earns Pest Control. [All 39 by gang](/guides/gang-operations/).",
-       "g": "39 of 39"
+       "g": "39 of 39",
+       "guide": "/guides/gang-operations/"
       },
       {
        "c": "combat:stealth-sniping"
@@ -1883,14 +1899,16 @@
        "track": "pct:cocaine-flamingos-destroyed",
        "tag": "collect",
        "t": "**Cocaine Flamingos.**",
-       "g": "100 of 125"
+       "g": "100 of 125",
+       "guide": "/collectibles/cocaine-flamingos/"
       },
       {
        "k": "fr-stunts",
        "track": "pct:stunts-completed",
        "tag": "collect",
        "t": "**Stunts.** Cunning Stunts unlocks at 250. Any mix of the four kinds counts, but stunt jumps, knife flights and base jumps only add up to 195, so plan on at least 105 under the bridge stunts (55 for the trophy). The 40 knife flights and 25 base jumps are the shortest lists. [Stunt checklists](/guides/stunts/), with all 397 by region, including the 202 [under the bridge](/guides/stunts/#bridge) spots.",
-       "g": "300 of 397"
+       "g": "300 of 397",
+       "guide": "/guides/stunts/"
       },
       {
        "c": "vehicle:drawbridge-jump"
@@ -1903,7 +1921,8 @@
        "track": "pct:basketball-hoops",
        "tag": "collect",
        "t": "**Basketball hoops.** Courts give two at a time; the big clusters are on the [hoops page](/collectibles/basketball-hoops/).",
-       "g": "90 of 100"
+       "g": "90 of 100",
+       "guide": "/collectibles/basketball-hoops/"
       },
       {
        "c": "sports:basketball-tour"
@@ -1913,14 +1932,16 @@
        "track": "pct:drone-time-trials-completed",
        "tag": "collect",
        "t": "**Drone time trials.** Beat par on the first two at each spot to open the third. A win at all 14 locations earns Top Fun. [All 42 with par times](/guides/races-and-ranges/#drones).",
-       "g": "42 of 42"
+       "g": "42 of 42",
+       "guide": "/guides/races-and-ranges/#drones"
       },
       {
        "k": "fr-waink",
        "track": "pct:waink-locations-scanned",
        "tag": "collect",
        "t": "**WAiNK locations.** Also earns You WAiNKer! Most landmarks, curiosities and sculptures are [mapped by county](/collectibles/waink-locations/).",
-       "g": "100"
+       "g": "100",
+       "guide": "/collectibles/waink-locations/"
       },
       {
        "k": "peewees-prize",
@@ -1938,7 +1959,8 @@
        "track": "pct:meditation-spots-completed",
        "tag": "collect",
        "t": "**Meditation spots.** Every spot counts once for Jason and once for Lucia. Positive Mental Attitude needs all 18.",
-       "g": "15 of 18"
+       "g": "15 of 18",
+       "guide": "/collectibles/meditation-spots/"
       },
       {
        "k": "med-sand",
@@ -1975,7 +1997,8 @@
        "track": "pct:collectible-card-sets-found",
        "tag": "collect",
        "t": "**Collectible Card sets.** Don't Touch My Deck unlocks at 3, and 100% needs 15 of the 18. **All 18 sets are mapped** card for card, each on its own page from the [set board](/collectibles/collectible-cards/), and their spots are already in the county lists above. Three cards have no fixed spot and only turn up in yellow boxes: Top Hooker 1, Delights 5 and Liberty City Swingers 2. If the boxes never give you those, those three sets are the ones to leave out.",
-       "g": "15 of 18"
+       "g": "15 of 18",
+       "guide": "/collectibles/collectible-cards/"
       },
       {
        "c": "exploration:collectible-cards"
@@ -1985,14 +2008,16 @@
        "track": "pct:underwater-discoveries-found",
        "tag": "collect",
        "t": "**Underwater discoveries.** 29 are around the Keys; the other four are two off Port Gellhorn, one off Gloriana Key and one off Little Hardin Island. [All 33](/collectibles/underwater-discoveries/).",
-       "g": "33 of 33"
+       "g": "33 of 33",
+       "guide": "/collectibles/underwater-discoveries/"
       },
       {
        "k": "fr-kenton",
        "track": "pct:kenton-sets-completed",
        "tag": "collect",
        "t": "**Kenton sets**, and his last mission for a hidden trophy. [Set tracker](/guides/side-contacts/#kenton-treasure).",
-       "g": "5 of 7"
+       "g": "5 of 7",
+       "guide": "/guides/side-contacts/#kenton-treasure"
       },
       {
        "c": "exploration:underwater-treasures"
@@ -2005,7 +2030,8 @@
        "track": "pct:magazines-books-and-comics-found",
        "tag": "collect",
        "t": "**Magazines, books and comics.** 27 readables plus 7 book swaps. Not every location is documented yet, so pick up the ones listed in the chapters above.",
-       "g": "30 of 34"
+       "g": "30 of 34",
+       "guide": "/collectibles/magazines-books-comics/"
       },
       {
        "k": "read-cowboy",
@@ -2017,7 +2043,8 @@
        "track": "pct:discovered-styles",
        "tag": "collect",
        "t": "**Styles**, and the two playlists. All 45 style magazines are on [the styles list](/collectibles/discovered-styles/); the 34 watches turn up around the map, often inside gang operations.",
-       "g": "70 of 79"
+       "g": "70 of 79",
+       "guide": "/collectibles/discovered-styles/"
       },
       {
        "k": "pet-cemetery",
@@ -2038,7 +2065,8 @@
        "k": "t-goodtime",
        "track": "trophy:the-goodtime-state",
        "tag": "trophy",
-       "t": "**The Goodtime State:** uncover the whole map."
+       "t": "**The Goodtime State:** uncover the whole map.",
+       "guide": "/trophies/the-goodtime-state/"
       }
      ]
     },
@@ -2050,7 +2078,8 @@
        "track": "pct:shooting-range-gold-medals",
        "tag": "collect",
        "t": "**Shooting range golds.** Buy the $5 Waiver Pass at Griffin and Rodgers Ranch first. Also earns The Shootist. [Every medal and its gun](/guides/races-and-ranges/#ranges).",
-       "g": "42 of 42"
+       "g": "42 of 42",
+       "guide": "/guides/races-and-ranges/#ranges"
       },
       {
        "c": "survival:marksman"
@@ -2063,14 +2092,16 @@
        "track": "pct:unique-races-won",
        "tag": "collect",
        "t": "**Unique races won.** Earn Cash, Not Kudos unlocks at 20. [The six venues](/guides/races-and-ranges/#races).",
-       "g": "30 of 40"
+       "g": "30 of 40",
+       "guide": "/guides/races-and-ranges/#races"
       },
       {
        "k": "fr-racegold",
        "track": "pct:race-challenge-gold-medals",
        "tag": "collect",
        "t": "**Race challenge golds.** [All 13](/guides/races-and-ranges/#race-challenges).",
-       "g": "10 of 13"
+       "g": "10 of 13",
+       "guide": "/guides/races-and-ranges/#race-challenges"
       },
       {
        "c": "vehicle:rally-winner"
@@ -2101,21 +2132,24 @@
        "g": "5 of 7",
        "near": [
         "collectible-cards:pounders-11"
-       ]
+       ],
+       "guide": "/guides/races-and-ranges/#pool"
       },
       {
        "k": "fr-golf",
        "track": "pct:mini-golf-locations-played",
        "tag": "collect",
        "t": "**Mini golf rounds.** Finish a round at King Gator (Buckskin Swamp) and Frontier (Waning Sands): the golf challenges above count only there, so the same rounds do both. Dino Golf Challenge in Frogswater is free and counts too. [Golf guide](/guides/golf-and-video-games/#mini-golf).",
-       "g": "2 of 3"
+       "g": "2 of 3",
+       "guide": "/guides/golf-and-video-games/#mini-golf"
       },
       {
        "k": "fr-games",
        "track": "pct:video-games-played",
        "tag": "collect",
        "t": "**Video games played.** Start each of the four once: Tenebrae Lux, Street Trash III and Time Jackers: Rewind on the console by the TV at home, and Bang For Your Buck on an arcade cabinet (one is outside Bargain World in Port Gellhorn). [Video games](/guides/golf-and-video-games/#video-games).",
-       "g": "4 of 4"
+       "g": "4 of 4",
+       "guide": "/guides/golf-and-video-games/#video-games"
       }
      ]
     },
@@ -2169,7 +2203,8 @@
        "k": "t-baited",
        "track": "trophy:baited-my-tackle",
        "tag": "trophy",
-       "t": "**Baited My Tackle:** beat Cal in his fishing challenge (a stoplight parrotfish over 2 lbs in Gambit Bay), if you skipped it in Chapter 1. [Cal's challenge](/guides/side-contacts/#cal)."
+       "t": "**Baited My Tackle:** beat Cal in his fishing challenge (a stoplight parrotfish over 2 lbs in Gambit Bay), if you skipped it in Chapter 1. [Cal's challenge](/guides/side-contacts/#cal).",
+       "guide": "/guides/side-contacts/#cal"
       },
       {
        "c": "survival:alligator-kills"
@@ -2183,7 +2218,8 @@
        "track": "pct:brets-target-decks",
        "tag": "collect",
        "t": "**Bret's Target Decks**, as Jason. Bret texts each deck after you hand in the last. The last three are single unique animals in Mariana, Leonard and Kelly County. [All 15, animal by animal](/guides/fishing-and-hunting/#target-decks). His texts also point to six more unique animals (not needed for 100%): [where they are](/guides/fishing-and-hunting/#unique-animals).",
-       "g": "15 of 15"
+       "g": "15 of 15",
+       "guide": "/guides/fishing-and-hunting/#target-decks"
       }
      ]
     },
@@ -2199,7 +2235,8 @@
        "track": "pct:standard-issue-weapons",
        "tag": "collect",
        "t": "**Standard issue weapons.** Any 50 of the 66; snipers, launchers and machine guns only at the Expanded gun stores. [Weapons checklist](/weapons/).",
-       "g": "50 of 66"
+       "g": "50 of 66",
+       "guide": "/weapons/"
       },
       {
        "c": "shopping:serious-modder"
@@ -2233,7 +2270,8 @@
        "k": "t-strangers",
        "track": "trophy:strangers-and-freaks",
        "tag": "trophy",
-       "t": "**Strangers & Freaks:** 8 strands, and nine count, so you can skip one: Kirk, Kyle, the missing tourists, Yago, Papa Audacity, Pilot Pete, Dr. Merle, Freddie and Dodos Rising. Cal, Shirley, Kenton, Moses, Billy, Andy, Yasmani, Tyrone, Dunk, Eddie, Scarlet and Shayna don't. [Strand tracker](/guides/side-contacts/#strangers-and-freaks)."
+       "t": "**Strangers & Freaks:** 8 strands, and nine count, so you can skip one: Kirk, Kyle, the missing tourists, Yago, Papa Audacity, Pilot Pete, Dr. Merle, Freddie and Dodos Rising. Cal, Shirley, Kenton, Moses, Billy, Andy, Yasmani, Tyrone, Dunk, Eddie, Scarlet and Shayna don't. [Strand tracker](/guides/side-contacts/#strangers-and-freaks).",
+       "guide": "/guides/side-contacts/#strangers-and-freaks"
       },
       {
        "k": "sf-merle",
@@ -2261,39 +2299,45 @@
        "k": "t-master",
        "track": "trophy:master-of-none",
        "tag": "trophy",
-       "t": "**Master of None:** fishing, hunting, golf, a shooting range, pool, a basketball hoop, a video game, a race win and a stunt."
+       "t": "**Master of None:** fishing, hunting, golf, a shooting range, pool, a basketball hoop, a video game, a race win and a stunt.",
+       "guide": "/trophies/master-of-none/"
       },
       {
        "k": "t-stick",
        "track": "trophy:stick-fiddler",
        "tag": "trophy",
-       "t": "**Stick Fiddler:** beat every level of one game, on the home TV or a Bang For Your Buck cabinet (one is outside Bargain World in Port Gellhorn). The home console can't be used in Chapter 2. [Video games](/guides/golf-and-video-games/#video-games)."
+       "t": "**Stick Fiddler:** beat every level of one game, on the home TV or a Bang For Your Buck cabinet (one is outside Bargain World in Port Gellhorn). The home console can't be used in Chapter 2. [Video games](/guides/golf-and-video-games/#video-games).",
+       "guide": "/guides/golf-and-video-games/#video-games"
       },
       {
        "k": "t-tank",
        "track": "trophy:challenging-tank",
        "tag": "trophy",
-       "t": "**Challenging Tank:** the tanks are in the south of Mile Zero Air Station, on the southwest island of Mariana County. Get in one and use it on enemies."
+       "t": "**Challenging Tank:** the tanks are in the south of Mile Zero Air Station, on the southwest island of Mariana County. Get in one and use it on enemies.",
+       "guide": "/trophies/challenging-tank/"
       },
       {
        "k": "fr-scan",
        "track": "pct:base-model-vehicles",
        "tag": "collect",
        "t": "**Base model vehicles scanned**, and 100 animals studied. [Vehicle checklist by class](/vehicles/).",
-       "g": "200 of 277"
+       "g": "200 of 277",
+       "guide": "/vehicles/"
       },
       {
        "k": "fr-chal",
        "track": "pct:challenges-completed",
        "tag": "collect",
        "t": "**Challenges.** One Last Thing unlocks at 50.",
-       "g": "70 of 80"
+       "g": "70 of 80",
+       "guide": "/guides/challenges/"
       },
       {
        "k": "t-long",
        "track": "trophy:a-long-road",
        "tag": "trophy",
-       "t": "**A Long Road:** 100% completion."
+       "t": "**A Long Road:** 100% completion.",
+       "guide": "/trophies/a-long-road/"
       },
       {
        "k": "by-invitation-only",

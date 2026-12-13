@@ -1647,3 +1647,9 @@ td .rtip p{margin:6px 0 0;color:var(--muted)}
 .cmt-reply{margin-top:12px;margin-left:clamp(8px,3vw,22px);padding:10px 14px;border-left:3px solid var(--pink);background:rgba(255,62,154,.07);border-radius:0 10px 10px 0}
 .cmt-reply .cmt-meta b{color:var(--pink)}
 .cmt-tag{font-family:var(--mono);font-size:11px;color:var(--cyan);border:1px solid currentColor;border-radius:999px;padding:1px 7px}
+
+/* Route: guide link under checklist and trophy rows (Hauk, Dec 14) */
+.track .rguide{display:inline-block;margin:-4px 15px 11px 49px;color:var(--cyan);font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;text-decoration:none}
+.track .rguide:hover{text-decoration:underline}
+.track li.is-done .rguide{opacity:.6}
+@media (max-width:520px){.track .rguide{margin-left:42px}}

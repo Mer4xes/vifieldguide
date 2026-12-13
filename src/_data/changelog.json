@@ -10,6 +10,13 @@
   },
   "entries": [
     {
+      "date": "2026-12-14",
+      "kind": "route",
+      "title": "Guide links on every goal in the 100% route",
+      "text": "Every checklist goal and trophy on the 100% route now has its own link to the full list, locations or trophy guide, right under the row. No more hunting for the right page.",
+      "url": "/guides/100-percent-route/"
+    },
+    {
       "date": "2026-12-13",
       "kind": "collectibles",
       "title": "All WAiNK landmarks and sculptures listed",
