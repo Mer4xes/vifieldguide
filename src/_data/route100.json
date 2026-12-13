@@ -802,14 +802,6 @@
        "t": "**Impounded Vehicle.** Drive through the police lot fence by the Port Gellhorn station, take Lucia's car and lose two stars. [Step by step](/guides/optional-jobs/#impound)."
       },
       {
-       "k": "bret-1",
-       "tag": "side",
-       "t": "**Veteran Hunted.** Jason only, in Lummox County; go alone. Opens Bret's hunts and his Target Decks. [Bret](/guides/side-contacts/#bret).",
-       "near": [
-        "waink-locations:sculpture-trex"
-       ]
-      },
-      {
        "m": 32
       },
       {
@@ -896,6 +888,53 @@
         "cocaine-flamingos:ambrosia-flag-market",
         "cocaine-flamingos:ambrosia-bridge-slab",
         "collectible-cards:panic-23"
+       ]
+      },
+      {
+       "k": "bret-1",
+       "tag": "side",
+       "t": "**Veteran Hunted.** Jason only, in Lummox County; go alone. Bret's place is in the east of Mount Kalaga National Park, so Lummox is easiest east to west from here and on to Grayson. Opens Bret's hunts and his Target Decks. [Bret](/guides/side-contacts/#bret).",
+       "near": [
+        "waink-locations:sculpture-trex",
+        "collectible-cards:hearts-31"
+       ]
+      },
+      {
+       "k": "lummox-kalaga",
+       "tag": "collect",
+       "t": "**Mount Kalaga National Park, east to west.** From Bret's, go south round the reservoir, then west past Redshaw's Gas & General Store (Right Wing on the notice board; the Animal Crackers race at Redshaw is here too) and up to the lookout tower on Forest Mill Rd. Jutting Cliff counts once for each character, so meditate there now as Jason and come back with Lucia. Then cross the mountain towards Grayson.",
+       "near": [
+        "magazines-books-comics:1159",
+        "discovered-styles:even-death-cant-part-us",
+        "collectible-cards:nine-28",
+        "collectible-cards:hooker-10",
+        "collectible-cards:delights-11",
+        "collectible-cards:rightwing-kalaga",
+        "collectible-cards:hearts-malena-kalaga",
+        "meditation-spots:jutting-cliff-1",
+        "collectible-cards:futbol-27",
+        "discovered-styles:graffiti-point",
+        "waink-locations:landmark-18",
+        "waink-locations:peewees-lummox"
+       ]
+      },
+      {
+       "k": "grayson-loop",
+       "tag": "collect",
+       "t": "**Grayson.** Come in from the east past the gnome trailer and Fairy Lane, take the mobile home south of town, then work through the centre. Scan the Pet Cemetery altar now; the rest of that mystery (and the Zombie Deer magazine it unlocks) is for later, at night. Finish at the north edge of town, then pick up Moses's Vamos on the way out.",
+       "near": [
+        "discovered-styles:fairyland-forest-gnome",
+        "waink-locations:curiosity-9",
+        "collectible-cards:wrestling-7",
+        "waink-locations:curiosity-19",
+        "collectible-cards:nine-29",
+        "collectible-cards:flamingos-13",
+        "collectible-cards:pounders-9",
+        "collectible-cards:rightwing-1",
+        "waink-locations:landmark-22",
+        "collectible-cards:wrath-22",
+        "cocaine-flamingos:grayson-ledford-yard",
+        "collectible-cards:manatees-8"
        ]
       },
       {
