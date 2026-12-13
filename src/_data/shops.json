@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-13",
  "counties": [
   {
    "id": "mariana",
@@ -2649,6 +2649,290 @@
    ]
   },
   {
+   "id": "liquor-stores",
+   "n": "Liquor stores",
+   "short": "Liquor store",
+   "items": [
+    {
+     "n": 1,
+     "id": "one-stop-liquor-key-lento",
+     "name": "One Stop Liquor",
+     "area": "Key Lento",
+     "county": "mariana",
+     "cn": "Mariana County"
+    },
+    {
+     "n": 2,
+     "id": "three-sheets-liquor",
+     "name": "Three Sheets Liquor",
+     "county": "mariana",
+     "cn": "Mariana County"
+    },
+    {
+     "n": 3,
+     "id": "discount-liquors",
+     "name": "Discount Liquors",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 4,
+     "id": "uncle-jacks-liquor-tequesta",
+     "name": "Uncle Jack's Liquor",
+     "area": "Tequesta",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 5,
+     "id": "liquor-store",
+     "name": "Liquor Store",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 6,
+     "id": "palmis-liquor",
+     "name": "Palmis Liquor",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 7,
+     "id": "dutch-courage",
+     "name": "Dutch Courage",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 8,
+     "id": "uncle-jacks-liquor-bayside",
+     "name": "Uncle Jack's Liquor",
+     "area": "Bayside",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 9,
+     "id": "zaks-liquor",
+     "name": "Zak's Liquor",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 10,
+     "id": "one-stop-liquor-ocean-beach",
+     "name": "One Stop Liquor",
+     "area": "Ocean Beach",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 11,
+     "id": "corked-wine-bank",
+     "name": "Corked Wine Bank",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 12,
+     "id": "ocean-beach-liquor",
+     "name": "Ocean Beach Liquor",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 13,
+     "id": "uncle-jacks-liquor-port-gellhorn",
+     "name": "Uncle Jack's Liquor",
+     "area": "Port Gellhorn",
+     "county": "kelly",
+     "cn": "Kelly County"
+    },
+    {
+     "n": 14,
+     "id": "ambrosia-liquors",
+     "name": "Ambrosia Liquors",
+     "county": "kelly",
+     "cn": "Kelly County"
+    }
+   ]
+  },
+  {
+   "id": "fast-food",
+   "n": "Fast food",
+   "short": "Fast food",
+   "items": [
+    {
+     "n": 1,
+     "id": "marbles-key-lento",
+     "name": "Marbles",
+     "area": "Key Lento",
+     "county": "mariana",
+     "cn": "Mariana County"
+    },
+    {
+     "n": 2,
+     "id": "pollo-diablo-hamlet",
+     "name": "Pollo Diablo",
+     "area": "Hamlet",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 3,
+     "id": "chaceys-southside",
+     "name": "Chacey's",
+     "area": "Southside",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 4,
+     "id": "peewees-southside",
+     "name": "Peewees",
+     "area": "Southside",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 5,
+     "id": "franks-waffles-tequesta",
+     "name": "Frank's Waffles",
+     "area": "Tequesta",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 6,
+     "id": "marbles-salton",
+     "name": "Marbles",
+     "area": "Salton",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 7,
+     "id": "pollo-diablo-vcia",
+     "name": "Pollo Diablo",
+     "area": "VCIA",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 8,
+     "id": "chaceys-salton",
+     "name": "Chacey's",
+     "area": "Salton",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 9,
+     "id": "marbles-west-vice-dale-county",
+     "name": "Marbles",
+     "area": "West Vice-Dale County",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 10,
+     "id": "peewees-rockridge",
+     "name": "Peewees",
+     "area": "Rockridge",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 11,
+     "id": "burger-shot-ocean-beach",
+     "name": "Burger Shot",
+     "area": "Ocean Beach",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 12,
+     "id": "pollo-diablo-ocean-beach",
+     "name": "Pollo Diablo",
+     "area": "Ocean Beach",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 13,
+     "id": "taco-bomb-belville",
+     "name": "Taco Bomb",
+     "area": "Belville",
+     "county": "leonard",
+     "cn": "Leonard County"
+    },
+    {
+     "n": 14,
+     "id": "peewees-belville",
+     "name": "Peewees",
+     "area": "Belville",
+     "county": "leonard",
+     "cn": "Leonard County"
+    },
+    {
+     "n": 15,
+     "id": "taco-bomb-waning-sands",
+     "name": "Taco Bomb",
+     "area": "Waning Sands",
+     "county": "leonard",
+     "cn": "Leonard County"
+    },
+    {
+     "n": 16,
+     "id": "pollo-diablo-waning-sands",
+     "name": "Pollo Diablo",
+     "area": "Waning Sands",
+     "county": "leonard",
+     "cn": "Leonard County"
+    },
+    {
+     "n": 17,
+     "id": "taco-bomb-port-gellhorn",
+     "name": "Taco Bomb",
+     "area": "Port Gellhorn",
+     "county": "kelly",
+     "cn": "Kelly County"
+    },
+    {
+     "n": 18,
+     "id": "marbles-ambrosia",
+     "name": "Marbles",
+     "area": "Ambrosia",
+     "county": "kelly",
+     "cn": "Kelly County"
+    },
+    {
+     "n": 19,
+     "id": "hanks-waffles",
+     "name": "Hank's Waffles",
+     "county": "kelly",
+     "cn": "Kelly County"
+    },
+    {
+     "n": 20,
+     "id": "taco-bomb-west-kalaga",
+     "name": "Taco Bomb",
+     "area": "West Kalaga",
+     "county": "lummox",
+     "cn": "Lummox County"
+    },
+    {
+     "n": 21,
+     "id": "pollo-diablo-millport",
+     "name": "Pollo Diablo",
+     "area": "Millport",
+     "county": "lummox",
+     "cn": "Lummox County"
+    }
+   ]
+  },
+  {
    "id": "bars",
    "n": "Bars",
    "short": "Bar",
@@ -3950,6 +4234,16 @@
    "label": "Magic Game World + GamesHorizon: GTA 6 gym locations",
    "url": "https://www.magicgameworld.com/gta-6-gym-locations-all-9-vice-city-gyms-and-membership-prices/",
    "note": "Magic Game World Nov 22; GamesHorizon (gameshorizon.com/guides/gta-6-all-9-gym-locations/) Nov 24, updated Nov 25; read Nov 26. Independent wording, agree on all nine areas and prices: Grand Majestic + Vice Seven = Tequesta, Zenith = Downtown, Dynamix = Bayside, Venus + Muscle Sands = Ocean Beach, Y Hotel + Aichi = Washington Beach, Ajax = Oldby Island. Used for areas only. Left out: shared membership for both characters (Magic Game World only), per-gym floors and amenities. G2A's fitness guide is marked sponsored: not used."
+  },
+  {
+   "label": "PowerPyx: GTA 6 All Liquor Stores Locations",
+   "url": "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/",
+   "note": "Published/modified Nov 18, 2026, read Dec 13. Trusted. 14 stores (Mariana 2, Vice-Dale 10, Kelly 2; none in Leonard or Lummox), county headings only; areas only where the store name carries one. Sell alcohol and snacks that boost stats for a while; can be robbed for $100-$3,000 depending on the store; blue bottle icon once the map is uncovered; Map > Food & Drink > Liquor Stores lists them with a counter."
+  },
+  {
+   "label": "PowerPyx: GTA 6 All Fast Food Stores Locations",
+   "url": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/",
+   "note": "Published/modified Nov 18, 2026, read Dec 13. Trusted. 21 places (Mariana 1, Vice-Dale 11, Leonard 4, Kelly 3, Lummox 2) as brand + area; Frank's Waffles and Hank's Waffles have no area on this page (Frank's Waffles = Tequesta from PowerPyx's Final Flush page). PowerPyx files Pollo Diablo Hamlet under Vice-Dale; kept. Food boosts stats for a while; blue burger icon; Map > Food & Drink > Fast Food with a counter."
   }
  ]
 }

@@ -5153,6 +5153,14 @@
           "n": 2
         },
         {
+          "id": "landmark-3",
+          "name": "Bonanza Giant",
+          "county": "lummox-county",
+          "area": "Bonanza",
+          "set": "Landmarks",
+          "n": 3
+        },
+        {
           "id": "landmark-4",
           "name": "Bobcat Key Experimental Home",
           "county": "mariana-county",
@@ -5255,6 +5263,14 @@
           "where": "North of Marshland Animal Park."
         },
         {
+          "id": "landmark-16",
+          "name": "Outlaw's Cabin",
+          "county": "lummox-county",
+          "area": "Moreau",
+          "set": "Landmarks",
+          "n": 16
+        },
+        {
           "id": "landmark-17",
           "name": "Belpoint Lighthouse",
           "county": "mariana-county",
@@ -5271,6 +5287,23 @@
           "where": "A viewpoint marked by a wall painting of an astronaut.",
           "set": "Landmarks",
           "n": 18
+        },
+        {
+          "id": "landmark-19",
+          "name": "Grayson Cairns",
+          "county": "lummox-county",
+          "area": "Mount Kalaga National Park",
+          "set": "Landmarks",
+          "n": 19
+        },
+        {
+          "id": "landmark-hoffman",
+          "name": "Hoffman Observatory",
+          "county": "kelly-county",
+          "area": "North Kelly County",
+          "where": "On a hill in the west of North Kelly County, looking out over Vice City.",
+          "set": "Landmarks",
+          "n": 20
         },
         {
           "id": "landmark-21",
@@ -5364,14 +5397,6 @@
           "area": "Catalan Key",
           "set": "Landmarks",
           "n": 31
-        },
-        {
-          "id": "landmark-hoffman",
-          "name": "Hoffman Observatory",
-          "county": "kelly-county",
-          "area": "North Kelly County",
-          "where": "On a hill in the west of North Kelly County, looking out over Vice City.",
-          "set": "Landmarks"
         },
         {
           "id": "curiosity-1",
@@ -5730,6 +5755,14 @@
           "n": 7
         },
         {
+          "id": "sculpture-8",
+          "name": "Chariot to Valhalla",
+          "county": "lummox-county",
+          "area": "Southwest Lummox County",
+          "set": "Sculptures",
+          "n": 8
+        },
+        {
           "id": "sculpture-9",
           "name": "Monument of Leonida",
           "county": "kelly-county",
@@ -5941,9 +5974,14 @@
           "label": "Hauk's own play (Dec 4, third save)",
           "url": "",
           "note": "Primary source. Scanned the Pelican Valley Observation Tower just north of Marshland Animal Park (Hauk's words)."
+        },
+        {
+          "label": "PowerPyx: landmark and sculpture pages (re-read Dec 13)",
+          "url": "https://powerpyx.com/gta-6-all-landmark-scan-locations",
+          "note": "Landmarks page modified Nov 23 22:42 UTC now lists all 31: 3 Bonanza Giant (Lummox > Bonanza), 16 Outlaw's Cabin (Lummox > Moreau), 19 Grayson Cairns (Lummox > Mount Kalaga National Park), 20 Hoffman Observatory (filed 'Lummox County > North Kelly County'; kept in Kelly County as before, North Kelly County). Sculptures page (?p=374051, modified Nov 23) now has 8 Chariot to Valhalla (Lummox > South West Lummox County). gta6.house agrees on the four landmark numbers. No where-lines: a visitor comment (Dec 12) puts Bonanza Giant south of Bonanza, east of the tunnel, Mobalytics north of the MacAlister Gold Mine; left out until they agree. All 31 landmarks and 23 sculptures are now in."
         }
       ],
-      "updated": "2026-12-08",
+      "updated": "2026-12-13",
       "faq": [
         {
           "q": "How many WAiNK locations do you need in GTA 6?",

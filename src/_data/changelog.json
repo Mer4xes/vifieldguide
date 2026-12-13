@@ -10,6 +10,20 @@
   },
   "entries": [
     {
+      "date": "2026-12-13",
+      "kind": "collectibles",
+      "title": "All WAiNK landmarks and sculptures listed",
+      "text": "The four missing landmarks and the last sculpture are in, so all 31 landmarks and all 23 sculptures now have a row on the WAiNK checklist. The new ones are in Lummox County, up in the hills and woods of the north.",
+      "url": "/collectibles/waink-locations/"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "guide",
+      "title": "Liquor stores and fast food on the shop list",
+      "text": "The shop guide now lists all 14 liquor stores and 21 fast food places by county, next to the convenience stores and bars. Search your area to see every place to eat, drink and stock up nearby.",
+      "url": "/guides/shops/#liquor-stores"
+    },
+    {
       "date": "2026-12-12",
       "kind": "guide",
       "title": "Golf, mini golf and video games",
