@@ -679,6 +679,11 @@
        "t": "**Sticky bombs in Port Gellhorn.** They're in the building just southwest of Delights Cabaret; the photos show the spot. They count for the [weapons list](/weapons/), and Kingpin Bowling and A Classic Blitz Play need them later."
       },
       {
+       "k": "merle-poster",
+       "tag": "side",
+       "t": "**No Flushers poster in Port Gellhorn: scan it now.** One hangs on the notice board on the wall of the church by the old drive-in. Scan it with WAiNK and reply TRUTH: that opens Dr. Merle's job, Meet at Frank's Waffles, which you can do whenever you're next in Vice City. It ends with a permanent rise in max stamina and counts toward Strangers & Freaks. [Dr. Merle](/guides/side-contacts/#merle)."
+      },
+      {
        "k": "black-moth-kamacho",
        "tag": "side",
        "t": "**Black Moth Kamacho, Watson Bay: take it before Moses.** An off-road truck with a winch, good for Kelly County's back roads and for pulling ATMs. It's parked in the garage of a guarded house in Watson Bay: slip in through the fence by the water, stay out of sight to the garage and drive off. Drive it into Moses's garage for the mission and make it the car you register there, so you don't pay the $29,000 it costs to register later."
@@ -855,13 +860,17 @@
        "t": "**Ambrosia, west to east.** Kyle's last job leaves you at McKittrick Farm, so start with the red farmhouse west of town and work east through Ambrosia: the stores here are stick ups, Florence & Co. is a pawn shop to rob, and Ambrosia Raceway Park has the Oval and Figure 8 races plus a race challenge (bring a fast car for that one). Finish with the Top Fun drones southeast of town. Room 115 at the Big Day Motel can be locked; come back for Quinton Allen later if it is.",
        "near": [
         "collectible-cards:hooker-22",
+        "cocaine-flamingos:ambrosia-green-townhouse",
+        "basketball-hoops:kel-two-storey",
         "collectible-cards:corkers-2-ambrosia",
         "waink-locations:landmark-1",
         "collectible-cards:flamingos-24",
         "collectible-cards:futbol-10",
         "collectible-cards:swingers-18",
+        "cocaine-flamingos:ambrosia-biker-yard",
         "waink-locations:curiosity-31",
         "discovered-styles:men-from-mars-women-from-venus",
+        "basketball-hoops:kel-side-driveway",
         "collectible-cards:ratface-33",
         "collectible-cards:swingers-19",
         "waink-locations:curiosity-3",
@@ -871,14 +880,21 @@
         "collectible-cards:wrestling-3",
         "collectible-cards:rightwing-24",
         "collectible-cards:panic-1",
+        "basketball-hoops:kel-single-court-2",
+        "basketball-hoops:kel-single-court-1",
         "collectible-cards:rightwing-27",
         "collectible-cards:pounders-5",
         "collectible-cards:manatees-23",
         "magazines-books-comics:swap-6",
+        "cocaine-flamingos:ambrosia-krever-flag",
         "collectible-cards:rightwing-33",
         "collectible-cards:swingers-11",
+        "basketball-hoops:kel-end-of-road",
+        "basketball-hoops:kel-flag-garage",
         "collectible-cards:manatees-22",
         "collectible-cards:rightwing-11",
+        "cocaine-flamingos:ambrosia-flag-market",
+        "cocaine-flamingos:ambrosia-bridge-slab",
         "collectible-cards:panic-23"
        ]
       },

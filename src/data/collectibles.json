@@ -7840,6 +7840,10 @@
           "label": "PowerPyx: All Cocaine Flamingo Locations (complete)",
           "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
           "note": "Published Dec 1, 2026 13:00, modified 16:35 UTC, read Dec 2: all 125 by County > Area with a spot each (Mariana 37, 'Vice-Dale County' 39 = whole city, Kelly 19, Leonard 13, Lummox 17); 100 needed for 100%; no map icons; Focus highlights the real ones; none missable. Read three times in parts; the descriptions matched each time. Our list follows PowerPyx's order. City areas follow counties.json; Rialto Islands = Vespucci Island; Draper Island now holds pg-rubbish-island. Five pairs share one description on PowerPyx (36/37, 48/49, 99/100, 107/108 near-same, 121/122): two flamingos at that spot. Matching to older rows: Hauk's Goose Key shed and pool (his map shows the broken old bridge) = PowerPyx #3/#4 at Mile Zero Air Station, so mzas-shack/mzas-beach were folded into goose-key-shed/goose-key-pool (ticks moved in site.js MOVED); cottonmouth-sandbar (GTADB + GTA6Bugs) = #12, the only flamingo near Cottonmouth Lake, folded into grassrivers-burned-houses. Key Lento has exactly five on PowerPyx and we had five: landmarks added only where the pairing is clear (Wonder Whale for kl-decorated-house and kl-rocks). Watson Bay north side: watson-north-garden kept as one of #19/#20, the other added. Featherstone north island rows kept for #123-125 (three and three). Meerwunder rows renumbered to PowerPyx's five. Left out: 'The Thirsty Wolf' as the landmark for #92 (our route puts that bar in Belville), the bikers' gang name at #94. Trusted source."
+        },
+        {
+          "label": "Hauk's captures + GTABase map (Dec 13)",
+          "note": "Ambrosia flamingos photographed by Hauk at GTABase's spots: green townhouse (-3413,4152), biker yard trailer (-3301,4011), krever-flag porch house (-2668,4275), flag market stall (-2324,3812), bridge slab by the river (-2864,2927). Ambrosia farm house not captured yet."
         }
       ],
       "updated": "2026-12-02",
@@ -10288,42 +10292,42 @@
           "id": "kel-end-of-road",
           "name": "House at the end of the road",
           "county": "kelly-county",
-          "area": "Around Kelly County",
+          "area": "Ambrosia",
           "where": "Right of the last house on a road, outside its large white garage door."
         },
         {
           "id": "kel-flag-garage",
           "name": "Garage with a flag",
           "county": "kelly-county",
-          "area": "Around Kelly County",
+          "area": "Ambrosia",
           "where": "On a backboard above a large white garage door. An American flag hangs above it."
         },
         {
           "id": "kel-single-court-1",
           "name": "Single court (1 of 2)",
           "county": "kelly-county",
-          "area": "Around Kelly County",
+          "area": "Ambrosia",
           "where": "A court on its own with a hoop at each end."
         },
         {
           "id": "kel-single-court-2",
           "name": "Single court (2 of 2)",
           "county": "kelly-county",
-          "area": "Around Kelly County",
+          "area": "Ambrosia",
           "where": "The other end of the same court."
         },
         {
           "id": "kel-two-storey",
           "name": "Two-storey house",
           "county": "kelly-county",
-          "area": "Around Kelly County",
+          "area": "Ambrosia",
           "where": "On the driveway outside a two-storey house."
         },
         {
           "id": "kel-side-driveway",
           "name": "Side driveway",
           "county": "kelly-county",
-          "area": "Around Kelly County",
+          "area": "Ambrosia",
           "where": "Down the side of a house, on the driveway."
         },
         {
@@ -10441,6 +10445,10 @@
           "label": "gta6map.io + gta6location.org (Dec 9)",
           "url": "https://gta6map.io/location/basketball",
           "note": "Jackal's Track and Football Field hoop is in Capri (gta6map.io: hoop 49, Mariana County, Capri, northwest parking lot of the field; gta6location: the Jackals stadium is in southeast Capri). A visitor comment (Chris, Dec 8) pointed it out: northwest corner, just left of the entrance. Moved from 'Around Mariana County' to Capri."
+        },
+        {
+          "label": "Hauk's captures + GTABase map (Dec 13)",
+          "note": "Hoops 83-88 on GTABase's map are kel-end-of-road (83), kel-flag-garage (84), kel-single-court-1/2 (85/86), kel-side-driveway (87) and kel-two-storey (88), all in Ambrosia; matched by Hauk's photos to PowerPyx's descriptions. Area set to Ambrosia."
         }
       ],
       "updated": "2026-11-26"
