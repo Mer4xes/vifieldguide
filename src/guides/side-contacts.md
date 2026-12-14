@@ -8,17 +8,19 @@ summary: Who the side contacts are, what they want from Jason and Lucia, where y
 order: 4
 glow: violet
 spoilerFree: true
-updated: 2026-12-12
+updated: 2026-12-14
 labs:
   - { id: story, area: "La Perle", n: 1, where: "The first lab, the one Tyrone sends you to: a trailer in the trailer park giving off pink smoke, with guards outside." }
   - { id: laperle-2, area: "La Perle", n: 2, where: "The trailer park across the road from Zenon's Pawn Shop, an Ammu-Nation in the southwest of La Perle. Guards wait at the front, so slip round the back." }
   - { id: balsero-1, area: "Balsero", n: 1, where: "A garage in a building on the north edge of the area, about three people inside. There's a paper to read just left of the door." }
   - { id: balsero-2, area: "Balsero", n: 2, where: "A garage in the building at the centre of the area. The keypad code is 1999, also on a billboard nearby." }
   - { id: balsero-3, area: "Balsero", n: 3, where: "In the trailer park across the river: the second trailer from the south end, with a guard and a Spin On This van outside. Snap Gun or break the door." }
-  - { id: crosstown-1, area: "Crosstown", n: 1, where: "A second-floor flat on the north side, with a Spin On This van outside. The person inside may set the room on fire." }
-  - { id: crosstown-2, area: "Crosstown", n: 2, where: "A garage behind Cross My Heart Tattoos. Expect a guard." }
-  - { id: crosstown-3, area: "Crosstown", n: 3, where: "A garage on the east side of the building in the middle. Hold up the cook before you torch it." }
-  - { id: decor-1, area: "Decor District", where: "A garage in the homeware and decor store's car park, in the northwest corner next to the highway. Hold up the cook." }
+  - { id: crosstown-1, area: "Crosstown", n: 1, where: "Second floor of the orange apartment block west of the Jack of Hearts club, the one with pink smoke coming from its chimney. Break open the white door; the cook inside may drop a flask and set the room on fire." }
+  - { id: crosstown-2, area: "Crosstown", n: 2, where: "A garage behind Cross My Heart Tattoos on North Vice Ave, in the middle of Crosstown. Expect a guard." }
+  - { id: crosstown-3, area: "Crosstown", n: 3, where: "Across the car park south of lab #4: go round to the far side of the building with the mural and lift the garage shutter. Hold up the cook before you torch it." }
+  - { id: crosstown-4, area: "Crosstown", n: 4, where: "Condo 103, on the second floor of a big condo block with a planted front yard, directly south of the Urban Legendz clothes shop." }
+  - { id: crosstown-5, area: "Crosstown", n: 5, where: "On the west side: drive north up NW 2nd Ave past Vargo's Gas and Hugo's Quick-Mart and turn onto the track on the left where a Spin On This van is parked. The lab is the lockup at the end, behind a yellow door." }
+  - { id: decor-1, area: "Decor District", where: "A garage in the car park west of the Slinger clothes shop, right beside the homeware and decor store. Lift the shutter and hold up the cook." }
   - { id: littlecuba-1, area: "Little Cuba", where: "The long building in the middle of the area, south of Salon Perez and Safia Restaurant, with a Spin On This van parked nearby. Snap Gun or break the door." }
   - { id: rockridge-1, area: "Rockridge", n: 1, where: "A garage next to the Xero Gas station east of Fleeca Field, darker than the ones around it. Get in from the alley on the west side." }
   - { id: rockridge-2, area: "Rockridge", n: 2, where: "A shuttered garage in a workshop yard in the northeast, on the La Perle border. A van is parked in front of it: get in, move it, then lift the shutter." }
@@ -32,6 +34,7 @@ facts:
   - { k: Strangers & Freaks, v: "8 strands (9 count)", status: Confirmed }
   - { k: Counting strands known, v: "8 of 8", status: Reported }
   - { k: Contact trophies, v: "7", status: Confirmed }
+  - { k: Kitty Litter labs, v: "20, all in Vice City", status: Reported }
   - { k: Kitty Litter labs for Spin On This, v: "15", status: Reported }
   - { k: Moses's car jobs, v: "6 cars, $18,610 base", status: Reported }
   - { k: Kenton's treasure sets, v: "7, 5 needed for 100%", status: Reported }
@@ -110,6 +113,8 @@ faq:
     a: "Head into the purple search area, find the building leaking pink gas and wreck the equipment inside with explosives or fire: a molotov, or a propane or gas canister you shoot. Tyrone pays at least $2,000 a lab through BuckMe. The labs aren't missable, and once 15 are gone he calls with his last job, Spin On This."
   - q: "How many Kitty Litter labs do you need for Spin On This in GTA 6?"
     a: "Fifteen. Once you've destroyed 15 labs, Tyrone calls with his last job, Spin On This, at a diner outside Grayson in Lummox County. Finishing it gets you his gold W-10 SMG and a better price from him for narcotics. The labs don't run out on you, so you can take them at your own pace."
+  - q: "How many Kitty Litter labs are there in GTA 6?"
+    a: "Twenty, all of them in Vice City: five in Crosstown, four in Rockridge, three in Balsero, two each in La Perle and Salton, and one each in the Decor District, Little Cuba, Tequesta and by the airport in Vice-Dale. You only need 15 to open Spin On This, so five can wait."
   - q: "What cars does Moses want in GTA 6?"
     a: "After Daily Driver, Moses asks for six vehicles, one at a time: a Declasse Yosemite 1500 ($1,850), a Karin Futo ($1,500), an Annis Hellion ($1,400), a BF Bandito ($3,350), a Declasse Vamos ($4,200) and a Western Nightblade ($6,310). Each pays more if it arrives in good condition, and the next request only comes once you've delivered the last one."
   - q: "How do you get Moses's Sultan in GTA 6?"
@@ -304,13 +309,13 @@ sources:
     note: "Read Nov 21, 2026 (via ?p=372506). Purple search areas, pink gas, explosives or fire, $2,000/$2,500 via BuckMe, not missable, cooks can point to another lab. Page says 14 labs but lists 13; we list the 13 and give no total. Balsero #2 keypad 1999. Trusted source."
   - label: "GamesRadar: GTA 6 Kitty Litter lab locations"
     url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-kitty-litter-labs/"
-    note: "Read Dec 3, 2026 (published Nov 30). Trusted. Says 20 labs ($2,000 each, 15 for Spin On This; Tyrone's gold W-10 at his home afterwards and top narcotics price). New labs used only where PC Gamer agrees: La Perle 2 (across from Zenon's Pawn Shop), Rockridge 2-4 (van-blocked garage on the La Perle border, apartment 5 west of Bump & Grind, condo south of the hospital), Salton 2 (west of Xero Gas, north Salton). Landmarks added to existing rows where both agree. Not added: its Crosstown 1-4 and 'Vice City' lab (can't be matched to PowerPyx's three Crosstown rows without guessing), Harnett Hardware / Randy's workshop / Slim Jim / pink bleach bottles details (one source)."
+    note: "Read Dec 3, 2026 (published Nov 30). Trusted. Says 20 labs ($2,000 each, 15 for Spin On This; Tyrone's gold W-10 at his home afterwards and top narcotics price). New labs used only where PC Gamer agrees: La Perle 2 (across from Zenon's Pawn Shop), Rockridge 2-4 (van-blocked garage on the La Perle border, apartment 5 west of Bump & Grind, condo south of the hospital), Salton 2 (west of Xero Gas, north Salton). Landmarks added to existing rows where both agree. Not added: its Crosstown 1-4 and 'Vice City' lab (can't be matched to PowerPyx's three Crosstown rows without guessing), Harnett Hardware / Randy's workshop / Slim Jim / pink bleach bottles details (one source). Dec 14: re-read (updated Dec 4) with Push Square's complete list: Crosstown now has five rows. Crosstown 1 (orange block west of Jack of Hearts, fire risk) and 3 (mural building garage) match PowerPyx's rows; 4 (condo 103 south of Urban Legendz) is GamesRadar's; 5 (NW 2nd Ave lockup behind Hugo's Quick-Mart) is in both. Decor District: PowerPyx said northwest corner, Push Square southeast; both GamesRadar and Push Square put it west of the Slinger store, so the corner is left out."
   - label: "PC Gamer: Kitty Litter lab locations"
     url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-kitty-litter-lab-locations/"
     note: "Read Dec 3, 2026 (published Nov 24). Trusted. Says 19 labs, $2,000 each, 15 for Spin On This, Tyrone's gold W-10 at his apartment, higher narcotics prices. Total disagrees with GamesRadar (20) and PowerPyx (14, lists 13), so no total is shown; per-lab $2,500 figures from PowerPyx are no longer shown since both say $2,000."
-  - label: "Push Square: Kitty Litter lab locations (WIP)"
+  - label: "Push Square: Kitty Litter lab locations"
     url: "https://www.pushsquare.com/guides/gta-6-kitty-litter-lab-locations"
-    note: "Read Dec 3, 2026 (modified Nov 23). 7 listed. Agrees on Rockridge apartment 5 west of Bump & Grind and the Rockridge block with a ground-floor door."
+    note: "Read Dec 3, 2026 (modified Nov 23, WIP, 7 listed). Re-read Dec 14 (modified Dec 12, complete, not WIP): 20 labs by area (Decor 1, La Perle 2, Rockridge 4, Crosstown 5, Little Cuba 1, Balsero 3, Salton 2, VCIA 1, Tequesta 1), which matches our 18 plus two Crosstown labs. With GamesRadar (20, updated Dec 4) and KeenGamer (20) the total of 20 is now shown; PC Gamer's 19 (Nov 24) and PowerPyx's 14 (Nov 18) are older counts. Not used: its $3,000 a lab (GamesRadar and PC Gamer say $2,000; page keeps 'at least $2,000'), NE 10th St / NE 4th Ave / Rialto Cswy street names for Crosstown (can't be tied to GamesRadar's rows one to one), the receipt that starts Spin On This (one source), Dook getting in touch."
   - label: "GTABase: Tyrone's W-10"
     url: "https://www.gtabase.com/gta-6/weapons/tyrones-w-10"
     note: "Read Dec 3, 2026. Name Tyrone's W-10 (Wortham), unique SMG variant, reward for Tyrone's jobs. Matches GamesRadar and PC Gamer."
@@ -785,7 +790,7 @@ Tyrone buys drugs, and his strand is about shutting down an operation called Kit
 {%- endfor %}
 </div>
 
-> **Note:** Spin On This opens after 15 labs, so this list is enough to get there. It isn't every lab in the city: Crosstown in particular holds more than the three placed here.
+> **Note:** These are all 20 labs, every one of them in Vice City. Spin On This opens after 15, so you can leave any five for later.
 
 <ol class="strand">
 <li><div class="strand-h">Spin On This <span class="chip plain">Chapter 3 on</span> <span class="flag">Jason</span></div><span class="strand-pay">$10,000</span><p>Opens once you've destroyed 15 labs. It starts at a diner outside Grayson in Lummox County, and it kicks off as soon as you get close, so put on body armour and carry a rifle before you drive up. Go to the motel east of the diner. While Tyrone keeps the clerk busy, take the stairs on the left to a green door with a guard; deal with him quietly and look at the wooden hatch in the floor inside. The key is on the clerk upstairs. Open the hatch, clear the lab below (some come at you, others shoot from the floor above), plant explosives on the two vats upstairs and hold off the second wave. Tyrone then opens a hatch by a pipe: drop in and chase the man in charge to the far end while the lab goes up. Outside he opens fire; bring him down, then walk back to Tyrone. Finishing it unlocks <b>Spin On This!</b> Afterwards Tyrone hands you his gold <a href="/guides/unique-weapons/#tyrones-w-10">Tyrone's W-10</a> SMG at his place, and he pays more for the drugs you bring him.</p></li>

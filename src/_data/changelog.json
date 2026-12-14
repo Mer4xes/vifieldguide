@@ -11,9 +11,16 @@
   "entries": [
     {
       "date": "2026-12-14",
+      "kind": "guide",
+      "title": "All 20 Kitty Litter labs on the tracker",
+      "text": "The lab tracker for Tyrone's jobs now lists every Kitty Litter lab in Vice City, with two more in Crosstown and clearer directions for the rest. You still only need 15 of them to open his last job.",
+      "url": "/guides/side-contacts/#kitty-litter-labs"
+    },
+    {
+      "date": "2026-12-14",
       "kind": "route",
-      "title": "Guide links on every goal in the 100% route",
-      "text": "Every checklist goal and trophy on the 100% route now has its own link to the full list, locations or trophy guide, right under the row. No more hunting for the right page.",
+      "title": "Guide links on every goal in the 100% route and checklist",
+      "text": "Every checklist goal and trophy on the 100% route now has its own link to the full list, locations or trophy guide, right under the row, and so does every item on the 100% checklist. No more hunting for the right page.",
       "url": "/guides/100-percent-route/"
     },
     {

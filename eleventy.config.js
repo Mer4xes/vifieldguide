@@ -144,6 +144,23 @@ export default function (eleventyConfig) {
       ids: c.ids.map((x) => x.id),
     })).sort((a, b) => a.n.localeCompare(b.n));
   });
+  // Guide link per 100% checklist item: the 100% route's `guide` for that pct: track,
+  // or the page's own `extra` map for items the route has no row for.
+  eleventyConfig.addFilter("pctGuides", (route, extra = {}) => {
+    const out = {};
+    const walk = (o) => {
+      if (Array.isArray(o)) return o.forEach(walk);
+      if (!o || typeof o !== "object") return;
+      if (typeof o.track === "string" && o.track.startsWith("pct:") && o.guide) {
+        const k = o.track.slice(4);
+        if (!out[k]) out[k] = { url: o.guide, label: "Full list and locations" };
+      }
+      Object.values(o).forEach(walk);
+    };
+    walk(route);
+    for (const [k, v] of Object.entries(extra || {})) if (!out[k]) out[k] = v;
+    return out;
+  });
   eleventyConfig.addFilter("routeChallenge", (challenges, key) => {
     const [cat, id] = String(key).split(":");
     const c = ((challenges && challenges.categories) || []).find((x) => x.id === cat);
