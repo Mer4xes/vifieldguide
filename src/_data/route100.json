@@ -1110,6 +1110,40 @@
        "t": "**The home console works again.** Start the games now if you missed them."
       },
       {
+       "k": "vc-walk",
+       "tag": "collect",
+       "t": "**Bayside, Crosstown, La Perle and Stockyard on foot.** Straight after Welcome to Vice City the cards, magazines and styles around the apartment make one walking loop; the list below is in the order to take them, with the La Perle mixtape flyers on the way. The Jack of Hearts club is still closed at this point, so its flyer and High Rollerz wait.",
+       "near": [
+        "collectible-cards:hearts-30",
+        "collectible-cards:wrath-16",
+        "collectible-cards:manatees-13",
+        "collectible-cards:nine-25",
+        "collectible-cards:penetrators-7",
+        "collectible-cards:narcos-3",
+        "collectible-cards:panic-19",
+        "collectible-cards:wrath-2",
+        "discovered-styles:rose-high-twin-buns",
+        "collectible-cards:manatees-4",
+        "collectible-cards:rightwing-23",
+        "collectible-cards:futbol-29",
+        "collectible-cards:delights-13",
+        "collectible-cards:wrath-21",
+        "collectible-cards:ed-7",
+        "collectible-cards:penetrators-16",
+        "collectible-cards:hearts-7",
+        "collectible-cards:flamingos-20",
+        "collectible-cards:nine-16",
+        "collectible-cards:ratface-25",
+        "collectible-cards:delights-12",
+        "magazines-books-comics:ratface-1",
+        "discovered-styles:tiger-eyes",
+        "magazines-books-comics:lights-camera-stockyard",
+        "collectible-cards:ratface-11",
+        "collectible-cards:rightwing-13",
+        "collectible-cards:narcos-8"
+       ]
+      },
+      {
        "k": "kenton-back",
        "tag": "collect",
        "t": "**Kenton is back.** Carry on diving. With three sets done and the check-in at his shop behind you, he calls Jason with his last job, which opens the seventh treasure set. [Kenton's jobs](/guides/side-contacts/#kenton-jobs)."
