@@ -11,6 +11,13 @@
   "entries": [
     {
       "date": "2026-12-14",
+      "kind": "collectibles",
+      "title": "Animal log checklist: all 255 animals",
+      "text": "Every animal in the Progress › Animals log now has its own box to tick, group by group, with where to look. A bar counts you toward the 100 the 100% checklist wants.",
+      "url": "/guides/animal-log/"
+    },
+    {
+      "date": "2026-12-14",
       "kind": "guide",
       "title": "All 20 Kitty Litter labs on the tracker",
       "text": "The lab tracker for Tyrone's jobs now lists every Kitty Litter lab in Vice City, with two more in Crosstown and clearer directions for the rest. You still only need 15 of them to open his last job.",

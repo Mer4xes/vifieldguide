@@ -1,13 +1,22 @@
 [
   {
+    "date": "2026-12-14",
+    "tag": "Checklist",
+    "title": "All 255 animals, with where to look",
+    "text": "Tick off every animal in the log, group by group, toward the 100 you need.",
+    "url": "/guides/animal-log/",
+    "img": "/assets/img/full/wl-gator.webp",
+    "pos": "50% 50%",
+    "cta": "Open the checklist"
+  },
+  {
     "date": "2026-12-12",
     "tag": "Guide",
     "title": "Golf, mini golf and video games",
     "text": "All five courses with prices and par, the golf controls, and where to play every in-game video game.",
     "url": "/guides/golf-and-video-games/",
     "img": "/assets/img/full/act-minigolf.webp",
-    "pos": "50% 50%",
-    "cta": "Read the guide"
+    "pos": "50% 50%"
   },
   {
     "date": "2026-12-09",

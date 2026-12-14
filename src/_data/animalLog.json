@@ -1,0 +1,1365 @@
+{
+ "updated": "2026-12-14",
+ "total": 255,
+ "need": 100,
+ "groups": [
+  {
+   "id": "hunting",
+   "n": "Hunting",
+   "count": 61,
+   "lede": "Animals you can hunt for Bret and sell. Studying them is enough for the log; you never have to kill anything.",
+   "items": [
+    {
+     "id": "albino-american-alligator",
+     "n": "Albino American Alligator",
+     "tag": "rare",
+     "w": "Wetlands; it has turned up by the Hamlet fishing spot."
+    },
+    {
+     "id": "american-alligator",
+     "n": "American Alligator",
+     "w": "The Grassrivers swamps."
+    },
+    {
+     "id": "albino-spectacled-caiman",
+     "n": "Albino Spectacled Caiman",
+     "tag": "rare",
+     "w": "Wetland."
+    },
+    {
+     "id": "american-black-bear",
+     "n": "American Black Bear",
+     "w": "The woods around Mount Kalaga."
+    },
+    {
+     "id": "american-crocodile",
+     "n": "American Crocodile",
+     "w": "Tropical coast, in salt water."
+    },
+    {
+     "id": "american-red-fox",
+     "n": "American Red Fox",
+     "w": "Forest, wetland."
+    },
+    {
+     "id": "black-fox",
+     "n": "Black Fox",
+     "tag": "rare",
+     "w": "Forest."
+    },
+    {
+     "id": "blue-axanthic-iguana",
+     "n": "Blue Axanthic Iguana",
+     "tag": "rare",
+     "w": "Coast, city."
+    },
+    {
+     "id": "box-turtle",
+     "n": "Box Turtle",
+     "w": "Wetland."
+    },
+    {
+     "id": "canada-goose",
+     "n": "Canada Goose",
+     "w": "City, wetland."
+    },
+    {
+     "id": "cane-toad",
+     "n": "Cane Toad",
+     "w": "Coast, wetland."
+    },
+    {
+     "id": "corn-snake",
+     "n": "Corn Snake",
+     "w": "Coast, forest, wetland."
+    },
+    {
+     "id": "eastern-coral-snake",
+     "n": "Eastern Coral Snake",
+     "w": "Coast, forest."
+    },
+    {
+     "id": "eastern-cottontail-rabbit",
+     "n": "Eastern Cottontail Rabbit",
+     "w": "Forest, wetland."
+    },
+    {
+     "id": "eastern-diamondback-rattlesnake",
+     "n": "Eastern Diamondback Rattlesnake",
+     "w": "Grassrivers, west of the LTF Airfield."
+    },
+    {
+     "id": "eastern-gray-squirrel",
+     "n": "Eastern Gray Squirrel",
+     "w": "Forest, wetland, coast, city."
+    },
+    {
+     "id": "eastern-spotted-skunk",
+     "n": "Eastern Spotted Skunk",
+     "w": "Forest, wetland, coast, city."
+    },
+    {
+     "id": "gloriana-opossum",
+     "n": "Gloriana Opossum",
+     "w": "City."
+    },
+    {
+     "id": "golden-fox",
+     "n": "Golden Fox",
+     "tag": "rare",
+     "w": "Forest, wetland."
+    },
+    {
+     "id": "gray-fox",
+     "n": "Gray Fox",
+     "w": "Forest, wetland."
+    },
+    {
+     "id": "green-iguana",
+     "n": "Green Iguana",
+     "w": "City."
+    },
+    {
+     "id": "gulf-coast-box-turtle",
+     "n": "Gulf Coast Box Turtle",
+     "tag": "rare",
+     "w": "Wetland."
+    },
+    {
+     "id": "leonida-black-bobcat",
+     "n": "Leonida Black Bobcat",
+     "tag": "rare",
+     "w": "Forest, wetland."
+    },
+    {
+     "id": "leonida-bobcat",
+     "n": "Leonida Bobcat",
+     "w": "Forest, wetland."
+    },
+    {
+     "id": "leonida-black-panther",
+     "n": "Leonida Black Panther",
+     "tag": "rare",
+     "w": "Forest."
+    },
+    {
+     "id": "leonida-cottonmouth",
+     "n": "Leonida Cottonmouth",
+     "w": "Coast, wetland."
+    },
+    {
+     "id": "leonida-kingsnake",
+     "n": "Leonida Kingsnake",
+     "w": "Forest, grassland."
+    },
+    {
+     "id": "leonida-panther",
+     "n": "Leonida Panther",
+     "w": "Forest and wetland, often near deer."
+    },
+    {
+     "id": "leonida-wild-turkey",
+     "n": "Leonida Wild Turkey",
+     "w": "Forest, wetland."
+    },
+    {
+     "id": "leonida-wild-white-tom",
+     "n": "Leonida Wild White Tom",
+     "tag": "rare",
+     "w": "Forest, wetland."
+    },
+    {
+     "id": "marsh-rabbit",
+     "n": "Marsh Rabbit",
+     "w": "Coast."
+    },
+    {
+     "id": "mosaic-mottled-duck",
+     "n": "Mosaic Mottled Duck",
+     "tag": "rare",
+     "w": "Wetland."
+    },
+    {
+     "id": "mottled-duck",
+     "n": "Mottled Duck",
+     "w": "Wetland."
+    },
+    {
+     "id": "nile-monitor",
+     "n": "Nile Monitor",
+     "w": "Wetland."
+    },
+    {
+     "id": "nine-banded-armadillo",
+     "n": "Nine-Banded Armadillo",
+     "w": "Forest."
+    },
+    {
+     "id": "north-american-river-otter",
+     "n": "North American River Otter",
+     "w": "Wetland."
+    },
+    {
+     "id": "northern-albino-raccoon",
+     "n": "Northern Albino Raccoon",
+     "tag": "rare",
+     "w": "Forest, wetland and towns, at night."
+    },
+    {
+     "id": "northern-black-coyote",
+     "n": "Northern Black Coyote",
+     "tag": "rare",
+     "w": "Forest, wetland."
+    },
+    {
+     "id": "northern-coyote",
+     "n": "Northern Coyote",
+     "w": "Forest, wetland."
+    },
+    {
+     "id": "northern-raccoon",
+     "n": "Northern Raccoon",
+     "w": "Vice City back streets and bins after dark."
+    },
+    {
+     "id": "northern-silver-coyote",
+     "n": "Northern Silver Coyote",
+     "tag": "rare",
+     "w": "Forest, wetland."
+    },
+    {
+     "id": "nutria",
+     "n": "Nutria",
+     "w": "Wetland."
+    },
+    {
+     "id": "piebald-whitetail-buck",
+     "n": "Piebald Whitetail Buck",
+     "tag": "rare",
+     "w": "Forest, wetland."
+    },
+    {
+     "id": "round-tailed-muskrat",
+     "n": "Round-Tailed Muskrat",
+     "w": "Wetland."
+    },
+    {
+     "id": "snapping-turtle",
+     "n": "Snapping Turtle",
+     "w": "Wetland."
+    },
+    {
+     "id": "softshell-turtle",
+     "n": "Softshell Turtle",
+     "w": "Wetland."
+    },
+    {
+     "id": "soot-spotted-cottontail-rabbit",
+     "n": "Soot-Spotted Cottontail Rabbit",
+     "tag": "rare",
+     "w": "Forest, wetland."
+    },
+    {
+     "id": "spectacled-caiman",
+     "n": "Spectacled Caiman",
+     "w": "Wetland."
+    },
+    {
+     "id": "spotted-wild-boar",
+     "n": "Spotted Wild Boar",
+     "tag": "rare",
+     "w": "Forest, wetland."
+    },
+    {
+     "id": "super-red-iguana",
+     "n": "Super Red Iguana",
+     "tag": "rare",
+     "w": "Wetland."
+    },
+    {
+     "id": "white-river-otter",
+     "n": "White River Otter",
+     "tag": "rare",
+     "w": "Wetland."
+    },
+    {
+     "id": "whitetail-deer",
+     "n": "Whitetail Deer",
+     "w": "Wetland."
+    },
+    {
+     "id": "wild-boar",
+     "n": "Wild Boar",
+     "w": "Forest, wetland."
+    },
+    {
+     "id": "unique-swamp-alligator",
+     "n": "Unique Swamp Alligator",
+     "tag": "unique",
+     "w": "Only appears after Bret's clue, and not in the rain. [Where to find it](/guides/fishing-and-hunting/#unique-animals)."
+    },
+    {
+     "id": "unique-black-bear",
+     "n": "Unique Black Bear",
+     "tag": "unique",
+     "w": "Only appears after Bret's clue, and not in the rain. [Where to find it](/guides/fishing-and-hunting/#unique-animals)."
+    },
+    {
+     "id": "unique-wild-boar",
+     "n": "Unique Wild Boar",
+     "tag": "unique",
+     "w": "Only appears after Bret's clue, and not in the rain. [Where to find it](/guides/fishing-and-hunting/#unique-animals)."
+    },
+    {
+     "id": "unique-coyote",
+     "n": "Unique Coyote",
+     "tag": "unique",
+     "w": "Only appears after Bret's clue, and not in the rain. [Where to find it](/guides/fishing-and-hunting/#unique-animals)."
+    },
+    {
+     "id": "unique-crocodile",
+     "n": "Unique Crocodile",
+     "tag": "unique",
+     "w": "Only appears after Bret's clue, and not in the rain. [Where to find it](/guides/fishing-and-hunting/#unique-animals)."
+    },
+    {
+     "id": "unique-buck",
+     "n": "Unique Buck",
+     "tag": "unique",
+     "w": "Only appears after Bret's clue, and not in the rain. [Where to find it](/guides/fishing-and-hunting/#unique-animals)."
+    },
+    {
+     "id": "unique-white-fox",
+     "n": "Unique White Fox",
+     "tag": "unique",
+     "w": "Only appears after Bret's clue, and not in the rain. [Where to find it](/guides/fishing-and-hunting/#unique-animals)."
+    },
+    {
+     "id": "unique-panther",
+     "n": "Unique Panther",
+     "tag": "unique",
+     "w": "Only appears after Bret's clue, and not in the rain. [Where to find it](/guides/fishing-and-hunting/#unique-animals)."
+    }
+   ]
+  },
+  {
+   "id": "fishing",
+   "n": "Fishing",
+   "count": 35,
+   "lede": "Every species of fish. A catch logs it, and the [fishing guide](/guides/fishing-and-hunting/) has rods, lures and controls.",
+   "items": [
+    {
+     "id": "american-eel",
+     "n": "American Eel",
+     "w": "Freshwater lake."
+    },
+    {
+     "id": "atlantic-spadefish",
+     "n": "Atlantic Spadefish",
+     "w": "Salt water, straits."
+    },
+    {
+     "id": "atlantic-spanish-mackerel",
+     "n": "Atlantic Spanish Mackerel",
+     "w": "Salt water, straits."
+    },
+    {
+     "id": "atlantic-tarpon",
+     "n": "Atlantic Tarpon",
+     "w": "Salt water, gulf."
+    },
+    {
+     "id": "atlantic-thread-herring",
+     "n": "Atlantic Thread Herring",
+     "w": "Salt water, Atlantic."
+    },
+    {
+     "id": "black-drum",
+     "n": "Black Drum",
+     "w": "Salt water, bay."
+    },
+    {
+     "id": "black-grouper",
+     "n": "Black Grouper",
+     "w": "Salt water, bay."
+    },
+    {
+     "id": "bluegill",
+     "n": "Bluegill",
+     "w": "Freshwater river."
+    },
+    {
+     "id": "bluestriped-grunt",
+     "n": "Bluestriped Grunt",
+     "w": "Salt water, straits."
+    },
+    {
+     "id": "candy-fish",
+     "n": "Candy Fish",
+     "w": "Freshwater lake."
+    },
+    {
+     "id": "channel-catfish",
+     "n": "Channel Catfish",
+     "w": "Freshwater swamp."
+    },
+    {
+     "id": "cobia",
+     "n": "Cobia",
+     "w": "Salt water, Atlantic."
+    },
+    {
+     "id": "common-snook",
+     "n": "Common Snook",
+     "w": "Salt water, bay."
+    },
+    {
+     "id": "great-barracuda",
+     "n": "Great Barracuda",
+     "w": "Salt water, straits."
+    },
+    {
+     "id": "greater-amberjack",
+     "n": "Greater Amberjack",
+     "w": "Salt water, Atlantic."
+    },
+    {
+     "id": "green-moray-eel",
+     "n": "Green Moray Eel",
+     "w": "Salt water, bay."
+    },
+    {
+     "id": "hogfish",
+     "n": "Hogfish",
+     "w": "Salt water, straits."
+    },
+    {
+     "id": "lake-chubsucker",
+     "n": "Lake Chubsucker",
+     "w": "Freshwater lake."
+    },
+    {
+     "id": "largemouth-bass",
+     "n": "Largemouth Bass",
+     "w": "Freshwater swamp."
+    },
+    {
+     "id": "leonida-gar",
+     "n": "Leonida Gar",
+     "w": "Freshwater swamp."
+    },
+    {
+     "id": "littlehead-porgy",
+     "n": "Littlehead Porgy",
+     "w": "Salt water, gulf."
+    },
+    {
+     "id": "mahi-mahi",
+     "n": "Mahi-Mahi",
+     "w": "Salt water, straits."
+    },
+    {
+     "id": "northern-red-snapper",
+     "n": "Northern Red Snapper",
+     "w": "Salt water, bay."
+    },
+    {
+     "id": "permit",
+     "n": "Permit",
+     "w": "Salt water, straits."
+    },
+    {
+     "id": "red-lionfish",
+     "n": "Red Lionfish",
+     "w": "Salt water, gulf."
+    },
+    {
+     "id": "redbreast-sunfish",
+     "n": "Redbreast Sunfish",
+     "w": "Freshwater river."
+    },
+    {
+     "id": "redfin-pickerel",
+     "n": "Redfin Pickerel",
+     "w": "Freshwater swamp."
+    },
+    {
+     "id": "rock-sea-bass",
+     "n": "Rock Sea Bass",
+     "w": "Salt water, bay."
+    },
+    {
+     "id": "salt-fish",
+     "n": "Salt Fish",
+     "w": "Freshwater lake."
+    },
+    {
+     "id": "spotted-moray-eel",
+     "n": "Spotted Moray Eel",
+     "w": "Salt water, Atlantic."
+    },
+    {
+     "id": "stoplight-parrotfish",
+     "n": "Stoplight Parrotfish",
+     "w": "Salt water, straits."
+    },
+    {
+     "id": "striped-bass",
+     "n": "Striped Bass",
+     "w": "Salt water, bay."
+    },
+    {
+     "id": "tiger-grouper",
+     "n": "Tiger Grouper",
+     "w": "Salt water, bay."
+    },
+    {
+     "id": "yellowfin-tuna",
+     "n": "Yellowfin Tuna",
+     "w": "Salt water, gulf."
+    },
+    {
+     "id": "yellowtail-snapper",
+     "n": "Yellowtail Snapper",
+     "w": "Salt water, straits."
+    }
+   ]
+  },
+  {
+   "id": "mammals",
+   "n": "Mammals",
+   "count": 18,
+   "lede": "Farm animals, zoo animals, bats, rodents and the big sea mammals.",
+   "items": [
+    {
+     "id": "alpine-goat",
+     "n": "Alpine Goat",
+     "w": "Farmland."
+    },
+    {
+     "id": "american-quarter-horse",
+     "n": "American Quarter Horse",
+     "w": "Farmland."
+    },
+    {
+     "id": "bengal-tiger",
+     "n": "Bengal Tiger",
+     "w": "The Wildland Zoo on Waxman Island."
+    },
+    {
+     "id": "big-brown-bat",
+     "n": "Big Brown Bat",
+     "w": "Wetland, forest, coast, city."
+    },
+    {
+     "id": "bottlenose-dolphin",
+     "n": "Bottlenose Dolphin",
+     "w": "The tank at the Vice City Oceanarium, or out at sea."
+    },
+    {
+     "id": "brown-rat",
+     "n": "Brown Rat",
+     "w": "City."
+    },
+    {
+     "id": "chimpanzee",
+     "n": "Chimpanzee",
+     "w": "The Wildland Zoo on Waxman Island."
+    },
+    {
+     "id": "gulf-coast-sheep",
+     "n": "Gulf Coast Sheep",
+     "w": "Farmland."
+    },
+    {
+     "id": "holstein-cattle",
+     "n": "Holstein Cattle",
+     "w": "Farmland."
+    },
+    {
+     "id": "house-mouse",
+     "n": "House Mouse",
+     "w": "City."
+    },
+    {
+     "id": "humpback-whale",
+     "n": "Humpback Whale",
+     "w": "Open sea."
+    },
+    {
+     "id": "leonida-manatee",
+     "n": "Leonida Manatee",
+     "w": "Shallow coastal water."
+    },
+    {
+     "id": "orca",
+     "n": "Orca",
+     "w": "The tank at the Vice City Oceanarium."
+    },
+    {
+     "id": "american-yorkshire-pig",
+     "n": "American Yorkshire Pig",
+     "w": "Farmland."
+    },
+    {
+     "id": "rhesus-macaque",
+     "n": "Rhesus Macaque",
+     "w": "In captivity: the zoo."
+    },
+    {
+     "id": "short-beaked-common-dolphin",
+     "n": "Short-Beaked Common Dolphin",
+     "w": "Coast, open sea."
+    },
+    {
+     "id": "sperm-whale",
+     "n": "Sperm Whale",
+     "w": "Open sea."
+    },
+    {
+     "id": "white-headed-capuchin",
+     "n": "White-Headed Capuchin",
+     "w": "The Wildland Zoo on Waxman Island."
+    }
+   ]
+  },
+  {
+   "id": "cats-dogs",
+   "n": "Cats & Dogs",
+   "count": 34,
+   "lede": "Pets in yards, on porches and walking the streets. Study them, then you can pet the friendly ones.",
+   "items": [
+    {
+     "id": "american-shorthair",
+     "n": "American Shorthair",
+     "w": "Homes, porches and residential streets. The breeds you see rotate, so keep checking."
+    },
+    {
+     "id": "balinese",
+     "n": "Balinese",
+     "w": "Homes, porches and residential streets. The breeds you see rotate, so keep checking."
+    },
+    {
+     "id": "bengal",
+     "n": "Bengal",
+     "w": "Homes, porches and residential streets. The breeds you see rotate, so keep checking."
+    },
+    {
+     "id": "blotched-tabby",
+     "n": "Blotched Tabby",
+     "w": "Homes, porches and residential streets. The breeds you see rotate, so keep checking."
+    },
+    {
+     "id": "bombay",
+     "n": "Bombay",
+     "w": "Homes, porches and residential streets. The breeds you see rotate, so keep checking."
+    },
+    {
+     "id": "bullworth-longhair",
+     "n": "Bullworth Longhair",
+     "w": "Homes, porches and residential streets. The breeds you see rotate, so keep checking."
+    },
+    {
+     "id": "calico",
+     "n": "Calico",
+     "w": "Homes, porches and residential streets. The breeds you see rotate, so keep checking."
+    },
+    {
+     "id": "chocolate-longhair",
+     "n": "Chocolate Longhair",
+     "w": "Homes, porches and residential streets. The breeds you see rotate, so keep checking."
+    },
+    {
+     "id": "cream-longhair",
+     "n": "Cream Longhair",
+     "w": "Homes, porches and residential streets. The breeds you see rotate, so keep checking."
+    },
+    {
+     "id": "ginger-longhair",
+     "n": "Ginger Longhair",
+     "w": "Homes, porches and residential streets. The breeds you see rotate, so keep checking."
+    },
+    {
+     "id": "ginger-tabby",
+     "n": "Ginger Tabby",
+     "w": "Homes, porches and residential streets. The breeds you see rotate, so keep checking."
+    },
+    {
+     "id": "mackerel-tabby",
+     "n": "Mackerel Tabby",
+     "w": "Homes, porches and residential streets. The breeds you see rotate, so keep checking."
+    },
+    {
+     "id": "persian",
+     "n": "Persian",
+     "w": "Homes, porches and residential streets. The breeds you see rotate, so keep checking."
+    },
+    {
+     "id": "ragdoll",
+     "n": "Ragdoll",
+     "w": "Homes, porches and residential streets. The breeds you see rotate, so keep checking."
+    },
+    {
+     "id": "red-tabby",
+     "n": "Red Tabby",
+     "w": "Homes, porches and residential streets. The breeds you see rotate, so keep checking."
+    },
+    {
+     "id": "russian-blue",
+     "n": "Russian Blue",
+     "w": "Homes, porches and residential streets. The breeds you see rotate, so keep checking."
+    },
+    {
+     "id": "striped-tabby",
+     "n": "Striped Tabby",
+     "w": "Homes, porches and residential streets. The breeds you see rotate, so keep checking."
+    },
+    {
+     "id": "american-pit-bull-terrier",
+     "n": "American Pit Bull Terrier",
+     "w": "Yards and residential streets in every town."
+    },
+    {
+     "id": "american-foxhound",
+     "n": "American Foxhound",
+     "w": "Yards and residential streets in every town."
+    },
+    {
+     "id": "australian-shepherd",
+     "n": "Australian Shepherd",
+     "w": "Yards and residential streets in every town."
+    },
+    {
+     "id": "belgian-malinois",
+     "n": "Belgian Malinois",
+     "w": "Yards and residential streets in every town."
+    },
+    {
+     "id": "border-collie",
+     "n": "Border Collie",
+     "w": "Yards and residential streets in every town."
+    },
+    {
+     "id": "boxer",
+     "n": "Boxer",
+     "w": "Yards and residential streets in every town."
+    },
+    {
+     "id": "catahoula-cur",
+     "n": "Catahoula Cur",
+     "w": "Yards and residential streets in every town."
+    },
+    {
+     "id": "chihuahua",
+     "n": "Chihuahua",
+     "w": "Yards and residential streets in every town."
+    },
+    {
+     "id": "doberman-pinscher",
+     "n": "Doberman Pinscher",
+     "w": "Yards and residential streets in every town."
+    },
+    {
+     "id": "french-bulldog",
+     "n": "French Bulldog",
+     "w": "Yards and residential streets in every town."
+    },
+    {
+     "id": "german-shepherd",
+     "n": "German Shepherd",
+     "w": "Yards and residential streets in every town."
+    },
+    {
+     "id": "gloriana-dog",
+     "n": "Gloriana Dog",
+     "w": "Yards and residential streets in every town."
+    },
+    {
+     "id": "labrador-retriever",
+     "n": "Labrador Retriever",
+     "w": "Yards and residential streets in every town."
+    },
+    {
+     "id": "maltese-dog",
+     "n": "Maltese Dog",
+     "w": "Yards and residential streets in every town."
+    },
+    {
+     "id": "rottweiler",
+     "n": "Rottweiler",
+     "w": "Yards and residential streets in every town."
+    },
+    {
+     "id": "standard-poodle",
+     "n": "Standard Poodle",
+     "w": "Yards and residential streets in every town."
+    },
+    {
+     "id": "yorkshire-terrier",
+     "n": "Yorkshire Terrier",
+     "w": "Yards and residential streets in every town."
+    }
+   ]
+  },
+  {
+   "id": "reptiles",
+   "n": "Reptiles & Amphibians",
+   "count": 6,
+   "lede": "Frogs, toads and turtles that aren't on the hunting list.",
+   "items": [
+    {
+     "id": "american-bullfrog",
+     "n": "American Bullfrog",
+     "w": "Wetland, fresh water."
+    },
+    {
+     "id": "gopher-tortoise",
+     "n": "Gopher Tortoise",
+     "w": "Coast, grassland."
+    },
+    {
+     "id": "green-tree-frog",
+     "n": "Green Tree Frog",
+     "w": "Wetland."
+    },
+    {
+     "id": "green-sea-turtle",
+     "n": "Green Sea Turtle",
+     "w": "Coast, open sea, around reefs."
+    },
+    {
+     "id": "southern-leopard-frog",
+     "n": "Southern Leopard Frog",
+     "w": "Wetland."
+    },
+    {
+     "id": "southern-toad",
+     "n": "Southern Toad",
+     "w": "Wetland."
+    }
+   ]
+  },
+  {
+   "id": "birds",
+   "n": "Birds",
+   "count": 60,
+   "lede": "Use binoculars for birds in flight or up high: study works at long range.",
+   "items": [
+    {
+     "id": "american-anhinga",
+     "n": "American Anhinga",
+     "w": "Wetland."
+    },
+    {
+     "id": "american-barn-owl",
+     "n": "American Barn Owl",
+     "w": "Wetland, forest, coast, city."
+    },
+    {
+     "id": "american-crow",
+     "n": "American Crow",
+     "w": "Forest, city."
+    },
+    {
+     "id": "american-flamingo",
+     "n": "American Flamingo",
+     "w": "Wetland."
+    },
+    {
+     "id": "american-goldfinch",
+     "n": "American Goldfinch",
+     "w": "Forest."
+    },
+    {
+     "id": "american-pekin-duck",
+     "n": "American Pekin Duck",
+     "w": "Farmland."
+    },
+    {
+     "id": "american-robin",
+     "n": "American Robin",
+     "w": "City, grassland."
+    },
+    {
+     "id": "american-white-ibis",
+     "n": "American White Ibis",
+     "w": "Wetland, coast, fresh water."
+    },
+    {
+     "id": "american-white-pelican",
+     "n": "American White Pelican",
+     "w": "Wetland, coast, fresh water."
+    },
+    {
+     "id": "bald-eagle",
+     "n": "Bald Eagle",
+     "w": "Wetland, forest, coast, city."
+    },
+    {
+     "id": "black-capped-chickadee",
+     "n": "Black-Capped Chickadee",
+     "w": "Mountains."
+    },
+    {
+     "id": "black-vulture",
+     "n": "Black Vulture",
+     "w": "Wetland, forest, coast, city."
+    },
+    {
+     "id": "blue-jay",
+     "n": "Blue Jay",
+     "w": "Forest, city."
+    },
+    {
+     "id": "blue-and-yellow-macaw",
+     "n": "Blue-and-Yellow Macaw",
+     "w": "Captivity, city."
+    },
+    {
+     "id": "caspian-tern",
+     "n": "Caspian Tern",
+     "w": "Coast."
+    },
+    {
+     "id": "common-loon",
+     "n": "Common Loon",
+     "w": "Wetland, fresh water."
+    },
+    {
+     "id": "crested-caracara",
+     "n": "Crested Caracara",
+     "w": "Forest, mountains."
+    },
+    {
+     "id": "cubalaya-chicken",
+     "n": "Cubalaya Chicken",
+     "w": "City."
+    },
+    {
+     "id": "double-crested-cormorant",
+     "n": "Double-Crested Cormorant",
+     "w": "Wetland, coast, fresh water."
+    },
+    {
+     "id": "eastern-brown-pelican",
+     "n": "Eastern Brown Pelican",
+     "w": "Coast, city."
+    },
+    {
+     "id": "eastern-great-horned-owl",
+     "n": "Eastern Great Horned Owl",
+     "w": "Wetland, forest, coast, city."
+    },
+    {
+     "id": "glossy-ibis",
+     "n": "Glossy Ibis",
+     "w": "Wetland, coast."
+    },
+    {
+     "id": "golden-eagle",
+     "n": "Golden Eagle",
+     "w": "In the sky over Mount Kalaga."
+    },
+    {
+     "id": "great-blue-heron",
+     "n": "Great Blue Heron",
+     "w": "Wetland, coast, fresh water."
+    },
+    {
+     "id": "great-egret",
+     "n": "Great Egret",
+     "w": "Wetland, coast."
+    },
+    {
+     "id": "herring-gull",
+     "n": "Herring Gull",
+     "w": "City."
+    },
+    {
+     "id": "house-finch",
+     "n": "House Finch",
+     "w": "Forest, city."
+    },
+    {
+     "id": "house-sparrow",
+     "n": "House Sparrow",
+     "w": "City."
+    },
+    {
+     "id": "indian-peacock",
+     "n": "Indian Peacock",
+     "w": "City."
+    },
+    {
+     "id": "killdeer",
+     "n": "Killdeer",
+     "w": "Coast."
+    },
+    {
+     "id": "laughing-gull",
+     "n": "Laughing Gull",
+     "w": "Coast, city."
+    },
+    {
+     "id": "leghorn-chicken",
+     "n": "Leghorn Chicken",
+     "w": "Farmland."
+    },
+    {
+     "id": "magnificent-frigatebird",
+     "n": "Magnificent Frigatebird",
+     "w": "Coast."
+    },
+    {
+     "id": "monk-parakeet",
+     "n": "Monk Parakeet",
+     "w": "City."
+    },
+    {
+     "id": "new-world-oriole",
+     "n": "New World Oriole",
+     "w": "Forest, city."
+    },
+    {
+     "id": "northern-cardinal",
+     "n": "Northern Cardinal",
+     "w": "Forest, city."
+    },
+    {
+     "id": "northern-gannet",
+     "n": "Northern Gannet",
+     "w": "Open sea."
+    },
+    {
+     "id": "northern-mockingbird",
+     "n": "Northern Mockingbird",
+     "w": "Forest."
+    },
+    {
+     "id": "orchard-oriole",
+     "n": "Orchard Oriole",
+     "w": "Mountains."
+    },
+    {
+     "id": "peregrine-falcon",
+     "n": "Peregrine Falcon",
+     "w": "City."
+    },
+    {
+     "id": "purple-gallinule",
+     "n": "Purple Gallinule",
+     "w": "Wetland."
+    },
+    {
+     "id": "red-bellied-woodpecker",
+     "n": "Red-Bellied Woodpecker",
+     "w": "Forest."
+    },
+    {
+     "id": "red-cockaded-woodpecker",
+     "n": "Red-Cockaded Woodpecker",
+     "w": "Forest."
+    },
+    {
+     "id": "red-crowned-parrot",
+     "n": "Red-Crowned Parrot",
+     "w": "Captivity."
+    },
+    {
+     "id": "red-shouldered-hawk",
+     "n": "Red-Shouldered Hawk",
+     "w": "Wetland, forest."
+    },
+    {
+     "id": "red-tailed-hawk",
+     "n": "Red-Tailed Hawk",
+     "w": "Forest."
+    },
+    {
+     "id": "rock-pigeon",
+     "n": "Rock Pigeon",
+     "w": "City."
+    },
+    {
+     "id": "roseate-spoonbill",
+     "n": "Roseate Spoonbill",
+     "w": "Wetland."
+    },
+    {
+     "id": "sanderling",
+     "n": "Sanderling",
+     "w": "Coast."
+    },
+    {
+     "id": "scarlet-macaw",
+     "n": "Scarlet Macaw",
+     "w": "Captivity."
+    },
+    {
+     "id": "scrub-jay",
+     "n": "Scrub Jay",
+     "w": "Wetland, coast."
+    },
+    {
+     "id": "spot-breasted-oriole",
+     "n": "Spot-Breasted Oriole",
+     "w": "City."
+    },
+    {
+     "id": "spotted-sandpiper",
+     "n": "Spotted Sandpiper",
+     "w": "Coast."
+    },
+    {
+     "id": "tricolored-heron",
+     "n": "Tricolored Heron",
+     "w": "Wetland."
+    },
+    {
+     "id": "trumpeter-swan",
+     "n": "Trumpeter Swan",
+     "w": "Fresh water."
+    },
+    {
+     "id": "turkey-vulture",
+     "n": "Turkey Vulture",
+     "w": "Wetland, forest, coast, city."
+    },
+    {
+     "id": "western-osprey",
+     "n": "Western Osprey",
+     "w": "Open sea."
+    },
+    {
+     "id": "whooping-crane",
+     "n": "Whooping Crane",
+     "w": "Wetland, coast."
+    },
+    {
+     "id": "wood-stork",
+     "n": "Wood Stork",
+     "w": "Wetland, coast."
+    },
+    {
+     "id": "yellow-crested-cockatoo",
+     "n": "Yellow-Crested Cockatoo",
+     "w": "Captivity."
+    }
+   ]
+  },
+  {
+   "id": "aquatic",
+   "n": "Aquatic",
+   "count": 18,
+   "lede": "Sea life you study while swimming or diving, from crabs and rays to sharks.",
+   "items": [
+    {
+     "id": "atlantic-bluefin-tuna",
+     "n": "Atlantic Bluefin Tuna",
+     "w": "Open sea."
+    },
+    {
+     "id": "atlantic-goliath-grouper",
+     "n": "Atlantic Goliath Grouper",
+     "w": "Coast, open sea."
+    },
+    {
+     "id": "atlantic-sailfish",
+     "n": "Atlantic Sailfish",
+     "w": "Open sea."
+    },
+    {
+     "id": "atlantic-stingray",
+     "n": "Atlantic Stingray",
+     "w": "Coast, open sea."
+    },
+    {
+     "id": "blacktip-shark",
+     "n": "Blacktip Shark",
+     "w": "Open sea."
+    },
+    {
+     "id": "blue-land-crab",
+     "n": "Blue Land Crab",
+     "w": "Coast."
+    },
+    {
+     "id": "bull-shark",
+     "n": "Bull Shark",
+     "w": "Open sea."
+    },
+    {
+     "id": "giant-oceanic-manta-ray",
+     "n": "Giant Oceanic Manta Ray",
+     "w": "Open sea."
+    },
+    {
+     "id": "great-hammerhead-shark",
+     "n": "Great Hammerhead Shark",
+     "w": "Open sea."
+    },
+    {
+     "id": "koi",
+     "n": "Koi",
+     "w": "Fresh water."
+    },
+    {
+     "id": "leonida-stone-crab",
+     "n": "Leonida Stone Crab",
+     "w": "Coast."
+    },
+    {
+     "id": "moon-jellyfish",
+     "n": "Moon Jellyfish",
+     "w": "Coast, open sea."
+    },
+    {
+     "id": "north-atlantic-swordfish",
+     "n": "North Atlantic Swordfish",
+     "w": "Open sea."
+    },
+    {
+     "id": "nurse-shark",
+     "n": "Nurse Shark",
+     "w": "Coast, open sea."
+    },
+    {
+     "id": "portuguese-man-o-war",
+     "n": "Portuguese Man O' War",
+     "w": "Open sea."
+    },
+    {
+     "id": "spotted-eagle-ray",
+     "n": "Spotted Eagle Ray",
+     "w": "Coast."
+    },
+    {
+     "id": "tiger-shark",
+     "n": "Tiger Shark",
+     "w": "Open sea."
+    },
+    {
+     "id": "yellowtail-damselfish",
+     "n": "Yellowtail Damselfish",
+     "w": "Open sea."
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "n": "Other",
+   "count": 23,
+   "lede": "One-off animals: pets in costume, mutants and animals tied to a place, a mission or a random event.",
+   "items": [
+    {
+     "id": "patriot-cat",
+     "n": "Patriot Cat"
+    },
+    {
+     "id": "ride-em-chihuahua",
+     "n": "Ride 'Em Chihuahua",
+     "w": "Frontier Adventure Golf, Waning Sands."
+    },
+    {
+     "id": "burmese-python",
+     "n": "Burmese Python",
+     "w": "In captivity."
+    },
+    {
+     "id": "alien-frenchie",
+     "n": "Alien Frenchie",
+     "w": "The Spaceship House in Ambrosia."
+    },
+    {
+     "id": "cartoon-labrador",
+     "n": "Cartoon Labrador",
+     "w": "The party house in the southeast of Key Lento."
+    },
+    {
+     "id": "diva-poodle",
+     "n": "Diva Poodle",
+     "w": "The Onyx salon in the Decor District."
+    },
+    {
+     "id": "dodo",
+     "n": "Dodo",
+     "w": "Part of the [Dodos Rising](/guides/side-contacts/#dodos) strand."
+    },
+    {
+     "id": "rainbow-poodle",
+     "n": "Rainbow Poodle"
+    },
+    {
+     "id": "gertrude",
+     "n": "Gertrude"
+    },
+    {
+     "id": "karkinos",
+     "n": "Karkinos",
+     "w": "A small island in Wetman Bay."
+    },
+    {
+     "id": "snowbird-raccoon",
+     "n": "Snowbird Raccoon"
+    },
+    {
+     "id": "pretty-pig",
+     "n": "Pretty Pig"
+    },
+    {
+     "id": "gomez",
+     "n": "Gomez"
+    },
+    {
+     "id": "baby-bonnet-cat",
+     "n": "Baby Bonnet Cat"
+    },
+    {
+     "id": "mutated-american-crocodile",
+     "n": "Mutated American Crocodile",
+     "tag": "mutant",
+     "w": "A mangrove pond on the island south of Cottonmouth Lake."
+    },
+    {
+     "id": "mutated-eastern-brown-pelican",
+     "n": "Mutated Eastern Brown Pelican",
+     "tag": "mutant",
+     "w": "The cooling ponds at the T.H. Power Station, east of Hamlet."
+    },
+    {
+     "id": "mutated-american-herring-gull",
+     "n": "Mutated American Herring Gull",
+     "tag": "mutant",
+     "w": "Over the cooling ponds at the T.H. Power Station, east of Hamlet."
+    },
+    {
+     "id": "mutated-mottled-duck",
+     "n": "Mutated Mottled Duck",
+     "tag": "mutant"
+    },
+    {
+     "id": "polar-bear",
+     "n": "Polar Bear",
+     "w": "A random event with a stopped zoo transport truck. There is no fixed spot."
+    },
+    {
+     "id": "festive-poodle",
+     "n": "Festive Poodle",
+     "w": "A garden in Key Lento."
+    },
+    {
+     "id": "police-poodle",
+     "n": "Police Poodle"
+    },
+    {
+     "id": "bob-cut-maltese",
+     "n": "Bob-Cut Maltese"
+    },
+    {
+     "id": "star-spangled-raccoon",
+     "n": "Star-Spangled Raccoon"
+    }
+   ]
+  }
+ ]
+}

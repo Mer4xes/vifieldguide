@@ -1659,3 +1659,6 @@ td .rtip p{margin:6px 0 0;color:var(--muted)}
 .pctlist .pguide:hover{text-decoration:underline}
 .pctlist .tr.is-done .pguide,.pctlist .tr:has(.cb:checked) .pguide{opacity:.6}
 .pctlist .desc + .pguide{margin-top:4px}
+
+/* Animal log checklist (Dec 14): two columns on wide screens */
+@media (min-width:760px){.ani-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ani-list .tr{margin:0}}

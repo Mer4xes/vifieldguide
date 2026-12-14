@@ -115,7 +115,7 @@
       },
       {
        "c": "survival:zoologist",
-       "n": "Keep going after this: the checklist wants 100 animals."
+       "n": "Keep going after this: the checklist wants 100 animals. [All 255, with where to look](/guides/animal-log/)."
       },
       {
        "m": 3,
@@ -2320,7 +2320,7 @@
        "k": "fr-scan",
        "track": "pct:base-model-vehicles",
        "tag": "collect",
-       "t": "**Base model vehicles scanned**, and 100 animals studied. [Vehicle checklist by class](/vehicles/).",
+       "t": "**Base model vehicles scanned**, and 100 animals studied. [Vehicle checklist by class](/vehicles/), [all 255 animals](/guides/animal-log/).",
        "g": "200 of 277",
        "guide": "/vehicles/"
       },

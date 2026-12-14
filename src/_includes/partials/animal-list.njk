@@ -1,0 +1,36 @@
+{#- Animal log checklist (Hauk, Dec 14). Data: src/_data/animalLog.json. Ticks: animal:<group>:<id>. -#}
+{%- set al = animalLog %}
+<div class="chal-cats wpn-cats veh-cats">
+  <a class="chal-cat" href="#all-animals" data-progress="animal:" data-total="{{ al.need }}"><span class="lab">Toward 100%</span><span class="pct"><span data-done>0</span>/{{ al.need }}</span><span class="bar"><i></i></span></a>
+  {%- for g in al.groups %}
+  <a class="chal-cat" href="#a-{{ g.id }}" data-progress="animal:{{ g.id }}:" data-total="{{ g.count }}"><span class="lab">{{ g.n }}</span><span class="pct"><span data-done>0</span>/{{ g.count }}</span><span class="bar"><i></i></span></a>
+  {%- endfor %}
+</div>
+
+<div class="finder" id="all-animals">
+  <label class="vh" for="q-animal">Search animals</label>
+  <input class="search" type="search" id="q-animal" data-search="animal" placeholder="Search {{ al.total }} animals or a place" autocomplete="off">
+  <div class="filters" data-filter-group="animal" role="group" aria-label="Filter animals">
+    <button type="button" class="fchip is-on" data-filter="*" aria-pressed="true">All</button>
+    <button type="button" class="fchip" data-filter="todo" aria-pressed="false">Not studied yet</button>
+    {%- for g in al.groups %}
+    <button type="button" class="fchip" data-filter="{{ g.id }}" aria-pressed="false">{{ g.n }} <small>{{ g.count }}</small></button>
+    {%- endfor %}
+    <button type="button" class="fchip" data-filter="rare" aria-pressed="false">Rare</button>
+  </div>
+</div>
+
+<div data-filter-list="animal">
+  {%- for g in al.groups %}
+  <div class="wpn-class" data-filter-parent>
+    <h3 class="chal-h" id="a-{{ g.id }}">{{ g.n }} <small class="wpn-n">{{ g.count }}</small></h3>
+    <p class="wpn-lede">{{ g.lede | md | safe }}</p>
+    <div class="trophies chal-list ani-list">
+      {%- for a in g.items %}
+      <label class="tr" data-track-row for="ani-{{ g.id }}-{{ a.id }}" data-tags="{{ g.id }}{% if a.tag %} {{ a.tag }}{% endif %}{% if a.tag == 'unique' %} rare{% endif %}" data-text="{{ a.n | lower }} {{ (a.w or '') | lower }}"><input class="cb" type="checkbox" id="ani-{{ g.id }}-{{ a.id }}" data-track="animal:{{ g.id }}:{{ a.id }}" aria-label="Mark {{ a.n }} studied"><div class="body"><div class="name">{{ a.n }}{% if a.tag == 'rare' %} <span class="need">Rare</span>{% elif a.tag == 'unique' %} <span class="need">Unique</span>{% elif a.tag == 'mutant' %} <span class="need">Mutant</span>{% endif %}</div>{% if a.w %}<div class="desc">{{ a.w | md | safe }}</div>{% endif %}</div></label>
+      {%- endfor %}
+    </div>
+  </div>
+  {%- endfor %}
+</div>
+<p class="nomatch" data-nomatch="animal" hidden>Nothing left for that filter.</p>

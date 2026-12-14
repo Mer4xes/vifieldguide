@@ -231,7 +231,7 @@ Besides the three in his last decks, Bret texts Jason a clue now and then about 
 
 <h2 id="animal-log">The animal log</h2>
 
-The pause menu keeps a log of every animal you've **studied**, under **Progress › Animals**. It has **255** entries in eight groups:
+The pause menu keeps a log of every animal you've **studied**, under **Progress › Animals**. It has **255** entries in eight groups. [Tick them off one by one, with where to look for each](/guides/animal-log/):
 
 | Group | Entries |
 |---|---|

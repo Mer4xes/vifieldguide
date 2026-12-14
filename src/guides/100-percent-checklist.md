@@ -17,7 +17,7 @@ pctExtra:
   marked-bills-fenced: { url: "/guides/fences/#jewelry", label: "Where to sell" }
   vehicles-fenced: { url: "/guides/fences/#cars", label: "Where to sell" }
   unique-playlists-completed: { url: "/collectibles/unique-playlists/", label: "Full list and locations" }
-  animals: { url: "/guides/fishing-and-hunting/#animal-log", label: "Animal log" }
+  animals: { url: "/guides/animal-log/", label: "All 255 animals" }
 facts:
   - { k: Items, v: "35", status: Reported }
   - { k: Shows up, v: "After the credits", status: Reported }
