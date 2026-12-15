@@ -4,7 +4,7 @@ chapter: Chapter 3
 protagonist: both
 difficulty: 2
 summary: Jason and Lucia take a statue to an antique dealer in Capri. A three-part job, and only the first part is required. Two choices in part one and two decide whether you see the rest and its payout.
-updated: 2026-11-19
+updated: 2026-12-15
 missables:
   - "**Parts 2 and 3, with their cash and the '32 Hustler.** If you turn Halifax down in Part 1, an optional call to him stays open, but it disappears when Chapter 3 ends. Without it the later parts can't be played. It does not block the story or 100%."
 objectives:
@@ -36,6 +36,7 @@ rewards:
   - { label: Vehicle, value: "'32 Hustler, keep it or sell it (Part 3)" }
   - { label: Next, value: "Mami Knows Best" }
 sources:
+  - { label: "Hauk, own play", note: "Dec 15, 2026: the optional explore-Capri objective (check out a few stores together) comes after meeting Halifax, not on the drive in." }
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/", note: "Mission walkthrough, all three parts. Nov 18, 2026." }
   - { label: "Promptowy (Polish)", url: "https://promptowy.com/gta-6-solucja-dubious-provenance/", note: "Mission walkthrough, all three parts. Nov 18, 2026." }
   - { label: "KeenGamer: all story missions in order", url: "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/", note: "Lists it in Chapter 3 as the antique store job. Nov 19, 2026." }
@@ -49,13 +50,13 @@ Opens after [Dealer's Choice](/walkthrough/dealers-choice/). It starts from a ba
 
 Interact with the bag in the closet of the Bayside apartment. Then head for Capri on the far west side of the map. You can drive, or call a RideMe taxi to save the trip.
 
-> **Tip:** An optional objective asks you to explore Capri together. It goes away as soon as you walk into a shop or leave town, and you don't need to do anything for it.
-
 ## Part 1: the antique store
 
 Try the front door of the store and the game takes you upstairs. The owner, Evelyn, won't value the statue, but a man called Halifax offers to do it for you.
 
 Hand it over and he leaves you his Crowex watch as a deposit. You can wear it: open a wardrobe and look under Accessories, then Watches.
+
+> **Tip:** Once you've met Halifax, an optional objective asks you to explore Capri together and check out a few stores. The mission doesn't need it.
 
 > **Missable:** Turned him down? You can still phone Halifax later and give him the statue. That optional call vanishes when Chapter 3 ends, and Parts 2 and 3 go with it.
 
