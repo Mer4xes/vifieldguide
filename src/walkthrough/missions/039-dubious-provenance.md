@@ -56,7 +56,7 @@ Try the front door of the store and the game takes you upstairs. The owner, Evel
 
 Hand it over and he leaves you his Crowex watch as a deposit. You can wear it: open a wardrobe and look under Accessories, then Watches.
 
-> **Tip:** Once you've met Halifax, an optional objective asks you to explore Capri together and check out a few stores. The mission doesn't need it.
+> **Tip:** Once you've handed Halifax the statue, an optional objective asks you to explore Capri together and check out a few stores. The mission doesn't need it.
 
 > **Missable:** Turned him down? You can still phone Halifax later and give him the statue. That optional call vanishes when Chapter 3 ends, and Parts 2 and 3 go with it.
 
