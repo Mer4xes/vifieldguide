@@ -1677,3 +1677,11 @@ td .rtip p{margin:6px 0 0;color:var(--muted)}
 details.so-old{margin-top:22px;border:1px solid var(--line,rgba(255,255,255,.12));border-radius:12px;padding:10px 14px}
 details.so-old > summary{cursor:pointer;color:var(--cyan);font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase}
 details.so-old[open] > summary{margin-bottom:10px}
+
+/* Back button, only when the site runs from a phone's home screen with no browser bar (Dec 15) */
+.nav-back{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:999px;color:var(--fg);
+  background:var(--surface);border:1px solid var(--line);flex:none;order:-1;cursor:pointer;padding:0;margin-right:-6px}
+.nav-back:hover{border-color:var(--faint)}
+.nav-back svg{width:18px;height:18px}
+.nav-back[hidden]{display:none}
+@media(max-width:520px){.is-app .nav-row{gap:10px}.is-app .brand{font-size:18px}.is-app .nav-row .menu-btn{padding-left:12px;padding-right:12px}}

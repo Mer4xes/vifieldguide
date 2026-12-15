@@ -1352,3 +1352,21 @@ document.addEventListener("click", (e) => {
     try { localStorage.setItem("vfg.chalhow.v1", hide ? "0" : "1"); } catch (e2) {}
   });
 })();
+
+/* Back button for home-screen use (Dec 15, after a reader asked for it). Shown only when the
+   site runs standalone (no browser bar) and not on the home page. Goes back in history when
+   the last page was on this site, otherwise to the home page. */
+(function () {
+  var btn = document.querySelector("[data-nav-back]");
+  if (!btn) return;
+  var standalone = false;
+  try { standalone = window.matchMedia("(display-mode: standalone)").matches || window.matchMedia("(display-mode: fullscreen)").matches || window.navigator.standalone === true; } catch (e) {}
+  if (!standalone || location.pathname === "/") return;
+  btn.hidden = false;
+  document.documentElement.classList.add("is-app");
+  btn.addEventListener("click", function () {
+    var same = false;
+    try { same = document.referrer && new URL(document.referrer).origin === location.origin; } catch (e) {}
+    if (same && history.length > 1) history.back(); else location.href = "/";
+  });
+})();

@@ -55,6 +55,7 @@
 </div>
 <header class="nav">
   <div class="wrap nav-row">
+    <button type="button" class="nav-back" data-nav-back aria-label="Back" title="Back" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
     <a class="brand" href="/">VI&nbsp;Field&nbsp;Guide</a>
     <a class="nav-search" href="/search/" aria-label="Search the guide" title="Search (press /)"{% if page.url == "/search/" %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></a>
     {%- if site.donate and site.donate.url %}
