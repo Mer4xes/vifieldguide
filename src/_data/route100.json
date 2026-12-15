@@ -1114,6 +1114,7 @@
        "tag": "collect",
        "t": "**Bayside, Crosstown, La Perle, Stockyard and the Decor District.** Straight after Welcome to Vice City the cards, magazines, styles and WAiNK scans around the apartment make one long loop; the list below is in the order to take them, with the La Perle mixtape flyers on the way. The Jack of Hearts club is still closed at this point, so its flyer and High Rollerz wait.",
        "near": [
+        "collectible-cards:rightwing-red-safehouse",
         "collectible-cards:hearts-30",
         "collectible-cards:wrath-16",
         "collectible-cards:manatees-13",
@@ -1231,6 +1232,7 @@
         "collectible-cards:penetrators-17",
         "cocaine-flamingos:capri-shops",
         "collectible-cards:ratface-21",
+        "magazines-books-comics:high-rollerz-capri",
         "collectible-cards:rightwing-8",
         "collectible-cards:futbol-6",
         "collectible-cards:rightwing-31",

@@ -2811,6 +2811,15 @@
           "n": 4
         },
         {
+          "id": "rightwing-red-safehouse",
+          "name": "Right Wing (Red), second copy",
+          "county": "vice-city",
+          "area": "Bayside",
+          "where": "In Jason and Lucia's Vice City apartment: the room on the right as you come in through the entrance.",
+          "set": "Right Wing: America's Hero",
+          "alt": "rightwing-4"
+        },
+        {
           "id": "rightwing-kalaga",
           "name": "Right Wing (White)",
           "county": "lummox-county",
@@ -8872,6 +8881,14 @@
           "area": "Crosstown",
           "where": "Jack of Hearts club: in the upstairs hallway, west of the recording booths.",
           "n": 19
+        },
+        {
+          "id": "high-rollerz-capri",
+          "name": "High Rollerz (Capri)",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "On the magazine rack in the LTD Food Mart in Capri.",
+          "alt": "high-rollerz"
         },
         {
           "id": "bombazo",
