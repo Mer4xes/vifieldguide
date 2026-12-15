@@ -1662,3 +1662,18 @@ td .rtip p{margin:6px 0 0;color:var(--muted)}
 
 /* Animal log checklist (Dec 14): two columns on wide screens */
 @media (min-width:760px){.ani-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ani-list .tr{margin:0}}
+
+/* Standout vehicles checklist (Dec 15) */
+@media (min-width:760px){.so-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.so-list .tr{margin:0}}
+.so-list .name{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}
+.so-tag{font-size:10.5px;letter-spacing:.04em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 7px;line-height:1.6}
+.so-tag.so-ue,.so-tag.so-gtaplus{color:var(--pink)}
+.so-tag.so-gang{color:#ff7a59}
+.so-tag.so-cutoff{color:var(--cyan)}
+.so-tag.so-reward,.so-tag.so-story{color:var(--lime,#b6ff5c)}
+.so-tag.so-ch4,.so-tag.so-late{color:var(--gold)}
+.so-none{color:var(--muted);font-style:italic}
+.so-extra{margin-top:10px;opacity:.9}
+details.so-old{margin-top:22px;border:1px solid var(--line,rgba(255,255,255,.12));border-radius:12px;padding:10px 14px}
+details.so-old > summary{cursor:pointer;color:var(--cyan);font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase}
+details.so-old[open] > summary{margin-bottom:10px}

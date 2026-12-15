@@ -1,0 +1,23 @@
+{#- Standout vehicle rows (Dec 15). Expects `sl` = a list of styles from src/_data/standouts.json and
+    `slHead` = true to print a heading per style. Ticks: sto:<style>:<id> (GTA+ extras: gtaplus:<id>). -#}
+{%- set so = standouts %}
+{%- for s in sl %}
+<div class="wpn-class" data-filter-parent>
+  {%- if slHead %}
+  <h3 class="chal-h" id="s-{{ s.id }}">{{ s.n }} <small class="wpn-n">{{ s.count }}</small><a class="vc-link" href="/vehicles/standouts/{{ s.id }}/">Style page →</a></h3>
+  <p class="wpn-lede">{{ s.lede }}</p>
+  {%- endif %}
+  <div class="trophies chal-list so-list"{% if not slHead %} id="so-list"{% endif %}>
+    {%- for v in s.items %}
+    <label class="tr" data-track-row for="so-{{ s.id }}-{{ v.id }}" data-tags="{{ s.id }} {{ v.r }}{% for t in v.t %} {{ t }}{% endfor %}" data-text="{{ v.n | lower }} {{ (v.a or '') | lower }} {{ s.n | lower }}"><input class="cb" type="checkbox" id="so-{{ s.id }}-{{ v.id }}" data-track="sto:{{ s.id }}:{{ v.id }}" aria-label="Mark {{ v.n }} found"><div class="body"><div class="name">{{ v.n }}{% for t in v.t %} <span class="need so-tag so-{{ t }}">{{ so.tags[t] }}</span>{% endfor %}</div><div class="desc">{% if v.a %}<b>{{ v.a }}.</b> {% endif %}{% if v.w %}{{ v.w | md | safe }}{% elif not v.a %}<span class="so-none">No spot listed yet.</span>{% endif %}</div></div></label>
+    {%- endfor %}
+  </div>
+  {%- if s.extra and s.extra.length %}
+  <div class="trophies chal-list so-list so-extra">
+    {%- for v in s.extra %}
+    <label class="tr" data-track-row for="so-x-{{ v.id }}" data-tags="{{ s.id }} {{ v.r }}{% for t in v.t %} {{ t }}{% endfor %}" data-text="{{ v.n | lower }} {{ s.n | lower }}"><input class="cb" type="checkbox" id="so-x-{{ v.id }}" data-track="gtaplus:{{ v.id }}" aria-label="Mark {{ v.n }} found"><div class="body"><div class="name">{{ v.n }}{% for t in v.t %} <span class="need so-tag so-{{ t }}">{{ so.tags[t] }}</span>{% endfor %}</div><div class="desc">{{ v.w | md | safe }}</div></div></label>
+    {%- endfor %}
+  </div>
+  {%- endif %}
+</div>
+{%- endfor %}

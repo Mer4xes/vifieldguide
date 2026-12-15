@@ -1,0 +1,101 @@
+---js
+{
+  layout: "layouts/base.njk",
+  pagination: { data: "standouts.styles", size: 1, alias: "s", addAllPagesToCollections: true },
+  permalink: (data) => `vehicles/standouts/${data.s.id}/`,
+  eleventyComputed: {
+    crumbParent: () => ({ label: "Standout vehicles", url: "/vehicles/standouts/" }),
+    title: (data) => `${data.s.n} Standouts`,
+    seoTitle: (data) => `GTA 6 ${data.s.n} Standout Vehicles: All ${data.s.count} Locations`,
+    description: (data) => `Where to find all ${data.s.count} ${data.s.n} Standout vehicles in GTA 6, with what each one needs (garages, containers, gang hideouts, rewards) and a checklist that saves on your device.`,
+    updated: (data) => data.standouts.updated,
+  },
+}
+---
+{%- set so = standouts %}
+{%- set placed = 0 %}{% for v in s.items %}{% if v.a or v.w %}{% set placed = placed + 1 %}{% endif %}{% endfor %}
+{%- set nCut = 0 %}{% set nGang = 0 %}{% set nRew = 0 %}{% set nUe = 0 %}
+{%- for v in s.items %}{% if "cutoff" in (v.t or []) %}{% set nCut = nCut + 1 %}{% endif %}{% if "gang" in (v.t or []) %}{% set nGang = nGang + 1 %}{% endif %}{% if "reward" in (v.t or []) or "story" in (v.t or []) %}{% set nRew = nRew + 1 %}{% endif %}{% if "ue" in (v.t or []) %}{% set nUe = nUe + 1 %}{% endif %}{% endfor %}
+<header class="mast" style="--glow:var(--violet)">
+  <div class="wrap">
+    <p class="kicker">Standout vehicles · {{ s.n }}</p>
+    <h1>{{ s.n }}</h1>
+    <p class="tagline">{{ s.lede }}</p>
+    <dl class="meta">
+      <div><dt>In this style</dt><dd>{{ s.count }}</dd></div>
+      <div><dt>Described here</dt><dd>{{ placed }}</dd></div>
+      <div><dt>Needed for 100%</dt><dd>None</dd></div>
+    </dl>
+    <div class="progress" data-progress-in="#so-list">
+      <div class="row"><span class="lab">Found</span><span class="pct"><span data-done>0</span> / {{ s.count }} · <span data-pct>0%</span></span></div>
+      <div class="bar"><i></i></div>
+    </div>
+  </div>
+</header>
+
+<section class="sec" id="list">
+  <div class="wrap">
+    <p class="kicker">Checklist</p>
+    <h2 class="sec-h">All {{ s.count }} {{ s.n }} Standouts</h2>
+    <p class="lede">{% if s.order == "az" %}Listed A to Z.{% else %}In the order of the game's <b>Progress › Vehicles › Standout › {{ s.n }}</b> list.{% endif %} Tick each one as you scan or drive it; the ticks are the same as on the <a href="/vehicles/standouts/#s-{{ s.id }}">full Standout checklist</a>.</p>
+    <div class="filters" data-filter-group="sos" role="group" aria-label="Filter {{ s.n }}">
+      <button type="button" class="fchip is-on" data-filter="*" aria-pressed="true">All · {{ s.count }}</button>
+      <button type="button" class="fchip" data-filter="todo" aria-pressed="false">Not found yet</button>
+      {%- for r in so.regions %}{% set rn = 0 %}{% for v in s.items %}{% if v.r == r.id %}{% set rn = rn + 1 %}{% endif %}{% endfor %}{% if rn %}
+      <button type="button" class="fchip" data-filter="{{ r.id }}" aria-pressed="false">{{ r.n }} <small>{{ rn }}</small></button>
+      {%- endif %}{% endfor %}
+    </div>
+    <div data-filter-list="sos">
+      {%- set sl = [s] %}{% set slHead = false %}
+      {%- include "partials/standout-list.njk" %}
+    </div>
+    <p class="nomatch" data-nomatch="sos" hidden>Nothing left for that filter.</p>
+    <button class="reset" type="button" data-reset="sto:{{ s.id }}:">Reset this style</button>
+  </div>
+</section>
+
+<section class="sec" id="tips">
+  <div class="wrap">
+    <p class="kicker">Before you go</p>
+    <h2 class="sec-h sm">What this style needs</h2>
+    <ul class="howlist">
+      <li><b>Scan, don't steal.</b> Scanning with WAiNK (hold <b>D-pad Up</b>, aim, <b>R1 / RB</b>) or driving it once adds it to <b>Progress › Vehicles › Standout › {{ s.n }}</b>.</li>
+      {%- if nCut %}<li><b>{{ nCut }} {{ "sits" if nCut == 1 else "sit" }} in yellow containers.</b> The red lock needs the <a href="/guides/equipment/#cut-off-tool">Cut-Off Tool</a> from Chapter 3; if the container is blocked in, use the bulldozer parked nearby.</li>{% endif %}
+      {%- if nGang %}<li><b>{{ nGang }} {{ "is" if nGang == 1 else "are" }} inside <a href="/guides/gang-operations/">gang operations</a>.</b> Go in armed. If you've already raided the place, wait for the gang to move back in.</li>{% endif %}
+      {%- if nRew %}<li><b>{{ nRew }} {{ "comes" if nRew == 1 else "come" }} from side jobs or rewards</b> rather than a spot on the map.</li>{% endif %}
+      {%- if nUe %}<li><b>{{ nUe }} {{ "needs" if nUe == 1 else "need" }} the Ultimate Edition.</b></li>{% endif %}
+      <li><b>Not there?</b> Make a manual save and reload, or come back later.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="styles">
+  <div class="wrap">
+    <p class="kicker">Other styles</p>
+    <h2 class="sec-h sm">All {{ so.styles.length }} Standout styles</h2>
+    <div class="chal-cats wpn-cats veh-cats">
+      {%- for o in so.styles %}{% if o.id != s.id %}
+      <a class="chal-cat" href="/vehicles/standouts/{{ o.id }}/" data-progress="sto:{{ o.id }}:" data-total="{{ o.count }}"><span class="lab">{{ o.n }}</span><span class="pct"><span data-done>0</span>/{{ o.count }}</span><span class="bar"><i></i></span></a>
+      {%- endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+{%- set sfaq = [
+  { q: "How many " + s.n + " Standout vehicles are in GTA 6?", a: "There are " + s.count + " " + s.n + " Standouts, out of 280 Standout vehicles in 25 styles." },
+  { q: "Do " + s.n + " Standouts count for 100%?", a: "No. Standout vehicles count for no trophy and no part of the 100% checklist. Only the 277 base models count, and you need 200 of them." },
+  { q: "How do you add a Standout to your Progress?", a: "Scan it with WAiNK or drive it once. It then shows under Progress › Vehicles › Standout › " + s.n + "." }
+] %}
+<section class="sec" id="faq">
+  <div class="wrap">
+    <p class="kicker">FAQ</p>
+    <h2 class="sec-h">Quick answers</h2>
+    <div class="faq">
+      {%- for q in sfaq %}
+      <details{% if loop.first %} open{% endif %}><summary>{{ q.q }}</summary><div>{{ q.a | md | safe }}</div></details>
+      {%- endfor %}
+    </div>
+    <p class="stamp">Last updated {{ so.updated | niceDate }}</p>
+  </div>
+</section>
+<script type="application/ld+json">{{ sfaq | faqld | safe }}</script>

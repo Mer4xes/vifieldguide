@@ -1,0 +1,109 @@
+---js
+{
+  layout: "layouts/base.njk",
+  permalink: "vehicles/standouts/",
+  title: "Standout vehicles",
+  seoTitle: "GTA 6 Standout Vehicles: All 280 Rare Cars and Where to Find Them",
+  description: "Every Standout vehicle in GTA 6: all 280 rare one-off cars, bikes, boats and aircraft in 25 styles, with where to find each one, which need the Cut-Off Tool, gang hideouts or the Ultimate Edition, and a checklist that saves on your device.",
+  crumbParent: { label: "Vehicles", url: "/vehicles/" },
+  eleventyComputed: {
+    updated: (data) => data.standouts.updated,
+  },
+}
+---
+{%- set so = standouts %}
+{%- set named = 0 %}{% set placed = 0 %}{% for s in so.styles %}{% set named = named + s.items.length %}{% for v in s.items %}{% if v.a or v.w %}{% set placed = placed + 1 %}{% endif %}{% endfor %}{% endfor %}
+<header class="mast" style="--glow:var(--violet)">
+  <div class="wrap">
+    <p class="kicker">Vehicles · Standouts</p>
+    <h1>All {{ so.total }} Standout vehicles</h1>
+    <p class="tagline">One-off cars, bikes, boats and aircraft in {{ so.styles.length }} styles. Each sits at a fixed spot or comes as a reward, and none of them is needed for 100%.</p>
+    <dl class="meta">
+      <div><dt>Standouts</dt><dd>{{ so.total }}</dd></div>
+      <div><dt>Styles</dt><dd>{{ so.styles.length }}</dd></div>
+      <div><dt>Described here</dt><dd>{{ placed }}</dd></div>
+    </dl>
+    <div class="progress" data-progress="sto:" data-total="{{ so.total }}">
+      <div class="row"><span class="lab">Found</span><span class="pct"><span data-done>0</span> / {{ so.total }} · <span data-pct>0%</span></span></div>
+      <div class="bar"><i></i></div>
+    </div>
+  </div>
+</header>
+
+<section class="sec" id="how">
+  <div class="wrap">
+    <p class="kicker">How they work</p>
+    <h2 class="sec-h">Finding Standouts</h2>
+    <ul class="howlist">
+      <li><b>Scan or drive.</b> A Standout counts once you've scanned it with WAiNK (hold <b>D-pad Up</b>, aim, press <b>R1 / RB</b>) or driven it once. Scanning is enough, so you don't have to steal anything. The game keeps count under <b>Progress › Vehicles › Standout</b>, one list per style.</li>
+      <li><b>Fixed spots.</b> Standouts don't drive around in traffic. Each one waits at its own spot. If one isn't there, make a manual save and reload, or come back later; a few belong to people who sometimes drive them away.</li>
+      <li><b>Chapter 3 opens most of them.</b> Many sit behind locked garage doors, in yellow shipping containers or need the <a href="/guides/equipment/#key-cloner">Key Cloner</a>. Containers with a red lock need the <a href="/guides/equipment/#cut-off-tool">Cut-Off Tool</a> from <a href="/walkthrough/meet-the-heders/">Meet the Heders</a>; when a container is boxed in, the bulldozer parked nearby shoves the clutter aside.</li>
+      <li><b>Gang hideouts.</b> Some are the prize inside a <a href="/guides/gang-operations/">gang operation</a>. Expect a fight. If you already raided the place, wait until the gang moves back in and the vehicle is there again.</li>
+      <li><b>Rewards.</b> Others come from side contacts and checklists: the stunts, Ahol street art, 1010 murals, Bret's Target Decks, Cal's fishing and more. Six belong to <a href="/guides/classic-cars/">Wyman's Ultimate Edition jobs</a> and can't be had in the Standard Edition.</li>
+      <li><b>Not needed for 100%.</b> Standouts count for no trophy and no part of the <a href="/guides/100-percent-checklist/">100% checklist</a>. The base models do; they're on the <a href="/vehicles/">vehicle checklist</a>.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="styles">
+  <div class="wrap">
+    <p class="kicker">By style</p>
+    <h2 class="sec-h">{{ so.styles.length }} styles</h2>
+    <p class="lede">Each style has a page of its own with the same ticks.</p>
+    <div class="chal-cats wpn-cats veh-cats">
+      {%- for s in so.styles %}
+      <a class="chal-cat" href="/vehicles/standouts/{{ s.id }}/" data-progress="sto:{{ s.id }}:" data-total="{{ s.count }}"><span class="lab">{{ s.n }}</span><span class="pct"><span data-done>0</span>/{{ s.count }}</span><span class="bar"><i></i></span></a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="list">
+  <div class="wrap">
+    <p class="kicker">Checklist</p>
+    <h2 class="sec-h">All {{ so.total }}, style by style</h2>
+    <p class="lede">Tick each one as you scan it. Ticks save in this browser and travel with your <a href="/progress/">progress code</a>. Filter by region to clear one part of the map at a time.</p>
+    <div class="finder">
+      <label class="vh" for="q-so">Search Standouts</label>
+      <input class="search" type="search" id="q-so" data-search="so" placeholder="Search {{ named }} Standouts or a place" autocomplete="off">
+      <div class="filters" data-filter-group="so" role="group" aria-label="Filter Standouts">
+        <button type="button" class="fchip is-on" data-filter="*" aria-pressed="true">All</button>
+        <button type="button" class="fchip" data-filter="todo" aria-pressed="false">Not found yet</button>
+        {%- for r in so.regions %}
+        <button type="button" class="fchip" data-filter="{{ r.id }}" aria-pressed="false">{{ r.n }}</button>
+        {%- endfor %}
+        <button type="button" class="fchip" data-filter="gang" aria-pressed="false">Gang operations</button>
+        <button type="button" class="fchip" data-filter="cutoff" aria-pressed="false">Cut-Off Tool</button>
+        <button type="button" class="fchip" data-filter="ue" aria-pressed="false">Ultimate Edition</button>
+      </div>
+    </div>
+    <div data-filter-list="so">
+      {%- set sl = so.styles %}{% set slHead = true %}
+      {%- include "partials/standout-list.njk" %}
+    </div>
+    <p class="nomatch" data-nomatch="so" hidden>Nothing left for that filter.</p>
+    <button class="reset" type="button" data-reset="sto:">Reset this list</button>
+  </div>
+</section>
+
+{%- set sofaq = [
+  { q: "How many Standout vehicles are in GTA 6?", a: "280, in 25 styles. The biggest style is Leonida Man with 30; the smallest have five each (Donks, Lowriders, Law & Order and Throwback). GTA+ members get one more, the Venturas Blvd Elegy." },
+  { q: "Do Standout vehicles count for 100% in GTA 6?", a: "No. 100% only asks for 200 of the 277 base models, and no trophy needs a Standout. Collect them for the cars themselves." },
+  { q: "How do you add a Standout vehicle to your Progress?", a: "Scan it with WAiNK or drive it once. Your count per style is under Progress › Vehicles › Standout." },
+  { q: "Why isn't a Standout vehicle at its spot?", a: "Some don't spawn every time. Make a manual save, reload and look again, or come back later. A few are driven away by their owners now and then, and the ones inside gang operations only come back once the gang has moved back in." },
+  { q: "Which Standout vehicles can you miss in GTA 6?", a: "The **Dragon Gate Furia** only turns up in Chapter 4, outside the Y Hotel one morning, so scan it before the chapter ends. Eight need the Ultimate Edition: six from Wyman's jobs, plus the Typhoon Squalo and the Preziosa Cheetah." },
+  { q: "What do you need to reach the locked ones?", a: "Chapter 3 tools: the Cut-Off Tool for the red locks on yellow containers, the Key Cloner for some cars, and the option to force garage doors. Containers that are blocked in can be cleared with the bulldozer parked nearby." }
+] %}
+<section class="sec" id="faq">
+  <div class="wrap">
+    <p class="kicker">FAQ</p>
+    <h2 class="sec-h">Quick answers</h2>
+    <div class="faq">
+      {%- for q in sofaq %}
+      <details{% if loop.first %} open{% endif %}><summary>{{ q.q }}</summary><div>{{ q.a | md | safe }}</div></details>
+      {%- endfor %}
+    </div>
+    <p class="stamp">Last updated {{ so.updated | niceDate }}</p>
+  </div>
+</section>
+<script type="application/ld+json">{{ sofaq | faqld | safe }}</script>

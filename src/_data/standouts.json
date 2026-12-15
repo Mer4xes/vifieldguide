@@ -1,0 +1,2450 @@
+{
+ "updated": "2026-12-15",
+ "total": 280,
+ "regions": [
+  {
+   "id": "mariana",
+   "n": "Mariana County"
+  },
+  {
+   "id": "city",
+   "n": "Vice City and Vice-Dale"
+  },
+  {
+   "id": "kelly",
+   "n": "Kelly County"
+  },
+  {
+   "id": "lummox",
+   "n": "Lummox County"
+  },
+  {
+   "id": "leonard",
+   "n": "Leonard County"
+  },
+  {
+   "id": "reward",
+   "n": "Rewards"
+  }
+ ],
+ "tags": {
+  "ue": "Ultimate Edition",
+  "gtaplus": "GTA+",
+  "reward": "Reward",
+  "story": "Side job",
+  "gang": "Gang operation",
+  "cutoff": "Cut-Off Tool",
+  "ch4": "Chapter 4 only",
+  "late": "Late unlock"
+ },
+ "styles": [
+  {
+   "id": "ultra-luxe",
+   "n": "Ultra-Luxe",
+   "count": 19,
+   "lede": "Supercars, private jets, helicopters and yachts: the most expensive one-offs in Leonida, most of them in mansion garages on the Vice City islands.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "1010-cheetah",
+     "n": "1010 Cheetah",
+     "r": "reward",
+     "a": "",
+     "w": "Reward for finding all five [1010 murals](/collectibles/1010-murals/); it comes with a garage of its own.",
+     "t": [
+      "reward"
+     ]
+    },
+    {
+     "id": "andrew-nodes-thrax",
+     "n": "Andrew Node’s Thrax",
+     "r": "city",
+     "a": "Starfish Island",
+     "w": "In the garage of a mansion on Starfish Island."
+    },
+    {
+     "id": "atlantic-volatus",
+     "n": "Atlantic Volatus",
+     "r": "city",
+     "a": "VCIA",
+     "w": "A helicopter in the north-east hangar at Vice City International Airport."
+    },
+    {
+     "id": "avalanche-supervolito",
+     "n": "Avalanche Supervolito",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "cellerica-shamal",
+     "n": "Cellerica Shamal",
+     "r": "leonard",
+     "a": "Belville",
+     "w": "A jet parked outside a house north of Belville. It only shows up once you've finished [Andy's Cellerica jobs](/guides/side-contacts/#andy).",
+     "t": [
+      "late"
+     ]
+    },
+    {
+     "id": "dantes-vitello",
+     "n": "Dante’s Vitello",
+     "r": "city",
+     "a": "Starfish Island",
+     "w": "Behind the locked garage door of a Starfish Island mansion."
+    },
+    {
+     "id": "diamond-jubilee",
+     "n": "Diamond Jubilee",
+     "r": "mariana",
+     "a": "Capri",
+     "w": "A big white SUV in a Capri garage; get in through the small door at the side."
+    },
+    {
+     "id": "dolce-vita-rsx",
+     "n": "Dolce Vita RSX",
+     "r": "city",
+     "a": "Vespucci Island",
+     "w": "Black and red supercar in the open garage of a mansion. It doesn't always spawn: save and reload."
+    },
+    {
+     "id": "dragonfly-volatus",
+     "n": "Dragonfly Volatus",
+     "r": "city",
+     "a": "Downtown",
+     "w": "A green helicopter on a rooftop helipad Downtown."
+    },
+    {
+     "id": "dragon-gate-furia",
+     "n": "Dragon Gate Furia",
+     "r": "city",
+     "a": "Washington Beach",
+     "w": "**Chapter 4 only.** While you live at the Y Hotel, a driver one morning races up and parks it out front as you leave through the lobby. Sleep until morning and walk out the front door; it tends to turn up later in the chapter, after [Dirty Work](/walkthrough/dirty-work/). Gone once the chapter is over.",
+     "t": [
+      "ch4"
+     ]
+    },
+    {
+     "id": "fatstaks-dubsta",
+     "n": "Fatstaks Dubsta",
+     "r": "city",
+     "a": "Starfish Island",
+     "w": "Black SUV parked outside a Starfish Island mansion."
+    },
+    {
+     "id": "gentrifier-comet",
+     "n": "Gentrifier Comet",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "honeycomb-emerus",
+     "n": "Honeycomb Emerus",
+     "r": "city",
+     "a": "Crosstown",
+     "w": "Black and yellow hypercar on the lot of Dolos Exotic Car Rental."
+    },
+    {
+     "id": "mosaic-dibnah",
+     "n": "Mosaic Dibnah",
+     "r": "city",
+     "a": "Dalton Island",
+     "w": "A yacht moored on the south side of Dalton Island."
+    },
+    {
+     "id": "purple-drank-emerus",
+     "n": "Purple Drank Emerus",
+     "r": "city",
+     "a": "Waxman Island",
+     "w": "Purple supercar inside a blue container at the [Chatfield Storage](/guides/gang-operations/#chatfield-storage-logistics) gang operation.",
+     "t": [
+      "gang"
+     ]
+    },
+    {
+     "id": "rauls-tempesta",
+     "n": "Raul’s Tempesta",
+     "r": "reward",
+     "a": "",
+     "w": "Randy's gift at the end of [his strand](/guides/side-contacts/#randy-jobs): Collect the Tempesta.",
+     "t": [
+      "reward"
+     ]
+    },
+    {
+     "id": "royal-ruby-emerus",
+     "n": "Royal Ruby Emerus",
+     "r": "city",
+     "a": "Vespucci Island",
+     "w": "Red supercar in a parking spot at the [Vespucci Mansion](/guides/gang-operations/#vespucci-mansion) gang operation.",
+     "t": [
+      "gang"
+     ]
+    },
+    {
+     "id": "typhoon-squalo",
+     "n": "Typhoon Squalo",
+     "r": "city",
+     "a": "Washington Beach",
+     "w": "A boat moored at Washington Beach. It appears from Chapter 4 and stays after the story.",
+     "t": [
+      "ue"
+     ]
+    },
+    {
+     "id": "preziosa-cheetah",
+     "n": "Preziosa Cheetah",
+     "r": "city",
+     "a": "Tequesta Retreat",
+     "w": "Marked on the map late in the story (Chapter 5), in the underground garage beneath Pegassi Residences.",
+     "t": [
+      "ue",
+      "late"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "street-racer",
+   "n": "Street Racer",
+   "count": 16,
+   "lede": "Tuned street cars with loud paint, mostly in Vice City car parks and garages.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "bareback-cypher",
+     "n": "Bareback Cypher",
+     "r": "city",
+     "a": "Crosstown",
+     "w": "A red car outside a white garage."
+    },
+    {
+     "id": "black-widow-emerus",
+     "n": "Black Widow Emerus",
+     "r": "city",
+     "a": "Port Vice City",
+     "w": "In a yellow container at the port, behind a red lock (Cut-Off Tool). Guards patrol nearby.",
+     "t": [
+      "cutoff"
+     ]
+    },
+    {
+     "id": "bloodless-jugular",
+     "n": "Bloodless Jugular",
+     "r": "leonard",
+     "a": "Belville",
+     "w": "Inside a garage in Belville."
+    },
+    {
+     "id": "chameleon-elegy",
+     "n": "Chameleon Elegy",
+     "r": "city",
+     "a": "Ocean Beach",
+     "w": "In the car park by the big park. Save and reload if it's missing."
+    },
+    {
+     "id": "drifter-elegy",
+     "n": "Drifter Elegy",
+     "r": "kelly",
+     "a": "Gellhorn Raceway",
+     "w": "In a garage north-west of the raceway."
+    },
+    {
+     "id": "hornet-growler",
+     "n": "Hornet Growler",
+     "r": "city",
+     "a": "Ocean Beach",
+     "w": "On level 2 of a multi-storey car park."
+    },
+    {
+     "id": "kinetic-dominator",
+     "n": "Kinetic Dominator",
+     "r": "city",
+     "a": "Rockridge",
+     "w": "In the car park under Synergy Plaza. If it isn't there, reload or come back later."
+    },
+    {
+     "id": "lagoon-schafter",
+     "n": "Lagoon Schafter",
+     "r": "city",
+     "a": "Ocean Beach",
+     "w": "In a yellow container in the park (Cut-Off Tool for the red lock).",
+     "t": [
+      "cutoff"
+     ]
+    },
+    {
+     "id": "mojito-tempesta",
+     "n": "Mojito Tempesta",
+     "r": "city",
+     "a": "Tequesta Retreat",
+     "w": "Outside the entrance of the Akio building, on its south-west corner."
+    },
+    {
+     "id": "moses-sultan",
+     "n": "Moses’ Sultan",
+     "r": "reward",
+     "a": "",
+     "w": "Moses's gift once his six cars are in; see [Moses's strand](/guides/side-contacts/#moses).",
+     "t": [
+      "reward"
+     ]
+    },
+    {
+     "id": "nightlight-schafter",
+     "n": "Nightlight Schafter",
+     "r": "city",
+     "a": "Little Cuba",
+     "w": "An orange car behind the [Casa Guardia](/guides/gang-operations/#casa-guardia) gang operation; you can climb the walls to reach it.",
+     "t": [
+      "gang"
+     ]
+    },
+    {
+     "id": "pixel-elegy",
+     "n": "Pixel Elegy",
+     "r": "mariana",
+     "a": "Capri",
+     "w": "In a yellow container on a building site. Shove the portable toilets aside with the bulldozer, then cut the lock.",
+     "t": [
+      "cutoff"
+     ]
+    },
+    {
+     "id": "twinstripe-vigero",
+     "n": "Twinstripe Vigero",
+     "r": "mariana",
+     "a": "Key Lento",
+     "w": "Outside Brian's lockup. It doesn't always spawn: reload or come back later."
+    },
+    {
+     "id": "tsunami-zorrusso",
+     "n": "Tsunami Zorrusso",
+     "r": "city",
+     "a": "Peacock Bay",
+     "w": "Behind the brown garage door of a villa; force the door."
+    },
+    {
+     "id": "vice-vinyl-coquette",
+     "n": "Vice Vinyl Coquette",
+     "r": "city",
+     "a": "Vespucci Island",
+     "w": "Inside the locked garage of a white mansion."
+    },
+    {
+     "id": "yagos-elegy",
+     "n": "Yago’s Elegy",
+     "r": "reward",
+     "a": "",
+     "w": "You drive it in [Yago's street races](/guides/side-contacts/#yago) and it's added then; it's yours when his strand is done.",
+     "t": [
+      "reward"
+     ]
+    }
+   ],
+   "extra": [
+    {
+     "id": "venturas-blvd-elegy",
+     "n": "Venturas Blvd Elegy",
+     "r": "reward",
+     "a": "",
+     "w": "GTA+ members only: it comes with the extra Caledonia Boulevard Garage, which opens after the Chapter 3 car service job for Raul. Not part of the 16.",
+     "t": [
+      "gtaplus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stock-car",
+   "n": "Stock Car",
+   "count": 7,
+   "lede": "Race-liveried cars, most of them around the two Kelly County raceways.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "murica-dominator",
+     "n": "Murica Dominator",
+     "r": "city",
+     "a": "Port Vice City",
+     "w": "In a yellow container standing on its own on the ground at the port (Cut-Off Tool).",
+     "t": [
+      "cutoff"
+     ]
+    },
+    {
+     "id": "battler-picador",
+     "n": "Battler Picador",
+     "r": "kelly",
+     "a": "",
+     "w": "A black car in a small garage in the south of Kelly County."
+    },
+    {
+     "id": "blue-drake-penumbra",
+     "n": "Blue Drake Penumbra",
+     "r": "kelly",
+     "a": "Ambrosia",
+     "w": "Two spots: south of Ambrosia Raceway, or in a yellow container at Gellhorn Raceway (Cut-Off Tool).",
+     "t": [
+      "cutoff"
+     ]
+    },
+    {
+     "id": "burning-cypher",
+     "n": "Burning Cypher",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "darkling-dominator",
+     "n": "Darkling Dominator",
+     "r": "kelly",
+     "a": "Gellhorn Raceway",
+     "w": "Pink race car with white stripes in a garage in the middle of the raceway."
+    },
+    {
+     "id": "seaspray-emerus",
+     "n": "Seaspray Emerus",
+     "r": "mariana",
+     "a": "Capri",
+     "w": "Behind the brown garage door of a villa in northern Capri. Another car (the Reynolds Kit Car, for one) can be there instead: drive it out, save, reload and try again."
+    },
+    {
+     "id": "status-rsx",
+     "n": "Status RSX",
+     "r": "kelly",
+     "a": "",
+     "w": "A red supercar on the back of a truck parked by a road; climb onto the truck to get in."
+    }
+   ]
+  },
+  {
+   "id": "race-bikes",
+   "n": "Race Bikes",
+   "count": 11,
+   "lede": "Sports bikes and dirt bikes, several of them handed to you by side contacts.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "burnished-alvino",
+     "n": "Burnished Alvino",
+     "r": "city",
+     "a": "Starfish Island",
+     "w": "Purple bike in the open garage left of a mansion's entrance. Save and reload if it's missing."
+    },
+    {
+     "id": "crushed-velvet-double-t",
+     "n": "Crushed Velvet Double-T",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "emilios-lectro",
+     "n": "Emilio’s Lectro",
+     "r": "city",
+     "a": "Rockridge",
+     "w": "In the garage behind a gas station: open the red door, or go through the shop."
+    },
+    {
+     "id": "highwayman-sanchez",
+     "n": "Highwayman Sanchez",
+     "r": "reward",
+     "a": "",
+     "w": "The dirt bike from Billy's second job, [Twist Wrist, Smash, Grab](/walkthrough/twist-wrist-smash-grab/). Park it in a garage to keep it.",
+     "t": [
+      "reward"
+     ]
+    },
+    {
+     "id": "kds-sfb-1000",
+     "n": "KD’s SFB 1000",
+     "r": "reward",
+     "a": "",
+     "w": "[Dre'Quan's Gift](/guides/optional-jobs/#drequan-gift) in Chapter 4: a few in-game days after Photo/Shoot, it waits behind the Pay 'n' Spray in La Perle.",
+     "t": [
+      "reward"
+     ]
+    },
+    {
+     "id": "memorial-sanchez",
+     "n": "Memorial Sanchez",
+     "r": "leonard",
+     "a": "Waning Sands",
+     "w": "Outside a house in Waning Sands."
+    },
+    {
+     "id": "pacific-manchez",
+     "n": "Pacific Manchez",
+     "r": "kelly",
+     "a": "",
+     "w": "In the garage of a gas station shop in the south of Kelly County; get in through the shop."
+    },
+    {
+     "id": "pharaoh-sanchez",
+     "n": "Pharaoh Sanchez",
+     "r": "kelly",
+     "a": "Wild Hog Point",
+     "w": "Outside a house south of the airstrip."
+    },
+    {
+     "id": "royal-sanchez",
+     "n": "Royal Sanchez",
+     "r": "mariana",
+     "a": "",
+     "w": "In a yellow container by a ruined house (Cut-Off Tool).",
+     "t": [
+      "cutoff"
+     ]
+    },
+    {
+     "id": "smokescreen-carbon-rs",
+     "n": "Smokescreen Carbon RS",
+     "r": "kelly",
+     "a": "Port Gellhorn",
+     "w": "In a yellow container on a building site east of Port Gellhorn. Clear it with the bulldozer, then cut the red lock.",
+     "t": [
+      "cutoff"
+     ]
+    },
+    {
+     "id": "tropical-manchez",
+     "n": "Tropical Manchez",
+     "r": "city",
+     "a": "Southside",
+     "w": "In the south-east corner of the gang operation's building.",
+     "t": [
+      "gang"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demolition-derby",
+   "n": "Demolition Derby",
+   "count": 6,
+   "lede": "Battered derby cars and trucks out in Kelly and Lummox County.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "apocalypse-stallion",
+     "n": "Apocalypse Stallion",
+     "r": "lummox",
+     "a": "Moreau",
+     "w": "In a garage in the north of Lummox County."
+    },
+    {
+     "id": "cheshire-rebel",
+     "n": "Cheshire Rebel",
+     "r": "kelly",
+     "a": "",
+     "w": "A purple pickup in a garage north-east of Port Gellhorn."
+    },
+    {
+     "id": "getaway-grouse",
+     "n": "Getaway Grouse",
+     "r": "kelly",
+     "a": "Ambrosia",
+     "w": "In a garage in the north of Ambrosia, where the Blood Sugar tattoo parlour is."
+    },
+    {
+     "id": "gravekeeper-walton",
+     "n": "Gravekeeper Walton",
+     "r": "lummox",
+     "a": "Grayson",
+     "w": "Outside a house; a white skull with flaming eyes on the back."
+    },
+    {
+     "id": "thirsty-grouse",
+     "n": "Thirsty Grouse",
+     "r": "lummox",
+     "a": "Moreau",
+     "w": "At the pump of Buck Creek Country Store. Its owners sometimes drive off in it; save and reload if it's gone."
+    },
+    {
+     "id": "trash-rebel",
+     "n": "Trash Rebel",
+     "r": "kelly",
+     "a": "Ambrosia",
+     "w": "Black and white pickup next to a trailer home."
+    }
+   ]
+  },
+  {
+   "id": "mudder",
+   "n": "Mudder",
+   "count": 6,
+   "lede": "Off-road buggies, trucks and dirt bikes for the mud.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "love-buggy-outlaw",
+     "n": "Love Buggy Outlaw",
+     "r": "kelly",
+     "a": "Port Gellhorn",
+     "w": "Green buggy in a garage in the north of Port Gellhorn."
+    },
+    {
+     "id": "mud-crasher-rancher",
+     "n": "Mud Crasher Rancher",
+     "r": "kelly",
+     "a": "Port Gellhorn",
+     "w": "White truck with red stripes in a garage in the north of Port Gellhorn."
+    },
+    {
+     "id": "sunset-sanchez",
+     "n": "Sunset Sanchez",
+     "r": "lummox",
+     "a": "Grayson",
+     "w": "Blue and orange dirt bike by the stairs of a house."
+    },
+    {
+     "id": "tormentor-street-blazer",
+     "n": "Tormentor Street Blazer",
+     "r": "lummox",
+     "a": "Bonanza",
+     "w": "A quad bike inside a wooden hut in the north of the county."
+    },
+    {
+     "id": "venomous-marshall",
+     "n": "Venomous Marshall",
+     "r": "city",
+     "a": "Hamlet",
+     "w": "Outside Boone Speedway."
+    },
+    {
+     "id": "wymans-67-dominator-buggy",
+     "n": "Wyman’s ’67 Dominator Buggy",
+     "r": "mariana",
+     "a": "Watson Bay",
+     "w": "Wyman's own buggy. About a day after [Thrillbillies](/walkthrough/thrillbillies/) he gets in touch, and his garage gets a purple marker. See [Wyman's classic cars](/guides/classic-cars/).",
+     "t": [
+      "ue"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "donks",
+   "n": "Donks",
+   "count": 5,
+   "lede": "Lifted cars on huge rims, all in Vice City; three of them sit inside San4San gang operations.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "blue-silk-walton",
+     "n": "Blue Silk Walton",
+     "r": "city",
+     "a": "Rockridge",
+     "w": "Blue metallic pickup in a car park in north-west Rockridge, by the river."
+    },
+    {
+     "id": "bourbon-windsor",
+     "n": "Bourbon Windsor",
+     "r": "city",
+     "a": "Stockyard",
+     "w": "A gold car at a photo shoot in the garage of the [Sound4Sound Studio](/guides/gang-operations/#sound4sond-studio) gang operation.",
+     "t": [
+      "gang"
+     ]
+    },
+    {
+     "id": "charred-toros",
+     "n": "Charred Toros",
+     "r": "city",
+     "a": "La Perle",
+     "w": "Outside the gang's house at a San4San gang operation.",
+     "t": [
+      "gang"
+     ]
+    },
+    {
+     "id": "peppermint-stanier",
+     "n": "Peppermint Stanier",
+     "r": "city",
+     "a": "La Perle",
+     "w": "Turquoise car next to a minimarket in an alley."
+    },
+    {
+     "id": "pink-gin-tulip",
+     "n": "Pink Gin Tulip",
+     "r": "city",
+     "a": "La Perle",
+     "w": "In the garage at [Janjak's Garage](/guides/gang-operations/#janjaks-garage); you need it to clear that operation.",
+     "t": [
+      "gang"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowriders",
+   "n": "Lowriders",
+   "count": 5,
+   "lede": "Low, chromed cruisers in Vice City and two gang hideouts.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "cereza-manana",
+     "n": "Cereza Manana",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "seafoam-picador",
+     "n": "Seafoam Picador",
+     "r": "city",
+     "a": "Ocean Beach",
+     "w": "Bright blue car in a multi-storey car park, on the left at the end of level 3 where level 4 begins."
+    },
+    {
+     "id": "sunrise-emperor",
+     "n": "Sunrise Emperor",
+     "r": "city",
+     "a": "Stockyard",
+     "w": "A red lowrider parked in an alley."
+    },
+    {
+     "id": "teniente-manana",
+     "n": "Teniente Manana",
+     "r": "city",
+     "a": "Hamlet",
+     "w": "In the south-east garage of the [M7 junkyard](/guides/gang-operations/#m7-compound) gang operation, in the same building as the safe. Expect a lot of enemies.",
+     "t": [
+      "gang"
+     ]
+    },
+    {
+     "id": "verdant-buccaneer",
+     "n": "Verdant Buccaneer",
+     "r": "lummox",
+     "a": "",
+     "w": "Green muscle car at the M7 [weed grow](/guides/gang-operations/#weed-grow) gang operation in east Lummox County, where it's one of the valuables.",
+     "t": [
+      "gang"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hot-rods",
+   "n": "Hot Rods",
+   "count": 10,
+   "lede": "Flame paint and old metal, from a yellow stunt plane to a Key Lento Ruiner.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "blazing-mallard",
+     "n": "Blazing Mallard",
+     "r": "mariana",
+     "a": "Bobcat Key",
+     "w": "Yellow plane with red flames outside a hangar at the airstrip."
+    },
+    {
+     "id": "blood-fever-sovereign",
+     "n": "Blood Fever Sovereign",
+     "r": "city",
+     "a": "La Perle",
+     "w": "In a white garage at the La Perle fire station. Save and reload if it's missing."
+    },
+    {
+     "id": "brimstone-golfer",
+     "n": "Brimstone Golfer",
+     "r": "city",
+     "a": "Leaf Links",
+     "w": "Old car with blue flames in a mansion garage in the south-east of Leaf Links."
+    },
+    {
+     "id": "broken-oak-bobcat",
+     "n": "Broken Oak Bobcat",
+     "r": "leonard",
+     "a": "North Leonard County",
+     "w": "Yellowish pickup with a pink bonnet outside a house."
+    },
+    {
+     "id": "caliente-picador",
+     "n": "Caliente Picador",
+     "r": "mariana",
+     "a": "",
+     "w": "In a yellow container. Push the red containers in the way aside with the bulldozer nearby, then cut the lock.",
+     "t": [
+      "cutoff"
+     ]
+    },
+    {
+     "id": "oxygen-zombie-bobber",
+     "n": "Oxygen Zombie Bobber",
+     "r": "city",
+     "a": "Washington Beach",
+     "w": "Blue bike under the bridge between Oldby Island and Washington Island."
+    },
+    {
+     "id": "rampant-stallion",
+     "n": "Rampant Stallion",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "red-hot-hustler",
+     "n": "Red Hot Hustler",
+     "r": "mariana",
+     "a": "Capri",
+     "w": "Purple car with orange flames in a hotel car park behind the beach."
+    },
+    {
+     "id": "rocket-slamvan",
+     "n": "Rocket Slamvan",
+     "r": "mariana",
+     "a": "Watson Bay",
+     "w": "In the back room at the north end of a big garage. You have to force an outside door; if there's no prompt to break it yet, come back after Chapter 3."
+    },
+    {
+     "id": "turbo-ruiner",
+     "n": "Turbo Ruiner",
+     "r": "mariana",
+     "a": "Key Lento",
+     "w": "Grey car outside a small red house on the east side of Key Lento."
+    }
+   ]
+  },
+  {
+   "id": "ripped-and-shredded",
+   "n": "Ripped & Shredded",
+   "count": 13,
+   "lede": "Muscle cars and trucks with an attitude, several of them guarded by gangs.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "anarchist-dominator",
+     "n": "Anarchist Dominator",
+     "r": "city",
+     "a": "Crosstown",
+     "w": "On the roof of a multi-storey car park, by the yellow L3 marking. Save and reload if it's missing."
+    },
+    {
+     "id": "blazin-phoenix",
+     "n": "Blazin’ Phoenix",
+     "r": "reward",
+     "a": "",
+     "w": "Reward for [Cal's fishing challenges](/guides/side-contacts/#cal): collect it from Joey at Coastal Auto Care and find it behind the shop. The Phoenix you drive in the story doesn't count.",
+     "t": [
+      "reward"
+     ]
+    },
+    {
+     "id": "bloodbath-phoenix",
+     "n": "Bloodbath Phoenix",
+     "r": "city",
+     "a": "Salton",
+     "w": "Inside the [Slator Towing Inc.](/guides/gang-operations/#slator-towing-inc) gang operation.",
+     "t": [
+      "gang"
+     ]
+    },
+    {
+     "id": "bullion-gauntlet",
+     "n": "Bullion Gauntlet",
+     "r": "lummox",
+     "a": "Millport",
+     "w": "In a yellow SCOOP container; shove the rubble in front of it away with a vehicle.",
+     "t": [
+      "cutoff"
+     ]
+    },
+    {
+     "id": "cherry-bomb-chino",
+     "n": "Cherry Bomb Chino",
+     "r": "city",
+     "a": "Little Cuba",
+     "w": "Outside the east side of the [Saber Shipping Yard](/guides/gang-operations/#saber-shipping-yard), where it's one of the valuables.",
+     "t": [
+      "gang"
+     ]
+    },
+    {
+     "id": "citrus-ganado",
+     "n": "Citrus Ganado",
+     "r": "mariana",
+     "a": "",
+     "w": "Parked in front of a white house."
+    },
+    {
+     "id": "devils-rope-gauntlet",
+     "n": "Devil’s Rope Gauntlet",
+     "r": "kelly",
+     "a": "Ambrosia",
+     "w": "Inside the Final Chapter gang operation in Ambrosia, where it's one of the valuables.",
+     "t": [
+      "gang"
+     ]
+    },
+    {
+     "id": "emancipator-stallion",
+     "n": "Emancipator Stallion",
+     "r": "kelly",
+     "a": "Frogswater",
+     "w": "In a garage west of Ambrosia with a keypad lock."
+    },
+    {
+     "id": "firebug-dominator",
+     "n": "Firebug Dominator",
+     "r": "kelly",
+     "a": "Port Gellhorn",
+     "w": "At a Kolts & Associates gang operation west of Port Gellhorn, where it's one of the valuables.",
+     "t": [
+      "gang"
+     ]
+    },
+    {
+     "id": "marthas-vamos",
+     "n": "Martha’s Vamos",
+     "r": "lummox",
+     "a": "Bonanza",
+     "w": "In a garage in the north-west of Lummox County."
+    },
+    {
+     "id": "revenant-gauntlet",
+     "n": "Revenant Gauntlet",
+     "r": "kelly",
+     "a": "Ambrosia",
+     "w": "Inside a barn west of Ambrosia."
+    },
+    {
+     "id": "soaring-phoenix",
+     "n": "Soaring Phoenix",
+     "r": "mariana",
+     "a": "Watson Bay",
+     "w": "In a garage behind boxes: press the button right of the white door, then scan it or drive it out through the boxes."
+    },
+    {
+     "id": "axanthic-transgressor",
+     "n": "Axanthic Transgressor",
+     "r": "reward",
+     "a": "",
+     "w": "Part of [Wyman's classic car collection](/guides/classic-cars/): the Transgressor, once he has rebuilt it.",
+     "t": [
+      "ue",
+      "reward"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "retro",
+   "n": "Retro",
+   "count": 20,
+   "lede": "Classic cars, bikes and old planes, including three Ultimate Edition rewards from Wyman.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "applesauce-bobcat",
+     "n": "Applesauce Bobcat",
+     "r": "kelly",
+     "a": "Manifest Canyon",
+     "w": "Inside a garage with a keypad lock."
+    },
+    {
+     "id": "beast-chino",
+     "n": "Beast Chino",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "class-act-comet",
+     "n": "Class Act Comet",
+     "r": "city",
+     "a": "Starfish Island",
+     "w": "Green sports car beside a mansion."
+    },
+    {
+     "id": "dogfight-fcr",
+     "n": "Dogfight FCR",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "gradys-slamvan",
+     "n": "Grady’s Slamvan",
+     "r": "lummox",
+     "a": "Moreau",
+     "w": "White truck parked next to a house."
+    },
+    {
+     "id": "holdout-sungrazer",
+     "n": "Holdout Sungrazer",
+     "r": "kelly",
+     "a": "Ambrosia",
+     "w": "Red car in a small white garage."
+    },
+    {
+     "id": "kyles-mallard",
+     "n": "Kyle’s Mallard",
+     "r": "reward",
+     "a": "",
+     "w": "You fly it in Kyle's first job, [Check Out McKittrick Farm](/guides/side-contacts/#kyle), and it's added then.",
+     "t": [
+      "story"
+     ]
+    },
+    {
+     "id": "magma-cliffhanger",
+     "n": "Magma Cliffhanger",
+     "r": "mariana",
+     "a": "Watson Bay",
+     "w": "Orange bike on off-road tyres, leaning against a wooden shack."
+    },
+    {
+     "id": "meteor-duster",
+     "n": "Meteor Duster",
+     "r": "kelly",
+     "a": "North Kelly County",
+     "w": "A crop duster in its own colours at the airstrip."
+    },
+    {
+     "id": "obsidian-sovereign",
+     "n": "Obsidian Sovereign",
+     "r": "kelly",
+     "a": "Draper Island",
+     "w": "In a yellow SCOOP container on top of blue containers; climb up and cut the lock.",
+     "t": [
+      "cutoff"
+     ]
+    },
+    {
+     "id": "oubliette-coquette",
+     "n": "Oubliette Coquette",
+     "r": "city",
+     "a": "La Perle",
+     "w": "In a yellow container in a car park (Cut-Off Tool for the red lock).",
+     "t": [
+      "cutoff"
+     ]
+    },
+    {
+     "id": "peacock-sovereign",
+     "n": "Peacock Sovereign",
+     "r": "mariana",
+     "a": "",
+     "w": "Behind the white garage door of a locked garage behind a convenience store."
+    },
+    {
+     "id": "rauls-coquette-classic",
+     "n": "Raul’s Coquette Classic",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "sals-chino",
+     "n": "Sal’s Chino",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "silver-bullet-mallard",
+     "n": "Silver Bullet Mallard",
+     "r": "kelly",
+     "a": "Wild Hog Point",
+     "w": "A silver plane in the hangar at the Wild Hog airstrip."
+    },
+    {
+     "id": "spiderweb-coquette",
+     "n": "Spiderweb Coquette",
+     "r": "mariana",
+     "a": "Key Lento",
+     "w": "In a garage with a keypad at the house with a green manatee mailbox wearing a traffic cone."
+    },
+    {
+     "id": "springtime-sungrazer",
+     "n": "Springtime Sungrazer",
+     "r": "mariana",
+     "a": "Capri",
+     "w": "White old car with a bright blue stripe, parked on a street."
+    },
+    {
+     "id": "stolen-valor-300-h",
+     "n": "Stolen Valor 300-H",
+     "r": "mariana",
+     "a": "Bobcat Key",
+     "w": "Green army plane on the grass behind the northernmost hangar of the airfield."
+    },
+    {
+     "id": "endurance-mamba-gt",
+     "n": "Endurance Mamba GT",
+     "r": "reward",
+     "a": "",
+     "w": "Part of [Wyman's classic car collection](/guides/classic-cars/): the Mamba GT, once he has rebuilt it.",
+     "t": [
+      "ue",
+      "reward"
+     ]
+    },
+    {
+     "id": "revival-kit-car",
+     "n": "Revival Kit Car",
+     "r": "reward",
+     "a": "",
+     "w": "Part of [Wyman's classic car collection](/guides/classic-cars/): the Reynolds Kit Car, once he has rebuilt it.",
+     "t": [
+      "ue",
+      "reward"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "all-terrain",
+   "n": "All-Terrain",
+   "count": 17,
+   "lede": "Quads, buggies, trucks and big-wheeled bikes for the backcountry.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "blood-moon-bandito",
+     "n": "Blood Moon Bandito",
+     "r": "city",
+     "a": "Hamlet",
+     "w": "Under a blue tent at Boone Speedway, by the race rentals."
+    },
+    {
+     "id": "brets-rebel",
+     "n": "Bret’s Rebel",
+     "r": "reward",
+     "a": "",
+     "w": "Bret's reward for all 15 [Target Decks](/guides/fishing-and-hunting/#target-decks).",
+     "t": [
+      "reward"
+     ]
+    },
+    {
+     "id": "chrome-street-blazer",
+     "n": "Chrome Street Blazer",
+     "r": "kelly",
+     "a": "",
+     "w": "A quad in a yellow SCOOP container (Cut-Off Tool for the red lock).",
+     "t": [
+      "cutoff"
+     ]
+    },
+    {
+     "id": "cultivator-sandking",
+     "n": "Cultivator Sandking",
+     "r": "none",
+     "a": "",
+     "w": "In the growing hall of a weed-grow gang operation, through the north door. It's one of the valuables, and the place is crowded with enemies.",
+     "t": [
+      "gang"
+     ]
+    },
+    {
+     "id": "dirt-rocket-zombie-bobber",
+     "n": "Dirt Rocket Zombie Bobber",
+     "r": "lummox",
+     "a": "Mount Kalaga National Park",
+     "w": "Big-tyred bike in front of a house."
+    },
+    {
+     "id": "flipside-enduro",
+     "n": "Flipside Enduro",
+     "r": "lummox",
+     "a": "Mount Kalaga National Park",
+     "w": "A bike inside a yellow shipping container.",
+     "t": [
+      "cutoff"
+     ]
+    },
+    {
+     "id": "black-moth-kamacho",
+     "n": "Black Moth Kamacho",
+     "r": "mariana",
+     "a": "Watson Bay",
+     "w": "At the La Polilla Negra hideout: climb the blue tarp; it's in the garage under the house. One of the valuables.",
+     "t": [
+      "gang"
+     ]
+    },
+    {
+     "id": "gunrunner-kamacho",
+     "n": "Gunrunner Kamacho",
+     "r": "city",
+     "a": "Balsero",
+     "w": "In the south-east room of the [Leonida Carrier Warehouse](/guides/gang-operations/#leonida-carrier-warehouse), one of the valuables. Plenty of enemies.",
+     "t": [
+      "gang"
+     ]
+    },
+    {
+     "id": "mountain-yosemite",
+     "n": "Mountain Yosemite",
+     "r": "mariana",
+     "a": "Watson Bay",
+     "w": "Pickup at a house east of Watson Bay."
+    },
+    {
+     "id": "muckspreader-bandito",
+     "n": "Muckspreader Bandito",
+     "r": "city",
+     "a": "Hamlet",
+     "w": "In a yellow container in the junkyard east of Boone Speedway (Cut-Off Tool).",
+     "t": [
+      "cutoff"
+     ]
+    },
+    {
+     "id": "nancys-crawler",
+     "n": "Nancy’s Crawler",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "sandblasted-cliffhanger",
+     "n": "Sandblasted Cliffhanger",
+     "r": "mariana",
+     "a": "North Mariana County",
+     "w": "White bike in the top yellow container of a stack (Cut-Off Tool).",
+     "t": [
+      "cutoff"
+     ]
+    },
+    {
+     "id": "sludge-wraith-injection",
+     "n": "Sludge Wraith Injection",
+     "r": "kelly",
+     "a": "North Kelly County",
+     "w": "Black and red buggy by the river north of the Thrillbilly Mud Club. Save and reload if it's missing."
+    },
+    {
+     "id": "smuggler-caracara",
+     "n": "Smuggler Caracara",
+     "r": "kelly",
+     "a": "Port Gellhorn",
+     "w": "Orange truck at the [Brooks Boatworks](/guides/gang-operations/#brooks-boatworks) operation; you need it to clear the place.",
+     "t": [
+      "gang"
+     ]
+    },
+    {
+     "id": "tactical-caddy",
+     "n": "Tactical Caddy",
+     "r": "lummox",
+     "a": "Moreau",
+     "w": "Patterned white golf cart outside a motel."
+    },
+    {
+     "id": "thicc-esskey",
+     "n": "Thicc Esskey",
+     "r": "city",
+     "a": "Southside",
+     "w": "A bike in a convenience store's garage; go in by the side door or through the shop. Save and reload if it's missing."
+    },
+    {
+     "id": "survivor-riata",
+     "n": "Survivor Riata",
+     "r": "reward",
+     "a": "",
+     "w": "Part of [Wyman's classic car collection](/guides/classic-cars/): the Riata, once he has rebuilt it.",
+     "t": [
+      "ue",
+      "reward"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "driveshaft-famous",
+   "n": "Driveshaft Famous",
+   "count": 8,
+   "lede": "One vehicle of each make wearing the Driveshaft livery, spread across five counties.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "driveshaft-journey",
+     "n": "Driveshaft Journey",
+     "r": "mariana",
+     "a": "Watson Bay",
+     "w": "Black and red camper beside a blue house east of Watson Bay."
+    },
+    {
+     "id": "driveshaft-marshall",
+     "n": "Driveshaft Marshall",
+     "r": "kelly",
+     "a": "Port Gellhorn",
+     "w": "Monster truck outside a house."
+    },
+    {
+     "id": "driveshaft-devanity",
+     "n": "Driveshaft Devanity",
+     "r": "leonard",
+     "a": "North Leonard County",
+     "w": "Red and white old car in a barn."
+    },
+    {
+     "id": "driveshaft-banshee",
+     "n": "Driveshaft Banshee",
+     "r": "city",
+     "a": "Hamlet",
+     "w": "In the junkyard just east of Boone Speedway."
+    },
+    {
+     "id": "driveshaft-sovereign",
+     "n": "Driveshaft Sovereign",
+     "r": "kelly",
+     "a": "",
+     "w": "Blue bike outside a house north of Capri, across the river in south Kelly County."
+    },
+    {
+     "id": "driveshaft-youga",
+     "n": "Driveshaft Youga",
+     "r": "lummox",
+     "a": "Millport",
+     "w": "A van beside a house in the south-east of the county."
+    },
+    {
+     "id": "driveshaft-gauntlet",
+     "n": "Driveshaft Gauntlet",
+     "r": "lummox",
+     "a": "Grayson",
+     "w": "Blue and yellow muscle car at the side of a house."
+    },
+    {
+     "id": "driveshaft-hustler",
+     "n": "Driveshaft Hustler",
+     "r": "mariana",
+     "a": "Key Lento",
+     "w": "Outside a villa on the east side of Key Lento. It doesn't always spawn: reload or come back later."
+    }
+   ]
+  },
+  {
+   "id": "chopper",
+   "n": "Chopper",
+   "count": 7,
+   "lede": "Custom bikes, two of them prizes inside Final Chapter gang hideouts.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "monarch-avarus",
+     "n": "Monarch Avarus",
+     "r": "leonard",
+     "a": "Belville",
+     "w": "In the north-west shed of a gang hideout; one of its valuables.",
+     "t": [
+      "gang"
+     ]
+    },
+    {
+     "id": "cultist-nightblade",
+     "n": "Cultist Nightblade",
+     "r": "city",
+     "a": "Balsero",
+     "w": "Green bike behind a red garage door. Save and reload if it's missing."
+    },
+    {
+     "id": "emerald-zombie-bobber",
+     "n": "Emerald Zombie Bobber",
+     "r": "lummox",
+     "a": "Grayson",
+     "w": "Green bike parked behind a house."
+    },
+    {
+     "id": "final-chapter-avarus",
+     "n": "Final Chapter Avarus",
+     "r": "kelly",
+     "a": "Ambrosia",
+     "w": "Outside a house in the north of Ambrosia."
+    },
+    {
+     "id": "hellraiser-avarus",
+     "n": "Hellraiser Avarus",
+     "r": "lummox",
+     "a": "Millport",
+     "w": "Outside Jacob's Tavern."
+    },
+    {
+     "id": "midnight-sun-avarus",
+     "n": "Midnight Sun Avarus",
+     "r": "city",
+     "a": "Hamlet",
+     "w": "In a locked garage south-west of Hamlet, near Boone Speedway; force the white door."
+    },
+    {
+     "id": "searing-zombie-bobber",
+     "n": "Searing Zombie Bobber",
+     "r": "leonard",
+     "a": "Belville",
+     "w": "Gold bike in the north building of the [Farm Fix Meth Lab](/guides/gang-operations/#farm-fix-meth-lab); one of its valuables.",
+     "t": [
+      "gang"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "topper",
+   "n": "Topper",
+   "count": 6,
+   "lede": "Work vehicles with a giant advert on the roof, from a shrimp shop to a fruit stand.",
+   "order": "az",
+   "items": [
+    {
+     "id": "cherry-popper-boxville",
+     "n": "Cherry Popper Boxville",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "cousin-carlos-akane",
+     "n": "Cousin Carlo’s Akane",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "fruit-outlet-walton",
+     "n": "Fruit Outlet Walton",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "red-apple-orchard-rancher",
+     "n": "Red Apple Orchard Rancher",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "shrimp-and-save-shifter",
+     "n": "Shrimp and Save Shifter",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "smush-ganado",
+     "n": "SMUSH! Ganado",
+     "r": "none",
+     "a": "",
+     "w": ""
+    }
+   ]
+  },
+  {
+   "id": "blinged-up",
+   "n": "Blinged Up",
+   "count": 15,
+   "lede": "Gold paint, gold rims and one gold golf cart, mostly on the rich islands and in Leonard County.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "ambergris-torlan",
+     "n": "Ambergris Torlan",
+     "r": "leonard",
+     "a": "Waning Sands",
+     "w": "Looks like a gold yacht on a trailer, inside a big storage building."
+    },
+    {
+     "id": "big-shot-baller-std",
+     "n": "Big Shot Baller-STD",
+     "r": "city",
+     "a": "Washington Beach",
+     "w": "Black SUV on gold rims in a car park behind a wall of green hedges. Save and reload if it's missing."
+    },
+    {
+     "id": "booty-fcr-1000",
+     "n": "Booty FCR 1000",
+     "r": "city",
+     "a": "VCIA",
+     "w": "In the Section A garage at the airport lockup; press the button beside the door on the west side."
+    },
+    {
+     "id": "freddies-dubsta",
+     "n": "Freddie’s Dubsta",
+     "r": "leonard",
+     "a": "North Leonard County",
+     "w": "Inside Freddie's bunker; you first see it while following him in [Retest Freddie's Defenses](/guides/side-contacts/#freddie)."
+    },
+    {
+     "id": "buttermilk-comet-retro",
+     "n": "Buttermilk Comet Retro",
+     "r": "mariana",
+     "a": "Capri",
+     "w": "In a garage behind boxes and a brown door. Clear the boxes; the door only opens from Chapter 3, once you've done [Yasmani's jewelry jobs](/guides/side-contacts/#yasmani)."
+    },
+    {
+     "id": "gilded-dubsta",
+     "n": "Gilded Dubsta",
+     "r": "city",
+     "a": "Starfish Island",
+     "w": "In the locked white garage of a mansion."
+    },
+    {
+     "id": "glamor-caddy",
+     "n": "Glamor Caddy",
+     "r": "leonard",
+     "a": "Waning Sands",
+     "w": "Gold golf cart at the Mount Hailes country club."
+    },
+    {
+     "id": "gold-rope-infernus",
+     "n": "Gold Rope Infernus",
+     "r": "kelly",
+     "a": "Ambrosia",
+     "w": "In the driveway of a house in northern Ambrosia."
+    },
+    {
+     "id": "gold-rush-tempesta",
+     "n": "Gold Rush Tempesta",
+     "r": "city",
+     "a": "Ocean Beach",
+     "w": "At the kerb outside Cirque De Cuisine. Reload or come back later if it's missing."
+    },
+    {
+     "id": "gold-scarab-windsor",
+     "n": "Gold Scarab Windsor",
+     "r": "leonard",
+     "a": "Vinewood Beach",
+     "w": "In a mansion garage in the south of Vinewood Beach."
+    },
+    {
+     "id": "lustrous-toros",
+     "n": "Lustrous Toros",
+     "r": "city",
+     "a": "Casanova Island",
+     "w": "In a garage in the south of Casanova Island."
+    },
+    {
+     "id": "nugget-boomazoom",
+     "n": "Nugget Boomazoom",
+     "r": "city",
+     "a": "Catalan Island",
+     "w": "A gold mobility scooter at a mansion's front door."
+    },
+    {
+     "id": "pink-sunset-baller",
+     "n": "Pink Sunset Baller",
+     "r": "leonard",
+     "a": "Belville",
+     "w": "Pink SUV in a garage in the south of Belville."
+    },
+    {
+     "id": "queen-bee-paragon",
+     "n": "Queen Bee Paragon",
+     "r": "leonard",
+     "a": "Vinewood Beach",
+     "w": "Outside a mansion in the south of Vinewood Beach."
+    },
+    {
+     "id": "red-queen-dubsta",
+     "n": "Red Queen Dubsta",
+     "r": "city",
+     "a": "Leaf Links",
+     "w": "In the garage on the west side of a mansion, with a guard out front."
+    }
+   ]
+  },
+  {
+   "id": "girlypop",
+   "n": "Girlypop",
+   "count": 16,
+   "lede": "Pink, glitter and pastel: cars, a boat, a plane and a scooter.",
+   "order": "az",
+   "items": [
+    {
+     "id": "azalea-street-blazer",
+     "n": "Azalea Street Blazer",
+     "r": "mariana",
+     "a": "Watson Bay",
+     "w": ""
+    },
+    {
+     "id": "beach-candy-bobcat",
+     "n": "Beach Candy Bobcat",
+     "r": "mariana",
+     "a": "Bobcat Key",
+     "w": ""
+    },
+    {
+     "id": "bubblegum-growler",
+     "n": "Bubblegum Growler",
+     "r": "city",
+     "a": "Rialto Islands",
+     "w": ""
+    },
+    {
+     "id": "cotton-candy-devanity",
+     "n": "Cotton Candy Devanity",
+     "r": "leonard",
+     "a": "Waning Sands",
+     "w": ""
+    },
+    {
+     "id": "gilf-windsor",
+     "n": "GILF Windsor",
+     "r": "mariana",
+     "a": "Capri",
+     "w": ""
+    },
+    {
+     "id": "glitterbomb-apoc",
+     "n": "Glitterbomb APOC",
+     "r": "leonard",
+     "a": "Belville",
+     "w": ""
+    },
+    {
+     "id": "lipgloss-vitello",
+     "n": "Lipgloss Vitello",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "ocean-pearl-cb69",
+     "n": "Ocean Pearl CB69",
+     "r": "city",
+     "a": "Tequesta",
+     "w": ""
+    },
+    {
+     "id": "party-girl-penumbra",
+     "n": "Party Girl Penumbra",
+     "r": "mariana",
+     "a": "Capri",
+     "w": ""
+    },
+    {
+     "id": "pink-champagne-caddy",
+     "n": "Pink Champagne Caddy",
+     "r": "leonard",
+     "a": "Waning Sands",
+     "w": ""
+    },
+    {
+     "id": "pink-licorice-astron",
+     "n": "Pink Licorice Astron",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "princess-jubilee",
+     "n": "Princess Jubilee",
+     "r": "city",
+     "a": "Rialto Islands",
+     "w": ""
+    },
+    {
+     "id": "pussycat-mammatus",
+     "n": "Pussycat Mammatus",
+     "r": "mariana",
+     "a": "Grassrivers",
+     "w": ""
+    },
+    {
+     "id": "seashell-boomazoom",
+     "n": "Seashell Boomazoom",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "shes-all-that-blista",
+     "n": "She’s All That Blista",
+     "r": "kelly",
+     "a": "Port Gellhorn",
+     "w": ""
+    },
+    {
+     "id": "vanessas-growler",
+     "n": "Vanessa’s Growler",
+     "r": "none",
+     "a": "",
+     "w": ""
+    }
+   ]
+  },
+  {
+   "id": "patriot",
+   "n": "Patriot",
+   "count": 12,
+   "lede": "Stars and stripes on trucks, boats, a monster truck and a mobility scooter, mostly around Ambrosia.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "1776-phantom",
+     "n": "1776 Phantom",
+     "r": "kelly",
+     "a": "Ambrosia",
+     "w": "Flag-painted truck in east Ambrosia."
+    },
+    {
+     "id": "allegiance-dorado",
+     "n": "Allegiance Dorado",
+     "r": "kelly",
+     "a": "Ambrosia",
+     "w": "SUV with a flag on the roof."
+    },
+    {
+     "id": "beer-buggy-bandito",
+     "n": "Beer Buggy Bandito",
+     "r": "kelly",
+     "a": "Wild Hog Point",
+     "w": "Dune buggy outside a beach house in the north-west, not in the garage. You may need to save and reload."
+    },
+    {
+     "id": "beer-monster-marshall",
+     "n": "Beer Monster Marshall",
+     "r": "kelly",
+     "a": "Thrillbilly Mud Club",
+     "w": "Monster truck on the roof of the Mud Club bar."
+    },
+    {
+     "id": "henshaw-rhode",
+     "n": "Henshaw Rhode",
+     "r": "leonard",
+     "a": "Lake Leonida",
+     "w": "Flag-painted speedboat in the south of Lake Leonida."
+    },
+    {
+     "id": "independence-boomazoom",
+     "n": "Independence Boomazoom",
+     "r": "leonard",
+     "a": "Lake Leonida",
+     "w": "Mobility scooter under a small roof in a car park on the south-west edge of the lake."
+    },
+    {
+     "id": "old-glory-caracara",
+     "n": "Old Glory Caracara",
+     "r": "kelly",
+     "a": "Ambrosia",
+     "w": "Flag-painted truck in a car park in central Ambrosia."
+    },
+    {
+     "id": "revolutionary-azure",
+     "n": "Revolutionary Azure",
+     "r": "mariana",
+     "a": "Key Lento",
+     "w": "Jet ski on a trailer at the house with the pink manatee mailbox. Save and reload if it's missing."
+    },
+    {
+     "id": "sweet-land-caddy",
+     "n": "Sweet Land Caddy",
+     "r": "kelly",
+     "a": "Ambrosia",
+     "w": "Golf cart in a parking space south of Lake Leonida. Save and reload if it's missing."
+    },
+    {
+     "id": "shining-sea-squalo",
+     "n": "Shining Sea Squalo",
+     "r": "kelly",
+     "a": "Port Gellhorn",
+     "w": "Boat at the [Brooks Boatworks](/guides/gang-operations/#brooks-boatworks) docks, one of the operation's valuables. Already raided it? Wait for the gang to come back.",
+     "t": [
+      "gang"
+     ]
+    },
+    {
+     "id": "truth-and-justice-caracara",
+     "n": "Truth & Justice Caracara",
+     "r": "kelly",
+     "a": "Port Gellhorn",
+     "w": "Dark truck at the [June Warehouse](/guides/gang-operations/#june-warehouse) operation, one of its valuables. It's only there while the gang is, so after a raid wait for them to return.",
+     "t": [
+      "gang"
+     ]
+    },
+    {
+     "id": "born-free-deviant",
+     "n": "Born Free Deviant",
+     "r": "reward",
+     "a": "",
+     "w": "Part of [Wyman's classic car collection](/guides/classic-cars/): the Deviant, once he has rebuilt it.",
+     "t": [
+      "ue",
+      "reward"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "swamp-style",
+   "n": "Swamp Style",
+   "count": 10,
+   "lede": "Airboats, golf carts and a sea helicopter, nearly all in Buckskin Swamp.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "big-game-airboat",
+     "n": "Big Game Airboat",
+     "r": "kelly",
+     "a": "Buckskin Swamp",
+     "w": "Airboat in the north-east of the swamp."
+    },
+    {
+     "id": "bogskimmer-sea-sparrow",
+     "n": "Bogskimmer Sea Sparrow",
+     "r": "kelly",
+     "a": "Buckskin Swamp",
+     "w": "Green sea helicopter sitting in the water in the south-west of the swamp."
+    },
+    {
+     "id": "camo-caddy",
+     "n": "Camo Caddy",
+     "r": "kelly",
+     "a": "Buckskin Swamp",
+     "w": "Golf cart next to a hut in the north-east."
+    },
+    {
+     "id": "dr-sheehans-airboat",
+     "n": "Dr Sheehan’s Airboat",
+     "r": "mariana",
+     "a": "Pelican Valley",
+     "w": "At the swamp docks by a house."
+    },
+    {
+     "id": "gator-shack-bison",
+     "n": "Gator Shack Bison",
+     "r": "mariana",
+     "a": "Tola Bay",
+     "w": "Green pickup outside the Ammu-Nation."
+    },
+    {
+     "id": "kowaachobee-airboat",
+     "n": "Kowaachobee Airboat",
+     "r": "kelly",
+     "a": "Buckskin Swamp",
+     "w": "White and yellow airboat by the swamp [meditation spot](/collectibles/meditation-spots/) in the north."
+    },
+    {
+     "id": "naughty-boy-airboat",
+     "n": "Naughty Boy Airboat",
+     "r": "kelly",
+     "a": "Buckskin Swamp",
+     "w": "Airboat at a small wooden jetty in the middle of the swamp."
+    },
+    {
+     "id": "spec-ops-boomazoom",
+     "n": "Spec Ops Boomazoom",
+     "r": "kelly",
+     "a": "Manifest Canyon",
+     "w": "Mobility scooter outside a house."
+    },
+    {
+     "id": "swampy-sals-caddy",
+     "n": "Swampy Sal’s Caddy",
+     "r": "kelly",
+     "a": "Buckskin Swamp",
+     "w": "Green golf cart outside a garage in the east, near yellow forklifts and a blue skip."
+    },
+    {
+     "id": "will-o-the-wisp-airboat",
+     "n": "Will O’ The Wisp Airboat",
+     "r": "kelly",
+     "a": "Buckskin Swamp",
+     "w": "Airboat moored in the north of the swamp."
+    }
+   ]
+  },
+  {
+   "id": "leonida-man",
+   "n": "Leonida Man",
+   "count": 30,
+   "lede": "The weird ones: Florida-man oddities, stunt rewards, novelty golf carts and mobility scooters.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "beer-nuts-yosemite",
+     "n": "Beer Nuts Yosemite",
+     "r": "kelly",
+     "a": "Port Gellhorn",
+     "w": "Black pickup outside a house."
+    },
+    {
+     "id": "berserker-sanchez",
+     "n": "Berserker Sanchez",
+     "r": "reward",
+     "a": "",
+     "w": "Reward for clearing the [base jumps and stunt jumps](/guides/stunts/); it then waits at the Leonard County airstrip.",
+     "t": [
+      "reward"
+     ]
+    },
+    {
+     "id": "big-cat-furia",
+     "n": "Big Cat Furia",
+     "r": "city",
+     "a": "Starfish Island",
+     "w": "Leopard-print supercar at a mansion's entrance."
+    },
+    {
+     "id": "black-dragon-mallard",
+     "n": "Black Dragon Mallard",
+     "r": "reward",
+     "a": "",
+     "w": "Reward for all 40 [knife flights](/guides/stunts/); the plane then waits at the Leonard County airstrip.",
+     "t": [
+      "reward"
+     ]
+    },
+    {
+     "id": "black-dragon-maverick",
+     "n": "Black Dragon Maverick",
+     "r": "reward",
+     "a": "",
+     "w": "Reward for all 202 [under the bridge](/guides/stunts/) flights; the helicopter then waits at the Leonard County airstrip.",
+     "t": [
+      "reward"
+     ]
+    },
+    {
+     "id": "busted-cheater-rebel",
+     "n": "Busted Cheater Rebel",
+     "r": "kelly",
+     "a": "Port Gellhorn",
+     "w": "A little story at a Port Gellhorn house: a chance meeting tells you about a cheating husband. Come back three times in all, a few in-game days apart, and after the third visit the couple's pickup has been trashed, with \"Scum\" sprayed on the side."
+    },
+    {
+     "id": "celebration-caddy",
+     "n": "Celebration Caddy",
+     "r": "leonard",
+     "a": "Waning Sands",
+     "w": "Golf cart with balloons in a garage at the Mount Hailes club; ram the rubble out of the way."
+    },
+    {
+     "id": "cellerica-caddy",
+     "n": "Cellerica Caddy",
+     "r": "reward",
+     "a": "",
+     "w": "You get it during Andy's Peach! job ([Andy's strand](/guides/side-contacts/#andy)), from Chapter 3.",
+     "t": [
+      "story"
+     ]
+    },
+    {
+     "id": "donk-boomazoom",
+     "n": "Donk Boomazoom",
+     "r": "leonard",
+     "a": "Vinewood Beach",
+     "w": "Turquoise mobility scooter at a house entrance."
+    },
+    {
+     "id": "donk-caddy",
+     "n": "Donk Caddy",
+     "r": "leonard",
+     "a": "Vinewood Beach",
+     "w": "Turquoise golf cart at the roadside."
+    },
+    {
+     "id": "donk-verus",
+     "n": "Donk Verus",
+     "r": "city",
+     "a": "Rockridge",
+     "w": "Red quad in a yellow container (Cut-Off Tool).",
+     "t": [
+      "cutoff"
+     ]
+    },
+    {
+     "id": "diy-chavos",
+     "n": "DIY Chavos",
+     "r": "city",
+     "a": "La Perle",
+     "w": "Brown car with a black pattern in the car park of Tyrone's apartment block."
+    },
+    {
+     "id": "erotic-journey",
+     "n": "Erotic Journey",
+     "r": "mariana",
+     "a": "Watson Bay",
+     "w": "Camper with a pink flamingo on the roof, in the RV park."
+    },
+    {
+     "id": "flamingo-bobcat",
+     "n": "Flamingo Bobcat",
+     "r": "mariana",
+     "a": "Belpoint",
+     "w": "Red pickup loaded with flamingos on a beach in the south."
+    },
+    {
+     "id": "finns-reclaimer",
+     "n": "Finns Reclaimer",
+     "r": "lummox",
+     "a": "",
+     "w": "Blue pickup with a fish on a rod, next to a Diner sign in east Lummox County. Save and reload if it's missing."
+    },
+    {
+     "id": "ghosts-exposed-parkland",
+     "n": "Ghosts Exposed Parkland",
+     "r": "mariana",
+     "a": "Capri",
+     "w": "Halloween-themed car at the black house."
+    },
+    {
+     "id": "lowrider-boomazoom",
+     "n": "Lowrider Boomazoom",
+     "r": "leonard",
+     "a": "Vinewood Beach",
+     "w": "Purple mobility scooter outside a house."
+    },
+    {
+     "id": "lowrider-caddy",
+     "n": "Lowrider Caddy",
+     "r": "leonard",
+     "a": "Vinewood Beach",
+     "w": "Outside a house in the south. Save and reload if it's missing."
+    },
+    {
+     "id": "monster-futo",
+     "n": "Monster Futo",
+     "r": "kelly",
+     "a": "Port Gellhorn",
+     "w": "Inside a yellow container (Cut-Off Tool).",
+     "t": [
+      "cutoff"
+     ]
+    },
+    {
+     "id": "myways-manchez",
+     "n": "MyWays Manchez",
+     "r": "lummox",
+     "a": "Moreau",
+     "w": "A black bike lying on a railway bridge. Save and reload if it's missing."
+    },
+    {
+     "id": "audacity-sanchez",
+     "n": "AudaCity Sanchez",
+     "r": "reward",
+     "a": "",
+     "w": "From [Papa Audacity](/guides/side-contacts/#audacity), with the AudaCity Stunts.",
+     "t": [
+      "reward"
+     ]
+    },
+    {
+     "id": "audacity-sandking",
+     "n": "AudaCity Sandking",
+     "r": "reward",
+     "a": "",
+     "w": "From [Papa Audacity](/guides/side-contacts/#audacity), with Quit Your Job and Sell Your House.",
+     "t": [
+      "reward"
+     ]
+    },
+    {
+     "id": "partytime-caddy",
+     "n": "Partytime Caddy",
+     "r": "kelly",
+     "a": "Port Gellhorn",
+     "w": "Golf cart with balloons outside Sarena's Bargain Store. Save and reload if it's missing."
+    },
+    {
+     "id": "preachers-moocher",
+     "n": "Preacher’s Moocher",
+     "r": "lummox",
+     "a": "Moreau",
+     "w": "Green camper bus on a mountain road; it turns up more reliably in daylight."
+    },
+    {
+     "id": "punk-putter-caddy",
+     "n": "Punk Putter Caddy",
+     "r": "leonard",
+     "a": "Waning Sands",
+     "w": "Golf cart on the grass at the Mount Hailes club."
+    },
+    {
+     "id": "rudolph-tao",
+     "n": "Rudolph Tao",
+     "r": "mariana",
+     "a": "Key Lento",
+     "w": "Christmas-decorated boat at the house with Santa, snowmen and reindeer in the garden. Save and reload if it's missing."
+    },
+    {
+     "id": "speedy-boomazoom",
+     "n": "Speedy Boomazoom",
+     "r": "city",
+     "a": "Little Cuba",
+     "w": "In a locked garage."
+    },
+    {
+     "id": "truther-burrito",
+     "n": "Truther Burrito",
+     "r": "lummox",
+     "a": "Millport",
+     "w": "Van outside a green house."
+    },
+    {
+     "id": "westbound-azure",
+     "n": "Westbound Azure",
+     "r": "mariana",
+     "a": "Gullet Marsh",
+     "w": "Jet ski in the Gullet Marsh swamp, under a hanging body. Scan it from the bank to stay clear of the alligators."
+    },
+    {
+     "id": "yesteryear-boomazoom",
+     "n": "Yesteryear Boomazoom",
+     "r": "kelly",
+     "a": "Port Gellhorn",
+     "w": "Blue and red mobility scooter behind the Dirt Merchants mod shop. Save and reload if it's missing."
+    }
+   ]
+  },
+  {
+   "id": "fine-art",
+   "n": "Fine Art",
+   "count": 17,
+   "lede": "Painted art cars, from hippie vans to a yacht covered in dots.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "ahol-blista",
+     "n": "Ahol Blista",
+     "r": "reward",
+     "a": "",
+     "w": "Reward for all 112 pieces of [Ahol street art](/collectibles/ahol-street-art/); a white car in a garage in Salton.",
+     "t": [
+      "reward"
+     ]
+    },
+    {
+     "id": "circles-of-hell-youga",
+     "n": "Circles of Hell Youga",
+     "r": "none",
+     "a": "",
+     "w": ""
+    },
+    {
+     "id": "dot-matrix-dibnah",
+     "n": "Dot Matrix Dibnah",
+     "r": "city",
+     "a": "Vespucci Island",
+     "w": "Brightly painted yacht moored behind a mansion in north Vespucci Island."
+    },
+    {
+     "id": "elven-queen-youga",
+     "n": "Elven Queen Youga",
+     "r": "kelly",
+     "a": "",
+     "w": "Van with an elf painted on it, in front of a wall with a rainbow and a UFO in south Kelly County."
+    },
+    {
+     "id": "acid-youga",
+     "n": "Acid Youga",
+     "r": "kelly",
+     "a": "",
+     "w": "Colourful van outside a house by the river in south Kelly County."
+    },
+    {
+     "id": "flower-child-woodland",
+     "n": "Flower Child Woodland",
+     "r": "mariana",
+     "a": "Key Lento",
+     "w": "Green car with a rainbow and peace sign by a Boutique & Garden sign. Often missing: save and reload."
+    },
+    {
+     "id": "flower-powered-rancher",
+     "n": "Flower Powered Rancher",
+     "r": "lummox",
+     "a": "Mount Kalaga National Park",
+     "w": "Truck with a flower design inside a barn."
+    },
+    {
+     "id": "hung-carbon-rs",
+     "n": "Hung Carbon RS",
+     "r": "leonard",
+     "a": "Belville",
+     "w": "A bike hanging from ropes in a big tree; shoot the ropes to drop it. Save and reload if it isn't there."
+    },
+    {
+     "id": "interdimensional-youga",
+     "n": "Interdimensional Youga",
+     "r": "lummox",
+     "a": "",
+     "w": "Orange minibus on a cliffside in south-west Lummox County."
+    },
+    {
+     "id": "king-of-swing-youga",
+     "n": "King of Swing Youga",
+     "r": "mariana",
+     "a": "Watson Bay",
+     "w": "Painted van in the RV park east of Watson Bay."
+    },
+    {
+     "id": "pop-art-cypher",
+     "n": "Pop Art Cypher",
+     "r": "city",
+     "a": "Bayside",
+     "w": "In the middle of the Panos Plaza car park. Save and reload if it's missing."
+    },
+    {
+     "id": "splattered-vitello",
+     "n": "Splattered Vitello",
+     "r": "mariana",
+     "a": "Capri",
+     "w": "Outside a colourful house; you need the Key Cloner. Reload or come back later if it's missing."
+    },
+    {
+     "id": "street-art-squalo",
+     "n": "Street Art Squalo",
+     "r": "mariana",
+     "a": "Key Lento",
+     "w": "Boat behind a house in the middle of Key Lento."
+    },
+    {
+     "id": "tap-tap-walton",
+     "n": "Tap-Tap Walton",
+     "r": "city",
+     "a": "La Perle",
+     "w": "Red truck at a gas station. The owner sometimes drives it away: save and reload."
+    },
+    {
+     "id": "third-eye-youga",
+     "n": "Third Eye Youga",
+     "r": "lummox",
+     "a": "Grayson",
+     "w": "Purple van at one of two spots close together; check the other one or reload."
+    },
+    {
+     "id": "trippin-picador",
+     "n": "Trippin’ Picador",
+     "r": "kelly",
+     "a": "Frogswater",
+     "w": "Purple car in a big farm garage."
+    },
+    {
+     "id": "tropic-dawn-youga",
+     "n": "Tropic Dawn Youga",
+     "r": "mariana",
+     "a": "Key Lento",
+     "w": "In a locked garage on the east side of Key Lento; force the door. Save and reload if it isn't there."
+    }
+   ]
+  },
+  {
+   "id": "law-and-order",
+   "n": "Law & Order",
+   "count": 5,
+   "lede": "Special police vehicles. Taking one from a police site will get you wanted.",
+   "order": "az",
+   "items": [
+    {
+     "id": "alpha-bison",
+     "n": "Alpha Bison",
+     "r": "lummox",
+     "a": "Moreau",
+     "w": ""
+    },
+    {
+     "id": "cold-case-l35p",
+     "n": "Cold Case L35P",
+     "r": "mariana",
+     "a": "Watson Bay",
+     "w": ""
+    },
+    {
+     "id": "enforcer-coquette",
+     "n": "Enforcer Coquette",
+     "r": "mariana",
+     "a": "Capri",
+     "w": ""
+    },
+    {
+     "id": "lacewing-maverick",
+     "n": "Lacewing Maverick",
+     "r": "city",
+     "a": "Crosstown",
+     "w": ""
+    },
+    {
+     "id": "valiant-tempesta",
+     "n": "Valiant Tempesta",
+     "r": "none",
+     "a": "",
+     "w": ""
+    }
+   ]
+  },
+  {
+   "id": "clout-chaser",
+   "n": "Clout Chaser",
+   "count": 8,
+   "lede": "Influencer and sports-team rides with logos all over them.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "booty-bang-cavalcade",
+     "n": "Booty Bang Cavalcade",
+     "r": "city",
+     "a": "Peacock Bay",
+     "w": "On the right-hand side of a villa, not in the garage."
+    },
+    {
+     "id": "booty-bang-nimbus",
+     "n": "Booty Bang Nimbus",
+     "r": "city",
+     "a": "VCIA",
+     "w": "Black jet in a hangar at the north of the airport."
+    },
+    {
+     "id": "copperheads-gauntlet",
+     "n": "Copperheads Gauntlet",
+     "r": "kelly",
+     "a": "Ambrosia",
+     "w": "Blue muscle car with yellow stripes in a locked garage in east Ambrosia."
+    },
+    {
+     "id": "dwnplys-schutzen",
+     "n": "DWNPLY’s Schutzen",
+     "r": "city",
+     "a": "Stockyard",
+     "w": "Pink car outside the Pay 'n' Spray, with two gang members standing by it."
+    },
+    {
+     "id": "jackals-caracara",
+     "n": "Jackals Caracara",
+     "r": "mariana",
+     "a": "Capri",
+     "w": "In the middle of the running track."
+    },
+    {
+     "id": "jackals-sanchez",
+     "n": "Jackals Sanchez",
+     "r": "leonard",
+     "a": "Waning Sands",
+     "w": "Black and orange dirt bike near the start of the Motocross Stunt Run."
+    },
+    {
+     "id": "narcos-cavalcade",
+     "n": "Narcos Cavalcade",
+     "r": "city",
+     "a": "Downtown",
+     "w": "In space VIP 03 on the lowest level of the arena car park, with a Let's Go Narcos truck."
+    },
+    {
+     "id": "rainbow-ripple-l20s",
+     "n": "Rainbow Ripple L20S",
+     "r": "mariana",
+     "a": "",
+     "w": "Blue speedboat at a little island off the south coast of Mariana County."
+    }
+   ]
+  },
+  {
+   "id": "pedal-power",
+   "n": "Pedal Power",
+   "count": 6,
+   "lede": "Six one-off bicycles, three of them in Port Gellhorn.",
+   "order": "az",
+   "items": [
+    {
+     "id": "candyman-scorcher",
+     "n": "Candyman Scorcher",
+     "r": "kelly",
+     "a": "Port Gellhorn",
+     "w": ""
+    },
+    {
+     "id": "ghost-cruiser",
+     "n": "Ghost Cruiser",
+     "r": "kelly",
+     "a": "Port Gellhorn",
+     "w": ""
+    },
+    {
+     "id": "glacier-erode",
+     "n": "Glacier Erode",
+     "r": "kelly",
+     "a": "Port Gellhorn",
+     "w": ""
+    },
+    {
+     "id": "immortal-bmx",
+     "n": "Immortal BMX",
+     "r": "city",
+     "a": "Hamlet",
+     "w": ""
+    },
+    {
+     "id": "midsummer-erode",
+     "n": "Midsummer Erode",
+     "r": "lummox",
+     "a": "Bonanza",
+     "w": ""
+    },
+    {
+     "id": "millionaire-bmx",
+     "n": "Millionaire BMX",
+     "r": "city",
+     "a": "Little Cuba",
+     "w": ""
+    }
+   ]
+  },
+  {
+   "id": "throwback",
+   "n": "Throwback",
+   "count": 5,
+   "lede": "Nods to earlier Vice City games, from a Love Fist jet to a Cuban Hermes.",
+   "order": "progress",
+   "items": [
+    {
+     "id": "bugstars-burrito",
+     "n": "Bugstars Burrito",
+     "r": "mariana",
+     "a": "Capri",
+     "w": "Blue van outside a pest control house in east Capri."
+    },
+    {
+     "id": "cuban-hermes",
+     "n": "Cuban Hermes",
+     "r": "kelly",
+     "a": "Draper Island",
+     "w": "In a yellow container at the south-west port. Move the red container with the big yellow machine nearby, then cut the lock.",
+     "t": [
+      "cutoff"
+     ]
+    },
+    {
+     "id": "love-fist-shamal",
+     "n": "Love Fist Shamal",
+     "r": "city",
+     "a": "VCIA",
+     "w": "A jet in a hangar at the north of the airport."
+    },
+    {
+     "id": "love-fist-youga",
+     "n": "Love Fist Youga",
+     "r": "city",
+     "a": "VCIA",
+     "w": "A van in the same northern hangar as the jet."
+    },
+    {
+     "id": "malibu-zombie-bobber",
+     "n": "Malibu Zombie Bobber",
+     "r": "none",
+     "a": "",
+     "w": ""
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "PowerPyx: 21 Standout style pages (gta-6-<style>-standout-vehicle-locations)",
+   "note": "Read Dec 15, 2026 (published Dec 12-13, a few modified Dec 14). Trusted. Ultra-Luxe, Street Racer, Stock Car, Race Bikes, Demolition Derby, Mudder, Donks, Lowriders, Hot Rods, Ripped & Shredded, Retro, All-Terrain, Driveshaft Famous, Chopper, Blinged Up, Patriot, Swamp Style, Leonida Man, Fine Art, Clout Chaser, Throwback: names, order (Progress menu), County > Area, spot text. General: scan or drive, fixed spawns, save/reload, Chapter 3 tools. Image-only entries have no spot here. Driveshaft Famous intro says 18 but lists 8 (hub says 8; kept 8). Street Racer lists 17 incl. GTA+ Venturas Blvd Elegy (hub 16; GTA+ kept outside the count). Names where PowerPyx has a typo and tracker.gg + game-checklists agree: Cultist Nightblade (PowerPyx Gultist), Hung Carbon RS (Carbons), Donk Verus (Versus), MyWays Manchez, DWNPLY's Schutzen, AudaCity Sanchez/Sandking. Left out: Memorial Sanchez 'reportedly after Alvan's strand', Berserker Sanchez 'possibly plus challenges'. Region from PowerPyx's county label, except where our counties.json files the area elsewhere (Hamlet = city, Lake Leonida = Leonard)."
+  },
+  {
+   "label": "tracker.gg + allthings.how + xboxplay.games / gamer.org / leonidainfo: Girlypop, Topper, Pedal Power, Law & Order",
+   "note": "Read Dec 15, 2026. No PowerPyx pages for these four in search. Names: tracker.gg and allthings.how/xboxplay/gamer.org/leonidainfo agree. Areas only where allthings.how and a second list agree (Girlypop 12, Pedal Power 6, Law & Order 4); Topper areas only from allthings.how (left out); Pink Licorice Astron area disagrees (Belville vs Rialto Islands). No spot text for these four: leonidainfo says its source is theclick.gg, the others read similarly."
+  }
+ ]
+}

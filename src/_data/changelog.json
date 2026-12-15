@@ -10,6 +10,13 @@
   },
   "entries": [
     {
+      "date": "2026-12-15",
+      "kind": "collectibles",
+      "title": "Standout vehicles: all 280 by name",
+      "text": "Every Standout vehicle now has its own row with where to find it and what it needs, from locked garages and yellow containers to gang hideouts and rewards. There's a checklist for all 280 and a page for each of the 25 styles.",
+      "url": "/vehicles/standouts/"
+    },
+    {
       "date": "2026-12-14",
       "kind": "collectibles",
       "title": "Animal log checklist: all 255 animals",
