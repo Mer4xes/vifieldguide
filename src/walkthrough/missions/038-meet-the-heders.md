@@ -4,13 +4,14 @@ chapter: Chapter 3
 protagonist: both
 region: vice-city
 giver: Brian
-difficulty: 1
-summary: Brian and Lori invite Jason and Lucia to dinner on a Vice City rooftop. Afterwards Lucia takes on a job at the port, where the prize is a car locked inside a shipping container.
-description: "Meet the Heders walkthrough for GTA 6: dinner with Brian and Lori, then Lucia's job at the Port of Vice City, finding the SCOOP container, cutting it open and getting the car out."
-updated: 2026-11-19
+difficulty: 2
+summary: Brian and Lori invite Jason and Lucia to dinner on a Vice City rooftop. Afterwards Lucia takes on a job at the port, where the car she is after ends up on a truck and has to be chased down.
+description: "Meet the Heders walkthrough for GTA 6: dinner with Brian and Lori, then Lucia's job at the Port of Vice City, the SCOOP containers, the motorcycle chase after the truck and the drop-off in La Perle."
+updated: 2026-12-15
 rewards:
   - { label: Next, value: "Dubious Provenance" }
 sources:
+  - { label: "Hauk, own play", note: "Dec 15, 2026: several SCOOP containers; the top one starts a cutscene, the car is loaded on a truck; motorcycle chase, shoot guards from the bike, jump to the trailer, drive off; 3 stars; drive to the lockup in La Perle. Replaces the cut-it-open-and-drive-out steps." }
   - { label: "Promptowy (Polish)", url: "https://promptowy.com/gta-6-solucja-meet-the-heders/", note: "Mission walkthrough. Nov 19, 2026. Both protagonists; dinner on a rooftop; Lucia, van and port; SCOOP container; cutting minigame; escape with the car." }
   - { label: "Enter Leonida: mission list", url: "https://enterleonida.com/en/missions/", note: "Teaser: Brian's call starts it, the SCOOP container, the cutting tool, escape with the stolen car. Read Nov 19, 2026." }
   - { label: "Gfinity: mission list and story recap", url: "https://www.gfinityesports.com/article/gta-6-complete-mission-list-and-story-recap", note: "Dinner with Brian and Lori at a rooftop bar; Lucia steals a car from Port VC. Nov 19, 2026." }
@@ -30,20 +31,28 @@ Get ready at the apartment and drive to the restaurant in Vice City. Head up to 
 
 When dinner wraps up, the game hands control to Lucia. Follow the markers to her ride and drive to the port.
 
-## Find the SCOOP container
+## Search the SCOOP containers
 
-Inside the Port of Vice City, you're after one container: the one marked **SCOOP**. Check the markings on the stacks until you find it.
+Inside the Port of Vice City there are several containers marked **SCOOP**. Cut them open one by one with the cutting tool, following the on-screen prompts.
 
-## Cut it open
+## Open the one on top
 
-Use the cutting tool on the container and follow the on-screen prompts until it's open.
+The container at the very top of the stack is the one that matters. Opening it starts a cutscene: the car you are after gets loaded onto a truck, which drives off.
 
-## Get the car out
+## Chase the truck
 
-The car you are after is inside. Get it out of the port and onto the open road.
+Get on the motorcycle and follow the truck. Shoot the guards from the bike as you close in.
 
-## Deliver the car
+## Jump onto the trailer
 
-If the police are on you, lose them first. Then drive to the marked drop-off to finish.
+Ride up alongside, jump onto the trailer and drive off with the car.
+
+## Lose the police
+
+You leave with a three-star wanted level. Lose the police before you head for the drop-off.
+
+## Drive to the lockup
+
+Take the car to the lockup in La Perle to finish.
 
 > **Note:** Next is [Dubious Provenance](/walkthrough/dubious-provenance/). Raul's first proper job for Lucia comes later in the chapter, in [Car Service](/walkthrough/car-service/).
