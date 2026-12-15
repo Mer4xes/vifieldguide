@@ -62,7 +62,7 @@ Hand it over and he leaves you his Crowex watch as a deposit. You can wear it: o
 
 ## Part 2: break into the store
 
-After a while Halifax goes quiet, and the next part starts back at the store. Wait for Evelyn to leave. You can force the door, or take the quiet way in below.
+Once he has the statue, a timer starts. Keep calling Halifax about the appraisal until he picks up; when he goes quiet, the next part starts back at the store. Wait for Evelyn to leave. You can force the door, or take the quiet way in below.
 
 ## Part 2: in through the window
 

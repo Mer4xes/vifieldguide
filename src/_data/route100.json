@@ -1233,6 +1233,7 @@
         "collectible-cards:ratface-21",
         "collectible-cards:rightwing-8",
         "collectible-cards:futbol-6",
+        "collectible-cards:rightwing-31",
         "collectible-cards:hearts-33",
         "waink-locations:sculpture-18",
         "collectible-cards:swingers-17",
@@ -1251,14 +1252,26 @@
         "collectible-cards:manatees-5",
         "collectible-cards:hooker-12",
         "basketball-hoops:mar-jackals-field",
+        "collectible-cards:wrath-7",
         "collectible-cards:hearts-11",
         "collectible-cards:narcos-17",
         "collectible-cards:futbol-23",
         "collectible-cards:swingers-21",
         "meditation-spots:smooth-sand-1",
-        "meditation-spots:smooth-sand-2"
+        "meditation-spots:smooth-sand-2",
+        "waink-locations:landmark-17",
+        "cocaine-flamingos:belpoint-docks",
+        "cocaine-flamingos:belpoint-fire",
+        "cocaine-flamingos:belpoint-container",
+        "cocaine-flamingos:belpoint-yellow",
+        "cocaine-flamingos:belpoint-boat",
+        "cocaine-flamingos:belpoint-small-house",
+        "cocaine-flamingos:belpoint-big-house",
+        "cocaine-flamingos:belpoint-lighthouse",
+        "cocaine-flamingos:belpoint-north-dock",
+        "cocaine-flamingos:belpoint-north-dock-2"
        ],
-       "n": "Once you've handed Halifax the statue, the game suggests exploring Capri together: a good moment to take the town's cards, flamingos, WAiNK scans and the Smooth Sand meditation, in the order below."
+       "n": "Once you've handed Halifax the statue, the game suggests exploring Capri together: a good moment to take the town's cards, flamingos, WAiNK scans the Smooth Sand meditation and Belpoint across the water, in the order below."
       },
       {
        "k": "halifax",
