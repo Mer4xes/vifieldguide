@@ -1112,7 +1112,7 @@
       {
        "k": "vc-walk",
        "tag": "collect",
-       "t": "**Bayside, Crosstown, La Perle and Stockyard on foot.** Straight after Welcome to Vice City the cards, magazines and styles around the apartment make one walking loop; the list below is in the order to take them, with the La Perle mixtape flyers on the way. The Jack of Hearts club is still closed at this point, so its flyer and High Rollerz wait.",
+       "t": "**Bayside, Crosstown, La Perle, Stockyard and the Decor District.** Straight after Welcome to Vice City the cards, magazines, styles and WAiNK scans around the apartment make one long loop; the list below is in the order to take them, with the La Perle mixtape flyers on the way. The Jack of Hearts club is still closed at this point, so its flyer and High Rollerz wait.",
        "near": [
         "collectible-cards:hearts-30",
         "collectible-cards:wrath-16",
@@ -1140,7 +1140,25 @@
         "magazines-books-comics:lights-camera-stockyard",
         "collectible-cards:ratface-11",
         "collectible-cards:rightwing-13",
-        "collectible-cards:narcos-8"
+        "collectible-cards:narcos-8",
+        "magazines-books-comics:driveshaft",
+        "waink-locations:sculpture-12",
+        "collectible-cards:ed-17",
+        "collectible-cards:pounders-7",
+        "collectible-cards:nine-13",
+        "collectible-cards:penetrators-13",
+        "cocaine-flamingos:crosstown-tattoo-lot",
+        "collectible-cards:ratface-4",
+        "cocaine-flamingos:crosstown-for-sale-lot",
+        "collectible-cards:corkers-21",
+        "magazines-books-comics:peche-southside",
+        "collectible-cards:panic-20",
+        "collectible-cards:futbol-15",
+        "discovered-styles:van-dyke",
+        "cocaine-flamingos:decor-rooftop",
+        "discovered-styles:floral-bun-wavy-framing",
+        "waink-locations:sculpture-oil",
+        "collectible-cards:ed-20"
        ]
       },
       {
