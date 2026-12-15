@@ -88,7 +88,7 @@ faq:
   - q: "Where is the Infernus for Randy in GTA 6?"
     a: "In the police car park in Crosstown, Vice City, near the top of the building. Randy texts you a code for the stairwell door (5270). You need the key cloner, and the car has a tracker, so keep your speed up on the way to Randy."
   - q: "How do you unlock Yago's races in GTA 6?"
-    a: "Finish Dealer's Choice in Chapter 3 as Jason. A few minutes later Manuel adds you to a group chat and the first street race shows up in Little Cuba. Race Against Yago, the third job, is limited-time, so do it as soon as it appears."
+    a: "Finish Dealer's Choice in Chapter 3 as Jason. A few minutes later Manuel adds you to a group chat and the first street race shows up in Salton. Race Against Yago, the third job, is limited-time, so do it as soon as it appears."
   - q: "What are the safe codes for Yasmani's jewelry jobs in GTA 6?"
     a: "1680 at Casa de Empeno, 6815 at Richardson Jewelry and 0104 at Donovan Banks & Co."
   - q: "Where is the Gold Blammer in GTA 6?"
@@ -523,9 +523,9 @@ Yago's strand is for Jason only and runs through Chapter 3 in Vice City. Each jo
 > **Watch out:** **Race Against Yago** is marked on the map with a limited-time hourglass. Do it as soon as it shows up, before carrying on with the story.
 
 <ol class="strand">
-<li><div class="strand-h">Join a Street Race</div><span class="strand-pay">Up to $3,000</span><p>A few minutes after <a href="/walkthrough/dealers-choice/">Dealer's Choice</a>, Manuel adds you to a group chat. Rent one of three cars in Little Cuba ($600 to $900; the dearest one is the easiest to win with) and race. This is where you meet Yago. Soon after, the Hit 'N Run street races in Salton and La Perle open.</p></li>
+<li><div class="strand-h">Join a Street Race</div><span class="strand-pay">Up to $3,000</span><p>A few minutes after <a href="/walkthrough/dealers-choice/">Dealer's Choice</a>, Manuel adds you to a group chat. Rent one of three cars in Salton ($600 to $900; the dearest one is the easiest to win with) and race Shoreline, the first of the Salton races. This is where you meet Yago. Soon after, the La Perle races open too.</p></li>
 <li><div class="strand-h">Bumper to Bumper</div><span class="strand-pay">$500</span><p>Meet Yago at his shop in Little Cuba. He pays for the upgrades: pick the Custom Street Racing Build under Pro Builds, then Nitrous Boost under Performance. Follow him to the race, finish it, lose the police and meet him in the north of the city.</p></li>
-<li><div class="strand-h">Race Against Yago <span class="flag">Limited time</span></div><span class="strand-pay">Up to $3,800</span><p>In Salton, talk to Santiago, choose the second race, <b>Freeway Run</b>, rent a car and race.</p></li>
+<li><div class="strand-h">Race Against Yago <span class="flag">Limited time</span></div><span class="strand-pay">Up to $3,800</span><p>Back in Salton, talk to Santiago, choose the second race, <b>Freeway Run</b>, rent a car and race.</p></li>
 <li><div class="strand-h">Brother to Brother</div><span class="strand-pay">Yago's car</span><p>Knock on the back door of El Rincon Notorio in Little Cuba. A deal in west Vice City goes wrong: fight back to the car staying close to Yago, then chase him when he drives off. You keep his car, to store or sell.</p>
 <details class="spoiler"><summary><span class="sp-tag">Spoiler</span><span class="sp-what">How the strand ends</span><span class="sp-hint">Tap to reveal</span></summary><div class="sp-body"><p>Yago turns out to be an undercover cop who chose not to arrest Jason. His car flips at the end of the chase, and you get to try to save him or leave him. He dies either way.</p></div></details></li>
 </ol>
