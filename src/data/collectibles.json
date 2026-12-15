@@ -9255,7 +9255,7 @@
       "how": [
         "There are 79 styles in four groups: 13 magazine styles for Jason (hair and facial hair), 15 for Lucia (hair and makeup), 17 magazine tattoos and 34 luxury watches. Any 70 of them count for 100%.",
         "Scan a style magazine or poster with the WAiNK app. Hair, beards and makeup then show up at [hair and beauty salons](/guides/shops/#salons), tattoos at [tattoo studios](/guides/shops/#tattoo-studios). Most tattoo magazines give a design to both leads, and a few give each of them a different one.",
-        "Luxury watches are picked up around the map, often inside gang operations, and land in the Accessories part of your wardrobe. They aren't on this list yet.",
+        "Luxury watches are picked up around the map, often inside gang operations or safes, and land in the Accessories part of your wardrobe. All 34 are in the Luxury watches group below.",
         "All 45 magazine styles are below, so you can reach 70 without hunting every watch: the 45 magazines plus any 25 watches.",
         "Track them under Progress, Collections, Exploration, Discovered Styles."
       ],
@@ -9649,6 +9649,278 @@
           "area": "Mount Kalaga National Park",
           "where": "South-east of Kalaga Reservoir, at the camp with the heart-shaped bed. The magazine is next to the bed.",
           "set": "Magazine tattoos"
+        },
+        {
+          "id": "watch-alcazar",
+          "name": "Novak Laurent Alcázar (Steel & Opaline Salmon)",
+          "county": "mariana-county",
+          "area": "Key Lento",
+          "where": "In the party house on Dolphin Dr: go up the outside stairs; the watch is on the dresser in the first bedroom on the left.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-quantum-vr",
+          "name": "B&G Ark Royal Quantum (Titanium & Gray)",
+          "county": "mariana-county",
+          "area": "Key Lento",
+          "where": "In the safe in the VR gamer's house near Key Lento Marina. The safe and the watch are only there when the VR gamer is home.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-quantum-watson",
+          "name": "B&G Ark Royal Quantum (Titanium & Black)",
+          "county": "mariana-county",
+          "area": "Watson Bay",
+          "where": "At La Polilla Negra's Watson Bay safehouse (gang operation), on a desk inside the house.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-octane-elite",
+          "name": "Crowex Octane 'Elite' (Gold & Black)",
+          "county": "mariana-county",
+          "area": "Bobcat Key",
+          "where": "Upstairs in the Palmer Fishing Warehouse on Bobcat Key (La Polilla Negra gang operation).",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-chrono-capri",
+          "name": "B&G Ark Royal Ashore Chrono (Platinum & Blue)",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "In the modern white villa on Ravella Drive in south Capri: upstairs, in the bedroom on the left, on the small round table by the window.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-argonaut-capri",
+          "name": "Novak Laurent Argonaut (Steel & Gray)",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "In the pale yellow house on Clovis Way in northwest Capri, on the bed in the master bedroom.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-ambassador-capri",
+          "name": "Crowex Ambassador (Platinum & Diamond)",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "In the large white waterfront mansion on Coconut Cove Court: upstairs, on the TV stand.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-croc-o-dial",
+          "name": "B&G Ark Royal Ashore 'Croc-O-Dial' (Seafoam)",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "In the white and green villa on Coconut Cove Court: in the second-floor bedroom, on the bedside table.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-ashore-navy",
+          "name": "B&G Ark Royal Ashore (Navy)",
+          "county": "mariana-county",
+          "area": "Belpoint",
+          "where": "Inside the overturned yacht off southern Belpoint (boat or jet ski). Open the safe: the code, 731997, is on the left wall.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-octane-orca",
+          "name": "Crowex Octane 'Orca' (Steel & Black)",
+          "county": "kelly-county",
+          "area": "Port Gellhorn",
+          "where": "In Kingpin Bowling (Kolt & Associates gang operation): the office on the south side, on the small round table by the door.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-ashore-waning",
+          "name": "B&G Ark Royal Ashore (Rose Gold & Black)",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "In the white villa on Mamey Circle in southern Waning Sands: in the bedroom, on the furniture across from the bed.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-ambassador-sprunk",
+          "name": "Crowex Ambassador 'Sprunk' (White Gold & Green)",
+          "county": "lummox-county",
+          "area": "Lake Tallaloko",
+          "where": "In the wooden cabin west of Lake Tallaloko: upstairs, on the bedside table in the bedroom.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-grandeur-blue",
+          "name": "Novak Laurent Haute Grandeur (Platinum & Lacquered Blue)",
+          "county": "lummox-county",
+          "area": "Millport",
+          "where": "In the yellow SCOOP container at the very top of the stack in the Millport container yard. Needs the Cut-Off Tool; climb up with the machines in the yard.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-quantum-leaf-links",
+          "name": "B&G Ark Royal Quantum (Titanium & Blue)",
+          "county": "vice-beach",
+          "area": "Leaf Links",
+          "where": "In the gated mansion in southeast Leaf Links, in the garage.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-octane-kaleidoscope",
+          "name": "Crowex Octane 'Kaleidoscope' (Gold & Sapphire)",
+          "county": "vice-dale-county",
+          "area": "Casanova Island",
+          "where": "In the waterfront mansion on northern Casanova Island: upstairs, on the round table.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-chrono-vespucci",
+          "name": "B&G Ark Royal Ashore Chrono (Vespucci Island)",
+          "county": "vice-dale-county",
+          "area": "Vespucci Island",
+          "where": "In the modern white villa on Neptune Circle in southern Vespucci Island, on the table upstairs.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-ambassador-vespucci",
+          "name": "Crowex Ambassador (Gold & Diamond)",
+          "county": "vice-dale-county",
+          "area": "Vespucci Island",
+          "where": "In the white and teal mansion on Neptune Circle, in the upstairs bedroom.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-argonaut-catalan",
+          "name": "Novak Laurent Argonaut (Catalan Key)",
+          "county": "vice-dale-county",
+          "area": "Catalan Key",
+          "where": "In the mansion at the south end of Catalan Key. You can't get there through the house: climb onto the roof and drop to the upper balcony; the watch is on the couch.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-ashore-dog",
+          "name": "B&G Ark Royal Ashore (barking dog)",
+          "county": "vice-beach",
+          "area": "Around Vice Beach",
+          "where": "From a beach encounter: alone and in the morning, walk the beach until you hear a dog barking, then follow it to the watch.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-submerge-ratface",
+          "name": "Crowex Submerge 'Ratface' (Steel & Black)",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "In Luxx Artemis Heights on Koko Boulevard: take the elevator on the left of the reception desk up to the penthouse; the watch is on the terrace.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-grandeur-green",
+          "name": "Novak Laurent Haute Grandeur (Platinum & Lacquered Green)",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "On the rooftop terrace of the Condatis building on Koko Boulevard, on the couch in the southwest section.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-grandeur-red",
+          "name": "Novak Laurent Haute Grandeur (Platinum & Lacquered Red)",
+          "county": "vice-beach",
+          "area": "Ocean Beach",
+          "where": "A reward, not a pickup: in the naked man random event, drive Gene home and choose to cover for him.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-ambassador-rose",
+          "name": "Crowex Ambassador (Rose Gold)",
+          "county": "vice-city",
+          "area": "Port Vice City",
+          "where": "In the baggage building at Port Vice City's cruise terminal: through door 2 and into the storage room, on a shelf.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-ambassador-breakfast",
+          "name": "Crowex Ambassador 'Breakfast' (Platinum & Icy Blue)",
+          "county": "vice-city",
+          "area": "Crosstown",
+          "where": "In the safe in the abandoned Marbelle Hotel. The code, 955214, is on a pamphlet on the roof.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-argonaut-rose",
+          "name": "Novak Laurent Argonaut (Rose Gold)",
+          "county": "vice-city",
+          "area": "Rockridge",
+          "where": "In Augie's Accounting Solutions: there are two safes, and the watch is in the one in the back office.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-ambassador-gold-white",
+          "name": "Crowex Ambassador (Gold & White)",
+          "county": "vice-city",
+          "area": "Little Cuba",
+          "where": "At Casa Guardia (Guardia Brothers gang operation), on the table on the top floor at the back.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-grandeur-white",
+          "name": "Novak Laurent Haute Grandeur (Yellow Gold & Opaline White)",
+          "county": "vice-city",
+          "area": "Little Cuba",
+          "where": "In the apartment above the pharmacy (stairs outside, armed guards): in the small safe on the bedside table.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-ashore-sapphire",
+          "name": "B&G Ark Royal Ashore (White Gold & Sapphire Pavé)",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "At Saber Shipping (Guardia Brothers gang operation), on the sideboard in the upstairs office.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-submerge-green",
+          "name": "Crowex Submerge (Yellow Gold & Green)",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "Inside the Domestobot at Level-Headed Machining. Go in unarmed, aim at the robot and flip it off: the watch is in a hidden compartment.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-octane-midas",
+          "name": "Crowex Octane 'Midas' (Gold & Diamond)",
+          "county": "vice-dale-county",
+          "area": "Balsero",
+          "where": "At the Leonida Carrier Warehouse north of the airport (gang hideout), one of the key valuables.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-octane-plutus",
+          "name": "Crowex Octane 'Plutus' (Platinum & Icy Blue)",
+          "county": "vice-city",
+          "area": "Salton",
+          "where": "In Park Apartments east of the airport: top floor, the apartment on the right, on the table in the bedroom.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-ashore-ceramic",
+          "name": "B&G Ark Royal Ashore (Black Ceramic)",
+          "county": "vice-dale-county",
+          "area": "VCIA",
+          "where": "In the airport's lost and found room behind the counter. Stay in front of security.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-argonaut-southside",
+          "name": "Novak Laurent Argonaut (Southside hideout)",
+          "county": "vice-dale-county",
+          "area": "Southside",
+          "where": "At the PTT Youngin$ hideout in Southside (gang operation), on the table with the TV in the main room.",
+          "set": "Luxury watches"
+        },
+        {
+          "id": "watch-ashore-southside",
+          "name": "B&G Ark Royal Ashore (Southside trap house)",
+          "county": "vice-dale-county",
+          "area": "Southside",
+          "where": "In the Southside trap house next to the Xero car wash (gang operation), in the kitchen.",
+          "set": "Luxury watches"
         }
       ],
       "sources": [
@@ -9686,6 +9958,11 @@
           "label": "Push Square: All Magazine Style Locations",
           "url": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations",
           "note": "Trusted. Re-read Dec 7, 2026 (modified Dec 3, 21:50 UTC): all 45 with area, street and spot; used for every new where-line (own words). Tattoo prices and body placements left out. Gothic Garnet (Sequoia Theatre garage) and Ear Web Buzz Cut (white house next to the ring) keep Hauk's own lines. Bridge to Enlightenment's text is cut off on the page; only the bridge and the two tents are used. GTABase map positions (Hauk's notes, Dec 7) agree for Mutton Chops, Cowboy Horseshoe, Green & Red Shards, Light Blonde Wavy Spikes, Platinum Undercut Mullet, Circles of Hell, Smokey Blue, Home Street Home, Bridge to Enlightenment, Tee'd Off Dino (Dino Golf), Tarot, Men From Mars (Spaceship House), Hovercraft, Zombie Deer and Fairyland Forest Gnome (Grayson / Fairy Lane)."
+        },
+        {
+          "label": "KeenGamer + GTABase + PowerPyx: luxury watches",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/",
+          "note": "Dec 16, 2026: all 34 from KeenGamer's full list, cross-checked spot by spot with GTABase's watch pins and PowerPyx's names by county (WIP 29/34). Where-lines only where KeenGamer and GTABase agree, plus Hauk's own finds (Capri x4, Belpoint Navy, Augie's Rose Gold). Colour left out of the name where they disagree or only one gives it (Vespucci Chrono, Catalan Argonaut, beach-dog watch, the two Southside watches). GTABase also pins VR gamer safes in Capri and Ambrosia; only the Key Lento house is stated. Not used: who wears each (KeenGamer only)."
         }
       ],
       "faq": [
