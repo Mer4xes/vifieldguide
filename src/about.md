@@ -44,7 +44,7 @@ The VI Field Guide is an independent fan project. It is not affiliated with or e
 {% if site.donate and site.donate.url %}
 ## Support the guide
 
-The guide is free, with no ads and no sponsored content. If it saved you some time, you can leave a small tip: [{{ site.donate.label }}]({{ site.donate.url }}). It is entirely voluntary and changes nothing on the site.
+The guide is free, with no ads and no sponsored content. If it saved you some time, you can leave a small tip: [{{ site.donate.label }}]({{ site.donate.url }}). It is entirely voluntary and changes nothing on the site. [Why it helps, and what I'm working on now](/support/).
 {% endif %}
 
 ## Contact

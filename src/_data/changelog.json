@@ -11,6 +11,13 @@
   "entries": [
     {
       "date": "2026-12-16",
+      "kind": "site",
+      "title": "Support the guide",
+      "text": "A new page explains who makes the guide, what makes it different and what is being worked on now: a fresh 100% playthrough to sharpen the route. Tips on Ko-fi and ideas for improvements are both very welcome.",
+      "url": "/support/"
+    },
+    {
+      "date": "2026-12-16",
       "kind": "guide",
       "title": "The haunted lighthouse and eight more unique weapons",
       "text": "Mysteries and Secrets has a new step-by-step section for the haunted lighthouse on Little Hardin Island, which ends with the Cursed Knife. The unique weapons list grows to 42, with the Cold War 556 bunker code, the Explorer's Knife and a fourth weapon you can miss.",
