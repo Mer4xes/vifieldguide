@@ -488,7 +488,7 @@
       {
        "k": "donnie-38",
        "tag": "limited",
-       "t": "**Take Donnie's H&L .38** from the trunk before you get rid of his car. It is a unique revolver, one of the two [unique weapons](/guides/unique-weapons/) you can miss."
+       "t": "**Take Donnie's H&L .38** from the trunk before you get rid of his car. It is a unique revolver, one of the four [unique weapons](/guides/unique-weapons/) you can miss."
       },
       {
        "k": "donnie-aviators",
@@ -1554,7 +1554,7 @@
       {
        "k": "monty-pistol",
        "tag": "limited",
-       "t": "**Monty's gold pistol**, in The Missing Link: it lies on the floor of the photo room. Pick it up before you leave with Andrea, or it's gone. [The Missing Link](/walkthrough/the-missing-link/)."
+       "t": "**Monty's gold pistol**, in The Missing Link: it lies on the floor of the photo room. Pick it up before you leave with Andrea, or it's gone. It is the unique [Monty's 1922](/guides/unique-weapons/#montys-1922). [The Missing Link](/walkthrough/the-missing-link/)."
       },
       {
        "m": 57
@@ -2181,6 +2181,16 @@
        "k": "scarlet",
        "tag": "side",
        "t": "**Scarlet's aura reading, also in Grayson.** Say yes to a reading at the psychic's spot on the main road; a few in-game days later she asks you back for Scarlet Sun (go alone, Jason or Lucia). No pay and it doesn't count toward Strangers & Freaks, so only for the completionist. [Scarlet](/guides/side-contacts/#scarlet)."
+      },
+      {
+       "k": "lighthouse",
+       "tag": "side",
+       "track": "uw:find:cursed-knife",
+       "t": "**The haunted lighthouse.** Take a boat to St. Lucia Lighthouse on Little Hardin Island at night and be at the top before midnight. Watch the ghosts, read the journal in the ruins to the west, get the scuba gear from the boat at the north end, then dive where the fog stops your engine east of the lighthouse for the unique **Cursed Knife**. [Step by step](/guides/mysteries/#lighthouse).",
+       "near": [
+        "waink-locations:landmark-13",
+        "collectible-cards:hearts-21"
+       ]
       },
       {
        "k": "t-goodtime",

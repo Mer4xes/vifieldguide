@@ -6,9 +6,9 @@ giver: Andrea
 difficulty: 2
 summary: Raul's crew needs a man called Monty to talk. Lucia goes with Andrea to the party where he holds court, gets him out of there with his people on her heels, and brings him somewhere quiet to answer questions.
 description: "The Missing Link walkthrough for GTA 6: meet Andrea, get through the cockfight crowd to Monty, play along with the photo shoot, cover Andrea on the way out, drive Monty away and get answers at the pool."
-updated: 2026-12-07
+updated: 2026-12-16
 missables:
-  - "**Monty's gold pistol** lies on the floor of the photo room. Pick it up before you leave with Andrea, or it is gone for good."
+  - "**Monty's gold pistol** (the unique [Monty's 1922](/guides/unique-weapons/#montys-1922)) lies on the floor of the photo room. Pick it up before you leave the warehouse with Andrea: once you're out, the room is shut for good."
 objectives:
   - Meet Andrea
   - Follow Andrea to Monty
@@ -20,6 +20,7 @@ objectives:
   - Deal with Monty
 rewards:
   - { label: Money, value: "None" }
+  - { label: Weapon, value: "Monty's 1922 (pistol variant), if you pick it up" }
 faq:
   - q: "Who do you play in The Missing Link?"
     a: "Lucia, with Andrea at her side for the first half."
@@ -31,6 +32,7 @@ sources:
   - { label: "Promptowy (Polish)", url: "https://promptowy.com/gta-6-solucja-the-missing-link/", note: "Mission walkthrough, Nov 19, 2026. Chapter 3, Lucia; meet Andrea (Watson Bay), past the cockfights to the room where Monty waits; photo session with on-screen prompts; if it turns into a fight stay with Andrea; get in the car Monty was taken in, drive back with him to Vice City; at the pool take over the machine, wait for Monty's answers; ends with a decision about Monty's fate. Its prev/next: Company Property / Safe Word." }
   - { label: "Output Lag", url: "https://outputlag.com/guides/gta-6-the-missing-link-mission/", note: "Mission walkthrough, Nov 19-20, 2026. Lucia with Andrea at a party in Sinfrontera (conflicts with Watson Bay: region left out); follow Andrea through the crowd; photo shoot, spiked tequila, Monty collapses; cover Andrea while she drags him out and his crew attacks; car, Monty in the trunk, chase; drive to Raul's site; Jason at the excavator: Wait for Monty to answer, Lower Monty, Raise Monty; Deal with Monty. Says linear, no choice (conflicts with Promptowy/Dork: left out). After Safe Word. Single-source details (aliases, lock box numbers, names, SD card) left out." }
   - { label: "Dork: GTA 6 walkthrough", url: "https://readdork.com/gaming/gta-6-walkthrough", note: "Read Nov 20, 2026. Lucia, Andrea's lead Monty at a cockfight in Watson Bay; knock him out where he's held; drive to a site in Vice City; Raul directs the interrogation: lower, wait for an answer, raise; 'Deal with Monty' with a choice (dry land or the alligator). Monty's 1992 Pistol as a missable pickup: single source, left out, flagged for Hauk. After Safe Word, notes some lists swap them." }
+  - { label: "GameSpot: GTA 6 Missable Unique And Standout Weapon Locations", url: "https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/", note: "Read Dec 16, 2026 (Dec 1). Trusted. Monty's 1922 Pistol: go back to the photo-shoot room before leaving the warehouse; leaving triggers a cutscene that locks the room." }
   - { label: "PowerPyx: full walkthrough list", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", note: "Read Nov 20, 2026. Chapter 3 #31: [The Cartel Heist] The Missing Link (Meet Andrea), Lucia. After Safe Word (#30) there. Dedicated page not in search yet." }
 ---
 

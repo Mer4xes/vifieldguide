@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "total": 280,
  "regions": [
   {
@@ -1397,42 +1397,42 @@
     {
      "id": "cherry-popper-boxville",
      "n": "Cherry Popper Boxville",
-     "r": "none",
-     "a": "",
+     "r": "mariana",
+     "a": "Grassrivers",
      "w": ""
     },
     {
      "id": "cousin-carlos-akane",
      "n": "Cousin Carlo’s Akane",
-     "r": "none",
-     "a": "",
+     "r": "mariana",
+     "a": "Key Lento",
      "w": ""
     },
     {
      "id": "fruit-outlet-walton",
      "n": "Fruit Outlet Walton",
-     "r": "none",
-     "a": "",
+     "r": "kelly",
+     "a": "Port Gellhorn",
      "w": ""
     },
     {
      "id": "red-apple-orchard-rancher",
      "n": "Red Apple Orchard Rancher",
-     "r": "none",
-     "a": "",
+     "r": "kelly",
+     "a": "Manifest Canyon",
      "w": ""
     },
     {
      "id": "shrimp-and-save-shifter",
      "n": "Shrimp and Save Shifter",
-     "r": "none",
-     "a": "",
+     "r": "mariana",
+     "a": "Key Lento",
      "w": ""
     },
     {
      "id": "smush-ganado",
      "n": "SMUSH! Ganado",
-     "r": "none",
+     "r": "kelly",
      "a": "",
      "w": ""
     }
@@ -1564,112 +1564,112 @@
      "n": "Azalea Street Blazer",
      "r": "mariana",
      "a": "Watson Bay",
-     "w": ""
+     "w": "On the grass behind a house on the Pelican River shore, just east of Watson Bay."
     },
     {
      "id": "beach-candy-bobcat",
      "n": "Beach Candy Bobcat",
      "r": "mariana",
      "a": "Bobcat Key",
-     "w": ""
+     "w": "In a car park on Bobcat Bight, at the north end of Bobcat Key."
     },
     {
      "id": "bubblegum-growler",
      "n": "Bubblegum Growler",
      "r": "city",
      "a": "Rialto Islands",
-     "w": ""
+     "w": "In the garage of a house on the west side of Vespucci Island, together with the Pink Licorice Astron. Both need a Key Cloner."
     },
     {
      "id": "cotton-candy-devanity",
      "n": "Cotton Candy Devanity",
      "r": "leonard",
-     "a": "Waning Sands",
-     "w": ""
+     "a": "",
+     "w": "In the detached garage of a house on the Leonard County coast."
     },
     {
      "id": "gilf-windsor",
      "n": "GILF Windsor",
      "r": "mariana",
      "a": "Capri",
-     "w": ""
+     "w": "On the driveway of a house in the north-west of Capri."
     },
     {
      "id": "glitterbomb-apoc",
      "n": "Glitterbomb APOC",
      "r": "leonard",
      "a": "Belville",
-     "w": ""
+     "w": "In the garage of a house in central Belville. If the garage is empty, reload a save and look again."
     },
     {
      "id": "lipgloss-vitello",
      "n": "Lipgloss Vitello",
-     "r": "none",
-     "a": "",
-     "w": ""
+     "r": "city",
+     "a": "Crosstown",
+     "w": "Under a yellow tent at an open-air car rental lot."
     },
     {
      "id": "ocean-pearl-cb69",
      "n": "Ocean Pearl CB69",
      "r": "city",
      "a": "Tequesta",
-     "w": ""
+     "w": "A boat, moored across the water from Tequesta Retreat."
     },
     {
      "id": "party-girl-penumbra",
      "n": "Party Girl Penumbra",
      "r": "mariana",
      "a": "Capri",
-     "w": ""
+     "w": "In a car park in the east of Capri."
     },
     {
      "id": "pink-champagne-caddy",
      "n": "Pink Champagne Caddy",
      "r": "leonard",
      "a": "Waning Sands",
-     "w": ""
+     "w": "In a roadside parking space by the row of townhouses in the south of Waning Sands."
     },
     {
      "id": "pink-licorice-astron",
      "n": "Pink Licorice Astron",
-     "r": "none",
-     "a": "",
-     "w": ""
+     "r": "city",
+     "a": "Rialto Islands",
+     "w": "In the same Vespucci Island garage as the Bubblegum Growler. Bring a Key Cloner."
     },
     {
      "id": "princess-jubilee",
      "n": "Princess Jubilee",
      "r": "city",
-     "a": "Rialto Islands",
-     "w": ""
+     "a": "Catalan Island",
+     "w": "In the garage of a house on Catalan Island, the westernmost of the Rialto Islands."
     },
     {
      "id": "pussycat-mammatus",
      "n": "Pussycat Mammatus",
      "r": "mariana",
      "a": "Grassrivers",
-     "w": ""
+     "w": "A plane, parked inside a hangar at the LTF Airfield in the east of Mariana County."
     },
     {
      "id": "seashell-boomazoom",
      "n": "Seashell Boomazoom",
-     "r": "none",
-     "a": "",
-     "w": ""
+     "r": "city",
+     "a": "Waxman Island",
+     "w": "Inside the Wildland Zoo, close to the main dining area and south of the flamingo exhibit."
     },
     {
      "id": "shes-all-that-blista",
      "n": "She’s All That Blista",
      "r": "kelly",
      "a": "Port Gellhorn",
-     "w": ""
+     "w": "Outside the She’s All That store in the south of Port Gellhorn."
     },
     {
      "id": "vanessas-growler",
      "n": "Vanessa’s Growler",
-     "r": "none",
-     "a": "",
-     "w": ""
+     "r": "city",
+     "a": "La Perle",
+     "w": "In a garage next to Auntie’s Place. The code is on the laptop in the Bayside apartment, which is only yours in Chapter 3, so get it before the chapter ends (see [missables](/guides/missables/))."
     }
    ]
   },
@@ -2267,8 +2267,8 @@
     {
      "id": "valiant-tempesta",
      "n": "Valiant Tempesta",
-     "r": "none",
-     "a": "",
+     "r": "city",
+     "a": "Vice Beach",
      "w": ""
     }
    ]
@@ -2445,6 +2445,15 @@
   {
    "label": "tracker.gg + allthings.how + xboxplay.games / gamer.org / leonidainfo: Girlypop, Topper, Pedal Power, Law & Order",
    "note": "Read Dec 15, 2026. No PowerPyx pages for these four in search. Names: tracker.gg and allthings.how/xboxplay/gamer.org/leonidainfo agree. Areas only where allthings.how and a second list agree (Girlypop 12, Pedal Power 6, Law & Order 4); Topper areas only from allthings.how (left out); Pink Licorice Astron area disagrees (Belville vs Rialto Islands). No spot text for these four: leonidainfo says its source is theclick.gg, the others read similarly."
+  },
+  {
+   "label": "GameSpot: How To Find All Girlypop Vehicles In GTA 6",
+   "url": "https://www.gamespot.com/articles/how-to-find-all-girlypop-vehicles-in-gta-6/",
+   "note": "Read Dec 16, 2026 (published Dec 1). Trusted. Spot text for all 16 Girlypop cars (our own words). Areas kept where they fit; Pink Licorice Astron = same Vespucci Island garage as Bubblegum Growler (tracker.gg: Rialto Islands); Princess Jubilee on Catalan Island (GameSpot's gold article: westernmost Rialto Island); Lipgloss Vitello Crosstown, Seashell Boomazoom Waxman Island, Vanessa's Growler La Perle (tracker.gg agrees on all three). Cotton Candy Devanity: GameSpot Vinewood Beach vs allthings.how + tracker.gg Waning Sands, so no area shown. Left out: Glitterbomb APOC never spawning for the writer (only 'reload if empty' kept)."
+  },
+  {
+   "label": "tracker.gg standout list (areas) + allthings.how",
+   "note": "Read Dec 16, 2026. tracker.gg now gives areas: Topper areas agree with allthings.how for five cars (Cherry Popper Grassrivers, Cousin Carlo's Key Lento, Fruit Outlet Port Gellhorn, Red Apple Manifest Canyon, Shrimp and Save Key Lento); SMUSH! Ganado Gellhorn vs South Kelly County (Kelly County only). Valiant Tempesta: Vice Beach (allthings, VCPD recruitment drive) and Washington Beach, Vice Beach (tracker); area Vice Beach only. Millionaire BMX: tracker Rockridge vs allthings Little Cuba (kept Little Cuba, two earlier lists). Not changed: GameSpot's gold article (Dec 4) puts Gold Rush Tempesta behind the Crimson Palms in north Washington Beach and the Glamor Caddy at an EV charging station north of Waning Sands, where PowerPyx has Ocean Beach (Cirque De Cuisine) and the Mount Hailes country club; flagged for Hauk to check in-game."
   }
  ]
 }

@@ -2,13 +2,13 @@
 title: Mysteries and Secrets
 headline: Aliens, the Skunk Ape and Leonida's Other Mysteries
 kicker: Secrets
-seoTitle: "GTA 6 Aliens, UFO, Pet Cemetery and Secrets: Step by Step"
-description: "How to find the aliens in GTA 6: where and when the UFO abduction happens, how to trigger the alien dream, how to read your own keypad code, where the alien is held and the permanent health, stamina and focus reward. Plus the ghost cat and the Pet Cemetery in Grayson (Zombie Deer tattoo), the Skunk Ape, the missing tourists and Leonida's other secrets."
-summary: The alien secret from the roadside abduction to the rescue, step by step, with a checklist that saves. Then the ghost cat of Grayson and its Pet Cemetery, the Skunk Ape, the missing tourists and the other strange jobs worth hunting down.
+seoTitle: "GTA 6 Aliens, UFO, Pet Cemetery, Haunted Lighthouse and Secrets: Step by Step"
+description: "How to find the aliens in GTA 6: where and when the UFO abduction happens, how to trigger the alien dream, how to read your own keypad code, where the alien is held and the permanent health, stamina and focus reward. Plus the ghost cat and the Pet Cemetery in Grayson (Zombie Deer tattoo), the haunted lighthouse and the Cursed Knife, the Skunk Ape, the missing tourists and Leonida's other secrets."
+summary: The alien secret from the roadside abduction to the rescue, step by step, with a checklist that saves. Then the ghost cat of Grayson and its Pet Cemetery, the haunted lighthouse that hides the Cursed Knife, the Skunk Ape, the missing tourists and the other strange jobs worth hunting down.
 order: 4
 glow: violet
 spoilerFree: true
-updated: 2026-12-10
+updated: 2026-12-16
 image: /assets/img/full/grassrivers-08.webp
 facts:
   - { k: Parts, v: "3", status: Reported }
@@ -21,6 +21,7 @@ tldr:
   - "**The rescue:** the Earth in the dream shows a fenced compound with a tall radio tower **south of Hamlet**. Ram the gate, go down to the keypad, use the dream code and do the same panel and milk again. Have full health before you pick the alien up, then run for the lift."
   - "**The reward** is a permanent rise in maximum **health, stamina and focus** for both Jason and Lucia. There's no ray gun and no UFO to fly."
   - "**The ghost cat:** in Grayson (Lummox County), spot the black cat twice, then follow it at night from an office north-east of the bait shop to the [Pet Cemetery](#pet-cemetery). It opens the **Zombie Deer** tattoo magazine and the Pet Cemetery curiosity."
+  - "**The haunted lighthouse:** at night, take a boat to St. Lucia Lighthouse on Little Hardin Island (Leonard County), watch the ghosts from the top around midnight, read the journal in the ruins, then dive in the fog east of the lighthouse for the [Cursed Knife](#lighthouse)."
 faq:
   - q: "How do you get abducted by aliens in GTA 6?"
     a: "From Chapter 2, go to the dirt roads north-west of the Starlet Motel in Kelly County in the evening or at night, on your own (we found it around 7 PM). Find the car parked at the roadside with its doors open and lights flashing (if it isn't there, leave and come back another night), follow the trail of clothes into the woods to the blue light, talk to the woman and agree to fetch her car. On the way back to it you're taken. You wake up three in-game days later."
@@ -42,6 +43,10 @@ faq:
     a: "It is a magazine tattoo inside the office north-east of the bait shop in Grayson, under the desk. The building is shut until you have seen the black ghost cat twice around town; then go back at night, when the cat sits outside and the door is open, and scan the magazine with WAiNK."
   - q: "Where is the Pet Cemetery in GTA 6?"
     a: "In the woods just south of Grayson, Lummox County: a clearing of small pet headstones around an altar. Scanning the altar with WAiNK logs the Pet Cemetery curiosity, and that works even if you walk there without the cat."
+  - q: "How do you do the haunted lighthouse in GTA 6?"
+    a: "Take a boat to St. Lucia Lighthouse on Little Hardin Island, off the north-east coast of Leonard County, and be at the top before midnight. Watch the two ghostly keepers, then read the journal by the fireplace in the ruined stone house to the west, put on the scuba gear from the boat at the north end of the island, and sail slowly along the shore east of the lighthouse until fog rolls in and your engine dies. Dive there for the Cursed Knife, then look out to sea from the top of the lighthouse with binoculars to see the ghost ship."
+  - q: "Where is the Cursed Knife in GTA 6?"
+    a: "In a small sunken boat east of St. Lucia Lighthouse on Little Hardin Island. It only shows up at night, once the fog has rolled in and your engine has died, so do the lighthouse steps first. A metal detector helps you find the wreck."
   - q: "Is the Skunk Ape real in GTA 6?"
     a: "It's a strand of night jobs for Kirk, a cryptid hunter in the Mariana County swamps. Look for his flyers around Hamlet in Chapter 1. The third job comes in Chapter 2, and the strand counts toward Strangers & Freaks."
 sources:
@@ -53,6 +58,7 @@ sources:
   - { label: "Game Rant: Grayson ghost cat's Pet Cemetery", url: "https://gamerant.com/gta-6-black-ghost-cat-grayson-pet-cemetery-sematary-easter-egg/", note: "Read Dec 10, 2026 (published Nov 24). Black Bombay cat in Grayson; spot it in two places (bait shop, bike shop, Pay 'n' Spray), it vanishes with a meow; daylight easier; sleep to refresh; locked building NE of the bait shop opens with the cat inside; WAiNK the magazine under the table = Zombie Deer (Jason); follow the cat to the Pet Cemetery; WAiNK the central altar = curiosity; at night the candles are lit and you can light the last one. Says the cat can trigger at various times (Mobalytics, Hold To Reset and Push Square say the office is a night step: kept as night). Pay 'n' Spray spot is Game Rant only (left out)." }
   - { label: "Mobalytics: Pet Cemetery easter egg", url: "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-pet-cemetery-easter-egg", note: "Read Dec 10, 2026 (updated Dec 2). Pet Cemetery south of Grayson, Lummox County; WAiNK = one of 35 curiosities; meet the cat twice in Grayson, it vanishes; at night the cat sits outside the (previously shut) office; scan inside = Zombie Deer; follow the cat to the cemetery; candle circle around a dead cat, interact for a secret cutscene. Calls it Benson Real Estate Office (Push Square: Belson Rentals), so the page doesn't name the building." }
   - { label: "Hold To Reset: Pet Cemetery easter egg", url: "https://holdtoreset.com/where-to-find-the-pet-cemetery-easter-egg-in-gta-6/", note: "Read Dec 10, 2026 (Dec 4, updated Dec 9). Grayson, SW Lummox on San Malo Bay, cemetery in the woods south of town near SR-73; cat twice by the bait shop and bike shop, daylight easier, sleep to reset; office NE of the bait shop at night (9 PM+), cat outside; magazine under the desk = Jason's Zombie Deer; cat waits for you; ghost warning sign; scan the altar (works without the cat); light the one unlit candle around the dead cat on the stone. Single-source details left out: 9 PM, the cat's name and what you can do with it afterwards, no cash reward, SR-73." }
+  - { label: "TheGamer + KeenGamer: St. Lucia Lighthouse ghosts and the Cursed Knife", url: "https://www.thegamer.com/grand-theft-auto-6-haunted-lighthouse-ghost-ship-cursed-knife-location-guide/", note: "Read Dec 16, 2026 (TheGamer Dec 10; KeenGamer https://www.keengamer.com/articles/guides/gta-6-ghost-ship-walkthrough-and-cursed-knife-location/ Dec 7). Agree: Little Hardin Island, boat needed; night, top of the lighthouse by midnight, two keepers argue and one falls; photo at the foot of the stairs; journal at the fireplace in the ruins west/north-west; scuba gear on the small boat at the north end (Key Cloner, else your own boat); east of the lighthouse near shore, fog, voices, engine stalls, dive; small sunken boat, metal detector; knife; boat works again; back to the top, binoculars, ghost ship; can continue the next night. GameSpot (Dec 1, trusted) confirms the Cursed Knife in a submerged boat after the Haunted Lighthouse mystery at St. Lucia Lighthouse, Little Hardin Island, Leonard County. Left out: Chapter 3 requirement (TheGamer only), the keepers' names and 1909 (KeenGamer only), 1:30 AM storm time, direction of the ship (north-east), Waning Sands start, Jason-only advice, the knife's green glow, reward claims." }
   - { label: "Other mysteries", url: "/guides/side-contacts/", note: "Skunk Ape, missing tourists, The Final Flush and Freddie's bunker are summarised from side contacts (its sources are listed there)." }
 ---
 
@@ -149,6 +155,43 @@ Grayson, the little town on San Malo Bay in Lummox County, has a black cat that 
 </ol>
 
 > **Tip:** Grayson has other things to pick up while you're there: check the [Lummox County checklist](/collectibles/area/lummox-county/).
+
+<h2 id="lighthouse">The haunted lighthouse and the Cursed Knife</h2>
+
+St. Lucia Lighthouse stands on Little Hardin Island, off the north-east coast of Leonard County. By day it's just a lighthouse. Come at night and its old keepers are still up there, and the sea around the island hides a unique weapon, the [Cursed Knife](/guides/unique-weapons/#cursed-knife). There's no marker for any of it.
+
+<div class="progress" data-progress-in="#lighthouse-list">
+<div class="row"><span class="lab">Haunted lighthouse</span><span class="pct"><span data-done>0</span> / 4 · <span data-pct>0%</span></span></div>
+<div class="bar"><i></i></div>
+</div>
+
+<div class="trophies chal-list lab-list" id="lighthouse-list">
+{%- for c in [
+  ["lh-ghosts","lighthouse:ghosts","1. The keepers","Top of the lighthouse, around midnight","Watch the two ghosts argue until one goes over the railing.","Scene"],
+  ["lh-journal","lighthouse:journal","2. The journal","The ruined stone house west of the lighthouse","Pick up the journal by the fireplace and read it.","Clue"],
+  ["lh-knife","uw:find:cursed-knife","3. The Cursed Knife","In the fog east of the lighthouse","Dive where your engine dies and take the knife from the sunken boat.","Weapon"],
+  ["lh-ship","lighthouse:ship","4. The ghost ship","Top of the lighthouse again","Look out to sea through binoculars before sunrise.","Scene"]
+] %}
+<label class="tr" data-track-row for="myst-{{ c[0] }}"><input class="cb" type="checkbox" id="myst-{{ c[0] }}" data-track="{{ c[1] }}"><div class="body"><div class="name">{{ c[2] }}</div><div class="desc"><b>{{ c[3] }}.</b> {{ c[4] }}</div></div><div class="side"><span class="need">{{ c[5] }}</span></div></label>
+{%- endfor %}
+</div>
+
+> **Note:** The knife tick is the same one as on the [unique weapons list](/guides/unique-weapons/#cursed-knife), so ticking it here ticks it there too.
+
+<ol class="cheat-steps">
+<li><b>Bring a boat, and keep it.</b> The island can only be reached over water. Remember where you leave your boat, because you'll want it again for the dive. Pack <a href="/guides/equipment/#binoculars">binoculars</a>, and a <a href="/guides/equipment/#metal-detector">metal detector</a> if you have one.</li>
+<li><b>Be at the top before midnight.</b> Climb the lighthouse up to the light. Around midnight you hear voices: two ghostly keepers argue at the railing, and one of them goes over the edge. None of this happens in daylight.</li>
+<li><b>Look at the old photo.</b> At the foot of the stairs is an old photograph of the keepers. It's optional, but it tells you who they were.</li>
+<li><b>Find the journal.</b> Head west to the ruined stone house. Go inside to the old fireplace, pick up the journal and read it.</li>
+<li><b>Get the scuba gear.</b> A small boat is moored at the north end of the island with diving gear at the back. Use it to change into the scuba outfit. That boat needs a <a href="/guides/equipment/#key-cloner">Key Cloner</a>, so if you don't have one yet, go back to your own boat.</li>
+<li><b>Sail into the fog.</b> Go round to the east side of the lighthouse and cruise slowly along the shore until fog covers the water. You hear voices and your engine dies: that's the spot.</li>
+<li><b>Dive for the knife.</b> Go straight down and search the sea floor for a small sunken boat (the metal detector helps here). The <b>Cursed Knife</b> is in it. Swim back up: your boat starts again.</li>
+<li><b>See the ghost ship.</b> Go back up the lighthouse and look out to sea through your binoculars. A ghost ship shows for a moment and then it's gone, which ends the mystery.</li>
+</ol>
+
+> **Tip:** If the sun comes up before you're done, nothing is lost. Come back the next night and carry on where you stopped; the fog comes back too.
+
+> **Tip:** While you're on the island, scan St. Lucia Lighthouse with WAiNK: it's one of the [landmarks](/collectibles/waink-locations/). A Jack of Hearts card is on the beach at the island's south-west tip ([Leonard County checklist](/collectibles/area/leonard-county/)).
 
 <h2 id="more">More of Leonida's mysteries</h2>
 

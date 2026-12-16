@@ -3,23 +3,23 @@ title: Unique weapons
 headline: Unique Weapons and Where to Find Them
 kicker: Weapons
 seoTitle: "GTA 6 Unique Weapons: Locations of Every Gold Gun Variant Found So Far"
-description: "Where to find the unique weapon variants in GTA 6: free finds like the Assassin Nipper .38 and Crabshack VF5 (codes 0072 and 0212), gang operation guns, story and side job rewards, gun store exclusives and the two you can miss. With a checklist that saves."
+description: "Where to find the unique weapon variants in GTA 6: free finds like the Assassin Nipper .38 and Crabshack VF5 (codes 0072 and 0212), gang operation guns, story and side job rewards, gun store exclusives and the four you can miss, plus the Cold War 556 bunker code (085355), the Explorer's Knife in Selkie Hole and the Cursed Knife. With a checklist that saves."
 summary: The named gold guns, where each one is and how to get it, from free finds in the Mariana County swamps to gang hideouts, story rewards and gun store exclusives. Tick them off as you collect them.
 order: 4
 glow: gold
 spoilerFree: true
-updated: 2026-11-26
+updated: 2026-12-16
 image: /assets/img/full/ue-weapon-variants-01.webp
 facts:
   - { k: Variants in the menu, v: "127", status: Reported }
-  - { k: On this page, v: "34", status: Reported }
-  - { k: Can be missed, v: "2", status: Reported }
+  - { k: On this page, v: "42", status: Reported }
+  - { k: Can be missed, v: "4", status: Reported }
   - { k: Can be modified, v: "No", status: Reported }
 tldr:
   - "**Unique weapons are named versions of normal guns**, like the *Swamp Bait Akulus* or *Gutterball Moreland 850*. The pause menu counts **127** of them under **Progress › Weapons › Variants**."
   - "**You'll know one when you see it:** the name and icon show in **gold**, and a gold gun marker appears on the map when you're close."
   - "**They can't be modified**, but each comes with its own attachments and finish. Lose one and it's not gone: take it back out of the **weapon locker** at any Ammu-Nation or from your car's trunk."
-  - "**Three can be missed:** [Donnie's H&L .38](#donnies-hl-38) in Don Gone, [Gil's Kalinga .50](#gils-kalinga-50) in Safe Word and [Francisco's LMG-6](#franciscos-lmg-6) in VCIA Takedown. Everything else can wait."
+  - "**Four can be missed:** [Donnie's H&L .38](#donnies-hl-38) in Don Gone, [Monty's 1922](#montys-1922) in The Missing Link, [Gil's Kalinga .50](#gils-kalinga-50) in Safe Word and [Francisco's LMG-6](#franciscos-lmg-6) in VCIA Takedown. Everything else can wait."
   - "**Best early grabs:** the [Assassin Nipper .38](#assassin-nipper-38), a silenced pistol you can pick up without a fight, and the three in the Pelican Valley swamp ([Crabshack VF5](#crabshack-vf5), [Swamp Bait Akulus](#swamp-bait-akulus), [Cruel Huntsman's SM-69](#cruel-huntsmans-sm-69))."
 faq:
   - q: "How do you get the CPD Moreland 850 in GTA 6?"
@@ -33,11 +33,17 @@ faq:
   - q: "What happens if you lose a unique weapon in GTA 6?"
     a: "Nothing is lost for good. Once you've picked a unique weapon up, you can take it out again from the weapon locker at any Ammu-Nation or from your personal vehicle's trunk."
   - q: "Which unique weapons can you miss in GTA 6?"
-    a: "Donnie's H&L .38, which is in the trunk of Donnie's car in the Chapter 1 mission Don Gone, and Francisco's LMG-6, which lies on the ground in the last fight of VCIA Takedown. Grab both during those missions."
+    a: "Four: Donnie's H&L .38 in the trunk of Donnie's car in the Chapter 1 mission Don Gone, Monty's 1922 on the floor of the photo room in The Missing Link, Gil's Kalinga .50 inside the safe in Safe Word (finish cracking it before you quit), and Francisco's LMG-6 on the ground in the last fight of VCIA Takedown. Grab each one during its mission."
   - q: "Where is the Assassin Nipper .38 in GTA 6?"
     a: "In a hidden hatch inside a derelict spy boat at the southern tip of the eastern island of the Permit Keys, near the military base. Focus mode shows the hatch. It's a silenced pistol and there's no fight to get it."
   - q: "What are the codes for the Crabshack VF5 in GTA 6?"
     a: "At the abandoned research outpost in the Pelican Valley swamp, the safe code is 0072 and the door code is 0212. The Crabshack VF5 SMG is in the locked boathouse."
+  - q: "What is the Cold War 556 bunker code in GTA 6?"
+    a: "085355. The keypad is on the thickest pine in a clump of trees on the Mariana County shore east of Tola Bay, with the hatch a few steps away. Inside, turn the power on, open the garage from the control panel and take the rifle from beside a crate. The Hauners Ridgway armoured vehicle in the same garage is yours too."
+  - q: "Where is the Explorer's Knife in GTA 6?"
+    a: "Underwater in Selkie Hole, the flooded cave under Emerald Springs in Kelly County. Take the free scuba gear from the shack by the entrance, dive in and look along the cave floor with your flashlight."
+  - q: "How do you get the Cursed Knife in GTA 6?"
+    a: "Solve the haunted lighthouse mystery on Little Hardin Island at night: watch the ghosts at the top of St. Lucia Lighthouse around midnight, read the journal in the ruins, take the scuba gear from the boat at the north end of the island, then sail east of the lighthouse until the fog rolls in and your engine dies. Dive there and take the knife from the small sunken boat."
   - q: "Are unique weapons needed for 100% or a trophy?"
     a: "Not as a set. The 100% checklist and the trophy list don't ask for weapon variants, though the Gutterball Moreland 850 is one of the three valuables for Let's Go Bowling."
 sources:
@@ -111,5 +117,6 @@ sources:
 - [Gang operations](/guides/gang-operations/): all 39, where most of the gang guns are.
 - [Shops](/guides/shops/#ammu-nation): every Ammu-Nation by county. Each one sells a variant of its own.
 - [Mission rewards](/guides/mission-rewards/): every weapon, car and payout the story hands out.
-- [Missables](/guides/missables/): the two weapons above and everything else you can lose.
+- [Missables](/guides/missables/): the four weapons above and everything else you can lose.
+- [Mysteries and secrets](/guides/mysteries/#lighthouse): the haunted lighthouse that ends with the Cursed Knife.
 - [All 66 standard weapons](/weapons/) with a checklist, and [equipment](/guides/equipment/).
