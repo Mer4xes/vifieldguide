@@ -62,6 +62,12 @@ sources:
 
 This is the whole game as one list. Missions are in story order, and around them sit the side jobs, the limited-time missions, the [challenges](/guides/challenges/) and the [collectibles](/collectibles/#by-area) of the county you are in at that point. Open a county to see every mapped card, WAiNK scan, hoop, flamingo, magazine and meditation spot there, with where to find it. After the credits comes the free roam clean-up. Ticks are saved in this browser ([move them to another device](/progress/)) and shared with the walkthrough, the challenge list, the trophy list, the collectible checklists and the [100% checklist](/guides/100-percent-checklist/). Only want the things that can slip away? They are on one page in [Missables](/guides/missables/).
 
+<div class="route-wip" role="note">
+<p class="route-wip-h">Work in progress: the route is being rebuilt</p>
+<p>This route is not finished yet. Right now I'm playing the game again from a fresh save, logging where every mission starts and ends and when each side job and activity opens, so the order can be made as efficient as possible. Expect rows to move and new stops to appear as the run goes on.</p>
+<p><b>Spotted something wrong, or know a smarter order?</b> <a href="/contact/">Send me a message</a> or leave a comment at the bottom of this page. Every tip is read, and many fixes on this route started as a reader's note. <a href="/support/">More about the run</a>.</p>
+</div>
+
 <div class="route-legend">
 <p class="route-legend-h">How to read the route</p>
 <ul>

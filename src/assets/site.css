@@ -1692,3 +1692,10 @@ details.so-old[open] > summary{margin-bottom:10px}
 .hero-notice.hn-support .hn-tag{background:var(--pink);color:#fff}
 .hero-notice.hn-support .hn-arrow{color:var(--pink)}
 .hero-notice + .hero-notice{margin-top:-8px}
+
+/* 100% route: work-in-progress box (Hauk, Dec 16) */
+.route-wip{margin:22px 0 18px;padding:16px 18px;border:1px solid rgba(255,178,77,.55);border-left:4px solid var(--gold);border-radius:12px;background:linear-gradient(92deg,rgba(255,178,77,.12),rgba(255,46,136,.08))}
+.route-wip p{margin:0 0 8px;line-height:1.5}
+.route-wip p:last-child{margin-bottom:0}
+.route-wip-h{font-family:var(--mono);font-size:12.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--gold);font-weight:700}
+.route-wip a{color:var(--gold);font-weight:700}
