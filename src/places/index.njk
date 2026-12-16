@@ -1,0 +1,36 @@
+---
+layout: layouts/base.njk
+title: Places
+seoTitle: "GTA 6 Things to Do: Top Activities, Places to Eat and Shops in Every County"
+description: "The best things to do across Leonida in GTA 6, county by county: activities, secrets, races, golf, pool halls, places to eat and drink, and where to shop."
+permalink: /places/
+updated: 2026-12-16
+---
+<header class="mast photo" style="--glow:var(--pink)">
+  <img class="mast-img" src="/assets/img/region-vice-city.webp" alt="" width="1600" height="900" fetchpriority="high">
+  <div class="wrap">
+    <p class="kicker">Places</p>
+    <h1>Things to do in Leonida</h1>
+    <p class="tagline">A travel guide to GTA 6, county by county: our top picks for each, plus where to eat, drink and shop. Tick off what you've done as you go.</p>
+  </div>
+  <span class="credit">Image: Rockstar Games</span>
+</header>
+
+<section class="sec sec-tight">
+  <div class="wrap">
+    <div class="place-cards">
+      {%- for p in places.places %}
+      <a class="place-card" href="/places/{{ p.slug }}/">
+        {%- if p.mast %}<img src="/assets/img/{{ p.mast }}.webp" alt="" width="640" height="360" loading="lazy">{% else %}<span class="place-card-blank" aria-hidden="true"></span>{% endif %}
+        <span class="place-card-b">
+          <span class="place-card-when">{{ p.when }}</span>
+          <b>Top {{ p.top.length }} things to do in {{ p.name }}</b>
+          <span class="place-card-areas">{{ p.areas }}</span>
+          <span class="place-card-done" data-progress="place:{{ p.id }}:" data-total="{{ p.top.length }}"><span data-done>0</span> of {{ p.top.length }} done</span>
+        </span>
+      </a>
+      {%- endfor %}
+    </div>
+    <p class="fig-credit">Images: Rockstar Games</p>
+  </div>
+</section>

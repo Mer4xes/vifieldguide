@@ -1699,3 +1699,32 @@ details.so-old[open] > summary{margin-bottom:10px}
 .route-wip p:last-child{margin-bottom:0}
 .route-wip-h{font-family:var(--mono);font-size:12.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--gold);font-weight:700}
 .route-wip a{color:var(--gold);font-weight:700}
+
+/* Places: things to do per county (Dec 16) */
+.place-top{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.place-top li{margin:0}
+.place-n{font-family:var(--display);color:var(--pink);margin-right:2px}
+.place-row .desc a{color:var(--cyan);font-weight:700;white-space:nowrap}
+.place-progress{margin-top:12px;font-family:var(--mono);font-size:12.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.place-progress [data-done]{color:var(--gold);font-weight:700}
+.place-shops{border:1px solid var(--line);border-radius:12px;background:var(--surface);margin-top:10px}
+.place-shops summary{cursor:pointer;padding:12px 16px;display:flex;align-items:center;gap:10px}
+.place-shops summary .cnt{font-family:var(--mono);font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 8px}
+.place-shops ul{list-style:none;margin:0;padding:0 16px 14px;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px 18px}
+.place-shops li{font-size:14.5px;line-height:1.4}
+.place-shops li span{color:var(--faint);font-size:12.5px;margin-left:4px}
+.place-shops li a{color:var(--fg);text-decoration:none}
+.place-shops li a:hover{color:var(--cyan)}
+.place-more{margin-top:18px;color:var(--muted)}
+.place-more a{color:var(--cyan)}
+.place-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.place-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface);color:var(--fg);text-decoration:none;transition:border-color .15s}
+.place-card:hover{border-color:var(--pink)}
+.place-card img,.place-card-blank{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.place-card-blank{background:linear-gradient(135deg,rgba(255,46,136,.35),rgba(168,119,255,.35),rgba(39,226,212,.3))}
+.place-card-b{display:flex;flex-direction:column;gap:6px;padding:14px 16px 16px}
+.place-card-b b{font-size:18px;line-height:1.25}
+.place-card-when{font-family:var(--mono);font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--pink)}
+.place-card-areas{color:var(--muted);font-size:14px;line-height:1.4}
+.place-card-done{font-family:var(--mono);font-size:12px;color:var(--gold)}
+

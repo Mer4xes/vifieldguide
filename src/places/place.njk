@@ -1,0 +1,104 @@
+---js
+{
+  layout: "layouts/base.njk",
+  pagination: { data: "places.places", size: 1, alias: "p", addAllPagesToCollections: true },
+  permalink: (data) => `places/${data.p.slug}/`,
+  crumbParent: { label: "Places", url: "/places/" },
+  updated: "2026-12-16",
+  eleventyComputed: {
+    title: (data) => `Things to do in ${data.p.name}`,
+    seoTitle: (data) => `GTA 6 ${data.p.name}: Top ${data.p.top.length} Things to Do, Places to Eat and Shops`,
+    description: (data) => `The best things to do in ${data.p.name} in GTA 6: ${data.p.top.slice(0, 3).map(t => t.t.toLowerCase()).join(", ")} and more, plus every bar, place to eat and shop in the area.`,
+  },
+}
+---
+{%- set n = p.top.length %}
+<header class="mast{% if p.mast %} photo{% endif %}" style="--glow:var(--pink)">
+  {%- if p.mast %}<img class="mast-img" src="/assets/img/{{ p.mast }}.webp" alt="" width="1600" height="900" fetchpriority="high">{% endif %}
+  <div class="wrap">
+    <p class="kicker">Places · {{ p.when }}</p>
+    <h1>Top {{ n }} things to do in {{ p.name }}</h1>
+    <p class="tagline">{{ p.lede }}</p>
+    <div class="chips"><a class="chip plain" href="#top">Top {{ n }}</a><a class="chip plain" href="#eat">Eat and drink</a><a class="chip plain" href="#shop">Shopping</a><a class="chip plain" href="#services">Cars and guns</a>{% if p.gallery.length %}<a class="chip plain" href="#pictures">In pictures</a>{% endif %}<a class="chip plain" href="#collect">Collectibles</a></div>
+  </div>
+  {%- if p.mast %}<span class="credit">Image: Rockstar Games</span>{% endif %}
+</header>
+
+<section class="sec sec-tight" id="top">
+  <div class="wrap">
+    <p class="kicker">Our picks</p>
+    <h2 class="sec-h sm">The top {{ n }}</h2>
+    <p class="lede">Covers {{ p.areas }}. These are our favourites, in our own order. Tick them off as you go: your ticks are saved in this browser.</p>
+    <div class="place-progress" data-progress="place:{{ p.id }}:" data-total="{{ n }}"><span data-done>0</span> of {{ n }} done</div>
+    <ol class="place-top">
+      {%- for t in p.top %}
+      <li><label class="tr place-row" data-track-row for="place-{{ p.id }}-{{ t.id }}"><input class="cb" type="checkbox" id="place-{{ p.id }}-{{ t.id }}" data-track="place:{{ p.id }}:{{ t.id }}"><div class="body"><div class="name"><span class="place-n">{{ loop.index }}.</span> {{ t.t }}</div><div class="desc"><b>{{ t.a }}.</b> {{ t.d }} <a href="{{ t.url }}">How to do it →</a></div></div><div class="side"><span class="need">{{ t.tag }}</span></div></label></li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+{%- macro shoplist(ids) %}
+{%- for tid in ids %}{% for t in shops.types %}{% if t.id == tid %}
+{%- set items = t.items | where("county", p.id) %}
+{%- if items.length %}
+<details class="place-shops"{% if items.length <= 8 %} open{% endif %}>
+  <summary><b>{{ t.n }}</b> <span class="cnt">{{ items.length }}</span></summary>
+  <ul>{% for i in items %}<li><a href="/guides/shops/#{{ t.id }}-{{ i.id }}">{{ i.name }}</a>{% if i.area %} <span>{{ i.area }}</span>{% endif %}{% if i.kind and t.id != 'gyms' %} <span>{{ i.kind }}</span>{% endif %}</li>{% endfor %}</ul>
+</details>
+{%- endif %}
+{%- endif %}{% endfor %}{% endfor %}
+{%- endmacro %}
+
+<section class="sec sec-tight" id="eat">
+  <div class="wrap">
+    <p class="kicker">Food and drink</p>
+    <h2 class="sec-h sm">Where to eat and drink</h2>
+    <p class="lede">Bars, fast food and liquor stores in {{ p.name }}. Tap a name to see it in the full shop list.</p>
+    {{ shoplist(["bars", "fast-food", "liquor-stores", "convenience-stores"]) }}
+  </div>
+</section>
+
+<section class="sec sec-tight" id="shop">
+  <div class="wrap">
+    <p class="kicker">Shopping</p>
+    <h2 class="sec-h sm">Shopping and a new look</h2>
+    {%- set shopIds = ["clothing-stores", "footwear-stores", "salons", "tattoo-studios", "electronics-stores", "gyms"] %}
+    {%- if shops | shopCount(shopIds, p.id) %}<p class="lede">Clothes, shoes, hair, tattoos, gadgets and gyms.</p>{{ shoplist(shopIds) }}{% else %}<p class="note">There are no clothing, shoe, salon or tattoo shops out here. For a new look, head to {% for o in places.places %}{% if o.id == "vicedale" %}<a href="/places/{{ o.slug }}/">{{ o.name }}</a>{% endif %}{% endfor %}, where most of the state's shops are.</p>{% endif %}
+  </div>
+</section>
+
+<section class="sec sec-tight" id="services">
+  <div class="wrap">
+    <p class="kicker">Getting around</p>
+    <h2 class="sec-h sm">Cars, guns and getting around</h2>
+    {{ shoplist(["ammu-nation", "mod-shops", "pay-n-spray", "car-washes", "gas-stations", "train-stations"]) }}
+  </div>
+</section>
+
+{%- if p.gallery.length %}
+<section class="sec sec-tight" id="pictures">
+  <div class="wrap">
+    <h2 class="sec-h sm">{{ p.short }} in pictures</h2>
+    <p class="lede">Official screenshots. Tap any of them to see it full size.</p>
+    <div class="gallery big">
+      {%- for g in p.gallery %}{% for i in range(1, g[1] + 1) %}
+      <figure><img data-zoom="place-{{ p.id }}" src="/assets/img/gal/{{ g[0] }}-{{ i | pad }}.webp" data-full="/assets/img/full/{{ g[0] }}-{{ i | pad }}.webp" alt="{{ p.name }}, official GTA 6 screenshot" width="640" height="360" loading="lazy"></figure>
+      {%- endfor %}{% endfor %}
+    </div>
+    <p class="fig-credit">Screenshots: Rockstar Games</p>
+  </div>
+</section>
+{%- endif %}
+
+<section class="sec sec-tight" id="collect">
+  <div class="wrap">
+    <p class="kicker">Hidden gems</p>
+    <h2 class="sec-h sm">Collectibles in {{ p.name }}</h2>
+    <p class="lede">Cards, flamingos, hoops, scans, magazines and more, area by area, with tick boxes shared with the rest of the guide.</p>
+    <ul class="updates">
+      {%- for slug in p.counties %}{% for c in counties %}{% if c.slug == slug %}<li><a href="/collectibles/area/{{ c.slug }}/">{{ c.name }} checklist</a><span>{{ c.areas.slice(0, 5) | join(", ") }}</span></li>{% endif %}{% endfor %}{% endfor %}
+    </ul>
+    <p class="place-more">More places: {% for o in places.places %}{% if o.id != p.id %}<a href="/places/{{ o.slug }}/">{{ o.name }}</a>{% if not loop.last %} · {% endif %}{% endif %}{% endfor %}</p>
+  </div>
+</section>

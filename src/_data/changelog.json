@@ -10,6 +10,13 @@
   },
   "entries": [
     {
+      "date": "2026-12-17",
+      "kind": "guide",
+      "title": "Things to do in every county",
+      "text": "A new travel-guide section picks the top things to do in each county, from secrets and races to pool halls and golf, with tick boxes. Each page also lists every bar, place to eat and shop in the area, plus official screenshots.",
+      "url": "/places/"
+    },
+    {
       "date": "2026-12-16",
       "kind": "site",
       "title": "Support the guide",

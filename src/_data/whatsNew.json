@@ -1,13 +1,22 @@
 [
   {
+    "date": "2026-12-17",
+    "tag": "New guide",
+    "title": "Top things to do in every county",
+    "text": "Our picks for each part of Leonida, plus where to eat, drink and shop.",
+    "url": "/places/",
+    "img": "/assets/img/full/vice-city-05.webp",
+    "pos": "50% 50%",
+    "cta": "Pick a county"
+  },
+  {
     "date": "2026-12-16",
     "tag": "Support",
     "title": "One person, one guide",
     "text": "Who makes the guide, the fresh 100% run that's under way, and how you can help.",
     "url": "/support/",
     "img": "/assets/img/full/art-jl-02.webp",
-    "pos": "50% 50%",
-    "cta": "Read more"
+    "pos": "50% 50%"
   },
   {
     "date": "2026-12-15",

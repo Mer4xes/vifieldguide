@@ -198,6 +198,9 @@ export default function (eleventyConfig) {
     return JSON.stringify({ "@context": "https://schema.org", "@type": "ItemList", itemListElement: items }).replace(/</g, "\\u003c");
   });
   eleventyConfig.addFilter("usd", (n) => "$" + Number(n || 0).toLocaleString("en-US"));
+  // Places pages: how many shops of these types are in one county group (Dec 16)
+  eleventyConfig.addFilter("shopCount", (shops, ids, county) =>
+    (shops.types || []).filter(t => ids.includes(t.id)).reduce((n, t) => n + t.items.filter(i => i.county === county).length, 0));
   eleventyConfig.addFilter("pad", (n, len = 2) => String(n ?? "").padStart(len, "0"));
   eleventyConfig.addFilter("isoDate", (d) => iso(d));
   eleventyConfig.addFilter("niceDate", (d) =>
