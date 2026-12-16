@@ -1,13 +1,22 @@
 [
   {
+    "date": "2026-12-16",
+    "tag": "Support",
+    "title": "One person, one guide",
+    "text": "Who makes the guide, the fresh 100% run that's under way, and how you can help.",
+    "url": "/support/",
+    "img": "/assets/img/full/art-jl-02.webp",
+    "pos": "50% 50%",
+    "cta": "Read more"
+  },
+  {
     "date": "2026-12-15",
     "tag": "Checklist",
     "title": "All 280 Standout vehicles",
     "text": "Every rare one-off car, bike, boat and plane by style, with where to find it.",
     "url": "/vehicles/standouts/",
     "img": "/assets/img/full/act-carmeet.webp",
-    "pos": "50% 50%",
-    "cta": "Open the checklist"
+    "pos": "50% 50%"
   },
   {
     "date": "2026-12-14",

@@ -1685,3 +1685,10 @@ details.so-old[open] > summary{margin-bottom:10px}
 .nav-back svg{width:18px;height:18px}
 .nav-back[hidden]{display:none}
 @media(max-width:520px){.is-app .nav-row{gap:10px}.is-app .brand{font-size:18px}.is-app .nav-row .menu-btn{padding-left:12px;padding-right:12px}}
+
+/* Home: support notice (Hauk, Dec 16) */
+.hero-notice.hn-support{border-color:rgba(255,77,166,.5)}
+.hero-notice.hn-support:hover{border-color:var(--pink)}
+.hero-notice.hn-support .hn-tag{background:var(--pink);color:#fff}
+.hero-notice.hn-support .hn-arrow{color:var(--pink)}
+.hero-notice + .hero-notice{margin-top:-8px}
