@@ -1291,6 +1291,11 @@
        "t": "**Say yes to Halifax.** Turning him down can cost you the later parts of the job and their rewards once the chapter ends. [Story choices](/guides/story-choices/)."
       },
       {
+       "k": "dodos-chimp",
+       "tag": "side",
+       "t": "**Bring Out the Chimp (Dodos Rising)** can be on the map by now: the activists' protest is south of the airport in Southside, right next to this loop, so give your details while you're there. [Dodos Rising](/guides/side-contacts/#dodos)."
+      },
+      {
        "m": 40,
        "near": [
         "collectible-cards:delights-16",
