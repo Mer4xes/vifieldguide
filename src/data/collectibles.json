@@ -7891,6 +7891,11 @@
         {
           "label": "Hauk's captures + GTABase map (Dec 13)",
           "note": "Ambrosia flamingos photographed by Hauk at GTABase's spots: green townhouse (-3413,4152), biker yard trailer (-3301,4011), krever-flag porch house (-2668,4275), flag market stall (-2324,3812), bridge slab by the river (-2864,2927). Ambrosia farm house not captured yet."
+        },
+        {
+          "label": "GTABase map + Hauk's captures (Dec 16, 2026)",
+          "url": "https://www.gtabase.com/gta-6/map/",
+          "note": "Hauk's own captures matched to GTABase pins: Capri hoops 50 and 52 are mar-yellow-open-garage and mar-tall-trees (area set to Capri); hoop 51 (by the villa with Lev Volkov) doesn't match a row's description, so left out. GTABase 'La Perle #2' flamingo = balsero-bridge-walkway. Second spots for Driveshaft (south Crosstown) and Pêche (by Augie's Accounting, Rockridge) from his captures + GTABase pins."
         }
       ],
       "updated": "2026-12-02",
@@ -9050,11 +9055,27 @@
           "where": "On the magazine rack in the Xero Food Mart."
         },
         {
+          "id": "driveshaft-crosstown",
+          "name": "Driveshaft (Crosstown)",
+          "county": "vice-city",
+          "area": "Crosstown",
+          "where": "On the magazine rack in a convenience store in south Crosstown.",
+          "alt": "driveshaft"
+        },
+        {
           "id": "peche-southside",
           "name": "Pêche Magazine (Southside)",
           "county": "vice-dale-county",
           "area": "Southside",
           "where": "On the magazine rack in the Xero Food Mart, next to Driveshaft.",
+          "alt": "peche"
+        },
+        {
+          "id": "peche-rockridge",
+          "name": "Pêche Magazine (Rockridge)",
+          "county": "vice-city",
+          "area": "Rockridge",
+          "where": "On the magazine rack in the convenience store close to Augie's Accounting Solutions in east Rockridge.",
           "alt": "peche"
         },
         {
@@ -9239,6 +9260,11 @@
           "label": "Hauk's own play (Dec 5)",
           "url": "",
           "note": "Primary: a copy of Foiled at the Grassrivers fishing compound, which matches Push Square's spot. Added as a second spot (alt) next to PowerPyx's Belville garage."
+        },
+        {
+          "label": "GTABase map + Hauk's captures (Dec 16, 2026)",
+          "url": "https://www.gtabase.com/gta-6/map/",
+          "note": "Hauk's own captures matched to GTABase pins: Capri hoops 50 and 52 are mar-yellow-open-garage and mar-tall-trees (area set to Capri); hoop 51 (by the villa with Lev Volkov) doesn't match a row's description, so left out. GTABase 'La Perle #2' flamingo = balsero-bridge-walkway. Second spots for Driveshaft (south Crosstown) and Pêche (by Augie's Accounting, Rockridge) from his captures + GTABase pins."
         }
       ],
       "updated": "2026-12-03"
@@ -10256,14 +10282,14 @@
           "id": "mar-yellow-open-garage",
           "name": "Yellow house with an open garage",
           "county": "mariana-county",
-          "area": "Around Mariana County",
+          "area": "Capri",
           "where": "In front of a yellow house whose garage door stands open, to the right of the garage."
         },
         {
           "id": "mar-tall-trees",
           "name": "White garage by tall trees",
           "county": "mariana-county",
-          "area": "Around Mariana County",
+          "area": "Capri",
           "where": "At the end of a drive, left of a garage with a white door, next to some tall trees."
         },
         {
@@ -10781,6 +10807,11 @@
         {
           "label": "Hauk's captures + GTABase map (Dec 13)",
           "note": "Hoops 83-88 on GTABase's map are kel-end-of-road (83), kel-flag-garage (84), kel-single-court-1/2 (85/86), kel-side-driveway (87) and kel-two-storey (88), all in Ambrosia; matched by Hauk's photos to PowerPyx's descriptions. Area set to Ambrosia."
+        },
+        {
+          "label": "GTABase map + Hauk's captures (Dec 16, 2026)",
+          "url": "https://www.gtabase.com/gta-6/map/",
+          "note": "Hauk's own captures matched to GTABase pins: Capri hoops 50 and 52 are mar-yellow-open-garage and mar-tall-trees (area set to Capri); hoop 51 (by the villa with Lev Volkov) doesn't match a row's description, so left out. GTABase 'La Perle #2' flamingo = balsero-bridge-walkway. Second spots for Driveshaft (south Crosstown) and Pêche (by Augie's Accounting, Rockridge) from his captures + GTABase pins."
         }
       ],
       "updated": "2026-11-26"
