@@ -1334,7 +1334,35 @@
       {
        "k": "andy-start",
        "tag": "side",
-       "t": "**Andy's strand.** Lucia only. During the chapter Andy calls her, then texts an address in Belville. Five jobs: Climbing the Cellerichain, Pay the Cellerica Fee ($5,000, paid back at the end), Peach!, Read the Label, Puff Puff Pass. [Andy's jobs](/guides/side-contacts/#andy)."
+       "t": "**Andy's strand.** Lucia only. During the chapter Andy calls her, then texts an address in Belville. Five jobs: Climbing the Cellerichain, Pay the Cellerica Fee ($5,000, paid back at the end), Peach!, Read the Label, Puff Puff Pass. [Andy's jobs](/guides/side-contacts/#andy). The first delivery ends in Waning Sands, so collect the neighbourhood while you're there.",
+       "near": [
+        "collectible-cards:swingers-24",
+        "collectible-cards:panic-9",
+        "discovered-styles:watch-ashore-waning",
+        "cocaine-flamingos:waning-backyard-1",
+        "cocaine-flamingos:waning-backyard-2",
+        "collectible-cards:manatees-10",
+        "collectible-cards:futbol-19",
+        "collectible-cards:wrath-15",
+        "collectible-cards:futbol-5",
+        "collectible-cards:swingers-9",
+        "cocaine-flamingos:waning-row-house",
+        "collectible-cards:corkers-17",
+        "collectible-cards:penetrators-3",
+        "collectible-cards:panic-14",
+        "collectible-cards:narcos-4",
+        "basketball-hoops:leo-baller-world",
+        "collectible-cards:ratface-23",
+        "collectible-cards:panic-18",
+        "meditation-spots:seaside-1",
+        "collectible-cards:pounders-2",
+        "cocaine-flamingos:waning-river-mud",
+        "cocaine-flamingos:waning-pink-garage",
+        "cocaine-flamingos:waning-pink-flowers",
+        "collectible-cards:pounders-15",
+        "waink-locations:peewees-leonard",
+        "magazines-books-comics:swap-5"
+       ]
       },
       {
        "k": "belville",
