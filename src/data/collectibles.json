@@ -10279,6 +10279,13 @@
           "where": "In the northwest parking lot of the Jackal's Track and Football Field, on its own post by the grass, near a parked pickup."
         },
         {
+          "id": "capri-lev-volkov-villa",
+          "name": "Villa garage, north Capri",
+          "county": "mariana-county",
+          "area": "Capri",
+          "where": "Right by the garage of the villa where the Lev Volkov (Silver) card lies, in north Capri."
+        },
+        {
           "id": "mar-yellow-open-garage",
           "name": "Yellow house with an open garage",
           "county": "mariana-county",
@@ -10812,6 +10819,10 @@
           "label": "GTABase map + Hauk's captures (Dec 16, 2026)",
           "url": "https://www.gtabase.com/gta-6/map/",
           "note": "Hauk's own captures matched to GTABase pins: Capri hoops 50 and 52 are mar-yellow-open-garage and mar-tall-trees (area set to Capri); hoop 51 (by the villa with Lev Volkov) doesn't match a row's description, so left out. GTABase 'La Perle #2' flamingo = balsero-bridge-walkway. Second spots for Driveshaft (south Crosstown) and Pêche (by Augie's Accounting, Rockridge) from his captures + GTABase pins."
+        },
+        {
+          "label": "Hauk, own play (Dec 16, 2026)",
+          "note": "Capri hoop 51 (GTABase numbering) is right by the garage where Lev Volkov (Silver) lies (his words + captures). None of the four unplaced Mariana rows matches its look, so it has its own row; if one of those turns out to be this hoop, fold them together."
         }
       ],
       "updated": "2026-11-26"
