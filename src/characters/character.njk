@@ -79,7 +79,7 @@
       {%- for m in missionsWith %}<li><a href="{{ m.url }}">{{ m.data.order | pad }} · {{ m.data.title }}</a><span>{{ m.data.chapter }}</span></li>{% endfor %}
     </ul>
     {%- else %}
-    <p class="lede">Missions {{ "featuring" if not c.lead else "you play as" }} {{ c.short }} are listed here as the walkthrough goes up after launch on November 19. Story details stay behind spoiler blocks.</p>
+    <p class="lede">Missions {{ "featuring" if not c.lead else "you play as" }} {{ c.short }} are listed in the <a href="/walkthrough/">walkthrough</a>. Story details stay behind spoiler blocks.</p>
     {%- endif %}
   </div>
 </section>

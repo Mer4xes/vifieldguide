@@ -164,4 +164,4 @@ sources:
 - [Pool opponents](/guides/races-and-ranges/#pool): several of them wait in bars on this list, such as The Rusty Anchor, Zotico's, The Thirsty Wolf and Jacob's Tavern.
 - [Stats and fitness](/guides/fitness/): what each gym costs and how to train Strength, Cardio and Focus.
 - [Fences](/guides/fences/): who buys stolen cars, and when Pay 'n' Spray joins them.
-- [Money guide](/guides/money/), the [100% checklist](/guides/100-percent-checklist/) and the [launch guide](/guides/launch-guide/#editions) for what the Ultimate Edition adds.
+- [Money guide](/guides/money/), the [100% checklist](/guides/100-percent-checklist/) and the [editions page](/guides/launch-guide/#editions) for what the Ultimate Edition adds.

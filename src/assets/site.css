@@ -1728,3 +1728,8 @@ details.so-old[open] > summary{margin-bottom:10px}
 .place-card-areas{color:var(--muted);font-size:14px;line-height:1.4}
 .place-card-done{font-family:var(--mono);font-size:12px;color:var(--gold)}
 
+
+/* Menu entries stay on one line ("100
+/* Menu entries stay on one line ("100% Route"), Dec 17. */
+.nav-links a{white-space:nowrap}
+@media (min-width:1041px) and (max-width:1200px){.nav-links{gap:4px 11px}.nav-links a{font-size:12px;letter-spacing:.03em}.nav .sp-toggle{padding-inline:9px}}

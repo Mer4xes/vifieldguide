@@ -10,11 +10,11 @@ export default {
 
   nav: [
     { label: "Walkthrough", url: "/walkthrough/" },
+    { label: "100% Route", url: "/guides/100-percent-route/" },
+    { label: "Missables", url: "/guides/missables/" },
     { label: "Trophies", url: "/trophies/" },
     { label: "Collectibles", url: "/collectibles/" },
     { label: "Vehicles", url: "/vehicles/" },
-    { label: "Weapons", url: "/weapons/" },
-    { label: "Map", url: "/map/" },
     { label: "Guides", url: "/guides/" },
   ],
 

@@ -2,14 +2,14 @@
 title: Beginner tips
 headline: Your First Hours in Leonida
 kicker: Beginner's guide
-seoTitle: "GTA 6 Beginner Tips: Saving, Fast Travel, Auto Drive, the Map Index and Losing the Police"
+seoTitle: "GTA 6 Beginner Tips: Saving, Fast Travel, Switching Characters, Heat and Losing the Police"
 description: "GTA 6 beginner's guide: how to save (and why you should save by hand), getting around with buses, trains, Paradise Taxi and RydeMe, auto drive, using the map index, how wanted stars and Heat work, what you lose when you're wasted or busted, and how to get safe codes."
-summary: How saving works, how to get around without driving everywhere, how to find things on the map, how the police find you and how to shake them.
+summary: How saving works, how to get around without driving everywhere, how to find things on the map, how playing two leads works, how the police find you and how to shake them.
 order: 2
 glow: cyan
 image: /assets/img/full/feat-heat.webp
 spoilerFree: true
-updated: 2026-11-26
+updated: 2026-12-17
 facts:
   - { k: Manual save, v: "Pause > Game > Save Game", status: Reported }
   - { k: Mission replay, v: "None", status: Reported }
@@ -86,6 +86,12 @@ sources:
   - label: "Beebom: GTA 6 safe codes"
     url: "https://beebom.com/gta-6-safe-codes/"
     note: "Published Nov 19, 2026. Second source: threaten an employee, a prompt asks for the code; or find it on notes and papers. Its four codes (Brian's Lockup, Moonstone, a five-digit 'trailer' code, Nova Auto) are not used: one is five digits, which contradicts PC Gamer's four."
+  - label: "Game Informer: Grand Theft Auto VI – Welcome to Leonida (cover story)"
+    url: "https://gameinformer.com/feature/2026/09/29/grand-theft-auto-vi-welcome-to-leonida"
+    note: "Sep 29, 2026. Trusted. Carried over from the old How it plays page (merged here Dec 17): switching leads, what builds the relationship, friendly or romantic, no break-up, robberies alone or together, loud or quiet, the Busted screen."
+  - label: "VGC, Kotaku and TechRadar reviews"
+    url: "https://www.videogameschronicle.com/review/grand-theft-auto-6/"
+    note: "Nov 18, 2026. Carried over from the old How it plays page: Focus slows time while aiming, shots to a leg, knee or elbow put someone down without killing, the Criminal Profile, texting or calling the other lead (at least two of the three agree on each)."
   - label: "Our own pages"
     url: "/guides/cars/"
     note: "WAiNK scan (cars guide), BuckMe and ATMs (money guide, Buck Me), free switching after Coffee Break, focus mode L3+R3 (Gone Fishing), weapon locker (unique weapons guide)."
@@ -168,7 +174,24 @@ What makes GTA 6 different is that the police **remember what they saw**. Red ic
 
 Once you've got away, the area around where you were last seen stays marked on the map as **Heat**. If you're spotted there again, or commit another crime there, the stars come straight back. Stay away and it cools off.
 
-> **Tip:** Don't shoot your way out. Every officer you kill makes the response bigger and counts against your [criminal profile](/how-it-plays/#criminal-profile). Break line of sight, hide and work through the clues instead.
+> **Tip:** Don't shoot your way out. Every officer you kill makes the response bigger and counts against your [criminal profile](#criminal-profile). Break line of sight, hide and work through the clues instead.
+
+<h2 id="two-leads">Playing as Jason and Lucia</h2>
+
+You control two leads. Once **Coffee Break** is done you can switch between them whenever you're in free roam, and play either one alone or the two together. On missions the other is usually at your side.
+
+- **Stay in touch.** When you're playing one lead, you can text or call the other from the phone.
+- **The relationship is yours to shape.** Small things build it: holding hands, opening a door for the other, picking up the phone, answering texts quickly and saying yes to plans. Pulling jobs together builds it too. It can stay friendly or turn romantic, but they can't break up.
+- **Robberies work alone or as a pair**, quietly or loudly. The louder a job gets, the harder the police come.
+- **If either one is caught, you're busted**, even when the other got away.
+
+<h3 id="criminal-profile">Criminal profile</h3>
+
+The game keeps track of how you behave as criminals, and the story takes it into account. Killing police and bystanders, and wrecking things you didn't need to, all push it the wrong way. If you'd like to keep it clean, break line of sight instead of shooting, and aim for a leg, a knee or an elbow: that puts someone down without killing them.
+
+<h3 id="focus">Focus</h3>
+
+**Focus** slows time for a moment while you aim, so you can line up a precise shot. It's what makes those leg and tyre shots practical in the middle of a fight, and it's the quickest way to stop a police car that's chasing you: shoot out its tyres.
 
 <h2 id="wasted">Wasted or busted</h2>
 

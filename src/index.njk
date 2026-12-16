@@ -13,7 +13,7 @@ updated: 2026-11-30
   { title: "Collectibles", url: "/collectibles/", n: db.collectibles.types.length, unit: "sets", text: "Every set, how many there are and what 100% needs." },
   { title: "Vehicles", url: "/vehicles/", n: (vehicleList.total if vehicleList.classes else vehicles.items.length), unit: "base models", text: "Every vehicle class with a checklist for the 200 base models 100% needs." },
   { title: "Weapons", url: "/weapons/", n: (weaponList.total if weaponList.classes else weapons.items.length), unit: "weapons", text: "Every standard weapon by class, where to buy it and a checklist for 100%." },
-  { title: "Map", url: "/map/", n: regions.length, unit: "regions", text: "The regions of Leonida and what is in each one." },
+  { title: "Tracker", url: "/map/", n: regions.length, unit: "regions", text: "Counters for everything 100% needs, and a checklist for each region." },
   { title: "Guides", url: "/guides/", n: collections.guides.length, unit: "guides", text: "Launch details, first steps, money and more." },
   { title: "Videos", url: "/videos/", n: videos.length, unit: "videos", text: "Every official trailer and video from Rockstar." }
 ] %}
@@ -93,15 +93,15 @@ updated: 2026-11-30
     <p class="lede">Systems, places, people and music, starting from what Rockstar has shown and growing all the time. No leaks, no rumours.</p>
     <div class="kcards compact">
       {%- for t in [
-        { u: "/how-it-plays/", img: "feat-switch", t: "How it plays", n: "Heat, switching, WAiNK" },
+        { u: "/guides/beginner-tips/", img: "feat-switch", t: "Beginner tips", n: "Saving, Heat, switching" },
         { u: "/activities/", img: "act-scuba", t: "Activities", n: "20+ confirmed" },
         { u: "/wildlife/", img: "wl-gator", t: "Wildlife and weather", n: "170+ species" },
         { u: "/map/", img: "act-boats", t: "Places", n: "6 regions, 56 screenshots" },
         { u: "/vehicles/", img: "act-carmeet", t: "Vehicles", n: vehicleList.total + " base models" },
         { u: "/weapons/", img: "feat-heat", t: "Weapons", n: weaponList.total + " standard weapons" },
         { u: "/music/", img: "music-radio", t: "Music", n: "6 stations, 2 albums" },
-        { u: "/characters/", img: "music-studio", t: "Characters", n: cast.length + " confirmed" },
-        { u: "/guides/launch-guide/", img: "act-heli", t: "Editions and launch", n: "Ultimate vs Standard" },
+        { u: "/characters/", img: "music-studio", t: "Characters", n: cast.length + " profiles" },
+        { u: "/guides/launch-guide/", img: "act-heli", t: "Editions", n: "Ultimate vs Standard" },
         { u: "/videos/", img: "act-billiards", t: "Trailers", n: videos.length + " official videos" }
       ] %}
       <a class="kcard has-img tile" href="{{ t.u }}"><img src="/assets/img/misc/{{ t.img }}.webp" alt="" width="800" height="450" loading="lazy"><div class="kbody"><p class="pin">{{ t.n }}</p><h3>{{ t.t }}</h3></div></a>
@@ -129,7 +129,7 @@ updated: 2026-11-30
   <div class="wrap">
     <p class="kicker">The essentials</p>
     <h2 class="sec-h">Fast facts</h2>
-    <p class="lede">Confirmed by Rockstar. Details and sources are in the <a href="/guides/launch-guide/">launch guide</a>.</p>
+    <p class="lede">The basics at a glance. Editions and download size are on the <a href="/guides/launch-guide/">editions page</a>.</p>
     <div class="facts">
       <div class="fact"><div class="k">Released</div><div class="v">Nov 19<br>2026</div></div>
       <div class="fact"><div class="k">Story</div><div class="v sm">5 chapters<br><button type="button" class="count-reveal" data-show="{{ storyMissions.total }} missions">Show mission count</button></div></div>

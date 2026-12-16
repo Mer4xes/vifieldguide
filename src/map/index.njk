@@ -1,16 +1,16 @@
 ---
 layout: layouts/base.njk
-title: Map
-seoTitle: "GTA 6 Map and Checklist: Regions of Leonida and a Collection Tracker"
-description: "GTA 6 map checklist: track every collectible and activity count toward 100% and the trophies, and tick off the missions and things to do in each region of Leonida."
-updated: 2026-11-18
+title: Tracker
+seoTitle: "GTA 6 100% Tracker: Collectible and Activity Counters, Region by Region"
+description: "GTA 6 collection tracker: count every collectible and activity toward 100% and the trophies, and tick off the missions and things to do in each region of Leonida."
+updated: 2026-12-17
 ---
 <header class="mast" style="--glow:var(--cyan)">
   <div class="wrap">
-    <p class="kicker">The world</p>
-    <h1>Leonida</h1>
-    <p class="tagline">GTA 6 takes place across the state of Leonida, with Vice City at its centre. Rockstar has named six regions so far.</p>
-    <div class="chips"><span class="chip ok dot">Regions confirmed by Rockstar</span>{% if mapBase and site.mapLive %}<a class="chip plain" href="#pin-map">Interactive map</a>{% endif %}<a class="chip plain" href="#tracker">Collection tracker</a><a class="chip plain" href="#regions">Region checklist</a></div>
+    <p class="kicker">Your progress</p>
+    <h1>Collection Tracker</h1>
+    <p class="tagline">Count what you have found toward 100% and the trophies, then tick off the missions and things to do in each of Leonida's six regions. Everything is saved in this browser.</p>
+    <div class="chips">{% if mapBase and site.mapLive %}<a class="chip plain" href="#pin-map">Interactive map</a>{% endif %}<a class="chip plain" href="#tracker">Collection tracker</a><a class="chip plain" href="#regions">Region checklist</a></div>
   </div>
 </header>
 
@@ -60,7 +60,7 @@ updated: 2026-11-18
 
 <section class="sec" id="tracker">
   <div class="wrap">
-    <p class="kicker">Map checklist</p>
+    <p class="kicker">Counters</p>
     <h2 class="sec-h">Collection tracker</h2>
     <p class="lede">Count what you have found as you play. Each line shows what the 100% checklist and the trophy want. Type a number or use the buttons; it is saved in this browser.</p>
     <div class="progress" data-ctr-total>
@@ -88,7 +88,7 @@ updated: 2026-11-18
 
 <section class="sec" id="regions">
   <div class="wrap">
-    <p class="kicker">Map checklist</p>
+    <p class="kicker">By region</p>
     <h2 class="sec-h">Region checklist</h2>
     <p class="lede">Pick a region to see the missions and things to do there, and tick them off. Ticks are shared with the walkthrough.</p>
     <div class="rtabs" role="tablist" aria-label="Regions">
@@ -147,20 +147,14 @@ updated: 2026-11-18
       <div class="fact"><div class="k">Interiors</div><div class="v sm">Most in<br><span class="u">the series</span></div><span class="chip ok dot">Confirmed</span></div>
       <div class="fact"><div class="k">Neighbour</div><div class="v sm">Gloriana<br><span class="u">to the north</span></div><span class="chip ok dot">Confirmed</span></div>
     </div>
-    <h2 class="sec-h sm" style="margin-top:34px">Places Rockstar has named</h2>
+    <h2 class="sec-h sm" style="margin-top:34px">Named places</h2>
     <div class="castlist">{% for p in ["Ocean Beach","Little Cuba","VC Port","Tisha-Wocka flea market","Shore Drive","Washington Beach","Stockyard","Southside Vice City","Watson Bay","Gambit Bay","Lake Leonida","Leonida Penitentiary","Vercetti Estate","Shore Court","Mana Wynwood (real venue, launch festival)"] %}{% if not loop.last %}<span>{{ p }}</span>{% endif %}{% endfor %}</div>
     <p class="lede" style="margin-top:22px">More on the land and the weather on <a href="/wildlife/">Wildlife and weather</a>, and things to do on <a href="/activities/">Activities</a>.</p>
   </div>
 </section>
 
-{%- if not (mapBase and site.mapLive) %}
-<section class="sec">
+<section class="sec sec-tight">
   <div class="wrap">
-    <div class="empty">
-      <p class="kicker">Coming next</p>
-      <h2 class="sec-h sm">An interactive map with pins</h2>
-      <p>A clickable map of Leonida is on its way, with a pin for every collectible on the site and the same ticks as the checklists. Until it is here, the <a href="/collectibles/">checklists by area</a> cover every spot we have.</p>
-    </div>
+    <p class="lede">Every spot we have is in the <a href="/collectibles/#by-area">collectible checklists by area</a>, and the <a href="/guides/100-percent-route/">100% route</a> puts them in play order. To use your ticks on another device, see <a href="/progress/">move your progress</a>.</p>
   </div>
 </section>
-{%- endif %}

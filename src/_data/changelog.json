@@ -11,6 +11,13 @@
   "entries": [
     {
       "date": "2026-12-17",
+      "kind": "site",
+      "title": "A simpler menu",
+      "text": "The 100% route and Missables are now in the menu at the top of every page. The Map page is now called Tracker: same address, same counters and ticks as before, linked from the home page and the footer. Weapons has moved from the menu to the footer and the home page. How it plays has been folded into Beginner tips, and the launch guide is now a shorter Editions and file size page.",
+      "url": "/guides/"
+    },
+    {
+      "date": "2026-12-17",
       "kind": "guide",
       "title": "Things to do in every county",
       "text": "A new travel-guide section picks the top things to do in each county, from secrets and races to pool halls and golf, with tick boxes. Each page also lists every bar, place to eat and shop in the area, plus official screenshots.",

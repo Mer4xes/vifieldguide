@@ -40,19 +40,19 @@
 {%- if kn %}
 <section class="sec">
   <div class="wrap">
-    <p class="kicker">Confirmed so far</p>
-    <h2 class="sec-h">Named by Rockstar</h2>
+    <p class="kicker">Editions and bonuses</p>
+    <h2 class="sec-h">Edition and bonus {{ k.slug }}</h2>
     <p class="lede">{{ kn.lede }}</p>
     <div class="kcards">
       {%- for c in kn.items %}
       <article class="kcard has-img">
         <img src="/assets/img/ed/{{ c.img }}.webp" data-full="/assets/img/full/{{ c.img }}.webp" data-zoom="known-{{ k.slug }}" alt="{{ c.t }}, official GTA 6 image" width="800" height="450" loading="lazy">
-        <div class="kbody"><p class="pin">{{ c.tag }}</p><h3>{{ c.t }}</h3><p>{{ c.d }}</p>{% if c.where %}<p class="kwhere"><b>Where</b>{{ c.where }}</p>{% endif %}<p class="kmeta"><span class="chip ok dot">Confirmed</span>{% if c.where %}<span class="chip rum dot">Location reported</span>{% endif %}</p></div>
+        <div class="kbody"><p class="pin">{{ c.tag }}</p><h3>{{ c.t }}</h3><p>{{ c.d }}</p>{% if c.where %}<p class="kwhere"><b>Where</b>{{ c.where }}</p>{% endif %}</div>
       </article>
       {%- endfor %}
     </div>
     {%- if kn.found and kn.found.length %}
-    <h2 class="sec-h sm" style="margin-top:34px">Found in the game so far</h2>
+    <h2 class="sec-h sm" style="margin-top:34px">Found along the way</h2>
     <p class="lede">Picked up along the story and side jobs.</p>
     <div class="kcards compact">
       {%- for c in kn.found %}
@@ -69,10 +69,6 @@
       <a class="kguide" href="{{ g.u }}"><b>{{ g.t }}</b><span>{{ g.d }}</span></a>
       {%- endfor %}
     </div>
-    {%- endif %}
-    {%- if kn.seen %}
-    <h2 class="sec-h sm" style="margin-top:34px">Types seen in official footage</h2>
-    <div class="castlist">{% for p in kn.seen %}<span>{{ p }}</span>{% endfor %}</div>
     {%- endif %}
     <p class="fig-credit">Images: Rockstar Games</p>
   </div>

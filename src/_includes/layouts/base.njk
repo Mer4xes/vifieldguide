@@ -63,8 +63,11 @@
     {%- endif %}
     <button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav-links">Menu</button>
     <nav class="nav-links" id="nav-links" aria-label="Sections">
+      {#- Only the longest matching entry is marked, so a guide that has its own menu entry doesn't light up "Guides" too. #}
+      {%- set navCur = "" %}
+      {%- for item in site.nav %}{% if page.url and page.url.startsWith(item.url) and item.url.length > navCur.length %}{% set navCur = item.url %}{% endif %}{% endfor %}
       {%- for item in site.nav %}
-      <a href="{{ item.url }}"{% if page.url and page.url.startsWith(item.url) %} aria-current="page"{% endif %}>{{ item.label }}</a>
+      <a href="{{ item.url }}"{% if item.url == navCur %} aria-current="page"{% endif %}>{{ item.label }}</a>
       {%- endfor %}
       <button type="button" class="sp-toggle" data-pref="spoilers" aria-pressed="false" data-on="Spoilers shown" data-off="Spoilers hidden"><span class="dot" aria-hidden="true"></span><span data-label>Spoilers hidden</span></button>
     </nav>
@@ -134,6 +137,7 @@
         <div class="foot-g"><p class="foot-h">100% and trophies</p>
           <a href="/trophies/">Trophies</a>
           <a href="/guides/100-percent-checklist/">100% checklist</a>
+          <a href="/map/#tracker">Collection tracker</a>
           <a href="/collectibles/#by-area">Collectibles by area</a>
           <a href="/guides/challenges/">All 80 challenges</a>
           <a href="/guides/stunts/">Stunts</a>
@@ -149,6 +153,7 @@
           <a href="/guides/cars/">Cars and trackers</a>
           <a href="/guides/garages/">Garages</a>
           <a href="/guides/shops/">Shop locations</a>
+          <a href="/weapons/">Weapons</a>
           <a href="/guides/equipment/">All 12 tools</a>
           <a href="/guides/fitness/">Stats and fitness</a>
           <a href="/guides/cheats/">All 61 cheats</a>
@@ -156,10 +161,9 @@
         </div>
         <div class="foot-g"><p class="foot-h">The game and this site</p>
           <a href="/guides/beginner-tips/">Beginner tips</a>
-          <a href="/guides/launch-guide/">Launch guide</a>
+          <a href="/guides/launch-guide/">Editions and file size</a>
           <a href="/guides/patch-notes/">Patch notes</a>
           <a href="/whats-new/">What's new on the site</a>
-          <a href="/how-it-plays/">How it plays</a>
           <a href="/places/">Things to do by county</a>
           <a href="/activities/">Activities</a>
           <a href="/wildlife/">Wildlife and weather</a>

@@ -1,6 +1,6 @@
 {
   "vehicles": {
-    "lede": "Every vehicle Rockstar named before launch, now with where and when you collect the edition bonuses. Stats and prices follow.",
+    "lede": "The vehicles that come with the Ultimate Edition and the bonus packs, with where and when you collect each one.",
     "items": [
       {
         "t": "'95 Grotti Cheetah",
@@ -192,7 +192,7 @@
     ]
   },
   "weapons": {
-    "lede": "The weapons Rockstar named before launch, with when the edition bonuses unlock, and the named variants found along the story.",
+    "lede": "The weapons that come with the Ultimate Edition and the bonus packs, with when each one unlocks, and the named variants found along the story.",
     "items": [
       {
         "t": "Hawk & Little Morgan Revolvers",

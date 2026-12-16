@@ -3,7 +3,7 @@
   layout: "layouts/base.njk",
   pagination: { data: "regions", size: 1, alias: "r", addAllPagesToCollections: true },
   permalink: (data) => `map/${data.r.slug}/`,
-  crumbParent: { label: "Map", url: "/map/" },
+  crumbParent: { label: "Tracker", url: "/map/" },
   updated: "2026-11-17",
   eleventyComputed: {
     title: (data) => data.r.name,

@@ -86,7 +86,7 @@ sources:
 {%- endfor %}
 </div>
 
-> **Note:** Ultimate Edition owners get one more PTT Youngin$ operation, the **Illegal Goods Store**. It's a bonus: it isn't on the 100% checklist and isn't counted here. More on what the edition adds in the [launch guide](/guides/launch-guide/).
+> **Note:** Ultimate Edition owners get one more PTT Youngin$ operation, the **Illegal Goods Store**. It's a bonus: it isn't on the 100% checklist and isn't counted here. More on what the edition adds on the [editions page](/guides/launch-guide/#editions).
 
 <h2 id="rewards">Trophy, cheat and 100%</h2>
 

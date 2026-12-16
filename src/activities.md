@@ -4,8 +4,8 @@ title: Activities
 headline: Things to do in Leonida
 kicker: Off the clock
 seoTitle: "GTA 6 Activities: Every Confirmed Side Activity and Mini-Game"
-description: "Every GTA 6 activity confirmed before launch: scuba diving, base jumping, airboats, golf, racing, gyms, zoos, fishing and more, with sources."
-summary: Everything Jason and Lucia can do between jobs that Rockstar has shown or talked about so far. Some activities also build their relationship.
+description: "GTA 6 activities: scuba diving, base jumping, airboats, golf, racing, gyms, zoos, fishing and more, with what each one is and where it fits in."
+summary: What Jason and Lucia can do between jobs. Some activities also build their relationship.
 glow: cyan
 image: /assets/img/full/act-boats.webp
 updated: 2026-11-25
@@ -37,7 +37,7 @@ sections:
   - title: On wheels
     kicker: Racing and off-road
     cards:
-      - { t: Street racing and car meets, img: /assets/img/misc/act-carmeet.webp, full: /assets/img/full/act-carmeet.webp, d: "Street races, track races and car meets were all part of the Extended Look.", status: Confirmed, src: "Game Informer, Extended Look", more: ["Your phone's WAiNK app scans a car to show its security, what it costs to register as yours and what a fence would pay for it.", "Expensive cars can have alarms and trackers, and some need special tools to steal.", "The Ultimate Edition adds Rideout Customs, a mod shop for custom interiors, big rims and donk builds."], links: [{ l: "Confirmed vehicles", u: "/vehicles/" }, { l: "Stealing cars and WAiNK", u: "/how-it-plays/#waink" }] }
+      - { t: Street racing and car meets, img: /assets/img/misc/act-carmeet.webp, full: /assets/img/full/act-carmeet.webp, d: "Street races, track races and car meets were all part of the Extended Look.", status: Confirmed, src: "Game Informer, Extended Look", more: ["Your phone's WAiNK app scans a car to show its security, what it costs to register as yours and what a fence would pay for it.", "Expensive cars can have alarms and trackers, and some need special tools to steal.", "The Ultimate Edition adds Rideout Customs, a mod shop for custom interiors, big rims and donk builds."], links: [{ l: "Confirmed vehicles", u: "/vehicles/" }, { l: "Stealing cars and WAiNK", u: "/guides/cars/#scan" }] }
       - { t: Off-road racing, img: /assets/img/misc/act-offroad.webp, full: /assets/img/full/act-offroad.webp, d: "Dirt-bike and off-road races, plus a mud park party \"for every kind of two and four-wheel\" machine, as one designer puts it.", status: Confirmed, src: "Game Informer", region: [mount-kalaga], more: ["The Ultimate Edition's '67 Vapid Dominator Buggy is built for the backwoods.", "One-Eyed Willie's, an Ultimate Edition mod shop by Lake Leonida, does off-road mods and hand-painted work."], links: [{ l: "Confirmed vehicles", u: "/vehicles/" }] }
       - { t: Demolition derby, d: "Destruction races on floodlit oval tracks at night in the northern towns.", status: Confirmed, src: "Game Informer", region: [mount-kalaga] }
       - { t: "ATV, motocross and mountain biking", img: /assets/img/misc/act-bikes.webp, full: /assets/img/full/act-bikes.webp, d: "ATV trails across the countryside, MX bikes on coastal dunes, and mountain bike trails through the forest.", status: Confirmed, src: "Game Informer", region: [mount-kalaga], more: ["Rockstar's designers describe the north as built for the outdoors, with trails for ATVs and mountain bikes."] }
@@ -49,7 +49,7 @@ sections:
     cards:
       - { t: Billiards, img: /assets/img/misc/act-billiards.webp, full: /assets/img/full/act-billiards.webp, d: "Pool is back.", status: Confirmed, src: "Game Informer, Extended Look" }
       - { t: Mini golf, img: /assets/img/misc/act-minigolf.webp, full: /assets/img/full/act-minigolf.webp, d: "New to the series. There is also a luxury private golf course up north.", status: Confirmed, src: "Game Informer", more: ["Mini golf has not been in a GTA game before.", "The private golf course is in the northern countryside."] }
-      - { t: Gyms, img: /assets/img/misc/act-gym.webp, full: /assets/img/full/act-gym.webp, d: "Work out at the gym. In the Extended Look, Lucia needed a membership first.", status: Confirmed, src: "Game Informer, Extended Look", more: ["Shown in the Extended Look: what you eat, how much you train and how you sleep all show on your character."], links: [{ l: "Stats and fitness", u: "/guides/fitness/" }, { l: "How it plays", u: "/how-it-plays/" }] }
+      - { t: Gyms, img: /assets/img/misc/act-gym.webp, full: /assets/img/full/act-gym.webp, d: "Work out at the gym. In the Extended Look, Lucia needed a membership first.", status: Confirmed, src: "Game Informer, Extended Look", more: ["Shown in the Extended Look: what you eat, how much you train and how you sleep all show on your character."], links: [{ l: "Stats and fitness", u: "/guides/fitness/" }, { l: "Beginner tips", u: "/guides/beginner-tips/" }] }
       - { t: Zoos, d: "Visit a zoo and learn about Leonida's animals.", status: Confirmed, src: "Game Informer", links: [{ l: "Leonida's 170+ animal species", u: "/wildlife/" }] }
       - { t: Basketball, d: "Jason shoots hoops outside his house in the Extended Look.", status: Confirmed, src: "Extended Look" }
       - { t: Firing range, d: "Lucia runs a timed course at a gun range.", status: Confirmed, src: "Extended Look" }
@@ -59,7 +59,7 @@ sections:
       - { t: Petting dogs, d: "Yes, you can pet the dog. You can also tell it off.", status: Confirmed, src: "Extended Look", links: [{ l: "Dogs on the Wildlife page", u: "/wildlife/#dogs" }] }
   - title: Ultimate Edition extras
     kicker: Only with the Ultimate Edition
-    lede: "These shops and side jobs only open for business with the Ultimate Edition. Full list on the [launch guide](/guides/launch-guide/#editions)."
+    lede: "These shops and side jobs only open for business with the Ultimate Edition. Full list on the [editions page](/guides/launch-guide/#editions)."
     cards:
       - { t: Classic Car Collection, img: /assets/img/ed/ue-wyman-car-collection-01.webp, full: /assets/img/full/ue-wyman-car-collection-01.webp, d: "Track down abandoned classics and project cars and restore them for the collector and fixer Wyman.", status: Confirmed, src: Rockstar, more: ["A special commission for Wyman, a collector and fixer.", "Five cars: four rebuilt from scrap you scan with WAiNK, $1,500 each, plus the Deviant.", "Only available with the Ultimate Edition."], links: [{ l: "All 15 scrap spots, car by car", u: "/guides/classic-cars/" }, { l: "Everything in the Ultimate Edition", u: "/guides/launch-guide/#editions" }] }
       - { t: PTT Youngin$ compound, img: /assets/img/ed/ue-ptt-store-01.webp, full: /assets/img/full/ue-ptt-store-01.webp, d: "Raid a Southside Vice City gang compound for special items and contraband.", status: Confirmed, src: Rockstar, region: [vice-city], more: ["The compound is in Southside Vice City.", "Only available with the Ultimate Edition."], links: [{ l: "Everything in the Ultimate Edition", u: "/guides/launch-guide/#editions" }] }

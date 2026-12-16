@@ -78,7 +78,7 @@ function steps(html, slug) {
 export default function (eleventyConfig) {
   eleventyConfig.setLibrary("md", md);
 
-  eleventyConfig.addPassthroughCopy({ "src/assets": "assets", "src/_headers": "_headers" });
+  eleventyConfig.addPassthroughCopy({ "src/assets": "assets", "src/_headers": "_headers", "src/_redirects": "_redirects" });
   eleventyConfig.addWatchTarget("./src/data/");
 
   // Leave fictional sample pages out of the real build.
@@ -392,7 +392,7 @@ export default function (eleventyConfig) {
       .replace(/<p class="(kmeta|kicker)"[\s\S]*?<\/p>/g, " ")
       .replace(/<(a|button) class="(kmore|kdlg-x)"[\s\S]*?<\/\1>/g, " ");
     const kinds = { walkthrough: "Mission", guides: "Guide", characters: "Character", map: "Map", vehicles: "Vehicle",
-      weapons: "Weapon", trophies: "Trophies", collectibles: "Collectibles", activities: "Activities", "how-it-plays": "How it plays",
+      weapons: "Weapon", trophies: "Trophies", collectibles: "Collectibles", activities: "Activities",
       wildlife: "Wildlife", music: "Music", videos: "Videos", about: "About" };
     const out = [];
     for (const r of results || []) {
