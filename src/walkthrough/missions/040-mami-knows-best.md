@@ -5,7 +5,7 @@ protagonist: lucia
 giver: Mia
 difficulty: 1
 summary: Lucia catches up with her mother, Mia, and helps her get a house in Hamlet ready to sell. Cleaning up turns into a rescue and then an excavator rampage.
-updated: 2026-11-19
+updated: 2026-12-16
 objectives:
   - Drive to the house
   - Follow Mia
@@ -23,6 +23,8 @@ rewards:
   - { label: Cash, value: "None" }
   - { label: Next, value: "South Leonida Real Estate" }
 sources:
+  - { label: "Hauk, own play", note: "Dec 16, 2026: ends outside Mia's real estate office in Hamlet; the Lorena call follows." }
+  - { label: "PowerPyx: Send Money to Lorena / Send More Money to Lorena", url: "https://www.powerpyx.com/?p=369789", note: "Two $5,000 BuckMe transfers from checking, the second a few in-game days later after photos of Tommy. Cross-checked with games.gg and Magic Game World." }
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-mami-knows-best-catch-up-with-mia-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "Promptowy (Polish)", url: "https://promptowy.com/gta-6-solucja-mami-knows-best/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "KeenGamer: all story missions in order", url: "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/", note: "Chapter 3, Lucia meets Mia. Nov 19, 2026." }
@@ -62,6 +64,8 @@ Smash the house and the cars on the driveway. Press R1/RB to close the claw on a
 
 ## Drive to the office
 
-When you have done enough damage, get back in Mia's car and drive to her office in town to finish.
+When you have done enough damage, get back in Mia's car and drive to her real estate office in Hamlet to finish.
+
+> **Note:** Afterwards Lucia can call Lorena, and a step to send her $5,000 through BuckMe turns up in the story list. The money has to be in the checking account, not in cash or Family Savings.
 
 > **Note:** Next is [South Leonida Real Estate](/walkthrough/#chapter-3).
