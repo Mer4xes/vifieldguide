@@ -1291,7 +1291,35 @@
        "t": "**Say yes to Halifax.** Turning him down can cost you the later parts of the job and their rewards once the chapter ends. [Story choices](/guides/story-choices/)."
       },
       {
-       "m": 40
+       "m": 40,
+       "near": [
+        "collectible-cards:delights-16",
+        "magazines-books-comics:swap-3",
+        "collectible-cards:flamingos-4",
+        "collectible-cards:ratface-29",
+        "collectible-cards:futbol-25",
+        "discovered-styles:watch-argonaut-southside",
+        "collectible-cards:panic-8",
+        "discovered-styles:watch-ashore-southside",
+        "collectible-cards:penetrators-6",
+        "collectible-cards:wrath-14",
+        "collectible-cards:wrath-12",
+        "collectible-cards:futbol-22",
+        "collectible-cards:hearts-18",
+        "collectible-cards:rightwing-17",
+        "collectible-cards:narcos-19",
+        "collectible-cards:flamingos-15",
+        "waink-locations:sculpture-13",
+        "cocaine-flamingos:peacock-colossus",
+        "collectible-cards:ed-35",
+        "collectible-cards:nine-35",
+        "collectible-cards:corkers-1",
+        "discovered-styles:hipster-mustache",
+        "collectible-cards:ratface-18",
+        "collectible-cards:hearts-29",
+        "collectible-cards:pounders-14"
+       ],
+       "n": "Mia is in Peacock Bay: before you meet her, the cards, magazines, watches and WAiNK scans around Southside, Peacock Bay and Tequesta make one loop, in the order below."
       },
       {
        "k": "andy-start",
