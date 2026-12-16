@@ -1,6 +1,6 @@
 ---
-title: Fishing, hunting and the animal log
-headline: Fishing, Hunting and the Animal Log
+title: Fishing and hunting
+headline: Fishing and Hunting
 kicker: Activities
 seoTitle: "GTA 6 Fishing and Hunting Guide: Lures, Controls, All 35 Fish and the 255-Animal Log"
 description: "How fishing and hunting work in GTA 6: where to buy lures, the fishing controls, why every fish goes back, Bret's hunts and clean kills, all 15 of his Target Decks with every animal and payout, the unique Snapmatic animals, and how to study all 255 animals in the Progress log, with every related challenge and trophy to tick off."

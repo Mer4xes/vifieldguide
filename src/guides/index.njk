@@ -1,25 +1,55 @@
 ---
 layout: layouts/base.njk
 title: Guides
-seoTitle: "GTA 6 Guides: Launch, Beginner Tips, Money and More"
-description: "GTA 6 guides: launch time and preload details, first steps, early money and more. Clear answers, checklists that save your progress."
-updated: 2026-11-26
+seoTitle: "GTA 6 Guides: 100% Route, Missables, Money, Cars, Side Contacts and More"
+description: "Every GTA 6 guide in one place, grouped by what you're doing: first steps, the 100% route and checklists, story and side content, money and cars, and things to do between jobs."
+updated: 2026-12-17
 ---
+{#- Groups are listed by file name. A guide that isn't in any group still shows up under "More guides", so new guides never go missing. #}
+{%- set groups = [
+  { id: "start", t: "Getting started", d: "First steps, what's in each edition and what each update fixed.", slugs: ["beginner-tips", "launch-guide", "patch-notes"] },
+  { id: "completion", t: "100% and trophies", d: "The route, the checklists and everything the in-game Progress menu counts.", slugs: ["100-percent-route", "100-percent-checklist", "missables", "challenges", "activities-and-collectibles", "stunts", "races-and-ranges", "gang-operations", "animal-log"] },
+  { id: "story", t: "Story and side content", d: "Optional jobs, the people who hand them out, choices and what the story gives you.", slugs: ["optional-jobs", "side-contacts", "story-choices", "mission-rewards", "mysteries", "after-the-story"] },
+  { id: "money", t: "Money, cars and gear", d: "Making and keeping money, getting cars, and where to buy what.", slugs: ["money", "robberies", "fences", "cars", "garages", "classic-cars", "shops", "equipment", "unique-weapons"] },
+  { id: "between", t: "Between jobs", d: "Hobbies, stats and cheats for when you're not chasing a checklist.", slugs: ["fishing-and-hunting", "golf-and-video-games", "fitness", "cheats"] }
+] %}
+{%- set listed = [] %}{% for gr in groups %}{% for sl in gr.slugs %}{% set listed = (listed.push(sl), listed) %}{% endfor %}{% endfor %}
+{%- set rest = [] %}{% for g in collections.guides %}{% if g.fileSlug not in listed %}{% set rest = (rest.push(g), rest) %}{% endif %}{% endfor %}
 <header class="mast" style="--glow:var(--gold)">
   <div class="wrap">
     <p class="kicker">Guides</p>
     <h1>Know-how</h1>
-    <p class="tagline">Straight answers to the questions that come up while you play.</p>
+    <p class="tagline">Straight answers to the questions that come up while you play, grouped by what you're doing. New to the game? Start with the <a href="/guides/beginner-tips/">beginner tips</a>.</p>
+    <nav class="gjump" aria-label="Guide groups">
+      {%- for gr in groups %}<a class="chip plain" href="#{{ gr.id }}">{{ gr.t }}</a>{% endfor %}
+      {%- if rest.length %}<a class="chip plain" href="#more">More guides</a>{% endif %}
+    </nav>
   </div>
 </header>
 
 <section class="sec">
   <div class="wrap">
-    <div class="cards two">
-      {%- for g in collections.guides %}
-      <a class="card link" href="{{ g.url }}"><span class="pin">{{ g.data.kicker or "Guide" }}</span><h3>{{ g.data.title }}</h3><p>{{ g.data.summary }}</p></a>
-      {%- endfor %}
+    {%- for gr in groups %}
+    <div class="ggroup" id="{{ gr.id }}">
+      <h2 class="sec-h">{{ gr.t }}</h2>
+      <p class="lede">{{ gr.d }}</p>
+      <div class="cards two">
+        {%- for sl in gr.slugs %}{% for g in collections.guides %}{% if g.fileSlug == sl %}
+        <a class="card link" href="{{ g.url }}"><span class="pin">{{ g.data.kicker or "Guide" }}</span><h3>{{ g.data.title }}</h3><p>{{ g.data.summary }}</p></a>
+        {%- endif %}{% endfor %}{% endfor %}
+      </div>
     </div>
-    <p class="lede" style="margin-top:22px">New to the game? Start with the <a href="/guides/beginner-tips/">beginner tips</a>: saving, getting around, the map index and losing the police.</p>
+    {%- endfor %}
+    {%- if rest.length %}
+    <div class="ggroup" id="more">
+      <h2 class="sec-h">More guides</h2>
+      <div class="cards two">
+        {%- for g in rest %}
+        <a class="card link" href="{{ g.url }}"><span class="pin">{{ g.data.kicker or "Guide" }}</span><h3>{{ g.data.title }}</h3><p>{{ g.data.summary }}</p></a>
+        {%- endfor %}
+      </div>
+    </div>
+    {%- endif %}
+    <p class="lede" style="margin-top:34px">Looking for one item or place? <a href="/search/">Search the guide</a>, or use the <a href="/collectibles/#by-area">collectible checklists by area</a> and the <a href="/map/">collection tracker</a>.</p>
   </div>
 </section>

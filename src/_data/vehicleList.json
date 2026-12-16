@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-17",
   "total": 277,
   "need": 200,
   "trophy": 100,
@@ -194,7 +194,8 @@
         "Pfister Neon",
         "Benefactor Schafter V12",
         "’85 Übermacht Sentinel",
-        "Emperor Sultan"
+        "Emperor Sultan",
+        "Reynolds Kit Car"
       ]
     },
     {
@@ -243,7 +244,8 @@
         "Vapid Montagne XL",
         "Übermacht Rebla GTS",
         "Pegassi Toros",
-        "Benefactor XLS"
+        "Benefactor XLS",
+        "’70 Vapid Riata"
       ]
     },
     {
@@ -320,6 +322,7 @@
         "Calder CB69",
         "Clario",
         "Dingus Como",
+        "Rugger Cretacean",
         "Calder Dibnah",
         "Hulls Flatdeck",
         "Rugger Fortune",
@@ -398,6 +401,7 @@
         "HVY Airtug",
         "Maibatsu Caddy",
         "’82 Maibatsu Caddy",
+        "’32 Vapid Golfer",
         "Lifta",
         "Brute Ripley",
         "Brute Taco Van",
@@ -413,6 +417,7 @@
       "lede": "The Ambulance, the Police Riot and the rest of the emergency fleet.",
       "items": [
         "Declasse Ambulance",
+        "Interstate Ambulance",
         "Hauners Brigade",
         "MTL Pumper",
         "Dingus Garda",
@@ -432,7 +437,9 @@
         "Hauners Cargobob",
         "Hauners P-996 Lazer",
         "’92 Mammoth Patriot",
-        "Hauners Rhino Tank"
+        "Hauners Rhino Tank",
+        "Hauners Ridgway",
+        "Buckingham Valkyrie"
       ]
     },
     {
@@ -457,6 +464,7 @@
       "count": 6,
       "lede": "Buses, the Seacab and the Taxi.",
       "items": [
+        "Whiffler Airport Bus",
         "Whiffler Bus",
         "Whiffler Dashound",
         "Brute Rental Bus",
@@ -603,6 +611,11 @@
       "label": "PowerPyx class pages",
       "url": "https://www.powerpyx.com/gta-6-all-coupes/",
       "note": "Read Nov 26, 2026 (all published Nov 25 20:08, modified 22:17 UTC). Coupes, sports cars, pickups, off-road (published Nov 25 20:08, modified 22:17 UTC, read Nov 26: 8 names, no spots, they drive around at random), bikes, aircraft, military, emergency, service trucks, utility, industrial, transport (gta-6-all-<class> slugs). Names in the in-game Progress order. Unnamed '?' slots: sports 1, utility 1, emergency 1, military 2, transport 1. Muscle cars (published Nov 25 20:08, modified 22:17 UTC, read Nov 26: 26 names, no '?' slots, they drive around at random). SUVs (read Nov 27: 22 names + '?' at slot 23) and watercraft (read Nov 27: 27 names + '?' at slot 7), both published Nov 25 20:08, modified 22:17 UTC. Supercars (read Nov 27, later run: 9 names, no '?' slots, published Nov 25 20:08, modified 22:17 UTC; they drive around at random). Vans (read Nov 27, fourth run: 14 names, no '?' slots, published Nov 25 20:08, modified 22:17 UTC; they drive around at random). Sedans (read Nov 28: 29 names, no '?' slots, published Nov 25 20:08, modified 22:17 UTC; they drive around at random)."
+    },
+    {
+      "label": "PowerPyx class pages, re-read Dec 17",
+      "url": "https://www.powerpyx.com/gta-6-all-vehicles-cars/",
+      "note": "Read Dec 17, 2026 (class pages modified up to Dec 10). Trusted. The eight '?' slots are now named, in Progress-menu order: Sports 13 Reynolds Kit Car (Ultimate Edition, Wyman), SUVs 23 '70 Vapid Riata (Ultimate Edition, Wyman), Watercraft 7 Rugger Cretacean, Utility 4 '32 Vapid Golfer, Emergency 2 Interstate Ambulance, Military 7 Hauners Ridgway and 8 Buckingham Valkyrie, Transport 1 Whiffler Airport Bus. All 277 base models are now named. PowerPyx's Progress Database page now says 281 Standouts (17 Street Racer); not changed here."
     }
   ]
 }
