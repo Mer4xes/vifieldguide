@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "total": 280,
  "regions": [
   {
@@ -2241,35 +2241,35 @@
      "n": "Alpha Bison",
      "r": "lummox",
      "a": "Moreau",
-     "w": ""
+     "w": "In or by the small Highway Patrol station in Moreau, out in the far north. Nobody guards it and it doesn't need the Key Cloner; there are guns in the truck."
     },
     {
      "id": "cold-case-l35p",
      "n": "Cold Case L35P",
      "r": "mariana",
      "a": "Watson Bay",
-     "w": ""
+     "w": "A police boat out in the Grassrivers swamp near Watson Bay, well away from any police station, so it's the easiest of the five to take."
     },
     {
      "id": "enforcer-coquette",
      "n": "Enforcer Coquette",
      "r": "mariana",
      "a": "Capri",
-     "w": ""
+     "w": "On a display stand on the grass outside Capri's police station; you don't have to go inside. Needs the [Key Cloner](/guides/cars/#steal) and has an Advanced Tracker."
     },
     {
      "id": "lacewing-maverick",
      "n": "Lacewing Maverick",
      "r": "city",
      "a": "Crosstown",
-     "w": ""
+     "w": "A helicopter on the roof of the Crosstown police station. Land another helicopter up there or parachute onto the roof; no Key Cloner needed."
     },
     {
      "id": "valiant-tempesta",
      "n": "Valiant Tempesta",
      "r": "city",
      "a": "Vice Beach",
-     "w": ""
+     "w": "The centrepiece of a VCPD car display in Washington Beach. Needs the [Key Cloner](/guides/cars/#steal), and taking it in front of the police gets you wanted."
     }
    ]
   },
@@ -2454,6 +2454,11 @@
   {
    "label": "tracker.gg standout list (areas) + allthings.how",
    "note": "Read Dec 16, 2026. tracker.gg now gives areas: Topper areas agree with allthings.how for five cars (Cherry Popper Grassrivers, Cousin Carlo's Key Lento, Fruit Outlet Port Gellhorn, Red Apple Manifest Canyon, Shrimp and Save Key Lento); SMUSH! Ganado Gellhorn vs South Kelly County (Kelly County only). Valiant Tempesta: Vice Beach (allthings, VCPD recruitment drive) and Washington Beach, Vice Beach (tracker); area Vice Beach only. Millionaire BMX: tracker Rockridge vs allthings Little Cuba (kept Little Cuba, two earlier lists). Not changed: GameSpot's gold article (Dec 4) puts Gold Rush Tempesta behind the Crimson Palms in north Washington Beach and the Glamor Caddy at an EV charging station north of Waning Sands, where PowerPyx has Ocean Beach (Cirque De Cuisine) and the Mount Hailes country club; flagged for Hauk to check in-game."
+  },
+  {
+   "label": "Game Rant + gamer.org: Law & Order standout vehicles",
+   "url": "https://gamerant.com/gta-6-all-law-and-order-standout-police-vehicles/",
+   "note": "Read Dec 17, 2026 (Game Rant Dec 2, gamer.org Dec 4: https://www.gamer.org/gta-6-law-and-order-standout-vehicles-locations/). Two independent sources; spot text only where both agree: Bison at the Moreau highway patrol station, no Key Cloner, guns inside; Cold Case boat near Watson Bay away from police; Enforcer Coquette on a display stand outside Capri's police station, Key Cloner, Advanced Tracker; Lacewing Maverick on the Crosstown police roof, heli or parachute, no Key Cloner; Valiant Tempesta at a VCPD display in Washington Beach, Key Cloner. Left out: daytime-only Tempesta, garage vs by the doors for the Bison, the elevator route, weapon contents, the Cold Case's Key Cloner (gamer.org unsure). gta6.house copies Game Rant (not independent)."
   }
  ]
 }

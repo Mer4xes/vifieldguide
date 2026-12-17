@@ -11,6 +11,13 @@
   "entries": [
     {
       "date": "2026-12-17",
+      "kind": "guide",
+      "title": "Beginner tips: settings and small habits",
+      "text": "The beginner's guide has a new section on what the map colours mean, which settings make the game easier or nights less dark, how to repair a car for free and what to do when no new jobs turn up.",
+      "url": "/guides/beginner-tips/#quick-tips"
+    },
+    {
+      "date": "2026-12-17",
       "kind": "collectibles",
       "title": "Every base model vehicle named",
       "text": "The vehicle checklist now names all 277 base models, in the same order as the game's Progress menu. The last eight gaps are filled, including two Ultimate Edition cars from Wyman, and your existing ticks are untouched.",

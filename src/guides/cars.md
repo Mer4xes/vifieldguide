@@ -8,7 +8,7 @@ summary: Getting into a car, what its tracker means, how to make it yours, and h
 order: 4
 glow: cyan
 spoilerFree: true
-updated: 2026-12-08
+updated: 2026-12-17
 facts:
   - { k: Personal vehicle, v: "One each for Jason and Lucia", status: Reported }
   - { k: First registered car, v: "Chapter 2, Moses", status: Reported }
@@ -41,6 +41,9 @@ faq:
   - q: "Can you keep a stolen car without registering it?"
     a: "Yes, but only while it survives. The map marks the last unowned car you left. Park it in a space outside a safehouse or in a garage to keep it; if it's destroyed, it's gone with everything in the trunk."
 sources:
+  - label: "PowerPyx: GTA 6 Tips & Tricks"
+    url: "https://www.powerpyx.com/gta-6-tips-tricks/"
+    note: "Read Dec 17, 2026 (modified Nov 25). Trusted. Save and reload repairs the vehicle; all vehicles including aircraft need fuel, refill at gas stations or take another aircraft."
   - label: "GamesRadar: 15 things GTA 6 doesn't tell you can do with your car"
     url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/"
     note: "Trusted. Read Dec 8, 2026 (published Dec 1): controls section. Classic-layout buttons, flipping off and cursing at drivers, and the passenger first-person view left out."
@@ -141,11 +144,13 @@ You don't have to register a car to hold on to it, but you have to look after it
 
 <h2 id="repairs">Free repairs</h2>
 
-Don't pay a mod shop to fix a damaged car. Call **Joey** from your phone and the car is repaired for free.
+Don't pay a mod shop to fix a damaged car. Call **Joey** from your phone and the car is repaired for free. Saving and reloading the game also fixes the car you're in.
 
 <h2 id="fuel">Fuel</h2>
 
 Every vehicle runs on gas. A fuel gauge shows above the minimap. When it runs low it turns yellow and the map marks the gas stations nearby. A car that runs dry simply stops, so top up before a long chase or a getaway. There are [57 gas stations across Leonida](/guides/shops/#gas-stations), 26 of them in and around Vice City.
+
+Aircraft burn fuel too. If a plane runs low far from a gas station, land and take another one.
 
 No car at all? Leonida has [25 train stations](/guides/shops/#train-stations), at least one in every county. Wait on the platform and ride the train instead.
 

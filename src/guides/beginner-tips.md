@@ -3,8 +3,8 @@ title: Beginner tips
 headline: Your First Hours in Leonida
 kicker: Beginner's guide
 seoTitle: "GTA 6 Beginner Tips: Saving, Fast Travel, Switching Characters, Heat and Losing the Police"
-description: "GTA 6 beginner's guide: how to save (and why you should save by hand), getting around with buses, trains, Paradise Taxi and RydeMe, auto drive, using the map index, how wanted stars and Heat work, what you lose when you're wasted or busted, and how to get safe codes."
-summary: How saving works, how to get around without driving everywhere, how to find things on the map, how playing two leads works, how the police find you and how to shake them.
+description: "GTA 6 beginner's guide: how to save (and why you should save by hand), getting around with buses, trains, Paradise Taxi and RydeMe, auto drive, using the map index, how wanted stars and Heat work, what you lose when you're wasted or busted, safe codes, map colours and the settings that make the game easier."
+summary: How saving works, how to get around without driving everywhere, how to find things on the map, how playing two leads works, how the police find you and how to shake them, plus the settings and small habits worth knowing early.
 order: 2
 glow: cyan
 image: /assets/img/full/feat-heat.webp
@@ -50,6 +50,14 @@ faq:
     a: "The cash in your pocket and any gun you took from an enemy. Guns you bought are kept: take them out again from the weapon locker at an Ammu-Nation or from your personal vehicle's trunk. Money in BuckMe is safe."
   - q: "How do you get safe codes in GTA 6?"
     a: "Story missions hand you their codes. In a robbery, look for the four-digit code written down somewhere in the back office (focus mode, L3 and R3, helps), or aim at an employee and pick the prompt that asks for the safe code."
+  - q: "How do you make GTA 6 easier?"
+    a: "Open **Settings > Gameplay** and turn on reduced vehicle damage and reduced combat damage. Keep some Zombix on you (it restores about half your health), top up body armour at Ammu-Nation, and save by hand before anything hard."
+  - q: "Why is GTA 6 so dark at night?"
+    a: "Nights in Leonida are meant to be very dark. Sleep through them at home, or raise the brightness under **Settings > Display > Brightness Calibration**."
+  - q: "What do the mission colours on the GTA 6 map mean?"
+    a: "A pink bubble with a black letter is a story mission, and a black bubble with a pink letter is an optional job. Small purple icons are minor side tasks."
+  - q: "How do you repair your car for free in GTA 6?"
+    a: "Save and reload: the car is fixed when the save loads. You can also call Joey from your phone, who repairs it for free."
   - q: "How do you open the map index in GTA 6?"
     a: "Press the touchpad for the map, then right on the D-pad. The index groups everything you've found: Personal, Story, Robberies, Activities, Exploration, Vehicles, Weapons, Style and Food."
 sources:
@@ -92,6 +100,9 @@ sources:
   - label: "VGC, Kotaku and TechRadar reviews"
     url: "https://www.videogameschronicle.com/review/grand-theft-auto-6/"
     note: "Nov 18, 2026. Carried over from the old How it plays page: Focus slows time while aiming, shots to a leg, knee or elbow put someone down without killing, the Criminal Profile, texting or calling the other lead (at least two of the three agree on each)."
+  - label: "PowerPyx: GTA 6 Tips & Tricks"
+    url: "https://www.powerpyx.com/gta-6-tips-tricks/"
+    note: "Read Dec 17, 2026 (published Nov 18, modified Nov 25). Trusted. Used for the 'More things worth knowing early' section: map bubble colours, map filter (down + right), Snapmatic/News mark points of interest, unfog by flying (2-3 hours), UI notifications for collectibles and criminal profile, Zombix half health / Adrenaline more, food at the start of the day, body armour at Ammu-Nation and Expanded Inventory, sports bike and train tracks (SW Vice City, north Ambrosia) at 4+ stars, item wheel bandana/glasses/hat, reduced vehicle/combat damage in Settings > Gameplay, Brightness Calibration, save and reload repairs the vehicle and in Chapter 1 puts you home, mod shops specialise, same-brand clothes shops share stock, aircraft need fuel, sleeping rarely triggers new jobs, Strangers & Freaks take a few hours. Left out: Family Savings money being lost (contradicts our money guide, Family Savings carries over), BuckMe purchases over $1,000 needing the banking app, stats draining when you sleep repeatedly (left out of fitness before), Market Range repeats (already on fitness)."
   - label: "Our own pages"
     url: "/guides/cars/"
     note: "WAiNK scan (cars guide), BuckMe and ATMs (money guide, Buck Me), free switching after Coffee Break, focus mode L3+R3 (Gone Fishing), weapon locker (unique weapons guide)."
@@ -208,3 +219,39 @@ The map tells you whether a business has a safe, how tight its security is and r
 - **Ask for it.** Aim at an employee and choose the prompt that demands the safe code.
 
 > **Tip:** Put a mask on first, and deal with the cameras before you leave. The [robberies guide](/guides/robberies/) lists every jewelry store, pawn shop, bank and payday loan store, and the [fences guide](/guides/fences/) says who buys what you take.
+
+<h2 id="quick-tips">More things worth knowing early</h2>
+
+Small habits and settings that the game doesn't spell out, grouped by when they help.
+
+<h3 id="reading-the-map">Reading the map</h3>
+
+- **Bubble colours tell you what a job is.** A pink bubble with a black letter is a story mission. A black bubble with a pink letter is an optional job that can wait. Small purple icons are little side tasks.
+- **Filter the map.** On the map, press **down** and **right** on the D-pad to narrow it to one category and then one subcategory.
+- **Check Snapmatic and the News app now and then.** Some posts and articles mark a point of interest on your map, and a few of them start side content, like the [1010 murals](/collectibles/1010-murals/).
+- **The quickest way to clear the fog** from the map is to fly over it. Uncovering the whole of Leonida from the air takes about two to three hours.
+- **Turn on every notification** in the UI settings. Then the game tells you when you've picked up a collectible and when something you did changed your [criminal profile](#criminal-profile).
+
+<h3 id="staying-alive">Staying alive</h3>
+
+- **Zombix restores about half your health.** Adrenaline gives a bigger boost. Buy Zombix at [convenience stores](/guides/shops/#convenience-stores).
+- **Eat or drink something at the start of each day** for a short boost to your stats. [Fitness](/guides/fitness/) covers the stats themselves.
+- **Top up your body armour at Ammu-Nation.** Stores marked *Expanded Inventory* stock the best guns.
+- **On a bad chase, swap to a fast sports bike.** At four stars or more, the train tracks in south-west Vice City and in north Ambrosia are a good escape line. Shoot down the helicopters, then get a respray at a Pay 'n' Spray.
+- **Cover your face from the item wheel.** A bandana, glasses or a hat makes you harder to recognise, and holding **Circle** (**B**) in a parked car ducks you down out of sight.
+
+<h3 id="settings">Settings worth a look</h3>
+
+- **Finding it too hard?** *Settings > Gameplay* has options for reduced vehicle damage and reduced combat damage. Both make the game a lot more forgiving.
+- **Nights are very dark.** Sleep through them at home, or raise the brightness under *Settings > Display > Brightness Calibration*.
+
+<h3 id="cars-and-shopping">Cars and shopping</h3>
+
+- **A save and reload fixes your car for free.** In Chapter 1, loading a save also puts you back at home, which doubles as a free ride home. Later on, [Joey](/guides/cars/#repairs) repairs cars for free too.
+- **Every mod shop specialises** in one kind of vehicle, so take each car to the right one ([mod shops](/guides/shops/#mod-shops)).
+- **Clothes shops of the same brand stock the same clothes.** One visit per brand is enough ([clothing stores](/guides/shops/#clothing-stores)).
+- **Aircraft use fuel as well.** If a plane runs low far from a gas station, the simplest fix is to take another one.
+
+<h3 id="new-jobs">When nothing new turns up</h3>
+
+New contacts and side jobs come to you as you play, not as you sleep: sleeping over and over rarely brings the next call. Do a mission, a robbery or an activity instead. Some [Strangers & Freaks](/guides/side-contacts/) only get in touch after a few hours of play, so don't worry if one hasn't called yet.
