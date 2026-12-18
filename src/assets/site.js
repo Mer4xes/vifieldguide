@@ -1634,7 +1634,7 @@ document.addEventListener("click", (e) => {
   if (!x) return;
   x.addEventListener("click", function () {
     document.documentElement.classList.add("tipbar-off");
-    try { localStorage.setItem("vfg.tipbar.v1", "1"); } catch (e) {}
+    try { localStorage.setItem("vfg.tipbar.v2", "1"); } catch (e) {}
   });
 })();
 
