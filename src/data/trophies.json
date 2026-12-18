@@ -486,9 +486,9 @@
    "tags": [
     "open-world"
    ],
-   "how": "Combat Focus slows time while you aim (L3 and R3 together). Line up five takedowns before it runs out.",
-   "link": "/guides/beginner-tips/#focus",
-   "linkLabel": "Focus"
+   "how": "Combat Focus slows time while you aim (L3 + R3 together). Start with a full Focus bar and find a group of at least five armed enemies before you switch it on.\n\n- **Gang operations** are the easiest place: rob one with an accurate assault rifle such as the Duke 556 and drop the guards one by one while time is slowed. See [gang operations](/guides/gang-operations/).\n- **A grenade launcher** is the quickest way: switch on Combat Focus and fire into a tight group. The Expanded Ammu-Nation stores sell it (see [shops](/guides/shops/#ammu-nation)).",
+   "link": "/guides/gang-operations/",
+   "linkLabel": "Gang operations"
   },
   {
    "id": "catch-me-if-you-can",
