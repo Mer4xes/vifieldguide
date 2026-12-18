@@ -9834,10 +9834,10 @@
         },
         {
           "id": "watch-ashore-dog",
-          "name": "B&G Ark Royal Ashore (barking dog)",
-          "county": "vice-beach",
-          "area": "Around Vice Beach",
-          "where": "From a beach encounter: alone and in the morning, walk the beach until you hear a dog barking, then follow it to the watch.",
+          "name": "B&G Ark Royal Ashore Chrono (barking dog)",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "On the beach east of Waning Sands, in the morning: walk the sand until you hear a dog barking and follow it. The watch is on a small sandy hill by the beach steps, among trash and pizza boxes.",
           "set": "Luxury watches"
         },
         {
@@ -10001,6 +10001,10 @@
           "label": "KeenGamer + GTABase + PowerPyx: luxury watches",
           "url": "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/",
           "note": "Dec 16, 2026: all 34 from KeenGamer's full list, cross-checked spot by spot with GTABase's watch pins and PowerPyx's names by county (WIP 29/34). Where-lines only where KeenGamer and GTABase agree, plus Hauk's own finds (Capri x4, Belpoint Navy, Augie's Rose Gold). Colour left out of the name where they disagree or only one gives it (Vespucci Chrono, Catalan Argonaut, beach-dog watch, the two Southside watches). GTABase also pins VR gamer safes in Capri and Ambrosia; only the Key Lento house is stated. Not used: who wears each (KeenGamer only)."
+        },
+        {
+          "label": "Hauk, own play + GTABase map pin",
+          "note": "Dec 18, 2026: the barking-dog watch is a Chrono and is on the Waning Sands beach (GTABase pin by the beach steps agrees)."
         }
       ],
       "faq": [

@@ -1203,8 +1203,27 @@
       {
        "k": "yago-4",
        "tag": "side",
-       "t": "**Brother to Brother.** The strand counts toward Strangers & Freaks.",
-       "track": "sf:yago"
+       "t": "**Brother to Brother.** Yago texts you to meet at El Rincón Notorio in Little Cuba, so collect the neighbourhood while you're there. The strand counts toward Strangers & Freaks.",
+       "track": "sf:yago",
+       "near": [
+        "collectible-cards:delights-6",
+        "discovered-styles:watch-grandeur-white",
+        "cocaine-flamingos:little-cuba-beige-house",
+        "collectible-cards:flamingos-3",
+        "collectible-cards:flamingos-18",
+        "collectible-cards:futbol-11",
+        "collectible-cards:nine-22",
+        "collectible-cards:rightwing-18",
+        "magazines-books-comics:ratface-little-cuba",
+        "collectible-cards:penetrators-10",
+        "collectible-cards:panic-6",
+        "collectible-cards:penetrators-4",
+        "discovered-styles:watch-ambassador-gold-white",
+        "collectible-cards:panic-10",
+        "collectible-cards:panic-17",
+        "discovered-styles:80s-pop-shimmer",
+        "discovered-styles:watch-submerge-green"
+       ]
       },
       {
        "k": "audacity-1",
