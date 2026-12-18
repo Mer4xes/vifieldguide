@@ -36,6 +36,7 @@ rewards:
   - { label: Vehicle, value: "'32 Hustler, keep it or sell it (Part 3)" }
   - { label: Next, value: "Mami Knows Best" }
 sources:
+  - { label: "Hauk, own play", note: "Dec 18, 2026: the chase after the golf cart is on a bicycle, not a motorbike." }
   - { label: "Hauk, own play", note: "Dec 15, 2026: the optional explore-Capri objective (check out a few stores together) comes after meeting Halifax, not on the drive in." }
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/", note: "Mission walkthrough, all three parts. Nov 18, 2026." }
   - { label: "Promptowy (Polish)", url: "https://promptowy.com/gta-6-solucja-dubious-provenance/", note: "Mission walkthrough, all three parts. Nov 18, 2026." }
@@ -86,7 +87,7 @@ When you get there, Halifax runs for a boat. Jason takes a Seashark after him. G
 
 ## Part 3: golf cart and bike
 
-He steals a golf cart. Grab the motorbike in the yard and stay on him.
+He steals a golf cart. Grab the bicycle in the yard and stay on him.
 
 ## Part 3: Lucia ends it
 
