@@ -1,0 +1,136 @@
+---
+layout: layouts/page.njk
+permalink: /account/
+title: Your account
+headline: Save Your Progress to a Free Account
+kicker: Your checklists
+seoTitle: "Free Account: Sync Your GTA 6 Checklist Progress Across Devices"
+description: "Create a free VI Field Guide account and your ticks, counters and 100% route follow you to your phone, tablet and computer. What you've already ticked comes along."
+summary: Log in and everything you tick is saved to your account as well as this browser, so it shows up on every device where you log in. It's free, and what you've already ticked here comes along.
+glow: cyan
+hideRating: true
+hideSupport: true
+updated: 2026-12-18
+faq:
+  - q: Do I lose the ticks I already have in this browser?
+    a: No. When you create an account or log in, everything ticked in this browser is added to the account. If the account already holds progress from another device, the two are joined - anything ticked on either side stays ticked, and each counter keeps the higher number.
+  - q: Does it cost anything?
+    a: No. Accounts are free and nothing on the guide is locked behind one. The donation button is there if you want to support the guide, and "Maybe later" takes you to exactly the same place.
+  - q: Do I need an account to use the checklists?
+    a: No. Without one, your ticks are saved in the browser you ticked them in, as before. An account is only for people who want the same progress on more than one device, or a copy that survives clearing the browser.
+  - q: What if I forget my password?
+    a: Choose Log in, then "Forgot password?", and enter your email address. We send you a link that works for one hour, where you set a new password. Your saved progress is not touched.
+  - q: What do you store?
+    a: Your email address, a scrambled version of your password that can't be turned back into the password, and your progress (ticks, counters, moved route rows and your spoiler setting). One cookie keeps you logged in. The address is only used to log you in and to send a reset link when you ask for one - no newsletters, no tracking, and nothing is shared.
+  - q: Can I delete my account?
+    a: Yes. Open "Delete my account" on this page while logged in and enter your password. The account and the progress saved with it are removed for good. The ticks in your browser stay where they are.
+  - q: Does the progress code still work?
+    a: Yes. [Move your progress](/progress/) copies your ticks between devices with a code and no account. Use whichever you prefer.
+---
+<div class="acct" data-acct>
+  <noscript><p>The account pages need JavaScript switched on.</p></noscript>
+
+  {#- Step before the form (Hauk, Dec 18): a donation ask with two ways forward. Both lead to the form. -#}
+  <section class="acct-card acct-ask" data-acct-ask hidden>
+    <h2>Before you log in</h2>
+    <p>Accounts are free and always will be. The VI Field Guide is made by one person, with no ads and no paywall. If it has saved you some time in Leonida, a small tip helps keep it updated.</p>
+    <p class="acct-btns">
+      <a class="btn-support" href="{{ site.donate.url }}" rel="noopener" target="_blank" data-acct-go><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.2 4.4 2.6.8-1.4 2.3-2.6 4.4-2.6 3.6 0 5.7 3.7 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg><span>Donate on Ko-fi</span></a>
+      <button type="button" class="btn" data-acct-go>Maybe later</button>
+    </p>
+    <p class="acct-fine">Either button takes you on to the login. Donating opens Ko-fi in a new tab.</p>
+  </section>
+
+  <section class="acct-card" data-acct-form hidden>
+    <div class="acct-tabs" role="group" aria-label="Create an account or log in">
+      <button type="button" data-acct-mode="new" aria-pressed="true">Create account</button>
+      <button type="button" data-acct-mode="old" aria-pressed="false">Log in</button>
+    </div>
+    <form class="cmt-form" data-acct-formel novalidate>
+      <div class="cmt-row">
+        <label for="acct-user">Email</label>
+        <input id="acct-user" name="name" type="email" inputmode="email" data-acct-user maxlength="120" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+      </div>
+      <div class="cmt-row">
+        <label for="acct-pass">Password</label>
+        <input id="acct-pass" name="password" type="password" data-acct-pass maxlength="200" autocomplete="new-password" required>
+      </div>
+      <div class="cf-hp" aria-hidden="true"><label for="acct-w">Leave this empty</label><input id="acct-w" name="website" tabindex="-1" autocomplete="off"></div>
+      <p class="acct-fine" data-acct-newnote>Use an address you can read mail on and a password of at least 8 characters. We only mail you if you ask for a password reset.</p>
+      <p class="acct-fine" data-acct-forgotlink hidden><button type="button" class="acct-link">Forgot password?</button></p>
+      <div class="cmt-send">
+        <button type="submit" class="btn primary" data-acct-submit>Create account</button>
+      </div>
+      <p class="cmt-status" data-acct-msg role="status" aria-live="polite"></p>
+    </form>
+    <p class="acct-fine">What you've already ticked in this browser comes along when you create an account or log in.</p>
+  </section>
+
+  <section class="acct-card" data-acct-forgot hidden>
+    <h2>Forgot your password?</h2>
+    <p>Enter the email address of your account and we'll send you a link to set a new password. Your saved progress is not touched.</p>
+    <form class="cmt-form" data-acct-forgotform novalidate>
+      <div class="cmt-row">
+        <label for="acct-fmail">Email</label>
+        <input id="acct-fmail" name="name" type="email" inputmode="email" maxlength="120" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+      </div>
+      <div class="cf-hp" aria-hidden="true"><label for="acct-fw">Leave this empty</label><input id="acct-fw" name="website" tabindex="-1" autocomplete="off"></div>
+      <div class="cmt-send acct-btns">
+        <button type="submit" class="btn primary">Send reset link</button>
+        <button type="button" class="btn" data-acct-back>Back to log in</button>
+      </div>
+      <p class="cmt-status" data-acct-forgotmsg role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section class="acct-card" data-acct-reset hidden>
+    <h2>Set a new password</h2>
+    <p>Enter the email address the link was sent to and the password you want from now on.</p>
+    <form class="cmt-form" data-acct-resetform novalidate>
+      <div class="cmt-row">
+        <label for="acct-rmail">Email</label>
+        <input id="acct-rmail" name="name" type="email" inputmode="email" maxlength="120" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+      </div>
+      <div class="cmt-row">
+        <label for="acct-rpass">New password</label>
+        <input id="acct-rpass" name="password" type="password" maxlength="200" autocomplete="new-password" required>
+      </div>
+      <div class="cmt-send acct-btns">
+        <button type="submit" class="btn primary">Set new password</button>
+        <button type="button" class="btn" data-acct-back>Back to log in</button>
+      </div>
+      <p class="cmt-status" data-acct-resetmsg role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section class="acct-card" data-acct-in hidden>
+    <h2>Logged in as <span class="acct-name" data-acct-name></span></h2>
+    <p>Everything you tick is saved to your account. Log in on your phone, tablet or another computer and the same progress is there.</p>
+    <p class="acct-sum">In this browser now: <b data-acct-sum></b>.</p>
+    <p class="acct-state" data-acct-state role="status" aria-live="polite"></p>
+    <p class="acct-btns">
+      <button type="button" class="btn" data-acct-sync>Sync now</button>
+      <button type="button" class="btn" data-acct-out>Log out</button>
+    </p>
+    <details class="acct-del">
+      <summary>Delete my account</summary>
+      <p>This removes the account and the progress saved with it for good. The ticks in this browser stay.</p>
+      <form class="cmt-form" data-acct-del novalidate>
+        <div class="cmt-row">
+          <label for="acct-delpass">Your password</label>
+          <input id="acct-delpass" name="password" type="password" autocomplete="current-password" required>
+        </div>
+        <div class="cmt-send"><button type="submit" class="btn">Delete account</button></div>
+        <p class="cmt-status" data-acct-delmsg role="status" aria-live="polite"></p>
+      </form>
+    </details>
+  </section>
+</div>
+
+<h2 id="faq">Questions</h2>
+<div class="faq">
+  {%- for q in faq %}
+  <details{% if loop.first %} open{% endif %}><summary>{{ q.q }}</summary><div>{{ q.a | md | safe }}</div></details>
+  {%- endfor %}
+</div>
+<script type="application/ld+json">{{ faq | faqld | safe }}</script>

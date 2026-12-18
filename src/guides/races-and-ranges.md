@@ -163,7 +163,7 @@ sources:
 </div>
 <p class="nomatch" data-nomatch="rr" hidden>Nothing left for that filter.</p>
 
-> **Note:** Ticks on this page are saved in this browser only. The totals on the [100% checklist](/guides/100-percent-checklist/) are separate, so tick those too when a category is done.
+> **Note:** The totals on the [100% checklist](/guides/100-percent-checklist/) are separate from the ticks on this page, so tick those too when a category is done.
 
 <button class="reset" type="button" data-reset="rr:">Reset the lists on this page</button>
 
