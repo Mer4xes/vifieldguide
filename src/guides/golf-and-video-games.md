@@ -165,7 +165,7 @@ Four games are playable inside GTA 6. Three are on the **JoySystem** console at 
 
 > **Tip:** For the 100% checklist it is enough to start each game once and quit. Only Stick Fiddler asks you to see one game through to the end.
 
-> **Note:** The totals on the [100% checklist](/guides/100-percent-checklist/) are separate from the ticks on this page, so tick those too when a category is done.
+> **Note:** Ticks on this page are saved in this browser only. The totals on the [100% checklist](/guides/100-percent-checklist/) are separate, so tick those too when a category is done.
 
 <button class="reset" type="button" data-reset="golf:">Reset the course ticks</button>
 

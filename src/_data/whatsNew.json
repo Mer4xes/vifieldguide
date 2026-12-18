@@ -1,22 +1,13 @@
 [
   {
     "date": "2026-12-18",
-    "tag": "New",
-    "title": "Free accounts: your ticks on every device",
-    "text": "Log in and your checklists follow you from phone to tablet to PC. What you've already ticked comes along.",
-    "url": "/account/",
-    "img": "/assets/img/full/vice-city-05.webp",
-    "pos": "50% 50%",
-    "cta": "Create a free account"
-  },
-  {
-    "date": "2026-12-18",
     "tag": "Secrets",
     "title": "Two hidden bunkers, one free tank",
     "text": "Every code and step for the President Russo secret and its permanent Focus boost.",
     "url": "/guides/mysteries/#russo",
     "img": "/assets/img/full/grassrivers-03.webp",
-    "pos": "50% 50%"
+    "pos": "50% 50%",
+    "cta": "Open the bunkers"
   },
   {
     "date": "2026-12-18",
@@ -79,6 +70,15 @@
     "text": "Every challenge now has a short how-to line, so the hard ones on the way to 70 are easier to plan.",
     "url": "/guides/challenges/",
     "img": "/assets/img/full/act-gym.webp",
+    "pos": "50% 50%"
+  },
+  {
+    "date": "2026-12-08",
+    "tag": "Update",
+    "title": "Update 01.003.001 is out",
+    "text": "A small fix patch: three story missions that could get stuck, autosaves, Wanted levels and getting trapped in a mod shop, in plain words.",
+    "url": "/guides/patch-notes/#v01-003-001",
+    "img": "/assets/img/full/feat-heat.webp",
     "pos": "50% 50%"
   }
 ]
