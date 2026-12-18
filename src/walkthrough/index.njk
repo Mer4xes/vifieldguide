@@ -68,9 +68,9 @@ faq:
           <input class="cb" type="checkbox" id="m-{{ ms }}" data-track="mission:{{ ms }}" aria-label="Mark {{ m.t }} complete">
           <span class="mrow-no">{{ m.no | pad }}</span>
           {%- if mp %}
-          <a class="mrow-title" href="{{ mp.url }}"><span class="t">{{ m.t }}</span></a>
+          <a class="mrow-title" href="{{ mp.url }}"><span class="t">{{ m.t | peek | safe }}</span></a>
           {%- else %}
-          <span class="mrow-title"><span class="t">{{ m.t }}</span></span>
+          <span class="mrow-title"><span class="t">{{ m.t | peek | safe }}</span></span>
           {%- endif %}
           {%- if m.optional or mp or who %}
           <span class="mrow-tags">
@@ -123,7 +123,7 @@ faq:
         <li class="mrow" data-track-row>
           <input class="cb" type="checkbox" id="m-{{ m.data.slug }}" data-track="mission:{{ m.data.slug }}" aria-label="Mark {{ m.data.title }} complete">
           <span class="mrow-no">{{ m.data.order | pad }}</span>
-          <a class="mrow-title" href="{{ m.url }}"><span class="t">{{ m.data.title }}</span></a>
+          <a class="mrow-title" href="{{ m.url }}"><span class="t">{{ m.data.title | peek | safe }}</span></a>
           <span class="mrow-tags">
             {%- if m.data.missables and m.data.missables.length %}<span class="flag">Missable</span>{% endif %}
             {%- if m.data.protagonist %}<span class="chip who {{ m.data.protagonist }}">{{ whoShort[m.data.protagonist] }}</span>{% endif %}

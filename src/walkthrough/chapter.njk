@@ -99,7 +99,7 @@
       <li class="mrow chm" data-track-row>
         <input class="cb" type="checkbox" id="chm-{{ ms }}" data-track="mission:{{ ms }}" aria-label="Mark {{ m.t }} complete">
         <span class="mrow-no">{{ m.no | pad }}</span>
-        {%- if mp %}<a class="mrow-title" href="{{ mp.url }}"><span class="t">{{ m.t }}</span></a>{% else %}<span class="mrow-title"><span class="t">{{ m.t }}</span></span>{% endif %}
+        {%- if mp %}<a class="mrow-title" href="{{ mp.url }}"><span class="t">{{ m.t | peek | safe }}</span></a>{% else %}<span class="mrow-title"><span class="t">{{ m.t | peek | safe }}</span></span>{% endif %}
         <span class="mrow-tags">
           {%- if mp and mp.data.missables and mp.data.missables.length %}<span class="flag">Missable</span>{% endif %}
           {%- if mp and mp.data.choices and mp.data.choices.length %}<a class="flag choice-flag" href="{{ mp.url }}#choices">Choice</a>{% endif %}

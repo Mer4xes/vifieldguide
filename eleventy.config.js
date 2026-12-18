@@ -98,6 +98,16 @@ export default function (eleventyConfig) {
   );
 
   eleventyConfig.addFilter("callouts", callouts);
+  // Hidden trophy and mission names (Hauk, Dec 18): the first letters stay readable so people can tell what it is,
+  // the rest is blurred until revealed. Escapes its input; use with | safe.
+  eleventyConfig.addFilter("peek", (str) => {
+    const esc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    const t = String(str ?? "");
+    const chars = [...t];
+    const n = chars.length <= 6 ? 2 : 3;
+    if (chars.length <= n) return `<span class="pk-rest">${esc(t)}</span>`;
+    return `<span class="pk">${esc(chars.slice(0, n).join(""))}</span><span class="pk-rest">${esc(chars.slice(n).join(""))}</span>`;
+  });
   eleventyConfig.addFilter("steps", steps);
   eleventyConfig.addFilter("stepCount", (html) => (String(html).match(/<h2[\s>]/g) || []).length);
   eleventyConfig.addFilter("md", (s) => md.renderInline(String(s ?? "")));

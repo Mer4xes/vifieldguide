@@ -76,8 +76,8 @@
       <div class="tr{% if tr.hidden %} is-secret{% endif %}" id="{{ tr.id }}" data-track-row data-tags="{{ tr.tags | join(' ') }}{% if tr.missable %} missable{% endif %}{% if tr.hidden %} hidden{% endif %}">
         <input class="cb" type="checkbox" id="t-{{ tr.id }}" data-track="trophy:{{ tr.id }}" aria-label="Mark trophy {{ loop.index }} earned">
         <div class="body">
-          <div class="name"><span class="secret">{{ tr.name }}</span></div>
-          <div class="desc"><span class="secret">{{ tr.desc }}</span>{% if tr.target %} <span class="trk" title="Target tracked on PSN">0/{{ tr.target }}</span>{% endif %}</div>
+          <div class="name">{% if tr.hidden %}<span class="secret">{{ tr.name | peek | safe }}</span>{% else %}<span class="secret">{{ tr.name }}</span>{% endif %}</div>
+          <div class="desc">{% if tr.hidden %}<span class="secret">{{ tr.desc | peek | safe }}</span>{% else %}<span class="secret">{{ tr.desc }}</span>{% endif %}{% if tr.target %} <span class="trk" title="Target tracked on PSN">0/{{ tr.target }}</span>{% endif %}</div>
           {%- if tr.how %}<details class="how"><summary>How to get it</summary><p>{{ tr.how | md | safe }}</p></details>{% endif %}
           {%- if not (tr.hidden and "story" in tr.tags) %}<a class="more tpage" href="/trophies/{{ tr.id }}/">Trophy page →</a>{% endif %}
           {%- if tr.link %}<a class="more" href="{{ tr.link }}">{% if tr.hidden %}<span class="secret">{{ tr.linkLabel or "Related guide" }}</span>{% else %}{{ tr.linkLabel or "Related guide" }}{% endif %} →</a>{% endif %}

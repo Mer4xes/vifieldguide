@@ -324,7 +324,7 @@ details.spoiler[open] .sp-hint{display:none}
 .mrow-tags{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
 .mrow.is-done .mrow-title{color:var(--faint);text-decoration:line-through}
 .mrow.is-next{border-color:rgba(255,46,136,.5)}
-html.hide-ahead .mrow:not(.is-done):not(.is-next) .mrow-title .t{filter:blur(7px);-webkit-user-select:none;user-select:none}
+html.hide-ahead .mrow:not(.is-done):not(.is-next) .mrow-title .t .pk-rest{filter:blur(7px);-webkit-user-select:none;user-select:none}
 .flag{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--pink)}
 button.flag{background:none;border:0;padding:0;cursor:pointer}
 .flag.hid{color:var(--violet)}
@@ -346,8 +346,8 @@ button.flag{background:none;border:0;padding:0;cursor:pointer}
 .tr .desc{color:var(--muted);font-size:14px;margin-top:3px}
 .tr.is-done .name{color:var(--faint);text-decoration:line-through}
 .tr .side{display:flex;flex-direction:column;align-items:flex-end;gap:7px;white-space:nowrap}
-.tr.is-secret:not(.revealed) .secret{filter:blur(6px);-webkit-user-select:none;user-select:none}
-html.spoilers-on .tr.is-secret .secret{filter:none;-webkit-user-select:auto;user-select:auto}
+.tr.is-secret:not(.revealed) .secret:not(:has(.pk)),.tr.is-secret:not(.revealed) .secret .pk-rest{filter:blur(6px);-webkit-user-select:none;user-select:none}
+html.spoilers-on .tr.is-secret .secret,html.spoilers-on .tr.is-secret .secret .pk-rest{filter:none;-webkit-user-select:auto;user-select:auto}
 .how{margin-top:9px;font-size:14px}
 .how summary{cursor:pointer;color:var(--cyan);font-weight:700}
 .how p{color:#ddd3e6;margin-top:6px}
@@ -1788,3 +1788,4 @@ html.has-acct .tipbar-in{display:inline}
 @media(min-width:1041px) and (max-width:1340px){.nav-support{width:36px;padding:0;justify-content:center}.nav-support span{display:none}}
 .acct-link{font:inherit;font-size:14px;color:var(--cyan);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}
 .acct .cmt-form input{max-width:360px}
+/* Hidden names show their first letters (Hauk, Dec 18): .pk stays readable, .pk-rest is blurred by the rules above. */
