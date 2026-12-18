@@ -1789,3 +1789,46 @@ html.has-acct .tipbar-in{display:inline}
 .acct-link{font:inherit;font-size:14px;color:var(--cyan);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}
 .acct .cmt-form input{max-width:360px}
 /* Hidden names show their first letters (Hauk, Dec 18): .pk stays readable, .pk-rest is blurred by the rules above. */
+
+/* Vehicle stats (/vehicles/stats/, Dec 18) */
+.vs-picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px;margin:0 0 18px}
+.vs-pick{display:flex;flex-direction:column;gap:3px;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:var(--panel,rgba(255,255,255,.03));text-decoration:none;color:inherit}
+.vs-pick:hover{border-color:var(--violet)}
+.vs-pick .lab{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.vs-pick b{font-size:16px}
+.vs-pick .num{font-family:var(--mono);font-size:12px;color:var(--muted,var(--faint))}
+.vs-tools{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:10px 0 12px}
+.vs-tools .search{flex:1 1 220px;max-width:340px}
+.vs-sort{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.vs-sort .lab{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin-right:2px}
+.vs-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;-webkit-overflow-scrolling:touch}
+.vs-table{width:100%;border-collapse:collapse;font-size:14px;min-width:760px}
+.vs-table th,.vs-table td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.vs-table thead th{position:sticky;top:0;background:var(--bg2,#14121c);font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);font-weight:400;white-space:nowrap}
+.vs-table tbody tr:last-child th,.vs-table tbody tr:last-child td{border-bottom:0}
+.vs-table tbody tr:target{background:rgba(160,120,255,.12)}
+.vs-name{display:flex;gap:9px;align-items:center;font-weight:600;cursor:pointer;min-width:170px}
+.vs-name .cb{flex:none}
+.vs-table tr.is-done .vs-name span{opacity:.55}
+.vs-cls a{color:var(--faint);font-size:13px;white-space:nowrap}
+.vs-n{font-family:var(--mono);font-size:13px;white-space:nowrap;width:58px}
+.vs-bar{display:inline-block;min-width:44px;padding:1px 0 3px;background:linear-gradient(90deg,var(--violet) var(--v),rgba(255,255,255,.08) var(--v)) bottom/100% 3px no-repeat}
+.vs-none{color:var(--faint)}
+.vs-tot{font-weight:700}
+.vs-table[data-sorted="s"] td:nth-child(3),.vs-table[data-sorted="a"] td:nth-child(4),.vs-table[data-sorted="h"] td:nth-child(5),.vs-table[data-sorted="o"] td:nth-child(6),.vs-table[data-sorted="st"] td:nth-child(7),.vs-table[data-sorted="total"] td:nth-child(8){color:#fff;background:rgba(160,120,255,.07)}
+.vs-where{font-size:12.5px;line-height:1.35;min-width:180px}
+.vs-where a{display:block}
+.vs-traffic{color:var(--faint)}
+.vs-note{font-size:13px;color:var(--faint);margin-top:10px}
+.vs-classes{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.vs-class{border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+.vs-class h3{font-size:16px;margin:0 0 6px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.vs-class h3 .num,.vs-class li .num{font-family:var(--mono);font-size:11.5px;color:var(--faint);font-weight:400}
+.vs-class ol{margin:0 0 6px;padding-left:20px}
+.vs-class li{margin:2px 0}
+.vs-class p{font-size:13px;color:var(--faint);margin:0}
+.vc-stats{border:1px solid var(--line);border-radius:12px;padding:13px 15px;margin:0 0 14px;font-size:14px}
+.vc-stats b{color:#fff}
+@media (max-width:520px){.vs-table{font-size:13px}.vs-table th,.vs-table td{padding:7px 8px}}
+@media (max-width:620px){.vs-table{min-width:560px}.vs-table .vs-cls{display:none}.vs-table tbody th,.vs-table thead th:first-child{position:sticky;left:0;z-index:1;background:var(--bg,#0d0b14)}.vs-name{min-width:140px;max-width:150px}.vs-picks{grid-template-columns:repeat(2,minmax(0,1fr))}.vs-pick{padding:11px 12px}.vs-pick b{font-size:14.5px}}
+.vc-st{font-family:var(--mono);font-size:11px;color:var(--faint);margin-top:3px;letter-spacing:.02em}

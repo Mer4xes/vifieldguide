@@ -50,6 +50,10 @@
     <p class="kicker">Checklist</p>
     <h2 class="sec-h">All {{ c.count }} {{ lc }} in Progress order</h2>
     <p class="lede">The list follows the game's own <b>Progress › Vehicles</b> menu. Tick each one as you scan or drive it. Your ticks are the same ones as on the <a href="/vehicles/#v-{{ c.id }}">full vehicle checklist</a>, so they show up there too.</p>
+    {%- set pc = vehStats.perClass[c.id] %}
+    {%- if pc %}
+    <p class="vc-stats">Fastest {{ lc }}: {% for r in pc.fastest %}<b>{{ r.name }}</b> ({{ r.s }}){{ ", " if not loop.last }}{% endfor %}.{% if pc.quickest %} Quickest off the line: <b>{{ pc.quickest.name }}</b> ({{ pc.quickest.a }}).{% endif %}{% if pc.handling %} Best handling: <b>{{ pc.handling.name }}</b> ({{ pc.handling.h }}).{% endif %} <a href="/vehicles/stats/">All {{ pc.n }} with stats, sortable →</a></p>
+    {%- endif %}
     <div class="filters" data-filter-group="vc" role="group" aria-label="Filter {{ lc }}">
       <button type="button" class="fchip is-on" data-filter="*" aria-pressed="true">All · {{ c.items.length }}</button>
       <button type="button" class="fchip" data-filter="todo" aria-pressed="false">Not found yet</button>
@@ -57,7 +61,7 @@
     <div class="wpn-grid" id="vc-list" data-filter-list="vc">
       {%- for v in c.items %}
       {%- set vid = v | replace("’", "") | slugify %}
-      <label class="tr wpn" data-track-row for="vc-{{ c.id }}-{{ vid }}" data-tags="{{ c.id }}" data-text="{{ v | lower }}"><input class="cb" type="checkbox" id="vc-{{ c.id }}-{{ vid }}" data-track="veh:{{ c.id }}:{{ vid }}" aria-label="Mark {{ v }} found"><div class="body"><div class="name">{{ v }}</div></div></label>
+      <label class="tr wpn" data-track-row for="vc-{{ c.id }}-{{ vid }}" data-tags="{{ c.id }}" data-text="{{ v | lower }}"><input class="cb" type="checkbox" id="vc-{{ c.id }}-{{ vid }}" data-track="veh:{{ c.id }}:{{ vid }}" aria-label="Mark {{ v }} found"><div class="body"><div class="name">{{ v }}</div>{% set st = vehStats.byKey[c.id + "|" + v] %}{% if st %}<div class="vc-st">Spd {{ st.s }} · Acc {{ st.a }} · Hdl {{ st.h }}{% if st.o != null %} · Off {{ st.o }}{% endif %}</div>{% endif %}</div></label>
       {%- endfor %}
     </div>
         {%- set vshots = [] %}{% for v in c.items %}{% set vid = v | replace("’", "") | slugify %}{% if vehShots[vid] %}{% set vshots = (vshots.push({ n: v, src: vehShots[vid] }), vshots) %}{% endif %}{% endfor %}

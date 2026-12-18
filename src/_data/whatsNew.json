@@ -11,6 +11,15 @@
   },
   {
     "date": "2026-12-18",
+    "tag": "New",
+    "title": "Which car is fastest? Full stat table",
+    "text": "Speed, acceleration, handling and more for 194 cars and bikes, sortable by class.",
+    "url": "/vehicles/stats/",
+    "img": "/assets/img/full/act-carmeet.webp",
+    "pos": "50% 50%"
+  },
+  {
+    "date": "2026-12-18",
     "tag": "Secrets",
     "title": "Two hidden bunkers, one free tank",
     "text": "Every code and step for the President Russo secret and its permanent Focus boost.",

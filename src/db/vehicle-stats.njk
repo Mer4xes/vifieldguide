@@ -1,0 +1,137 @@
+---
+layout: layouts/base.njk
+permalink: vehicles/stats/
+title: Vehicle stats
+seoTitle: "GTA 6 Vehicle Stats: Fastest Cars, Best Handling and Full Stat Table"
+description: "Speed, acceleration, handling, off-road and strength for every GTA 6 car and bike with stat bars, ranked and sortable by class, plus the fastest car in each class and where to find the cars with a fixed spot."
+eleventyComputed:
+  crumbParent:
+    label: Vehicles
+    url: /vehicles/
+  updated: "{{ vehStats.updated }}"
+faq:
+  - q: What is the fastest car in GTA 6?
+    a: "Going by the Speed bar on the vehicle cards, the fastest base model car is at the top of the table on this page, sorted by Speed. Sort by Acceleration or Handling to see which car gets off the line or takes corners best."
+  - q: Where do I see a vehicle's stats in GTA 6?
+    a: "Open Progress › Vehicles and pick a vehicle you have found, or scan it with the WAiNK app. The card shows Base Model Stats as five bars out of 10: Speed, Acceleration, Asphalt Handling, Off-Road Handling and Strength."
+  - q: Do upgrades count in these stats?
+    a: "No. The numbers on this page are the base model stats, the car as it comes before any work at a mod shop."
+  - q: Why aren't boats and aircraft in the table?
+    a: "The table only has vehicles with the five road stats: cars and bikes. Boats, aircraft and the military, industrial and utility vehicles aren't rated here. They still count toward the base models you need for 100%."
+  - q: Where do I find these cars?
+    a: "Almost every base model drives around at random in traffic or sits in parking lots, and its class decides where it is most common. The few with a fixed spot, such as the cars on Randy's wish list, Moses's cars and Wyman's classic cars, have the place in the table."
+---
+{%- set V = vehStats %}
+{%- set lab = { s: "Speed", a: "Acceleration", h: "Handling", o: "Off-road", st: "Strength", total: "Overall" } %}
+<header class="mast" style="--glow:var(--violet)">
+  <div class="wrap">
+    <p class="kicker">Vehicles · Stats</p>
+    <h1>Vehicle stats</h1>
+    <p class="tagline">Speed, acceleration, handling, off-road and strength for {{ V.counts.withStats }} cars and bikes, ranked. Sort the table by any stat, pick a class, and see where the cars with a fixed spot are.</p>
+    <dl class="meta">
+      <div><dt>With stats</dt><dd>{{ V.counts.withStats }}</dd></div>
+      <div><dt>All five bars</dt><dd>{{ V.counts.full }}</dd></div>
+      <div><dt>Base models</dt><dd>{{ V.counts.total }}</dd></div>
+    </dl>
+  </div>
+</header>
+
+<section class="sec" id="best">
+  <div class="wrap">
+    <p class="kicker">Quick answers</p>
+    <h2 class="sec-h">The best in each stat</h2>
+    <div class="vs-picks">
+      {%- for p in V.picks %}{% if p.r %}
+      <a class="vs-pick" href="#v-{{ p.r.cls }}-{{ p.r.name | replace('’','') | slugify }}"><span class="lab">{{ p.t }}</span><b>{{ p.r.name }}</b><span class="num">{{ lab[p.k] }} {{ p.r[p.k] }}{% if p.k == "total" %} / 50{% endif %} · {{ p.r.clsName }}</span></a>
+      {%- endif %}{% endfor %}
+    </div>
+    <p class="lede">The stats are the <b>Base Model Stats</b> on each vehicle's card in <b>Progress › Vehicles</b> (or after a WAiNK scan): five bars out of 10, before any upgrades. <b>Overall</b> is all five added up (out of 50), so it rewards an all-rounder rather than a pure racer.</p>
+  </div>
+</section>
+
+<section class="sec" id="table">
+  <div class="wrap">
+    <p class="kicker">Full table</p>
+    <h2 class="sec-h">Every car and bike with stats</h2>
+    <div class="filters" data-filter-group="vs" role="group" aria-label="Filter by class">
+      <button type="button" class="fchip is-on" data-filter="*" aria-pressed="true">All · {{ V.rows.length }}</button>
+      {%- for c in V.classes %}
+      <button type="button" class="fchip" data-filter="{{ c.id }}" aria-pressed="false">{{ c.n }}</button>
+      {%- endfor %}
+    </div>
+    <div class="vs-tools">
+      <input class="search" type="search" data-search="vs" placeholder="Search a car" aria-label="Search a vehicle">
+      <div class="vs-sort" role="group" aria-label="Sort by">
+        <span class="lab">Sort</span>
+        {%- for k in ["s","a","h","o","st","total"] %}
+        <button type="button" class="fchip{% if k == 's' %} is-on{% endif %}" data-vsort="{{ k }}" aria-pressed="{{ 'true' if k == 's' else 'false' }}">{{ lab[k] }}</button>
+        {%- endfor %}
+      </div>
+    </div>
+    <div class="vs-wrap">
+      <table class="vs-table" data-vs-table>
+        <thead><tr><th scope="col">Vehicle</th><th scope="col" class="vs-cls">Class</th><th scope="col" title="Speed">Spd</th><th scope="col" title="Acceleration">Acc</th><th scope="col" title="Asphalt Handling">Hdl</th><th scope="col" title="Off-Road Handling">Off</th><th scope="col" title="Strength">Str</th><th scope="col" title="All five added up">All</th><th scope="col">Where</th></tr></thead>
+        <tbody data-filter-list="vs">
+          {%- for r in V.rows %}
+          {%- set vid = r.name | replace('’','') | slugify %}
+          <tr id="v-{{ r.cls }}-{{ vid }}" data-track-row data-tags="{{ r.cls }}" data-text="{{ r.name | lower }} {{ r.clsName | lower }}"{% for k in ["s","a","h","o","st","total"] %} data-{{ k }}="{{ r[k] if r[k] != null else -1 }}"{% endfor %}>
+            <th scope="row"><label class="vs-name"><input class="cb" type="checkbox" data-track="veh:{{ r.cls }}:{{ vid }}" aria-label="Mark {{ r.name }} found"><span>{{ r.name }}</span></label></th>
+            <td class="vs-cls"><a href="{{ r.url }}">{{ r.clsName }}</a></td>
+            {%- for k in ["s","a","h","o","st"] %}
+            <td class="vs-n">{% if r[k] != null %}<span class="vs-bar" style="--v:{{ r[k] * 10 }}%">{{ r[k] if r[k] % 1 else r[k] + ".0" }}</span>{% else %}<span class="vs-none">–</span>{% endif %}</td>
+            {%- endfor %}
+            <td class="vs-n vs-tot">{{ r.total if r.total != null else "–" }}</td>
+            <td class="vs-where">{% if r.spots.length %}{% for sp in r.spots %}<a href="{{ sp.u }}">{{ sp.t }}</a>{% endfor %}{% else %}<span class="vs-traffic">Traffic</span>{% endif %}</td>
+          </tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="nomatch" data-nomatch="vs" hidden>No vehicle matches that search.</p>
+    <p class="vs-note">A dash means that bar isn't listed for that vehicle here yet. Ticking a car here ticks it on the <a href="/vehicles/">vehicle checklist</a> too.</p>
+  </div>
+</section>
+
+<section class="sec" id="by-class">
+  <div class="wrap">
+    <p class="kicker">By class</p>
+    <h2 class="sec-h">Fastest in each class</h2>
+    <div class="vs-classes">
+      {%- for c in V.classes %}{% set pc = V.perClass[c.id] %}
+      <div class="vs-class">
+        <h3><a href="{{ ('/vehicles/' + (c.n | lower | slugify) + '/') }}">{{ c.n }}</a> <span class="num">{{ pc.n }} with stats</span></h3>
+        <ol>{% for r in pc.fastest %}<li><a href="#v-{{ r.cls }}-{{ r.name | replace('’','') | slugify }}">{{ r.name }}</a> <span class="num">{{ r.s }}</span></li>{% endfor %}</ol>
+        <p>{% if pc.quickest %}Quickest: <b>{{ pc.quickest.name }}</b> ({{ pc.quickest.a }}). {% endif %}{% if pc.handling %}Best handling: <b>{{ pc.handling.name }}</b> ({{ pc.handling.h }}).{% endif %}{% if pc.offroad %} Off-road: <b>{{ pc.offroad.name }}</b> ({{ pc.offroad.o }}).{% endif %}</p>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="where">
+  <div class="wrap">
+    <p class="kicker">Where to find them</p>
+    <h2 class="sec-h">Traffic, fixed spots and jobs</h2>
+    <ul class="howlist">
+      <li><b>Traffic:</b> almost every base model drives around at random and parks in lots and driveways. Busy parts of Vice City and Vice Beach give you the most traffic to look through. Scan it with WAiNK or drive it once to add it to Progress.</li>
+      <li><b>Fixed spots:</b> cars on <a href="/guides/side-contacts/#randy-list">Randy's wish list</a>, <a href="/guides/side-contacts/#moses">Moses's cars</a> and <a href="/guides/classic-cars/">Wyman's classic cars</a> sit in one place; the table gives it.</li>
+      <li><b>One-offs:</b> the {{ vehicleList.standouts }} <a href="/vehicles/standouts/">Standout vehicles</a> have custom looks and their own spots, and don't count toward the base models.</li>
+      <li><b>Not rated here:</b> boats, aircraft, military, industrial and utility vehicles aren't in the table. Find them on their <a href="/vehicles/">class lists</a>.</li>
+      <li>Stealing, trackers, mod shops and nitrous are in the <a href="/guides/cars/">cars guide</a>.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap">
+    <p class="kicker">FAQ</p>
+    <h2 class="sec-h">Quick answers</h2>
+    <div class="faq">
+      {%- for q in faq %}
+      <details{% if loop.first %} open{% endif %}><summary>{{ q.q }}</summary><div>{{ q.a | md | safe }}</div></details>
+      {%- endfor %}
+    </div>
+    <p class="stamp">Last updated {{ V.updated | niceDate }}</p>
+  </div>
+</section>
+<script type="application/ld+json">{{ faq | faqld | safe }}</script>

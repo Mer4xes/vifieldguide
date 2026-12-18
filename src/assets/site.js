@@ -1676,3 +1676,23 @@ document.addEventListener("click", (e) => {
     if (same && history.length > 1) history.back(); else location.href = "/";
   });
 })();
+
+/* ----- vehicle stats table: sort by a stat (/vehicles/stats/) ----- */
+(function () {
+  var table = document.querySelector("[data-vs-table]");
+  if (!table) return;
+  var body = table.tBodies[0];
+  var btns = Array.prototype.slice.call(document.querySelectorAll("[data-vsort]"));
+  function sortBy(k) {
+    var rows = Array.prototype.slice.call(body.rows);
+    rows.sort(function (x, y) {
+      var a = parseFloat(x.getAttribute("data-" + k)), b = parseFloat(y.getAttribute("data-" + k));
+      if (b !== a) return b - a;
+      return parseFloat(y.getAttribute("data-s")) - parseFloat(x.getAttribute("data-s"));
+    });
+    rows.forEach(function (r) { body.appendChild(r); });
+    btns.forEach(function (b) { var on = b.getAttribute("data-vsort") === k; b.classList.toggle("is-on", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+    table.setAttribute("data-sorted", k);
+  }
+  btns.forEach(function (b) { b.addEventListener("click", function () { sortBy(b.getAttribute("data-vsort")); }); });
+})();

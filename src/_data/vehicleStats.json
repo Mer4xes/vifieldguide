@@ -1,0 +1,1428 @@
+{
+ "updated": "2026-12-18",
+ "about": "Base Model Stats from each vehicle's card in Progress › Vehicles (and the WAiNK scan card): five bars out of 10.",
+ "noStats": [
+  "watercraft",
+  "aircraft",
+  "utility",
+  "military",
+  "industrial"
+ ],
+ "cars": {
+  "coupes|Declasse Akane": {
+   "s": 4.3,
+   "a": 5.0,
+   "h": 3.5,
+   "o": 4.3,
+   "st": 3.0
+  },
+  "coupes|Übermacht Apoc": {
+   "s": 4.8,
+   "a": 5.4,
+   "h": 4.3,
+   "o": 4.1,
+   "st": 3.0
+  },
+  "coupes|’93 Dundreary Arcturus": {
+   "s": 4.7,
+   "a": 5.0,
+   "h": 3.6,
+   "o": 4.4,
+   "st": 3.0
+  },
+  "coupes|’85 Dinka Blista": {
+   "s": 4.5,
+   "a": 4.7,
+   "h": 3.8,
+   "o": 4.2,
+   "st": 3.0
+  },
+  "coupes|Übermacht Cypher": {
+   "s": 6.5,
+   "a": 7.2,
+   "h": 4.9,
+   "o": 4.5,
+   "st": 3.0
+  },
+  "coupes|Obey 8F Drafter": {
+   "s": 5.3,
+   "a": 6.6,
+   "h": 5.0,
+   "o": 4.5,
+   "st": 3.0
+  },
+  "coupes|’90 Annis Elegy": {
+   "s": 5.5,
+   "a": 6.4,
+   "h": 4.9,
+   "o": 3.9,
+   "st": 3.0
+  },
+  "coupes|Fathom FR36": {
+   "s": 5.3,
+   "a": 5.8,
+   "h": 4.2,
+   "o": 4.5,
+   "st": 3.0
+  },
+  "coupes|’85 Karin Futo": {
+   "s": 4.3,
+   "a": 4.5,
+   "h": 3.5,
+   "o": 4.2,
+   "st": 3.0
+  },
+  "coupes|’32 Vapid Hustler": {
+   "s": 3.2,
+   "a": 2.7,
+   "h": 3.3,
+   "o": 3.0,
+   "st": 3.0
+  },
+  "coupes|’90 Willard Lasso": {
+   "s": 4.7,
+   "a": 4.9,
+   "h": 3.7,
+   "o": 4.2,
+   "st": 3.0
+  },
+  "coupes|Ascot Paragon": {
+   "s": 6.2,
+   "a": 7.2,
+   "h": 5.8,
+   "o": 3.9,
+   "st": 3.0
+  },
+  "coupes|Maibatsu Penumbra": {
+   "s": 5.3,
+   "a": 5.7,
+   "h": 4.2
+  },
+  "coupes|’97 Maibatsu Penumbra FF": {
+   "s": 5.1,
+   "a": 5.5,
+   "h": 4.4,
+   "o": 4.3,
+   "st": 3.0
+  },
+  "coupes|’82 Imponte Ruiner": {
+   "s": 4.5,
+   "a": 4.6,
+   "h": 3.7
+  },
+  "coupes|Benefactor Schutzen": {
+   "s": 6.7,
+   "a": 7.1,
+   "h": 5.9,
+   "o": 3.6,
+   "st": 3.0
+  },
+  "coupes|Emperor Vectre": {
+   "s": 5.6,
+   "a": 6.5,
+   "h": 5.1,
+   "o": 4.5,
+   "st": 3.0
+  },
+  "coupes|Buckingham Windsor Drop": {
+   "s": 6.0,
+   "a": 6.9,
+   "h": 4.7,
+   "o": 4.3,
+   "st": 3.0
+  },
+  "muscle|’65 Albany Buccaneer": {
+   "s": 4.2,
+   "a": 4.1,
+   "h": 3.2,
+   "o": 3.9,
+   "st": 3.0
+  },
+  "muscle|’55 Declasse Bobcat 500": {
+   "s": 3.0,
+   "a": 2.6,
+   "h": 3.1
+  },
+  "muscle|’72 Declasse Tulip": {
+   "s": 5.1,
+   "a": 4.8,
+   "h": 3.4,
+   "o": 3.9,
+   "st": 3.0
+  },
+  "muscle|’65 Dundreary Chino": {
+   "s": 3.9,
+   "a": 4.2,
+   "h": 3.3,
+   "o": 4.0,
+   "st": 3.0
+  },
+  "muscle|’64 Invetero Coquette": {
+   "s": 5.9,
+   "a": 5.7,
+   "h": 3.3,
+   "o": 4.4,
+   "st": 3.0
+  },
+  "muscle|Vapid Dominator": {
+   "s": 5.6,
+   "a": 6.0,
+   "h": 4.4,
+   "o": 3.9,
+   "st": 3.0
+  },
+  "muscle|Vapid Dominator ASP": {
+   "s": 5.7,
+   "a": 6.2,
+   "h": 4.6,
+   "o": 4.4,
+   "st": 3.0
+  },
+  "muscle|Vapid Dominator GT": {
+   "s": 6.3,
+   "a": 6.8,
+   "h": 5.7,
+   "o": 3.9,
+   "st": 3.0
+  },
+  "muscle|’65 Vapid Dominator": {
+   "s": 5.1,
+   "a": 5.6,
+   "h": 3.7,
+   "o": 4.5,
+   "st": 3.0
+  },
+  "muscle|’59 Albany Devanity": {
+   "s": 4.4,
+   "a": 4.5,
+   "h": 3.2
+  },
+  "muscle|’70 Vapid Ganado": {
+   "s": 4.7,
+   "a": 5.3,
+   "h": 3.6,
+   "o": 4.5,
+   "st": 3.0
+  },
+  "muscle|Bravado Gauntlet Hellfire": {
+   "s": 7.8,
+   "a": 7.8,
+   "h": 5.7,
+   "o": 3.6,
+   "st": 3.0
+  },
+  "muscle|’69 Bravado Gauntlet Custom": {
+   "s": 5.4,
+   "a": 5.0,
+   "h": 3.6,
+   "o": 3.4,
+   "st": 3.0
+  },
+  "muscle|’50 Albany Hermes": {
+   "s": 5.5,
+   "a": 6.1,
+   "h": 3.8
+  },
+  "muscle|’77 Albany Manana": {
+   "s": 3.7,
+   "a": 3.6,
+   "h": 3.4,
+   "o": 3.2,
+   "st": 3.0
+  },
+  "muscle|’77 Imponte Phoenix": {
+   "s": 4.3,
+   "a": 4.7,
+   "h": 3.4,
+   "o": 4.3,
+   "st": 3.0
+  },
+  "muscle|’72 Declasse Picador": {
+   "s": 5.1,
+   "a": 4.8,
+   "h": 3.4,
+   "o": 4.4,
+   "st": 3.0
+  },
+  "muscle|’56 Vapid Slamvan": {
+   "s": 3.2,
+   "a": 3.1,
+   "h": 3.2
+  },
+  "muscle|’68 Classique Stallion": {
+   "s": 5.5,
+   "a": 5.7,
+   "h": 3.7,
+   "o": 4.5,
+   "st": 3.0
+  },
+  "muscle|’78 Declasse Tulip M-100": {
+   "s": 3.7,
+   "a": 3.7,
+   "h": 3.2
+  },
+  "muscle|’74 Declasse Vamos": {
+   "s": 4.4,
+   "a": 3.9,
+   "h": 3.3,
+   "o": 3.7,
+   "st": 3.0
+  },
+  "muscle|Declasse Vigero ZX Convertible": {
+   "s": 6.6,
+   "a": 6.8,
+   "h": 5.4
+  },
+  "muscle|’67 Declasse Yosemite": {
+   "s": 3.7,
+   "a": 3.5,
+   "h": 3.4
+  },
+  "muscle|’55 Vapid Stanier": {
+   "s": 3.9,
+   "a": 3.7,
+   "h": 3.2,
+   "o": 3.7,
+   "st": 3.0
+  },
+  "muscle|’67 Sirius Transgressor": {
+   "s": 4.5,
+   "a": 5.1,
+   "h": 3.3,
+   "o": 3.1,
+   "st": 3.0
+  },
+  "off-road|’77 BF Bandito": {
+   "s": 3.6,
+   "a": 6.0,
+   "h": 3.5,
+   "o": 7.6,
+   "st": 3.5
+  },
+  "off-road|’67 Vapid Dominator Buggy": {
+   "s": 5.0,
+   "a": 6.1,
+   "h": 3.5,
+   "o": 6.7,
+   "st": 3.0
+  },
+  "off-road|MER-CAN Blast": {
+   "s": 2.0,
+   "a": 3.4,
+   "h": 2.5,
+   "o": 6.5,
+   "st": 3.5
+  },
+  "off-road|’73 BF Injection": {
+   "s": 5.0,
+   "a": 6.0,
+   "h": 3.9,
+   "o": 7.3,
+   "st": 3.0
+  },
+  "off-road|Vapid Marshall": {
+   "s": 3.3,
+   "a": 4.1,
+   "h": 2.7,
+   "o": 7.1,
+   "st": 3.0
+  },
+  "off-road|Mer-CAN Outlaw": {
+   "s": 3.3,
+   "a": 5.8,
+   "h": 3.2,
+   "o": 8.4,
+   "st": 3.5
+  },
+  "off-road|Bravado Swamp Blaster": {
+   "s": 1.7,
+   "a": 2.9,
+   "h": 2.1,
+   "o": 5.9,
+   "st": 3.5
+  },
+  "off-road|HVY Wastelander": {
+   "s": 3.1,
+   "a": 3.8,
+   "h": 2.6
+  },
+  "pickups|Bravado Bison": {
+   "s": 4.2,
+   "a": 4.6,
+   "h": 3.8,
+   "o": 5.0,
+   "st": 3.0
+  },
+  "pickups|Bravado Bison 1800": {
+   "s": 4.0,
+   "a": 4.7,
+   "h": 3.2,
+   "o": 4.7,
+   "st": 3.0
+  },
+  "pickups|Bravado Bison 3800": {
+   "s": 3.5,
+   "a": 4.1,
+   "h": 3.3,
+   "o": 4.5,
+   "st": 3.0
+  },
+  "pickups|’95 Bravado Bison 900": {
+   "s": 4.1,
+   "a": 4.6,
+   "h": 2.8,
+   "o": 6.7,
+   "st": 3.0
+  },
+  "pickups|’84 Declasse Bobcat XL": {
+   "s": 4.2,
+   "a": 4.7,
+   "h": 3.2,
+   "o": 4.9,
+   "st": 3.2
+  },
+  "pickups|Vapid Caracara 4×4": {
+   "s": 4.2,
+   "a": 5.1,
+   "h": 3.3,
+   "o": 6.7,
+   "st": 3.0
+  },
+  "pickups|Karin Contender": {
+   "s": 4.5,
+   "a": 5.5,
+   "h": 3.4,
+   "o": 6.7,
+   "st": 3.0
+  },
+  "pickups|Vapid Montagne Pickup": {
+   "s": 3.5,
+   "a": 4.3,
+   "h": 3.8,
+   "o": 4.4,
+   "st": 3.0
+  },
+  "pickups|’86 Declasse Rancher": {
+   "s": 3.1,
+   "a": 3.1,
+   "h": 3.1,
+   "o": 6.6,
+   "st": 3.0
+  },
+  "pickups|’84 Karin Rebel": {
+   "s": 3.8,
+   "a": 4.4,
+   "h": 3.4,
+   "o": 6.5,
+   "st": 3.0
+  },
+  "pickups|Vapid Reclaimer": {
+   "s": 4.0,
+   "a": 5.3,
+   "h": 3.2,
+   "o": 6.7,
+   "st": 3.0
+  },
+  "pickups|’70 Vapid Reclaimer": {
+   "s": 2.6,
+   "a": 2.5,
+   "h": 2.9,
+   "o": 3.6,
+   "st": 3.0
+  },
+  "pickups|Vapid Riata": {
+   "s": 4.4,
+   "a": 5.7,
+   "h": 3.8,
+   "o": 6.6,
+   "st": 3.0
+  },
+  "pickups|Vapid Sandking XL": {
+   "s": 3.6,
+   "a": 4.3,
+   "h": 3.4,
+   "o": 4.6,
+   "st": 3.0
+  },
+  "pickups|Vapid Sandking XT": {
+   "s": 3.6,
+   "a": 4.3,
+   "h": 3.0,
+   "o": 4.6,
+   "st": 3.0
+  },
+  "pickups|’81 Declasse Walton": {
+   "s": 3.8,
+   "a": 3.8,
+   "h": 3.6,
+   "o": 4.2,
+   "st": 3.0
+  },
+  "pickups|Declasse Yosemite 1500": {
+   "s": 4.3,
+   "a": 4.5,
+   "h": 3.7,
+   "o": 4.7,
+   "st": 3.0
+  },
+  "sedans|Obey Animus": {
+   "s": 4.6,
+   "a": 5.6,
+   "h": 4.4,
+   "o": 4.4,
+   "st": 3.0
+  },
+  "sedans|Karin Asterope GZ": {
+   "s": 4.4,
+   "a": 4.5,
+   "h": 3.4,
+   "o": 4.2,
+   "st": 3.0
+  },
+  "sedans|Bravado Bogan": {
+   "s": 4.2,
+   "a": 4.1,
+   "h": 3.3,
+   "o": 4.0,
+   "st": 3.0
+  },
+  "sedans|’07 Bravado Buffalo": {
+   "s": 5.2,
+   "a": 5.4,
+   "h": 4.3,
+   "st": 3.0
+  },
+  "sedans|’19 Bravado Buffalo": {
+   "s": 5.5,
+   "a": 6.4,
+   "h": 4.7,
+   "o": 4.4,
+   "st": 3.0
+  },
+  "sedans|Dinka Chavos XS": {
+   "s": 5.2,
+   "a": 5.7,
+   "h": 3.9,
+   "o": 4.2,
+   "st": 3.0
+  },
+  "sedans|’85 Albany Emperor": {
+   "s": 3.3,
+   "a": 3.0,
+   "h": 2.7,
+   "o": 3.3,
+   "st": 3.0
+  },
+  "sedans|’98 Karin Feroci": {
+   "s": 5.0,
+   "a": 5.4,
+   "h": 4.0,
+   "o": 4.5,
+   "st": 3.0
+  },
+  "sedans|BF Greta": {
+   "s": 4.3,
+   "a": 4.7,
+   "h": 4.1
+  },
+  "sedans|’92 Willard Grouse": {
+   "s": 4.1,
+   "a": 3.8,
+   "h": 3.1,
+   "o": 3.6,
+   "st": 3.0
+  },
+  "sedans|’80 Declasse Impaler": {
+   "s": 4.1,
+   "a": 4.0,
+   "h": 3.4,
+   "o": 3.6,
+   "st": 3.0
+  },
+  "sedans|’95 Declasse Impaler SZ": {
+   "s": 4.5,
+   "a": 4.8,
+   "h": 3.8,
+   "o": 4.2,
+   "st": 3.0
+  },
+  "sedans|Karin Intruder": {
+   "s": 5.5,
+   "a": 5.8,
+   "h": 3.8,
+   "o": 4.5,
+   "st": 3.0
+  },
+  "sedans|Ocelot Jugular": {
+   "s": 6.5,
+   "a": 7.3,
+   "h": 5.8
+  },
+  "sedans|Vapid Lowline": {
+   "s": 4.8,
+   "a": 5.6,
+   "h": 4.5,
+   "o": 4.4,
+   "st": 3.0
+  },
+  "sedans|’71 Declasse Parkland": {
+   "s": 3.5,
+   "a": 3.3,
+   "h": 3.2,
+   "o": 3.1,
+   "st": 3.0
+  },
+  "sedans|Schyster PMP 700": {
+   "s": 5.8,
+   "a": 6.4,
+   "h": 4.3,
+   "o": 4.5,
+   "st": 3.0
+  },
+  "sedans|Albany Primo": {
+   "s": 4.0,
+   "a": 4.1,
+   "h": 3.0,
+   "o": 4.1,
+   "st": 3.0
+  },
+  "sedans|Coil Raiden": {
+   "s": 6.7,
+   "a": 7.7,
+   "h": 4.7
+  },
+  "sedans|Benefactor Schafter S": {
+   "s": 4.8,
+   "a": 5.7,
+   "h": 4.4,
+   "o": 4.5,
+   "st": 3.0
+  },
+  "sedans|’98 Vapid Stanier": {
+   "s": 4.5,
+   "a": 4.6,
+   "h": 4.0,
+   "o": 4.2,
+   "st": 3.0
+  },
+  "sedans|Vapid Stanier G2": {
+   "s": 4.5,
+   "a": 4.7,
+   "h": 4.2,
+   "o": 4.3,
+   "st": 3.0
+  },
+  "sedans|Dinka Sugoi": {
+   "s": 5.0,
+   "a": 5.8,
+   "h": 4.3
+  },
+  "sedans|’61 Sirius Sungrazer": {
+   "s": 3.6,
+   "a": 3.6,
+   "h": 3.3,
+   "o": 3.4,
+   "st": 3.0
+  },
+  "sedans|Obey Tailgater S": {
+   "s": 4.8,
+   "a": 5.9,
+   "h": 4.4,
+   "o": 4.5,
+   "st": 3.0
+  },
+  "sedans|Willard Transient": {
+   "s": 4.8,
+   "a": 5.2,
+   "h": 3.9,
+   "o": 4.3,
+   "st": 3.0
+  },
+  "sedans|Albany V-STR": {
+   "s": 7.0,
+   "a": 7.2,
+   "h": 4.5,
+   "o": 4.5,
+   "st": 3.0
+  },
+  "sedans|’85 Schyster Woodland": {
+   "s": 3.8,
+   "a": 3.4,
+   "h": 3.3,
+   "o": 3.4,
+   "st": 3.0
+  },
+  "sports|Bravado Banshee": {
+   "s": 6.0,
+   "a": 6.3,
+   "h": 5.8,
+   "o": 3.8,
+   "st": 3.0
+  },
+  "sports|Grotti Carbonizzare": {
+   "s": 6.3,
+   "a": 7.1,
+   "h": 6.0,
+   "o": 3.6,
+   "st": 3.0
+  },
+  "sports|Pfister Comet S2": {
+   "s": 7.7,
+   "a": 8.0,
+   "h": 7.6,
+   "st": 3.0
+  },
+  "sports|’88 Pfister Comet": {
+   "s": 6.1,
+   "a": 6.4,
+   "h": 6.5,
+   "o": 4.0,
+   "st": 3.7
+  },
+  "sports|Invetero Coquette": {
+   "s": 6.1,
+   "a": 6.8,
+   "h": 5.5,
+   "o": 3.9,
+   "st": 3.0
+  },
+  "sports|Invetero Coquette D10": {
+   "s": 7.0,
+   "a": 7.5,
+   "h": 6.5,
+   "o": 3.6,
+   "st": 3.0
+  },
+  "sports|Pfister Growler": {
+   "s": 5.5,
+   "a": 6.3,
+   "h": 6.8,
+   "o": 3.9,
+   "st": 3.0
+  },
+  "sports|’64 Declasse Mamba GT": {
+   "s": 6.9,
+   "a": 7.2,
+   "h": 6.3,
+   "o": 3.2,
+   "st": 3.0
+  },
+  "sports|Pfister Neon": {
+   "s": 7.1,
+   "a": 7.4,
+   "h": 5.9,
+   "o": 3.9,
+   "st": 3.0
+  },
+  "sports|Benefactor Schafter V12": {
+   "s": 6.0,
+   "a": 6.6,
+   "h": 4.5,
+   "o": 4.5,
+   "st": 3.0
+  },
+  "sports|’85 Übermacht Sentinel": {
+   "s": 4.7,
+   "a": 4.9,
+   "h": 4.2
+  },
+  "sports|Emperor Sultan": {
+   "s": 4.9,
+   "a": 6.1,
+   "h": 4.4,
+   "o": 4.5,
+   "st": 3.0
+  },
+  "super|’95 Grotti Cheetah": {
+   "s": 6.6,
+   "a": 5.9,
+   "h": 6.5,
+   "o": 4.4,
+   "st": 3.0
+  },
+  "super|Progen Emerus": {
+   "s": 8.3,
+   "a": 8.3,
+   "h": 8.4,
+   "o": 3.4,
+   "st": 3.0
+  },
+  "super|Piccia Furia": {
+   "s": 7.8,
+   "a": 8.2,
+   "h": 7.3,
+   "o": 3.6,
+   "st": 3.0
+  },
+  "super|’96 Pegassi Infernus": {
+   "s": 7.1,
+   "a": 7.3,
+   "h": 6.5,
+   "o": 4.3,
+   "st": 3.0
+  },
+  "super|Grotti Itali RSX": {
+   "s": 7.5,
+   "a": 8.1,
+   "h": 7.0,
+   "o": 3.8,
+   "st": 3.0
+  },
+  "super|Pegassi Tempesta": {
+   "s": 7.6,
+   "a": 7.8,
+   "h": 6.9,
+   "o": 3.8,
+   "st": 3.0
+  },
+  "super|Truffade Thrax": {
+   "s": 8.7,
+   "a": 8.6,
+   "h": 7.5,
+   "o": 3.8,
+   "st": 3.0
+  },
+  "super|Pegassi Vitello": {
+   "s": 8.2,
+   "a": 8.4,
+   "h": 8.2,
+   "o": 3.8,
+   "st": 3.0
+  },
+  "super|Granforma Zorrusso": {
+   "s": 7.5,
+   "a": 7.8,
+   "h": 7.1,
+   "o": 3.8,
+   "st": 3.0
+  },
+  "suvs|Vapid Aleutian": {
+   "s": 4.3,
+   "a": 5.1,
+   "h": 4.3,
+   "o": 4.8,
+   "st": 3.0
+  },
+  "suvs|Karin Allander": {
+   "s": 3.6,
+   "a": 4.4,
+   "h": 3.9,
+   "o": 4.6,
+   "st": 3.0
+  },
+  "suvs|Pfister Astron": {
+   "s": 5.3,
+   "a": 6.5,
+   "h": 5.1,
+   "st": 3.0
+  },
+  "suvs|Gallivanter Baller": {
+   "s": 5.1,
+   "a": 6.2,
+   "h": 4.4,
+   "o": 5.0,
+   "st": 3.0
+  },
+  "suvs|Gallivanter Baller ST-D": {
+   "s": 5.3,
+   "a": 6.4,
+   "h": 4.2,
+   "o": 5.0,
+   "st": 3.0
+  },
+  "suvs|Albany Cavalcade XL": {
+   "s": 4.7,
+   "a": 5.8,
+   "h": 4.2,
+   "o": 5.0,
+   "st": 3.0
+  },
+  "suvs|’82 Canis Crawler": {
+   "s": 2.7,
+   "a": 3.0,
+   "h": 3.3,
+   "o": 6.6,
+   "st": 3.0
+  },
+  "suvs|Bravado Dorado": {
+   "s": 3.7,
+   "a": 3.6,
+   "h": 3.1,
+   "o": 6.7,
+   "st": 3.0
+  },
+  "suvs|Benefactor Dubsta": {
+   "s": 4.7,
+   "a": 5.5,
+   "h": 3.9,
+   "o": 5.0,
+   "st": 3.0
+  },
+  "suvs|Declasse Granger": {
+   "s": 3.6,
+   "a": 4.0,
+   "h": 3.7,
+   "o": 4.2,
+   "st": 3.0
+  },
+  "suvs|Declasse Granger 3600LX": {
+   "s": 4.0,
+   "a": 4.5,
+   "h": 3.8,
+   "o": 4.4
+  },
+  "suvs|Bravado Gresley XT": {
+   "s": 4.3,
+   "a": 5.6,
+   "h": 4.0,
+   "o": 4.9,
+   "st": 3.0
+  },
+  "suvs|’95 Annis Hellion": {
+   "s": 3.1,
+   "a": 3.4,
+   "h": 3.0
+  },
+  "suvs|Buckingham Jubilee": {
+   "s": 5.4,
+   "a": 6.1,
+   "h": 4.4,
+   "o": 5.1,
+   "st": 3.0
+  },
+  "suvs|Canis Kamacho": {
+   "s": 3.7,
+   "a": 4.7,
+   "h": 3.4,
+   "o": 6.7,
+   "st": 3.0
+  },
+  "suvs|Dundreary Landstalker XL": {
+   "s": 4.4,
+   "a": 5.2,
+   "h": 3.9,
+   "o": 5.0,
+   "st": 3.0
+  },
+  "suvs|Canis Mesa": {
+   "s": 4.4,
+   "a": 5.4,
+   "h": 3.2,
+   "o": 6.7,
+   "st": 3.0
+  },
+  "suvs|Vapid Montagne": {
+   "s": 4.0,
+   "a": 4.6,
+   "h": 4.0
+  },
+  "suvs|Vapid Montagne XL": {
+   "s": 3.8,
+   "a": 3.7,
+   "h": 3.5,
+   "o": 4.2,
+   "st": 3.0
+  },
+  "suvs|Übermacht Rebla GTS": {
+   "s": 4.7,
+   "a": 5.8,
+   "h": 4.5,
+   "o": 5.0,
+   "st": 3.0
+  },
+  "suvs|Pegassi Toros": {
+   "s": 6.0,
+   "a": 7.0,
+   "h": 4.6,
+   "o": 5.1,
+   "st": 3.0
+  },
+  "suvs|Benefactor XLS": {
+   "s": 4.4,
+   "a": 5.3,
+   "h": 4.2,
+   "o": 4.8,
+   "st": 3.0
+  },
+  "suvs|’70 Vapid Riata": {
+   "s": 4.4,
+   "a": 5.7,
+   "h": 3.8,
+   "o": 6.6,
+   "st": 3.0
+  },
+  "vans|Brute Boxville": {
+   "s": 2.6,
+   "a": 2.7,
+   "h": 2.7,
+   "o": 3.4,
+   "st": 3.0
+  },
+  "vans|’98 Declasse Burrito": {
+   "s": 3.4,
+   "a": 3.8,
+   "h": 3.4
+  },
+  "vans|’78 Osprey Journey": {
+   "s": 2.4,
+   "a": 1.8,
+   "h": 2.5,
+   "o": 2.3,
+   "st": 3.0
+  },
+  "vans|’83 Willard Moocher": {
+   "s": 2.5,
+   "a": 1.4,
+   "h": 2.8,
+   "o": 2.6,
+   "st": 3.0
+  },
+  "vans|Vapid Rumpo": {
+   "s": 3.2,
+   "a": 3.7,
+   "h": 3.1,
+   "o": 3.3,
+   "st": 3.0
+  },
+  "vans|Vapid Shifter": {
+   "s": 3.6,
+   "a": 4.2,
+   "h": 3.6,
+   "o": 3.3,
+   "st": 3.0
+  },
+  "vans|Vapid Shuttle": {
+   "s": 2.9,
+   "a": 3.1,
+   "h": 3.6,
+   "o": 3.1,
+   "st": 3.0
+  },
+  "vans|Bravado Sojourn": {
+   "s": 4.5,
+   "a": 4.8,
+   "h": 3.9,
+   "o": 4.1,
+   "st": 3.0
+  },
+  "vans|Benefactor Spritz": {
+   "s": 2.3,
+   "a": 2.2,
+   "h": 2.8
+  },
+  "vans|’95 Willard Trotter": {
+   "s": 2.4,
+   "a": 1.6,
+   "h": 2.8,
+   "o": 2.6,
+   "st": 3.0
+  },
+  "vans|Karin Vivanite": {
+   "s": 4.5,
+   "a": 4.2,
+   "h": 4.0,
+   "o": 3.7,
+   "st": 3.0
+  },
+  "vans|’74 Bravado Youga": {
+   "s": 3.0,
+   "a": 2.6,
+   "h": 3.2,
+   "o": 3.1,
+   "st": 3.0
+  },
+  "vans|’79 Bravado Youga XL": {
+   "s": 3.2,
+   "a": 3.1,
+   "h": 3.2
+  },
+  "bikes|Principe Alvino V1": {
+   "s": 6.9,
+   "a": 7.9,
+   "h": 7.9,
+   "o": 2.3,
+   "st": 4.0
+  },
+  "bikes|Western Zombie Bobber": {
+   "s": 4.4,
+   "a": 5.3,
+   "h": 5.5,
+   "o": 2.9,
+   "st": 4.0
+  },
+  "bikes|Maibatsu Boomazoom": {
+   "s": 0.2,
+   "a": 0.1,
+   "h": 0.2,
+   "o": 0.7,
+   "st": 4.0
+  },
+  "bikes|Bravado Aphid": {
+   "s": 2.1,
+   "a": 3.6,
+   "h": 2.9,
+   "o": 6.8,
+   "st": 4.0
+  },
+  "bikes|LCC Avarus": {
+   "s": 3.6,
+   "a": 4.7,
+   "h": 4.8,
+   "o": 2.7,
+   "st": 4.0
+  },
+  "bikes|Nagasaki Carbon RS": {
+   "s": 6.7,
+   "a": 7.7,
+   "h": 7.6
+  },
+  "bikes|’72 Western Cliffhanger": {
+   "s": 4.9,
+   "a": 5.8,
+   "h": 5.4,
+   "o": 7.7,
+   "st": 4.0
+  },
+  "bikes|Dinka Double-T": {
+   "s": 6.3,
+   "a": 7.9,
+   "h": 7.4
+  },
+  "bikes|Shift-E Fan-E": {
+   "s": 0.7,
+   "a": 0.2,
+   "h": 1.1
+  },
+  "bikes|’72 Dinka Enduro": {
+   "s": 3.9,
+   "a": 5.7,
+   "h": 5.2
+  },
+  "bikes|Principe Esskey": {
+   "s": 5.7,
+   "a": 6.8,
+   "h": 6.5,
+   "o": 3.1,
+   "st": 4.0
+  },
+  "bikes|Übermacht FCR 1000": {
+   "s": 5.9,
+   "a": 7.4,
+   "h": 6.4,
+   "o": 3.3,
+   "st": 4.0
+  },
+  "bikes|Principe Lectro": {
+   "s": 6.4,
+   "a": 7.4,
+   "h": 7.5
+  },
+  "bikes|Maibatsu Manchez": {
+   "s": 3.9,
+   "a": 5.8,
+   "h": 5.2,
+   "o": 7.7,
+   "st": 4.0
+  },
+  "bikes|Western Nightblade": {
+   "s": 4.4,
+   "a": 5.9,
+   "h": 5.8,
+   "o": 3.0,
+   "st": 4.0
+  },
+  "bikes|Nagasaki Nimbe": {
+   "s": 2.6,
+   "a": 3.5,
+   "h": 3.6,
+   "o": 1.7,
+   "st": 4.0
+  },
+  "bikes|Taci Ragno": {
+   "s": 2.6,
+   "a": 3.6,
+   "h": 3.6,
+   "o": 1.8,
+   "st": 4.0
+  },
+  "bikes|Maibatsu Sanchez": {
+   "s": 3.9,
+   "a": 5.9,
+   "h": 5.2,
+   "o": 7.7,
+   "st": 4.0
+  },
+  "bikes|Nagasaki SFB 1000": {
+   "s": 7.1,
+   "a": 8.1,
+   "h": 8.1,
+   "o": 2.3,
+   "st": 4.0
+  },
+  "bikes|Western Sovereign 107": {
+   "s": 4.9,
+   "a": 5.8,
+   "h": 5.8,
+   "o": 3.1,
+   "st": 4.0
+  },
+  "bikes|Nagasaki Street Blazer": {
+   "s": 2.8,
+   "a": 5.4,
+   "h": 3.4,
+   "o": 7.5,
+   "st": 4.0
+  },
+  "bikes|Dinka Versus": {
+   "s": 2.8,
+   "a": 4.6,
+   "h": 3.3
+  },
+  "trucks|Cartright Biff": {
+   "s": 2.2,
+   "a": 1.7,
+   "h": 2.7
+  },
+  "trucks|Declasse D7700": {
+   "s": 2.9,
+   "a": 2.6,
+   "h": 2.7
+  },
+  "trucks|Vapid Guardian TX2": {
+   "s": 2.6,
+   "a": 2.1,
+   "h": 2.6,
+   "o": 3.4,
+   "st": 3.0
+  },
+  "trucks|Cartright Hauler": {
+   "s": 2.1,
+   "a": 1.4,
+   "h": 2.3,
+   "o": 2.5,
+   "st": 3.0
+  },
+  "trucks|Maibatsu Iota": {
+   "s": 2.6,
+   "a": 2.2,
+   "h": 2.6
+  },
+  "trucks|Jobuilt MB2-10": {
+   "s": 1.8,
+   "a": 1.4,
+   "h": 2.2,
+   "o": 2.2,
+   "st": 3.0
+  },
+  "trucks|Maibatsu Mule": {
+   "s": 2.6,
+   "a": 1.9,
+   "h": 2.5,
+   "o": 2.8,
+   "st": 3.0
+  },
+  "trucks|MTL Packer": {
+   "s": 2.6,
+   "a": 1.7,
+   "h": 2.2,
+   "o": 2.5,
+   "st": 3.0
+  },
+  "trucks|’81 Jobuilt Phantom Custom": {
+   "s": 2.0,
+   "a": 1.5,
+   "h": 2.2,
+   "o": 2.5
+  },
+  "trucks|Jobuilt Rubble": {
+   "s": 2.4,
+   "a": 2.0,
+   "h": 2.9,
+   "o": 2.8,
+   "st": 3.0
+  },
+  "emergency|Interstate Ambulance": {
+   "s": 2.8,
+   "a": 2.3,
+   "h": 3.0
+  },
+  "emergency|Hauners Brigade": {
+   "s": 1.6,
+   "a": 1.1,
+   "h": 1.9,
+   "o": 5.4,
+   "st": 3.4
+  },
+  "emergency|MTL Pumper": {
+   "s": 2.5,
+   "a": 1.8,
+   "h": 2.1,
+   "o": 2.9,
+   "st": 3.0
+  },
+  "emergency|Brute Police Riot": {
+   "s": 2.4,
+   "a": 2.0,
+   "h": 2.8,
+   "o": 2.6,
+   "st": 4.4
+  },
+  "emergency|’99 Interstate Stockade": {
+   "s": 2.4,
+   "a": 1.4,
+   "h": 2.9,
+   "o": 2.4
+  },
+  "transport|Whiffler Airport Bus": {
+   "s": 2.1,
+   "a": 1.4,
+   "h": 2.1,
+   "o": 2.5,
+   "st": 3.0
+  },
+  "transport|Whiffler Bus": {
+   "s": 2.1,
+   "a": 1.4,
+   "h": 2.1,
+   "o": 2.4,
+   "st": 3.0
+  },
+  "transport|Whiffler Dashound": {
+   "s": 2.0,
+   "a": 1.3,
+   "h": 2.1,
+   "o": 2.5,
+   "st": 3.0
+  },
+  "transport|Brute Rental Bus": {
+   "s": 2.7,
+   "a": 2.4,
+   "h": 2.8,
+   "o": 3.0,
+   "st": 3.0
+  }
+ },
+ "spots": {
+  "super|Granforma Zorrusso": [
+   {
+    "t": "Ocean Beach (Randy's first job). On Randy's wish list.",
+    "u": "/guides/side-contacts/#randy-list"
+   }
+  ],
+  "sports|Invetero Coquette D10": [
+   {
+    "t": "Waxman Island (Randy marks it). On Randy's wish list.",
+    "u": "/guides/side-contacts/#randy-list"
+   }
+  ],
+  "super|Pegassi Vitello": [
+   {
+    "t": "Mansion garage, Waning Sands. On Randy's wish list.",
+    "u": "/guides/side-contacts/#randy-list"
+   }
+  ],
+  "coupes|Buckingham Windsor Drop": [
+   {
+    "t": "Status Auto Imports, Bayside. On Randy's wish list.",
+    "u": "/guides/side-contacts/#randy-list"
+   }
+  ],
+  "super|Grotti Itali RSX": [
+   {
+    "t": "Status Auto Imports, Bayside. On Randy's wish list.",
+    "u": "/guides/side-contacts/#randy-list"
+   }
+  ],
+  "sedans|Ocelot Jugular": [
+   {
+    "t": "Locked garage, Belville. On Randy's wish list.",
+    "u": "/guides/side-contacts/#randy-list"
+   }
+  ],
+  "sports|Bravado Banshee": [
+   {
+    "t": "Car showroom, Southside. On Randy's wish list.",
+    "u": "/guides/side-contacts/#randy-list"
+   }
+  ],
+  "sports|Pfister Growler": [
+   {
+    "t": "Car showrooms, Southside. On Randy's wish list.",
+    "u": "/guides/side-contacts/#randy-list"
+   }
+  ],
+  "pickups|Declasse Yosemite 1500": [
+   {
+    "t": "On a tow truck, Bastion St., Port Gellhorn. One of Moses's cars.",
+    "u": "/guides/side-contacts/#moses"
+   }
+  ],
+  "coupes|’85 Karin Futo": [
+   {
+    "t": "Lockup at Draper Island Docks. One of Moses's cars.",
+    "u": "/guides/side-contacts/#moses"
+   }
+  ],
+  "suvs|’95 Annis Hellion": [
+   {
+    "t": "Driveway on Orchard Avenue, Port Gellhorn. One of Moses's cars.",
+    "u": "/guides/side-contacts/#moses"
+   }
+  ],
+  "off-road|’77 BF Bandito": [
+   {
+    "t": "Buckskin Swamp, southeast Kelly County. One of Moses's cars.",
+    "u": "/guides/side-contacts/#moses"
+   }
+  ],
+  "muscle|’74 Declasse Vamos": [
+   {
+    "t": "Shed northeast of Grayson (code 2727). One of Moses's cars.",
+    "u": "/guides/side-contacts/#moses"
+   }
+  ],
+  "bikes|Western Nightblade": [
+   {
+    "t": "Final Chapter biker club, Ambrosia. One of Moses's cars.",
+    "u": "/guides/side-contacts/#moses"
+   }
+  ],
+  "muscle|’67 Sirius Transgressor": [
+   {
+    "t": "Wyman's Classic Car Collection (Ultimate Edition).",
+    "u": "/guides/classic-cars/"
+   }
+  ],
+  "suvs|’70 Vapid Riata": [
+   {
+    "t": "Wyman's Classic Car Collection (Ultimate Edition).",
+    "u": "/guides/classic-cars/"
+   }
+  ],
+  "sports|’64 Declasse Mamba GT": [
+   {
+    "t": "Wyman's Classic Car Collection (Ultimate Edition).",
+    "u": "/guides/classic-cars/"
+   }
+  ],
+  "sports|Reynolds Kit Car": [
+   {
+    "t": "Wyman's Classic Car Collection (Ultimate Edition).",
+    "u": "/guides/classic-cars/"
+   }
+  ],
+  "muscle|’72 Schyster Deviant": [
+   {
+    "t": "Wyman's Classic Car Collection (Ultimate Edition).",
+    "u": "/guides/classic-cars/"
+   }
+  ],
+  "super|’96 Pegassi Infernus": [
+   {
+    "t": "Police car park, Crosstown. On Randy's wish list.",
+    "u": "/guides/side-contacts/#randy-list"
+   }
+  ]
+ },
+ "sources": "Read Dec 18, 2026. Stats are shown only where at least two of these agree to the decimal: gta6bible.com/vehicles (all five stats, updated Dec 11), clutchbase.app/gta6/vehicles (all five), gamesdb.gg/gta-6/vehicles (Speed, Acceleration, Handling only). A car shows stats only when Speed, Acceleration and Asphalt Handling are agreed; Off-Road and Strength only when two agree. Cross-checks: allthings.how (Thrax 8.7/8.6, Emerus 8.3 + 8.4 handling, Vitello 8.2, Outlaw off-road 8.4, SFB 1000 7.1, Alvino V1 6.9) and Beebom (Hellfire 7.8, Comet S2 7.7) agree. gta6bible's Comet S2 (6.0/6.3/5.8) copies the Banshee and is outvoted by gamesdb + clutchbase (7.7/8.0/7.6). Left out where sources disagree or only one has the car: Deviant, Kit Car, Speedo, '70 Riata (speed/accel/handling), Benson ('95 in our list, '97 in sources), '29 Impaler (sources have '20 only), Declasse Ambulance, several off-road/strength values (see the merge report in the session). Aircraft, boats, utility, military and industrial vehicles have no stat bars in the game (gamesdb). Top speeds in mph/km/h on other sites are estimates and are not used. Spots: Randy's wish list, Moses's cars and Wyman's collection from our own side-contacts and classic-cars pages."
+}

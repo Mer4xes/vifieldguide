@@ -11,6 +11,13 @@
   "entries": [
     {
       "date": "2026-12-18",
+      "kind": "guide",
+      "title": "Vehicle stats for every car and bike",
+      "text": "A new stats page ranks 194 cars and bikes by speed, acceleration, handling, off-road and strength. Sort by any stat, pick a class, and see where the cars with a fixed spot are. Each class page now shows its fastest cars too.",
+      "url": "/vehicles/stats/"
+    },
+    {
+      "date": "2026-12-18",
       "kind": "tools",
       "title": "Free accounts that keep your ticks on every device",
       "text": "You can now create a free account and everything you tick is saved to it, so the same progress shows up on your phone, tablet and computer. What you have already ticked in your browser comes along when you log in. The progress code still works if you'd rather not have an account.",
