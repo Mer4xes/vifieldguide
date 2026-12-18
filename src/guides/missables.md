@@ -8,7 +8,7 @@ summary: The short list of things that disappear for good, sorted by the chapter
 order: 2
 glow: pink
 spoilerFree: true
-updated: 2026-12-07
+updated: 2026-12-18
 facts:
   - { k: Missable for 100%, v: "Nothing", status: Reported }
   - { k: Mission replay, v: "None", status: Reported }
@@ -29,12 +29,15 @@ faq:
   - q: "What is missable in Chapter 2 of GTA 6?"
     a: "Vicki's dance at Delights Cabaret (go straight after Girls' Trip), Lucia's necklace if Linda is holding it for the room (pay her before the finale), and the magazines and cards inside the Starlet Motel."
   - q: "What is missable in Chapter 3 of GTA 6?"
-    a: "Vanessa's Growler and its free garage in La Perle (the laptop in the Bayside apartment has the code), Monty's gold pistol in The Missing Link, Gil's Kalinga .50 and $1,500 in Safe Word, Race Against Yago, the later parts of the Halifax job, the 1010 Snapmatic post and the magazines in the apartment."
+    a: "Vanessa's Growler and its free garage in La Perle (the laptop in the Bayside apartment has the code), the Perfect Heist in The Cartel Heist (it depends on how you play the missions before it), Monty's gold pistol in The Missing Link, Gil's Kalinga .50 and $1,500 in Safe Word, Race Against Yago, the later parts of the Halifax job, the 1010 Snapmatic post and the magazines in the apartment."
   - q: "What is missable in Chapter 4 of GTA 6?"
-    a: "Two optional jobs: This Is a Free Call From…, which is Lucia only and limited-time, and Bad Driver!, which Andrea gives you after Party Hard and which is gone once Power Play starts. In the heist mission VCIA Takedown, Francisco's LMG-6 is only yours if you pick it up during the last fight."
+    a: "Two optional jobs: This Is a Free Call From…, which is Lucia only and limited-time, and Bad Driver!, which Andrea gives you after Party Hard if you didn't get the Perfect Heist, and which is gone once Power Play starts. In the heist mission VCIA Takedown, Francisco's LMG-6 is only yours if you pick it up during the last fight."
   - q: "Can you replay missions in GTA 6?"
     a: "No. Keep manual saves at the start and end of each chapter in slots you don't overwrite. There are 15. [How saving works](/guides/beginner-tips/#saving)."
 sources:
+  - label: "Dec 18, 2026: the Perfect Heist"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cartel-heist-perfect-run/"
+    note: "Sources on The Cartel Heist mission page and optional jobs (Bad Driver! condition)."
   - label: "Dec 7, 2026: new limited rows"
     note: "Checked against ConquestCapped's missables list (Dec 6). Donnie's drop until Swamped: already on the fences guide (Of Zen and Computing + ConquestCapped). Vicki's dance right after Girls' Trip: games.gg, Critical Hits, Insider Gaming, ConquestCapped. Linda keeps the necklace as collateral, pay at reception: All Things How, theclick.gg, Magic Game World, ConquestCapped; motel closed after Chapter 2: PowerPyx Linda page. Vanessa's Growler (Muffins, Queen, 15; 92665; Auntie's Place, La Perle): PC Gamer, KeenGamer, Alcast HQ; gone after Chapter 3: GameRiv, Hold To Reset, GamingProMax, ConquestCapped (Of Zen and Computing says before the finale; outvoted). Monty's pistol in the photo room: GameRiv, TechWiser, Roonby, ConquestCapped (number in the name 1922 vs 1992 differs, so the site doesn't name it). Gil's Kalinga .50 + $1,500: FandomWire, Beebom, GameRiv, ConquestCapped. Francisco's LMG-6: already on the site. Arnold's $10,000 if spared: on the Hey Arnold! page and route row since Dec 10 (Hauk: KeenGamer, noobfeed, thephrasemaker, two visitor comments outweigh PowerPyx). Left out: Brian's mailbox deadline, Pete's KZ-59 as missable, Eddie's party, DWNPLY's K17, Nola outfit, Kordell's gym, Cartel Heist payout, $2M interest (single source)."
   - label: "Built from our own pages"
@@ -52,7 +55,7 @@ sources:
   "donnie-38": "Weapon", "bank-ch1": "Cash", "bank-ch2": "Cash", "motel": "Home",
   "pool-delights": "Activity", "halifax": "Choice", "1010-post": "Activity",
   "donnie-sell": "Fence", "vicki-dance": "Activity", "linda-necklace": "Item", "vanessa-growler": "Vehicle",
-  "monty-pistol": "Weapon", "gil-kalinga": "Weapon", "francisco-lmg": "Weapon"
+  "perfect-heist": "Cash", "monty-pistol": "Weapon", "gil-kalinga": "Weapon", "francisco-lmg": "Weapon"
 } %}
 These are the things in GTA 6 that are gone once you move past a certain point. Each chapter below lists them in the order you meet them, with the last mission you can safely play first. For the whole game in order, use the [100% route](/guides/100-percent-route/); this page is the same warnings with everything else taken out.
 

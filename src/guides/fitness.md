@@ -8,7 +8,7 @@ summary: "What Strength, Cardio and Focus do and the quickest way to raise each,
 order: 6
 glow: lime
 spoilerFree: true
-updated: 2026-12-06
+updated: 2026-12-18
 image: /assets/img/full/act-gym.webp
 facts:
   - { k: Stats, v: "3", status: Reported }
@@ -134,10 +134,11 @@ At a gym you can bring your partner along. While you work out as one, the other 
 
 <h2 id="boosts">Boosts that stay</h2>
 
-Two side stories raise maximum stats for good, on top of training:
+Three side stories raise maximum stats for good, on top of training:
 
 - **The alien rescue** raises maximum health, stamina and focus for both Jason and Lucia. Step by step on [mysteries](/guides/mysteries/#aliens).
 - **The Final Flush**, Dr. Merle's strange job, raises maximum stamina. See [side contacts](/guides/side-contacts/#merle).
+- **The President Russo secret** raises maximum focus, for the lead who sits down in the chair at the end. See [mysteries](/guides/mysteries/#russo).
 
 <h2 id="tick-list">Fitness tick list</h2>
 

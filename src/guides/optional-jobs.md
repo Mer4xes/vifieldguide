@@ -8,7 +8,7 @@ summary: The optional jobs that open between story missions, in chapter order, w
 order: 4
 glow: pink
 spoilerFree: true
-updated: 2026-12-03
+updated: 2026-12-18
 image: /assets/img/full/leonida-keys-02.webp
 facts:
   - { k: Optional jobs listed, v: "29", status: Reported }
@@ -25,6 +25,8 @@ faq:
     a: "This page lists 29 optional jobs that open between the story missions in Chapters 1 to 4, from Shirley's errands in Key Lento to That's Where The Money Is… at the end of Chapter 4. On top of those come the side strands of the contacts and strangers, which have their own guide."
   - q: "Which optional missions can you miss in GTA 6?"
     a: "Eight: Get Shirley's Rum, Steal the Scooter and Donnie's Lost Drugs, which only exist in Chapter 1 and are gone once Tourist Trap starts; Ring the Bell!, which is gone once you meet Brian for Swamped; Clock Out, which fails if you turn Lucia down or reach her after 4 PM; Race Against Yago and This Is a Free Call From…, which are timed; and Bad Driver!, which goes for good once Power Play starts."
+  - q: "Why don't I get Bad Driver! in GTA 6?"
+    a: "Because you got the Perfect Heist in The Cartel Heist at the end of Chapter 3. The job only exists if the alarm went off and Felipe left the crew behind. You're not missing anything for 100%."
   - q: "How do you get the Rusty Anchor shirt in GTA 6?"
     a: "Do Ring the Bell!. After Day Release, Cal texts Jason on the way to the marina for Swamped: go to The Rusty Anchor before you meet Brian, have a drink with him, choose Give Ride Home and help him up the stairs at his house. The White Rusty Anchor T-Shirt and the Rusty Anchor Cap then go on sale at the bar. Skip it and they never do."
   - q: "How do you find the lost drugs in GTA 6?"
@@ -38,8 +40,9 @@ faq:
   - q: "Where is Dre'Quan's gift in GTA 6?"
     a: "A few in-game days after Photo/Shoot, Dre'Quan gets in touch and marks it on the map: a KD's SFB 1000 race bike in the alley behind the Pay 'n' Spray in La Perle, Vice City. You can keep it or sell it."
   - q: "Should you kill or spare Felipe in Bad Driver?"
-    a: "Killing him pays $20,000 from Andrea. Sparing him pays nothing on the spot, but he gets in touch later with another optional job, Collect Felipe's Gift, which ends with his car."
+    a: "Killing him pays $20,000 from Andrea. Sparing him pays nothing on the spot, but he gets in touch later with another optional job, Collect Felipe's Gift: his Declasse Impaler, parked by the chapel in Millport, Lummox County."
 sources:
+  - { label: "Vice + GamesRadar + gta.guide: when Bad Driver! appears", url: "https://www.vice.com/en/article/gta-6-should-you-kill-felipe/", note: "Read Dec 18, 2026. Vice: only if Felipe abandoned the crew in The Cartel Heist; missable before Power Play; spare = Declasse '80 Impaler by the old church near Lost Heaven Cemetery, Millport; kill = $20,000. gta.guide: not after the perfect outcome; Impaler by the chapel in Millport. GamesRadar (Dec 15, trusted) lists Bad Driver! under a failed perfect run. games.gg agrees. Criminal profile points for sparing: Vice only, left out." }
   - { label: "Hauk's own play", url: "", note: "Dec 3, 2026, new save: Cal's call about more of Donnie's packages came a while after the first package was dropped at Donnie's trailer (Clean Up After Donnie), before Down to Earth; optional to start straight away. Replaces PowerPyx's 'after Down to Earth'." }
   - { label: "PowerPyx: GTA 6 Full Walkthrough - All Missions", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", note: "Read Nov 25, 2026 (modified Nov 25 02:33 UTC). Optional entries and order per chapter; icon colours; hourglass = time-sensitive; finished optional missions aren't listed in-game; order can vary. Trusted source." }
   - { label: "PowerPyx: Find the Lost Drugs", url: "https://www.powerpyx.com/gta-6-find-the-lost-drugs-walkthrough/", note: "Read Nov 25, 2026 (modified Nov 22). Ch1, call after Down to Earth, Jason; 4 zones south to north: Recreation Area 2 (tree at the beach with 3 enemies, end of the docks in the water), Burned Houses 3 (south shore in front of the second house, single house on the north shore, blue kids' pool by a slide in the south-west), Pelican Valley 2 (alligators), Thorpe Adventures (looted, empty package outside a shed, 2 enemies inside, Half Brick of Cocaine); beeping, flashing yellow light; drop at Donnie's trailer; no direct reward, sold as fence goods. Trusted source." }
@@ -199,13 +202,13 @@ A night out, no guns involved. Once Heavy Lifting is done it's on the map at the
 
 **Jason or Lucia · Millport, Lummox County · after [Party Hard](/walkthrough/party-hard/) · missable**
 
-Andrea gets in touch after Party Hard: she wants Felipe found. This one is gone for good once [Power Play](/walkthrough/power-play/) starts, so do it early.
+You only get this job if you **didn't** pull off the Perfect Heist in [The Cartel Heist](/walkthrough/the-cartel-heist/). Andrea gets in touch after Party Hard: she wants Felipe found. It's gone for good once [Power Play](/walkthrough/power-play/) starts, so do it early.
 
 <ol class="cheat-steps">
 <li><b>Go to the marked bar in Millport</b> and walk towards the back. Felipe comes out of the bathroom and runs out the back door into the woods.</li>
 <li><b>Chase him down.</b> Shots to the legs or back slow him, and a few punches make him give up.</li>
 <li><b>Question him.</b> Once he's stopped, aim at him (L2 / LT) to talk.</li>
-<li><b>Decide what happens to him.</b> Kill him and Andrea pays <b>$20,000</b>. Let him go and there's no money now, but he gets back to you later with another optional job, <b>Collect Felipe's Gift</b>, which ends with his car.</li>
+<li><b>Decide what happens to him.</b> Kill him and Andrea pays <b>$20,000</b>. Let him go and there's no money now, but he gets back to you later with another optional job, <b>Collect Felipe's Gift</b>: his Declasse Impaler, parked by the chapel in Millport.</li>
 </ol>
 
 <h3 id="drequan-gift">Dre'Quan's Gift</h3>

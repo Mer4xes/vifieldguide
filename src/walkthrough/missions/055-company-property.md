@@ -6,7 +6,7 @@ giver: Brian
 difficulty: 2
 summary: Brian has a weapons shipment flying in for Raul's job. Help unload it at an airfield near Hamlet, then split up when the raid starts. Jason gets the pilot out by plane while Lucia guards the cargo on the road.
 description: "Company Property walkthrough for GTA 6: meet Brian at Skeeter's, load Pilot Pete's crates, escape the raid, take off, protect the cargo as Lucia and crash-land the plane. Every crate you keep counts in Hidden Charges."
-updated: 2026-11-20
+updated: 2026-12-18
 objectives:
   - Follow Brian
   - Drive to the airfield
@@ -23,7 +23,7 @@ faq:
   - q: "Where does Company Property start?"
     a: "At **Skeeter's**, a bar just south of Hamlet in Vice-Dale County. The airfield is a short drive south."
   - q: "What happens if you lose cargo in Company Property?"
-    a: "Every crate that comes off Brian's truck is explosives you won't have in **Hidden Charges** later in the heist. Keep them all and you also get the Professional bonus."
+    a: "Every crate that comes off Brian's truck is explosives you won't have in **Hidden Charges** later in the heist. Keep them all and you also get the Professional bonus. The [Perfect Heist](/walkthrough/the-cartel-heist/) at the end of the chapter needs every crate, so reload if you lose one."
   - q: "How do you protect the cargo in Company Property?"
     a: "As Lucia in the back of the truck you have a light machine gun with unlimited ammo. Shoot whatever gets closest first, and only reload when nothing is right behind you."
   - q: "Where do you land the plane in Company Property?"
@@ -69,7 +69,7 @@ Now you're Lucia, in the back of Brian's truck with a light machine gun and unli
 
 > **Watch out:** Every crate that falls off is explosives you won't have in **Hidden Charges** later in the heist. Reload only when nothing is right behind you, and deal with the nearest car first.
 
-> **Tip:** Keep every crate on the truck and you get the **Professional** bonus at the end of this part.
+> **Tip:** Keep every crate on the truck and you get the **Professional** bonus at the end of this part. You need them all for the Perfect Heist in [The Cartel Heist](/walkthrough/the-cartel-heist/) too, so if one falls off, restart from the checkpoint.
 
 ## Head for the planning room
 

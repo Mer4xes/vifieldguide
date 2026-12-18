@@ -453,14 +453,20 @@
      "no": 55,
      "carry": [
       {
-       "t": "Crates you keep become explosives for Hidden Charges",
+       "t": "Crates you keep become explosives for Hidden Charges; the Perfect Heist needs all of them",
        "u": "/walkthrough/company-property/#step-7"
       }
      ]
     },
     {
      "t": "The Missing Link",
-     "no": 56
+     "no": 56,
+     "carry": [
+      {
+       "t": "The Perfect Heist in The Cartel Heist needs Monty fully interrogated",
+       "u": "/walkthrough/the-missing-link/#step-6"
+      }
+     ]
     },
     {
      "t": "Safe Word",
@@ -550,7 +556,7 @@
        "u": "/walkthrough/party-hard/#step-14"
       },
       {
-       "t": "Bad Driver! (optional, Andrea): missable, gone once Power Play starts",
+       "t": "Bad Driver! (optional, Andrea; only without the Perfect Heist): gone once Power Play starts",
        "u": "/guides/optional-jobs/#bad-driver"
       }
      ]

@@ -1475,6 +1475,16 @@
       {
        "c": "shopping:grocery-shopper",
        "n": "Any [convenience store](/guides/shops/#convenience-stores) or [liquor store](/guides/shops/#liquor-stores) counts: there are 72 convenience stores, so one is always close."
+      },
+      {
+       "k": "russo",
+       "tag": "side",
+       "track": "russo:rumba",
+       "t": "**The President Russo secret.** Talk to the man at the memorial in Downtown in the daytime, then follow the trail from his flat in Little Cuba to two hidden bunkers: Sharktooth Island (door **010317**, safe **2975**) and the woods by Tola Bay in Mariana County (hatch **085355**). It pays off with three unique guns, a tank to drive and a permanent boost to maximum Focus, which helps with everything after. [Step by step](/guides/mysteries/#russo).",
+       "near": [
+        "waink-locations:landmark-7",
+        "waink-locations:landmark-8"
+       ]
       }
      ]
     },
@@ -1632,10 +1642,17 @@
        "m": 54
       },
       {
-       "m": 55
+       "k": "perfect-heist",
+       "tag": "limited",
+       "t": "**The Perfect Heist starts here.** The Cartel Heist pays $150,000 and ends without a fight if you do its prep missions cleanly and bag all ten big stacks in the vault; otherwise it's $100,000 to $120,000 and a long way out. The next missions say what counts, and there's no second try once the chapter ends. [How to get it](/walkthrough/the-cartel-heist/)."
       },
       {
-       "m": 56
+       "m": 55,
+       "n": "Don't lose a single crate off the truck: the Perfect Heist needs them all."
+      },
+      {
+       "m": 56,
+       "n": "Keep Monty out of the water until the game says *Fully Interrogated*, or the Perfect Heist is off."
       },
       {
        "k": "monty-pistol",
@@ -1643,7 +1660,8 @@
        "t": "**Monty's gold pistol**, in The Missing Link: it lies on the floor of the photo room. Pick it up before you leave with Andrea, or it's gone. It is the unique [Monty's 1922](/guides/unique-weapons/#montys-1922). [The Missing Link](/walkthrough/the-missing-link/)."
       },
       {
-       "m": 57
+       "m": 57,
+       "n": "Practice until Nicole calls it perfect. The cable hook is what decides the heist."
       },
       {
        "k": "gil-kalinga",
@@ -1655,10 +1673,11 @@
       },
       {
        "m": 59,
-       "n": "Take the red bag near the end of the table in the first room. Leave the room without it and its cash and bonus are gone."
+       "n": "Plant all three charges: the Perfect Heist needs every one."
       },
       {
-       "m": 60
+       "m": 60,
+       "n": "Take the red bag near the end of the table in the first room. Leave the room without it and its cash and bonus are gone."
       }
      ]
     },
@@ -1726,7 +1745,8 @@
        "t": "**Manual save in a slot of its own.**"
       },
       {
-       "m": 61
+       "m": 61,
+       "n": "For the Perfect Heist, listen for the chime when the vault cable hooks, then take all ten big stacks before anything else. If a part goes wrong, retry the checkpoint at once."
       }
      ]
     }
@@ -1805,7 +1825,7 @@
       {
        "k": "bad-driver",
        "tag": "limited",
-       "t": "**Bad Driver!** Optional. Andrea calls about Felipe after Party Hard; he's at a bar in Millport, Lummox County. Killing him pays $20,000; sparing him leads to Collect Felipe's Gift later. Gone for good once Power Play starts. [Step by step](/guides/optional-jobs/#bad-driver)."
+       "t": "**Bad Driver!** Optional, and only if you **didn't** get the Perfect Heist in Chapter 3. Andrea calls about Felipe after Party Hard; he's at a bar in Millport, Lummox County. Killing him pays $20,000; sparing him leads to Collect Felipe's Gift later, his Impaler by the chapel in Millport. Gone for good once Power Play starts. [Step by step](/guides/optional-jobs/#bad-driver)."
       },
       {
        "m": 67

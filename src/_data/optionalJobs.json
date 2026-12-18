@@ -275,7 +275,7 @@
       "track": "route:bad-driver",
       "name": "Bad Driver!",
       "when": "After Party Hard",
-      "d": "Track down Felipe at a bar in Millport. Gone once Power Play starts.",
+      "d": "Track down Felipe at a bar in Millport. Only comes up without the Perfect Heist, and it's gone once Power Play starts.",
       "u": "#bad-driver",
       "pay": "$20,000 or a gift",
       "tags": "missable"

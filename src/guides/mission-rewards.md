@@ -8,7 +8,7 @@ summary: The unique weapons, cars, cash, new features and trophies the story han
 order: 5
 glow: gold
 spoilerFree: true
-updated: 2026-11-25
+updated: 2026-12-18
 tldr:
   - "**Some rewards can be missed.** A few only come if you grab something during the mission, like Donnie's revolver in [Don Gone](/walkthrough/don-gone/) or the bricks in [Bricked Up](/walkthrough/bricked-up/). Rows that say *only if* or *if you* are the ones to watch."
   - "**Unique weapons are named variants** of standard weapons, each tied to a character from the story. The ones outside the story are in the [unique weapons guide](/guides/unique-weapons/)."
@@ -17,7 +17,7 @@ faq:
   - q: "What unique weapons can you get in GTA 6 story missions?"
     a: "So far: Donnie's H&L .38 from the trunk in **Don Gone**, Gil's Kalinga .50 from **Safe Word**, Monty's 1922 from the photo room in **The Missing Link**, Bae-Luxe's Bat from **Cooties**, Roxy's and Bae-Luxe's W-10 SMGs from **Photo/Shoot**, and Francisco's LMG-6 from **VCIA Takedown** (pick it up during the last fight). The list on this page grows as the walkthrough does. The [unique weapons guide](/guides/unique-weapons/) has the ones you find outside the story too."
   - q: "Which GTA 6 story mission pays the most?"
-    a: "Of the missions covered so far, **VCIA Takedown** at the end of Chapter 4, with $250,000. Before that, **The Cartel Heist** closes Chapter 3 with $120,000."
+    a: "Of the missions covered so far, **VCIA Takedown** at the end of Chapter 4, with $250,000. Before that, **The Cartel Heist** closes Chapter 3 with $150,000 if you manage the Perfect Heist, and $100,000 to $120,000 if you don't."
   - q: "Can you miss mission rewards in GTA 6?"
     a: "Yes. Donnie's revolver, Boobie's bricks and the later parts of Dubious Provenance all depend on what you do during the mission. Each mission page has a missable warning near the top when that's the case."
 ---

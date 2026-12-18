@@ -1,14 +1,14 @@
 ---
 title: Mysteries and Secrets
-headline: Aliens, the Skunk Ape and Leonida's Other Mysteries
+headline: Aliens, Secret Bunkers and Leonida's Other Mysteries
 kicker: Secrets
-seoTitle: "GTA 6 Aliens, UFO, Pet Cemetery, Haunted Lighthouse and Secrets: Step by Step"
-description: "How to find the aliens in GTA 6: where and when the UFO abduction happens, how to trigger the alien dream, how to read your own keypad code, where the alien is held and the permanent health, stamina and focus reward. Plus the ghost cat and the Pet Cemetery in Grayson (Zombie Deer tattoo), the haunted lighthouse and the Cursed Knife, the Skunk Ape, the missing tourists and Leonida's other secrets."
-summary: The alien secret from the roadside abduction to the rescue, step by step, with a checklist that saves. Then the ghost cat of Grayson and its Pet Cemetery, the haunted lighthouse that hides the Cursed Knife, the Skunk Ape, the missing tourists and the other strange jobs worth hunting down.
+seoTitle: "GTA 6 Secrets: President Russo Bunker Codes, Aliens, Pet Cemetery, Haunted Lighthouse"
+description: "How to find the aliens in GTA 6: where and when the UFO abduction happens, how to trigger the alien dream, how to read your own keypad code, where the alien is held and the permanent health, stamina and focus reward. Plus the President Russo bunkers with every code (010317, 2975, 085355, 090607), the free tank and the brainwashing program, the ghost cat and the Pet Cemetery in Grayson (Zombie Deer tattoo), the haunted lighthouse and the Cursed Knife, the Skunk Ape, the missing tourists and Leonida's other secrets."
+summary: The alien secret from the roadside abduction to the rescue, step by step, with a checklist that saves. Then President Russo's hidden bunkers with every code, the ghost cat of Grayson and its Pet Cemetery, the haunted lighthouse that hides the Cursed Knife, the Skunk Ape, the missing tourists and the other strange jobs worth hunting down.
 order: 4
 glow: violet
 spoilerFree: true
-updated: 2026-12-16
+updated: 2026-12-18
 image: /assets/img/full/grassrivers-08.webp
 facts:
   - { k: Parts, v: "3", status: Reported }
@@ -20,6 +20,7 @@ tldr:
   - "**The dream:** sleep at a safehouse with the same character until a strange dream starts. Get through the egg room, read **your own keypad code** from the lines above it, solve the light panel, then carry the milk from the left room to the machine in the right room. Never go through the middle door."
   - "**The rescue:** the Earth in the dream shows a fenced compound with a tall radio tower **south of Hamlet**. Ram the gate, go down to the keypad, use the dream code and do the same panel and milk again. Have full health before you pick the alien up, then run for the lift."
   - "**The reward** is a permanent rise in maximum **health, stamina and focus** for both Jason and Lucia. There's no ray gun and no UFO to fly."
+  - "**President Russo's bunkers:** from Chapter 3, talk to the man at the Downtown memorial in the daytime. The door codes are **010317** (Sharktooth Island) and **085355** (by Tola Bay), the safe is **2975**. You get three unique guns, a tank to drive and a permanent Focus boost. [Step by step](#russo)."
   - "**The ghost cat:** in Grayson (Lummox County), spot the black cat twice, then follow it at night from an office north-east of the bait shop to the [Pet Cemetery](#pet-cemetery). It opens the **Zombie Deer** tattoo magazine and the Pet Cemetery curiosity."
   - "**The haunted lighthouse:** at night, take a boat to St. Lucia Lighthouse on Little Hardin Island (Leonard County), watch the ghosts from the top around midnight, read the journal in the ruins, then dive in the fog east of the lighthouse for the [Cursed Knife](#lighthouse)."
 faq:
@@ -37,6 +38,14 @@ faq:
     a: "It doesn't come on the first night every time. Keep playing as the character who was abducted and sleep at a safehouse again; it can take a few nights."
   - q: "Which trophy do you get for the UFO in GTA 6?"
     a: "The Truth Is Out There, a hidden bronze trophy. It pops when you're abducted at the end of the first part, so you don't need the dream or the rescue for it."
+  - q: "What are the President Russo bunker codes in GTA 6?"
+    a: "The door on Sharktooth Island is 010317, Russo's safe inside is 2975, and the hatch in the woods by Tola Bay is 085355. In the brainwashing program that follows, the keypad at reception is 090607 and the computer login is President, Russo, 0612."
+  - q: "Where is the free tank in GTA 6?"
+    a: "In the second President Russo bunker, under the woods between Tola Bay and Big Pine in Mariana County. Open the hatch with 085355, turn on the power and press the red button in the control room. The Hauners Ridgway stands in the vehicle bay next to the Cold War 556 rifle. You can't keep it in a garage, but there's always a new one in the bunker."
+  - q: "How do you finish the brainwashing program in GTA 6?"
+    a: "Use the clock at reception to switch between the tidy and the ruined hospital. Enter 090607 at reception, log in with President, Russo, 0612 and choose Find the Source, take the pistol from the lab in the ruined version, then go back and choose Break the Cycle. You wake up with more maximum Focus and the Brainwasher 1922 next to the TV."
+  - q: "Who gets the Focus boost from the brainwashing program?"
+    a: "The character who sits down in the chair. The new tattoo design is for both Jason and Lucia."
   - q: "How do you do the Pet Cemetery easter egg in GTA 6?"
     a: "Go to Grayson in Lummox County and find the black cat twice (it hangs around the bait shop and the bike shop, and vanishes when you get close). After dark it waits outside an office north-east of the bait shop. Go in, scan the magazine under the desk with WAiNK, then follow the cat south into the woods to the Pet Cemetery, scan the altar in the middle and light the one unlit candle in the circle."
   - q: "How do you get the Zombie Deer tattoo in GTA 6?"
@@ -59,6 +68,8 @@ sources:
   - { label: "Mobalytics: Pet Cemetery easter egg", url: "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-pet-cemetery-easter-egg", note: "Read Dec 10, 2026 (updated Dec 2). Pet Cemetery south of Grayson, Lummox County; WAiNK = one of 35 curiosities; meet the cat twice in Grayson, it vanishes; at night the cat sits outside the (previously shut) office; scan inside = Zombie Deer; follow the cat to the cemetery; candle circle around a dead cat, interact for a secret cutscene. Calls it Benson Real Estate Office (Push Square: Belson Rentals), so the page doesn't name the building." }
   - { label: "Hold To Reset: Pet Cemetery easter egg", url: "https://holdtoreset.com/where-to-find-the-pet-cemetery-easter-egg-in-gta-6/", note: "Read Dec 10, 2026 (Dec 4, updated Dec 9). Grayson, SW Lummox on San Malo Bay, cemetery in the woods south of town near SR-73; cat twice by the bait shop and bike shop, daylight easier, sleep to reset; office NE of the bait shop at night (9 PM+), cat outside; magazine under the desk = Jason's Zombie Deer; cat waits for you; ghost warning sign; scan the altar (works without the cat); light the one unlit candle around the dead cat on the stone. Single-source details left out: 9 PM, the cat's name and what you can do with it afterwards, no cash reward, SR-73." }
   - { label: "TheGamer + KeenGamer: St. Lucia Lighthouse ghosts and the Cursed Knife", url: "https://www.thegamer.com/grand-theft-auto-6-haunted-lighthouse-ghost-ship-cursed-knife-location-guide/", note: "Read Dec 16, 2026 (TheGamer Dec 10; KeenGamer https://www.keengamer.com/articles/guides/gta-6-ghost-ship-walkthrough-and-cursed-knife-location/ Dec 7). Agree: Little Hardin Island, boat needed; night, top of the lighthouse by midnight, two keepers argue and one falls; photo at the foot of the stairs; journal at the fireplace in the ruins west/north-west; scuba gear on the small boat at the north end (Key Cloner, else your own boat); east of the lighthouse near shore, fog, voices, engine stalls, dive; small sunken boat, metal detector; knife; boat works again; back to the top, binoculars, ghost ship; can continue the next night. GameSpot (Dec 1, trusted) confirms the Cursed Knife in a submerged boat after the Haunted Lighthouse mystery at St. Lucia Lighthouse, Little Hardin Island, Leonard County. Left out: Chapter 3 requirement (TheGamer only), the keepers' names and 1909 (KeenGamer only), 1:30 AM storm time, direction of the ship (north-east), Waning Sands start, Jason-only advice, the knife's green glow, reward claims." }
+  - { label: "President Russo: Push Square + GameSpot (trusted)", url: "https://www.pushsquare.com/guides/gta-6-president-russo-conspiracy-walkthrough", note: "Read Dec 18, 2026. Push Square (Dec 6), whole chain: memorial on Catalan Blvd by day, drunk man, 'What really happened?', NW 4th Ave Little Cuba, January 3rd 1917, Sharktooth Island north bunker 010317, 5297 + Protocol 2 = 2975, Russo's 1922 + OBSESS photo, hatch NE of the bunker by Tola Bay/Big Pine 085355, shutter, panel, tank, chair; hospital: phone, clock L2, office phone, beds 09 06 07, 090607, President Russo 0612, Find the Source, lab photo, Duke 1922, Break the Cycle; permanent Focus, Brainwasher 1922, Brainwashed tattoo ($2,230). GameSpot (Nov 25, https://www.gamespot.com/articles/gta-6-bunker-president-russo/): same codes; protocols 4132/2341/3124; Ridgway can't be saved but respawns; Cold War 556 on a crate at the back." }
+  - { label: "President Russo: VGC, TheGamer, Windows Central, GTABase, GTA Boom, GamingBolt, MetaForge", url: "https://www.videogameschronicle.com/guide/gta-6-brainwashing-questline-walkthrough-how-to-get-a-permanent-focus-boost/", note: "Read Dec 18, 2026 (Nov 28 to Dec 13). All agree on codes and order. TheGamer + NoobFeed: around 9 AM, the man may be gone late in the afternoon. Chapter 3: GamingBolt, NoobFeed, GTABoss. Focus boost only for the lead who does it, tattoo for both: Windows Central + JokingJoystick. Russo must be killed, a wound doesn't count: Windows Central, MetaForge, GTABoss. Yesteryear cheat from the Ridgway: NoobFeed + our cheat list (discover the Ridgway). Left out, single source: (grenade and ammo in the bay, wrap-up file on José's couch, 'six stars you can't lose', what happens if Russo escapes), door side of the island (west, GamingBolt only), whether it can be repeated." }
   - { label: "Other mysteries", url: "/guides/side-contacts/", note: "Skunk Ape, missing tourists, The Final Flush and Freddie's bunker are summarised from side contacts (its sources are listed there)." }
 ---
 
@@ -192,6 +203,96 @@ St. Lucia Lighthouse stands on Little Hardin Island, off the north-east coast of
 > **Tip:** If the sun comes up before you're done, nothing is lost. Come back the next night and carry on where you stopped; the fog comes back too.
 
 > **Tip:** While you're on the island, scan St. Lucia Lighthouse with WAiNK: it's one of the [landmarks](/collectibles/waink-locations/). A Jack of Hearts card is on the beach at the island's south-west tip ([Leonard County checklist](/collectibles/area/leonard-county/)).
+
+<h2 id="russo">The President Russo secret</h2>
+
+A drunk at a memorial in Vice City says he killed a president. Follow his story and it takes you through two hidden Cold War bunkers, hands you a tank and three unique guns, and ends inside your own head. Nothing about it shows up on the map. Vice City has to be open, so start it in **Chapter 3** or later, as Jason or Lucia.
+
+<div class="code-strip" role="list" aria-label="Codes for the President Russo secret">
+<div role="listitem"><span>Sharktooth Island door</span><b>010317</b></div>
+<div role="listitem"><span>Russo's safe</span><b>2975</b></div>
+<div role="listitem"><span>Hatch by Tola Bay</span><b>085355</b></div>
+<div role="listitem"><span>Hospital reception</span><b>090607</b></div>
+<div role="listitem"><span>Hospital computer</span><b>President · Russo · 0612</b></div>
+</div>
+
+<div class="progress" data-progress-in="#russo-list">
+<div class="row"><span class="lab">President Russo</span><span class="pct"><span data-done>0</span> / 4 · <span data-pct>0%</span></span></div>
+<div class="bar"><i></i></div>
+</div>
+
+<div class="trophies chal-list lab-list" id="russo-list">
+{%- for c in [
+  ["russo-jose","russo:jose","1. The man at the memorial","Downtown and Little Cuba, in the daytime","Hear José out, then search his flat.","#russo-memorial","Clue"],
+  ["russo-island","uw:find:russos-1922","2. The presidential bunker","Sharktooth Island, Leonard County","Open the door and the safe, and take Russo's 1922.","#russo-island","Weapon"],
+  ["russo-tank","uw:find:cold-war-556","3. The black site","The woods by Tola Bay, Mariana County","Get the power on and open the vehicle bay for the Cold War 556 and the tank.","#black-site","Weapon"],
+  ["russo-rumba","russo:rumba","4. The brainwashing program","The same bunker","Sit in the chair, break the cycle and wake up with more Focus.","#rumba","Focus"]
+] %}
+<label class="tr" data-track-row for="myst-{{ c[0] }}"><input class="cb" type="checkbox" id="myst-{{ c[0] }}" data-track="{{ c[1] }}"><div class="body"><div class="name"><a href="{{ c[5] }}">{{ c[2] }}</a></div><div class="desc"><b>{{ c[3] }}.</b> {{ c[4] }}</div></div><div class="side"><span class="need">{{ c[6] }}</span></div></label>
+{%- endfor %}
+</div>
+
+> **Note:** The two weapon ticks are the same ones as on the [unique weapons list](/guides/unique-weapons/).
+
+<h3 id="russo-memorial">Part 1: the man at the memorial</h3>
+
+<ol class="cheat-steps">
+<li><b>Go to the Friends of Freedom memorial</b> on the east side of Downtown, in the morning or around midday. A drunk man sits by the wall and calls out to you; later in the day he may be gone. The memorial is a <a href="/collectibles/waink-locations/">WAiNK landmark</a>, so scan it while you're there.</li>
+<li><b>Ask him what really happened.</b> Keep him talking about Russo until he has given you his address. His name is José Bermúdez.</li>
+<li><b>Go to his flat.</b> It's on NW 4th Avenue in Little Cuba, in a salmon-coloured building with Cuban flags. There's no marker. Take the outside stairs up and go in.</li>
+<li><b>Look at everything.</b> Play the tape on the table, then check the photos and the plans. Two things matter: Russo's birthday, <b>January 3, 1917</b>, and the photo of him at <b>Sharktooth Island</b>.</li>
+</ol>
+
+<h3 id="russo-island">Part 2: the bunker on Sharktooth Island</h3>
+
+<ol class="cheat-steps">
+<li><b>Cross to the island.</b> It's the small one between Waning Sands and Little Hardin Island. Take a boat, or swim from the north end of Waning Sands. The bunker door is on the north side, and it's a WAiNK landmark too.</li>
+<li><b>Enter 010317</b> on the keypad: the birthday, written as numbers.</li>
+<li><b>Turn on the power.</b> Use your flashlight and take the first right to the power box. Then go back and through to the president's office.</li>
+<li><b>Sit down at the desk.</b> Open the drawer, then pick up the red phone. Something starts to beep in the next room.</li>
+<li><b>Play the recording.</b> Follow the beeping and replay the tape until a voice reads out <b>5-2-9-7</b> and mentions Protocol 2.</li>
+<li><b>Read the file in the desk drawer.</b> Protocol 2 is <b>2341</b>, the order the digits go in: second, third, fourth, first. That makes the safe code <b>2975</b>.</li>
+<li><b>Empty the safe.</b> Take <b>Russo's 1922</b>, then turn the photo over. The word on the back, OBSESS, is the next code written in letters that look like numbers.</li>
+</ol>
+
+<h3 id="black-site">Part 3: the black site by Tola Bay</h3>
+
+<ol class="cheat-steps">
+<li><b>Find the hatch in daylight.</b> It's in the woods between Tola Bay and Big Pine in Mariana County, south of the gun store by the highway. Look for a metal hatch in the ground in a clump of pines. The keypad is on the trunk of a thick pine a few steps away.</li>
+<li><b>Enter 085355</b> and climb down. Keep your flashlight out.</li>
+<li><b>Switch on the power.</b> The power box is in the storage room at the far end, past the offices.</li>
+<li><b>Follow the beeping again.</b> It leads to an office with a tape recorder. Keep playing until you hear your own call from the first bunker.</li>
+<li><b>Get into the control room.</b> Crouch under the half-open shutter across the corridor and press the red button. The vehicle bay opens.</li>
+<li><b>Take the prizes.</b> The <b>Cold War 556</b> leans against a crate at the back of the bay, next to the <b>Hauners Ridgway</b>, an armored vehicle with a cannon. You can drive it out, but not register it or put it in a garage. If you lose it, another one is waiting here.</li>
+</ol>
+
+> **Tip:** Scan the Ridgway with WAiNK or drive it once: it counts as one of the [base model vehicles](/vehicles/military/) and unlocks the [Yesteryear cheat](/guides/cheats/).
+
+> **Watch out:** Think twice before you take the tank into the city. The police answer with everything they have.
+
+<h3 id="rumba">Part 4: the brainwashing program</h3>
+
+> **Watch out:** The Focus boost goes to the lead who sits down in the chair. Switch first if you want the other one to have it, and make a manual save.
+
+It's one long puzzle in first person. You walk in a loop through a hospital with one-way doors, and the **clock at reception** switches between two versions of it: one tidy, one in ruins.
+
+<ol class="cheat-steps">
+<li><b>Press the second red button</b> in the control room. A door opens along the corridor to a dark room with a TV. Sit in the chair and look at the screen.</li>
+<li><b>Walk the loop once.</b> Follow the exit signs past President Russo at the red doors and on until you're back in the room where you woke up. Answer the red phone.</li>
+<li><b>Use the clock.</b> At reception, climb over the desk, stand under the clock and aim at it (L2 / LT) until everything changes. You're now in the ruined version.</li>
+<li><b>Answer the phone in the office.</b> Follow the corridor and climb in through the broken window. A scientist describes three patients.</li>
+<li><b>Follow the patients.</b> In the room with the beds, turn on Focus and trace the three trails back to where they start: beds <b>09, 06 and 07</b>.</li>
+<li><b>Go back through the clock</b> and enter <b>090607</b> on the keypad by the door to the right of reception.</li>
+<li><b>Log in to the computer.</b> Answer the phone in there, then pick <b>President</b>, <b>Russo</b> and <b>0612</b>. Choose <b>Find the Source</b>, which unlocks the lab.</li>
+<li><b>Take the gun from the lab.</b> Use the clock to get back to the ruins. The lab is across from the broken window. Answer the phone, then zoom in on the photo on the wall until the screen goes red. A pistol is now within reach: pick it up.</li>
+<li><b>Break the cycle.</b> Return through the clock, go to the computer and choose <b>Break the Cycle</b>. The red doors at reception open.</li>
+</ol>
+
+<details class="spoiler"><summary><span class="sp-tag">Spoiler</span><span class="sp-what">What waits behind the red doors</span><span class="sp-hint">Tap to reveal</span></summary><div class="sp-body"><p>President Russo, running for the far end of the corridor. Shoot him before he gets there and aim for the head: a wound isn't enough, and he mustn't get away. Then walk out through the door at the end.</p></div></details>
+
+You wake up in the chair with your maximum **Focus raised for good**. Before you leave, take the **Brainwasher 1922** pistol from beside the TV. Every [tattoo studio](/guides/shops/#tattoo-studios) now has the **Brainwashed** design too, for both Jason and Lucia.
+
+> **Tip:** Two more jobs raise your stats for good: the [alien rescue](#rescue) and [The Final Flush](/guides/side-contacts/#merle). The [fitness guide](/guides/fitness/#boosts) has them together.
 
 <h2 id="more">More of Leonida's mysteries</h2>
 

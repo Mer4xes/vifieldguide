@@ -1748,3 +1748,9 @@ details.so-old[open] > summary{margin-bottom:10px}
 .ggroup{scroll-margin-top:90px}
 .ggroup + .ggroup{margin-top:38px}
 .ggroup .lede{margin-bottom:16px}
+
+/* Mysteries: all codes for one secret in a row (Dec 18). */
+.code-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0 20px}
+.code-strip>div{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:10px 12px;display:flex;flex-direction:column;gap:4px}
+.code-strip span{color:var(--muted);font-size:13px;line-height:1.3}
+.code-strip b{font-family:var(--mono);font-size:17px;color:var(--gold);line-height:1.3}

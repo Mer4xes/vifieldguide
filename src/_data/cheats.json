@@ -463,7 +463,8 @@
      "name": "Yesteryear",
      "does": "Screen filter: black-and-white CRT TV.",
      "type": "filter",
-     "unlock": "Discover the Ridgeway."
+     "unlock": "Discover the Hauners Ridgway. One is parked in the second bunker of the President Russo secret.",
+     "u": "/guides/mysteries/#black-site"
     },
     {
      "id": "cataclysm",

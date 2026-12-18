@@ -8,7 +8,7 @@ giver: Nicole
 difficulty: 2
 summary: Nicole needs a safe like the bank's to practise on, and one sits in a mansion in Peacock Estates. Jason talks his way in during a film shoot at the pool, Lucia rips the safe out with a winch, and you drag it across town with the police behind you.
 description: "Safe Word (Steal the Practice Safe) walkthrough for GTA 6: get into Gil's mansion in Peacock Estates, find the safe remote, winch the safe out, escape with it swinging behind the truck and crack it at practice for Gil's Kalinga .50 and $1,500."
-updated: 2026-12-07
+updated: 2026-12-18
 missables:
   - "**Gil's Kalinga .50 and $1,500** are inside the practice safe. Finish all three stages before you quit out, or both are gone."
 objectives:
@@ -101,6 +101,6 @@ You're taken to the practice safe. It comes in three stages:
 
 Open the safe for **$1,500** and **Gil's Kalinga .50**. You can run the practice as many times as you like; quit out when you're done to finish the mission.
 
-> **Tip:** The heist at the end of the chapter uses exactly the same safe cracking, so a few extra runs here are worth it.
+> **Tip:** The heist at the end of the chapter uses the same safe cracking, so keep going until Nicole says it was perfect. A clean cable hook is what decides the Perfect Heist in [The Cartel Heist](/walkthrough/the-cartel-heist/#step-5). If it's too fiddly, turn on **Simplified Mini Games** in the gameplay settings.
 
 See the [walkthrough list](/walkthrough/#chapter-3) for the rest of Chapter 3.

@@ -8,11 +8,11 @@ summary: The named gold guns, where each one is and how to get it, from free fin
 order: 4
 glow: gold
 spoilerFree: true
-updated: 2026-12-16
+updated: 2026-12-18
 image: /assets/img/full/ue-weapon-variants-01.webp
 facts:
   - { k: Variants in the menu, v: "127", status: Reported }
-  - { k: On this page, v: "42", status: Reported }
+  - { k: On this page, v: "44", status: Reported }
   - { k: Can be missed, v: "4", status: Reported }
   - { k: Can be modified, v: "No", status: Reported }
 tldr:
@@ -39,7 +39,9 @@ faq:
   - q: "What are the codes for the Crabshack VF5 in GTA 6?"
     a: "At the abandoned research outpost in the Pelican Valley swamp, the safe code is 0072 and the door code is 0212. The Crabshack VF5 SMG is in the locked boathouse."
   - q: "What is the Cold War 556 bunker code in GTA 6?"
-    a: "085355. The keypad is on the thickest pine in a clump of trees on the Mariana County shore east of Tola Bay, with the hatch a few steps away. Inside, turn the power on, open the garage from the control panel and take the rifle from beside a crate. The Hauners Ridgway armoured vehicle in the same garage is yours too."
+    a: "085355. The keypad is on the thickest pine in a clump of trees in the woods by Tola Bay in Mariana County, with the hatch a few steps away. Inside, turn the power on, open the garage from the control panel and take the rifle from beside a crate. The Hauners Ridgway armoured vehicle in the same garage is yours to drive too. It's the third stop in the President Russo secret."
+  - q: "How do you get Russo's 1922 in GTA 6?"
+    a: "Open the safe in the presidential bunker on Sharktooth Island, north of Waning Sands. The door code is 010317 and the safe code is 2975."
   - q: "Where is the Explorer's Knife in GTA 6?"
     a: "Underwater in Selkie Hole, the flooded cave under Emerald Springs in Kelly County. Take the free scuba gear from the shack by the entrance, dive in and look along the cave floor with your flashlight."
   - q: "How do you get the Cursed Knife in GTA 6?"
@@ -118,5 +120,5 @@ sources:
 - [Shops](/guides/shops/#ammu-nation): every Ammu-Nation by county. Each one sells a variant of its own.
 - [Mission rewards](/guides/mission-rewards/): every weapon, car and payout the story hands out.
 - [Missables](/guides/missables/): the four weapons above and everything else you can lose.
-- [Mysteries and secrets](/guides/mysteries/#lighthouse): the haunted lighthouse that ends with the Cursed Knife.
+- [Mysteries and secrets](/guides/mysteries/#lighthouse): the haunted lighthouse that ends with the Cursed Knife, and the [President Russo secret](/guides/mysteries/#russo) with its three guns and a tank.
 - [All 66 standard weapons](/weapons/) with a checklist, and [equipment](/guides/equipment/).

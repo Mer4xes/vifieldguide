@@ -8,7 +8,7 @@ giver: Karim
 difficulty: 2
 summary: Karim wants the downtown phone network out of action when the bank job starts. Jason and Lucia take a van of explosives into the city and climb three rooftop cell towers to plant them, then get off the roofs before the police arrive.
 description: "Hidden Charges walkthrough for GTA 6: how many charges you get, the route up the East, South and West cell towers in downtown Vice City, and how each charge adds time to The Cartel Heist."
-updated: 2026-11-20
+updated: 2026-12-18
 objectives:
   - Get in the van
   - Drive to the garage
@@ -22,7 +22,7 @@ faq:
   - q: "How many charges do you get in Hidden Charges?"
     a: "Up to **three**, one per tower. You lose one for every crate that fell off the truck in [Company Property](/walkthrough/company-property/)."
   - q: "What do the cell towers do in The Cartel Heist?"
-    a: "Each charge you plant here buys you time in the heist. Blow all three and you get just under 11 minutes inside the bank before the police are free to respond."
+    a: "Each charge you plant here buys you time in the heist. Blow all three and you get just under 11 minutes inside the bank before the police are free to respond. The Perfect Heist needs all three."
   - q: "Should you plant the charges with one character or both?"
     a: "Use both. Switching to whoever is nearer the next tower saves a run back to the van, and Jason and Lucia's relationship gets a boost."
   - q: "How do you get off the roof after the last tower?"
@@ -47,7 +47,7 @@ Drive downtown to the marker. It's a garage off an alley: drive inside and stop.
 
 ## Count your charges
 
-You have up to three charges, one for each tower. Every crate you lost off the back of Brian's truck in [Company Property](/walkthrough/company-property/#step-7) is one fewer charge here. Each charge you plant adds time to the heist, so plant every one you have.
+You have up to three charges, one for each tower. Every crate you lost off the back of Brian's truck in [Company Property](/walkthrough/company-property/#step-7) is one fewer charge here. Each charge you plant adds time to the heist, so plant every one you have. The Perfect Heist in [The Cartel Heist](/walkthrough/the-cartel-heist/) needs all three, and you can't come back for a tower you skipped.
 
 > **Tip:** Plant with both characters. You can switch to whoever is closer to the next tower instead of walking back to the van, and the teamwork gives Jason and Lucia's relationship a boost.
 

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "total": 280,
  "regions": [
   {
@@ -1399,42 +1399,42 @@
      "n": "Cherry Popper Boxville",
      "r": "mariana",
      "a": "Grassrivers",
-     "w": ""
+     "w": "In front of the Cherry Popper ice cream building on Sweetbay Road."
     },
     {
      "id": "cousin-carlos-akane",
      "n": "Cousin Carlo’s Akane",
      "r": "mariana",
      "a": "Key Lento",
-     "w": ""
+     "w": "Outside Cousin Carlo's pizzeria in the south of Key Lento."
     },
     {
      "id": "fruit-outlet-walton",
      "n": "Fruit Outlet Walton",
      "r": "kelly",
      "a": "Port Gellhorn",
-     "w": ""
+     "w": "At the Leonida Fruit Outlet, the fruit stand in Port Gellhorn."
     },
     {
      "id": "red-apple-orchard-rancher",
      "n": "Red Apple Orchard Rancher",
      "r": "kelly",
      "a": "Manifest Canyon",
-     "w": ""
+     "w": "At the Red Apple Orchard."
     },
     {
      "id": "shrimp-and-save-shifter",
      "n": "Shrimp and Save Shifter",
      "r": "mariana",
      "a": "Key Lento",
-     "w": ""
+     "w": "Outside the Shrimp & Save restaurant in the south of Key Lento."
     },
     {
      "id": "smush-ganado",
      "n": "SMUSH! Ganado",
      "r": "kelly",
-     "a": "",
-     "w": ""
+     "a": "South Kelly County",
+     "w": "Next to the abandoned Smush! juice stand north-east of Capri."
     }
    ]
   },
@@ -2350,42 +2350,42 @@
      "n": "Candyman Scorcher",
      "r": "kelly",
      "a": "Port Gellhorn",
-     "w": ""
+     "w": "A pink bike right outside the entrance to Sarena's Bargain Store."
     },
     {
      "id": "ghost-cruiser",
      "n": "Ghost Cruiser",
      "r": "kelly",
      "a": "Port Gellhorn",
-     "w": ""
+     "w": "A white bike beside the main road in the south of town."
     },
     {
      "id": "glacier-erode",
      "n": "Glacier Erode",
      "r": "kelly",
      "a": "Port Gellhorn",
-     "w": ""
+     "w": "A blue bike inside a locked garage. Go through the store next to it to get in."
     },
     {
      "id": "immortal-bmx",
      "n": "Immortal BMX",
      "r": "city",
      "a": "Hamlet",
-     "w": ""
+     "w": "A pink and white BMX lying in the grass next to the big wooden ramp at the BMX park."
     },
     {
      "id": "midsummer-erode",
      "n": "Midsummer Erode",
      "r": "lummox",
      "a": "Bonanza",
-     "w": ""
+     "w": "A green bike at the big tree effigy in the woods. If it hangs from the effigy, shoot the ropes to bring it down."
     },
     {
      "id": "millionaire-bmx",
      "n": "Millionaire BMX",
      "r": "city",
      "a": "Little Cuba",
-     "w": ""
+     "w": "In the garage below the Payday Loans store. You can only break through the store's door after [Credit Check](/walkthrough/credit-check/) in Chapter 3."
     }
    ]
   },
@@ -2459,6 +2459,11 @@
    "label": "Game Rant + gamer.org: Law & Order standout vehicles",
    "url": "https://gamerant.com/gta-6-all-law-and-order-standout-police-vehicles/",
    "note": "Read Dec 17, 2026 (Game Rant Dec 2, gamer.org Dec 4: https://www.gamer.org/gta-6-law-and-order-standout-vehicles-locations/). Two independent sources; spot text only where both agree: Bison at the Moreau highway patrol station, no Key Cloner, guns inside; Cold Case boat near Watson Bay away from police; Enforcer Coquette on a display stand outside Capri's police station, Key Cloner, Advanced Tracker; Lacewing Maverick on the Crosstown police roof, heli or parachute, no Key Cloner; Valiant Tempesta at a VCPD display in Washington Beach, Key Cloner. Left out: daytime-only Tempesta, garage vs by the doors for the Bison, the elevator route, weapon contents, the Cold Case's Key Cloner (gamer.org unsure). gta6.house copies Game Rant (not independent)."
+  },
+  {
+   "label": "PowerPyx: Pedal Power + two lists for Topper",
+   "url": "https://www.powerpyx.com/gta-6-pedal-power-standout-vehicle-locations/",
+   "note": "Read Dec 18, 2026. PowerPyx Pedal Power (published Dec 12) is now in search: all six areas match ours, spot text added (Millionaire BMX behind the Payday Loans door, after Credit Check). Topper: no PowerPyx page in search; spots only where gta6pros.com/vehicles/standouts and gta6info.com/wiki/Standout_Vehicles agree (each car stands at the business it advertises); SMUSH! area South Kelly County from gta6info, gtaculture and tracker.gg. Street names beyond Sweetbay Road, lock/alarm details are gta6info only, left out."
   }
  ]
 }
