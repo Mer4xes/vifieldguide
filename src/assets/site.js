@@ -1,6 +1,7 @@
 /* The VI Field Guide: progress tracking, spoiler controls, filters, countdown.
-   Progress is stored in this browser only (localStorage) and never sent anywhere.
-   The one exception is the page rating at the bottom of the file, which posts a vote to /api/feedback.
+   Progress is stored in this browser (localStorage). It is only sent anywhere when the visitor has made a
+   free account at /account/ (the block right below this comment); then the same keys are saved to /api/account/save.
+   The page rating and comments at the bottom of the file post to /api/feedback and /api/comments.
 
    Markup hooks
      input[data-track="mission:slug"]      a tickable thing; its key is the stored id
@@ -19,6 +20,255 @@
      [data-follow]                         inside a list: shown/hidden with the row before it
      [data-progress-in="#id"]              ticked / all checkboxes inside #id
      [data-cd="d|h|m|s"]                   countdown digits to <html data-launch>            */
+
+// Free account (/account/, Hauk, Dec 18): keeps the progress keys in step with the visitor's account, so ticks
+// follow them between devices. Runs before everything else in this file because it has to see every write.
+//   vfg.acct.v1 = { name, rev, dirty }  set while logged in: the server revision this browser last saw, and
+//                                       whether something here hasn't been saved yet. Not progress, never synced.
+// Logging in never drops anything: what is in the browser and what is in the account are merged (a tick on
+// either side stays ticked, counters keep the higher number), exactly like a /progress/ code. After that the
+// account is a live copy: a change here is saved within a couple of seconds, and a change made on another
+// device replaces this browser's copy the next time a page opens (the page reloads once so every list shows it).
+// Two devices changing at once are merged the same way. Backend: functions/api/account/, workers/account/README.md.
+(() => {
+  const KEYS = ["vfg.progress.v1", "vfg.counts.v1", "vfg.prefs.v1", "vfg.route.v1", "vfg.boxes.v1", "vfg.moved.v1"];
+  const AK = "vfg.acct.v1", API = "/api/account/";
+  let LS;
+  try { LS = window.localStorage; LS.getItem(AK); } catch (e) { return; }
+  const rawSet = Storage.prototype.setItem, rawDel = Storage.prototype.removeItem;
+  const root = document.documentElement;
+  const getAcct = () => { try { const a = JSON.parse(LS.getItem(AK) || "null"); return a && a.name ? a : null; } catch (e) { return null; } };
+  const putAcct = (a) => {
+    try { if (a) rawSet.call(LS, AK, JSON.stringify(a)); else rawDel.call(LS, AK); } catch (e) {}
+    root.classList.toggle("has-acct", !!a);
+    paint();
+  };
+  const obj = (s) => { try { const o = JSON.parse(s || "{}"); return o && typeof o === "object" ? o : {}; } catch (e) { return {}; } };
+  const snap = () => { const d = {}; KEYS.forEach((k) => { const v = LS.getItem(k); if (v != null) d[k] = v; }); return d; };
+  const same = (a, b) => KEYS.every((k) => (a[k] == null ? null : a[k]) === (b[k] == null ? null : b[k]));
+  const merge = (mine, theirs) => {
+    const out = {};
+    KEYS.forEach((k) => {
+      if (mine[k] == null && theirs[k] == null) return;
+      if (theirs[k] == null) { out[k] = mine[k]; return; }
+      if (mine[k] == null) { out[k] = theirs[k]; return; }
+      const a = obj(mine[k]), b = obj(theirs[k]);
+      let o;
+      if (k === "vfg.counts.v1") { o = Object.assign({}, b, a); Object.keys(b).forEach((x) => { o[x] = Math.max(a[x] | 0, b[x] | 0); }); }
+      else if (k === "vfg.progress.v1" || k === "vfg.moved.v1") { o = Object.assign({}, a); Object.keys(b).forEach((x) => { if (b[x] && !o[x]) o[x] = b[x]; }); }
+      else o = Object.assign({}, b, a); // preferences and box picks: this browser's choice wins, the rest is added
+      out[k] = JSON.stringify(o);
+    });
+    return out;
+  };
+
+  let timer = 0, busy = false, again = false, quiet = false, gen = 0, status = "", lastPull = 0;
+  const call = (path, method, payload, keep) => fetch(API + path, {
+    method, credentials: "same-origin", keepalive: !!keep,
+    headers: payload ? { "content-type": "application/json" } : {},
+    body: payload ? JSON.stringify(payload) : undefined,
+  });
+  const apply = (d) => {
+    quiet = true;
+    try { KEYS.forEach((k) => { if (d[k] != null) rawSet.call(LS, k, d[k]); else rawDel.call(LS, k); }); } catch (e) {}
+    quiet = false;
+  };
+  const say = (s) => { status = s; paint(); };
+  // Brings the server's copy into this browser. Returns true when the browser's copy changed.
+  const take = (a, s) => {
+    const local = snap(), theirs = s.data || {};
+    const next = a.dirty || !s.data ? merge(local, theirs) : theirs;
+    const changed = !same(local, next);
+    if (changed) apply(next);
+    a.rev = s.rev;
+    a.dirty = !s.data || !same(next, theirs);
+    putAcct(a);
+    return changed;
+  };
+  async function sync(pull) {
+    if (!getAcct()) return;
+    if (busy) { again = true; return; }
+    busy = true;
+    let reload = false;
+    try {
+      let a = getAcct();
+      if (pull) {
+        lastPull = Date.now();
+        const r = await call("save", "GET");
+        if (r.status === 401) { putAcct(null); say("out"); return; }
+        if (!r.ok) throw 0;
+        const s = await r.json();
+        a = getAcct();
+        if (!a) return;
+        if (s.rev !== a.rev || (!s.data && !a.dirty)) reload = take(a, s);
+      }
+      a = getAcct();
+      for (let i = 0; !reload && a && a.dirty && i < 3; i++) {
+        say("saving");
+        const g = gen;
+        const r = await call("save", "PUT", { base: a.rev, data: snap() });
+        if (r.status === 401) { putAcct(null); say("out"); return; }
+        if (r.status === 409) { reload = take(getAcct() || a, await r.json()); a = getAcct(); continue; }
+        if (!r.ok) throw 0;
+        const s = await r.json();
+        a = getAcct();
+        if (!a) return;
+        a.rev = s.rev; a.dirty = gen !== g;
+        putAcct(a);
+      }
+      say("ok");
+    } catch (e) {
+      say("offline");
+    } finally {
+      busy = false;
+    }
+    // The lists on the page were drawn from the old copy, so draw them again from the new one.
+    if (reload) { location.reload(); return; }
+    if (again) { again = false; sync(false); }
+  }
+  const touch = () => {
+    const a = getAcct();
+    if (!a) return;
+    gen++;
+    if (!a.dirty) { a.dirty = true; putAcct(a); }
+    clearTimeout(timer);
+    timer = setTimeout(() => sync(false), 1500);
+  };
+  Storage.prototype.setItem = function (k) {
+    rawSet.apply(this, arguments);
+    if (this === LS && !quiet && KEYS.indexOf(String(k)) >= 0) touch();
+  };
+  Storage.prototype.removeItem = function (k) {
+    rawDel.apply(this, arguments);
+    if (this === LS && !quiet && KEYS.indexOf(String(k)) >= 0) touch();
+  };
+  // Leaving with something unsaved: one last try that outlives the page. If it doesn't land, the next page saves it.
+  window.addEventListener("pagehide", () => {
+    const a = getAcct();
+    if (!a || !a.dirty || busy) return;
+    try { call("save", "PUT", { base: a.rev, data: snap() }, true).catch(() => {}); } catch (e) {}
+  });
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible" && getAcct() && Date.now() - lastPull > 20000) sync(true);
+  });
+  window.addEventListener("storage", (e) => { if (e.key === AK) { root.classList.toggle("has-acct", !!getAcct()); paint(); } });
+
+  /* ----- what the visitor sees: the header icon on every page, and /account/ ----- */
+  const TEXT = { saving: "Saving…", ok: "Everything is saved to your account.", offline: "Can't reach the server right now. Your ticks are safe in this browser and will be saved when it answers." };
+  const ERR = {
+    name: "Use 3 to 24 letters, numbers, - or _ for the name.",
+    password: "Use at least 8 characters for the password.",
+    taken: "That name is taken. Pick another one, or log in if it's yours.",
+    wrong: "Wrong name or password.",
+    limit: "Too many tries from this connection today. Try again tomorrow.",
+    off: "Accounts are switched off for a moment. Try again later.",
+  };
+  // The password never leaves the browser: it is stretched here and only the result is sent (see workers/account/lib.js).
+  const proofOf = async (name, password) => {
+    const e = new TextEncoder();
+    const key = await crypto.subtle.importKey("raw", e.encode(password), "PBKDF2", false, ["deriveBits"]);
+    const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: e.encode("vifieldguide.com|" + name.trim().toLowerCase()), iterations: 300000 }, key, 256);
+    return Array.prototype.map.call(new Uint8Array(bits), (b) => b.toString(16).padStart(2, "0")).join("");
+  };
+  let box = null, mode = "new", shownAt = 0;
+  const $ = (sel) => (box ? box.querySelector(sel) : null);
+  const show = (which) => {
+    ["ask", "form", "in"].forEach((n) => { const el = $("[data-acct-" + n + "]"); if (el) el.hidden = n !== which; });
+    if (which === "form") shownAt = Date.now();
+  };
+  const setMode = (m) => {
+    mode = m;
+    box.querySelectorAll("[data-acct-mode]").forEach((b) => b.setAttribute("aria-pressed", String(b.getAttribute("data-acct-mode") === m)));
+    $("[data-acct-pass]").setAttribute("autocomplete", m === "new" ? "new-password" : "current-password");
+    $("[data-acct-submit]").textContent = m === "new" ? "Create account" : "Log in";
+    $("[data-acct-newnote]").hidden = m !== "new";
+  };
+  const note = (t, ok) => { const el = $("[data-acct-msg]"); if (el) { el.textContent = t || ""; el.classList.toggle("is-ok", !!ok); } };
+  function paint() {
+    const a = getAcct();
+    document.querySelectorAll("[data-acct-link]").forEach((l) => {
+      l.setAttribute("title", a ? "Your account: " + a.name : "Log in or create a free account");
+      l.setAttribute("aria-label", a ? "Your account, logged in as " + a.name : "Log in or create a free account");
+    });
+    if (!box) return;
+    if (a) {
+      show("in");
+      $("[data-acct-name]").textContent = a.name;
+      const ticks = Object.values(obj(LS.getItem(KEYS[0]))).filter(Boolean).length;
+      const counted = Object.values(obj(LS.getItem(KEYS[1]))).reduce((n, v) => n + (v | 0), 0);
+      $("[data-acct-sum]").textContent = ticks.toLocaleString("en-US") + " ticks and " + counted.toLocaleString("en-US") + " counted";
+      $("[data-acct-state]").textContent = TEXT[status] || (a.dirty ? TEXT.saving : TEXT.ok);
+    } else if (!$("[data-acct-in]").hidden) {
+      show("form");
+      if (status === "out") note("You've been logged out on this device. Your ticks are still in this browser. Log in again to keep saving them.");
+    }
+  }
+  const boot = () => {
+    box = document.querySelector("[data-acct]");
+    paint();
+    if (!box) return;
+    if (!getAcct()) show("ask");
+    setMode("new");
+    // "Donate" opens Ko-fi in a new tab and "Maybe later" doesn't; both carry on to the form.
+    box.querySelectorAll("[data-acct-go]").forEach((b) => b.addEventListener("click", () => { show("form"); const n = $("[data-acct-user]"); if (n) n.focus(); }));
+    box.querySelectorAll("[data-acct-mode]").forEach((b) => b.addEventListener("click", () => { setMode(b.getAttribute("data-acct-mode")); note(""); }));
+    const form = $("[data-acct-formel]");
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const btn = $("[data-acct-submit]");
+      const name = form.elements.name.value.trim(), password = form.elements.password.value;
+      if (!/^[A-Za-z0-9_-]{3,24}$/.test(name)) return note(mode === "new" ? ERR.name : ERR.wrong);
+      if (password.length < 8) return note(mode === "new" ? ERR.password : ERR.wrong);
+      btn.disabled = true;
+      note(mode === "new" ? "Creating your account…" : "Logging in…", true);
+      try {
+        const r = await call(mode === "new" ? "signup" : "login", "POST", {
+          name, proof: await proofOf(name, password),
+          website: form.elements.website.value, t: Date.now() - shownAt,
+        });
+        const s = await r.json().catch(() => ({}));
+        if (!r.ok || !s.ok) { note(ERR[s.error] || "That didn't work. Try again in a moment."); return; }
+        form.reset();
+        note("");
+        // dirty: whatever is ticked in this browser goes into the account, merged with what the account already has.
+        putAcct({ name: s.name, rev: 0, dirty: true });
+        say("saving");
+        sync(true);
+      } catch (err) {
+        note("Couldn't reach the server. Check your connection and try again.");
+      } finally {
+        btn.disabled = false;
+      }
+    });
+    $("[data-acct-sync]").addEventListener("click", () => sync(true));
+    $("[data-acct-out]").addEventListener("click", async () => {
+      if ((getAcct() || {}).dirty) await sync(false);
+      try { await call("logout", "POST", {}); } catch (e) {}
+      status = "";
+      putAcct(null);
+      show("form"); setMode("old");
+      note("Logged out. Your ticks are still in this browser.", true);
+    });
+    const del = $("[data-acct-del]");
+    del.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const m = $("[data-acct-delmsg]");
+      try {
+        const r = await call("me", "DELETE", { proof: await proofOf((getAcct() || {}).name || "", del.elements.password.value) });
+        const s = await r.json().catch(() => ({}));
+        if (!r.ok || !s.ok) { m.textContent = ERR[s.error] || "That didn't work. Try again in a moment."; return; }
+        del.reset();
+        status = "";
+        putAcct(null);
+        show("form"); setMode("new");
+        note("Account deleted. Your ticks are still in this browser.", true);
+      } catch (err) { m.textContent = "Couldn't reach the server. Try again in a moment."; }
+    });
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();
+  if (getAcct()) sync(true);
+})();
+
 (function () {
   "use strict";
 

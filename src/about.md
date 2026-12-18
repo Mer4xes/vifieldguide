@@ -27,15 +27,19 @@ The guide is written so you can use it without having the story spoiled.
 
 ## Your progress
 
-Ticked steps, missions, trophies and collectibles are stored in your browser. There is no account and your ticks are never sent to a server. If you clear your browser data, or switch to another device, your ticks do not follow you.
+Ticked steps, missions, trophies and collectibles are stored in your browser. Unless you make an account, your ticks are never sent to a server, and if you clear your browser data or switch to another device they do not follow you. You can [move them with a code](/progress/) at any time.
+
+## Accounts
+
+A [free account](/account/) is optional. It saves your progress to our server so it follows you between devices. We store the name you pick, a scrambled version of your password that can't be turned back into the password, and your progress: ticks, counters, moved route rows and your spoiler setting. One cookie keeps you logged in; it is used for nothing else. We keep a scrambled code made from your IP address and the date to cap how many accounts and wrong passwords one connection can send in a day. We don't ask for an email address, which also means a forgotten password can't be reset. Nothing is shared, and you can delete the account and everything saved with it from the account page.
 
 ## Page ratings
 
-Most pages end with **Was this page helpful?** When you vote, we store the page, your yes or no, and any reason or note you add. Your browser keeps a random number so it gets one vote per page per day, and we keep a scrambled code made from your IP address and the date to stop floods of votes. That code can't be turned back into the address and changes every day. There are no cookies and no account, and nothing is shared. The votes tell us which pages to check and fix first.
+Most pages end with **Was this page helpful?** When you vote, we store the page, your yes or no, and any reason or note you add. Your browser keeps a random number so it gets one vote per page per day, and we keep a scrambled code made from your IP address and the date to stop floods of votes. That code can't be turned back into the address and changes every day. Voting sets no cookies and needs no account, and nothing is shared. The votes tell us which pages to check and fix first.
 
 ## Comments
 
-Most pages end with a comment box. When you post, we store the page, the name you typed (or "Anonymous"), your comment and the time, plus the same scrambled browser and IP codes as the ratings, which cap how many comments one connection can send in a day. We read every comment before it shows, so yours appears after a short wait. We don't ask for an email address, there is no account, and you can ask us to remove your comment through the [contact form](/contact/). Comments are tips from other players: treat them as pointers, not as part of the guide.
+Most pages end with a comment box. When you post, we store the page, the name you typed (or "Anonymous"), your comment and the time, plus the same scrambled browser and IP codes as the ratings, which cap how many comments one connection can send in a day. We read every comment before it shows, so yours appears after a short wait. We don't ask for an email address, you don't need an account, and you can ask us to remove your comment through the [contact form](/contact/). Comments are tips from other players: treat them as pointers, not as part of the guide.
 
 ## Who makes this
 
