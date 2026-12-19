@@ -64,7 +64,7 @@ This is the whole game as one list. Missions are in story order, and around them
 
 <div class="route-wip" role="note">
 <p class="route-wip-h">Work in progress: the route is being rebuilt</p>
-<p>This route is not finished yet. Right now I'm playing the game again from a fresh save, logging where every mission starts and ends and when each side job and activity opens, so the order can be made as efficient as possible. Expect rows to move and new stops to appear as the run goes on.</p>
+<p>This route is not finished yet. Right now I'm playing the game again from a fresh save, logging where every mission starts and ends and when each side job and activity opens, so the order can be made as efficient as possible. Expect rows to move and new stops to appear as the run goes on. <a href="#revised-end">See how far the revised run has got</a>.</p>
 <p><b>Spotted something wrong, or know a smarter order?</b> <a href="/contact/">Send me a message</a> or leave a comment at the bottom of this page. Every tip is read, and many fixes on this route started as a reader's note. <a href="/support/">More about the run</a>.</p>
 </div>
 
@@ -109,7 +109,9 @@ This is the whole game as one list. Missions are in story order, and around them
 <div class="pnr route">
 <ul class="track">
 {%- for it in g.items %}
-{%- if it.m %}
+{%- if it.mark %}
+<li class="route-mark" id="revised-end" role="note"><p class="route-mark-h">Our revised run ends here for now</p><p>{{ it.mark | md | safe }}</p></li>
+{%- elif it.m %}
 {%- set m = storyMissions | routeMission(it.m) %}
 {%- set ms = m.t | slugify %}
 {%- set mp = (collections.missions | where("data.slug", ms))[0] %}
