@@ -1,84 +1,1470 @@
 {
-  "updated": "2026-12-18",
-  "total": 127,
-  "regions": [
-    { "id": "mariana", "n": "Mariana County" },
-    { "id": "vicedale", "n": "Vice City and Vice-Dale" },
-    { "id": "kelly", "n": "Kelly County" },
-    { "id": "lummox", "n": "Lummox County" },
-    { "id": "leonard", "n": "Leonard County" }
-  ],
-  "groups": [
-    { "id": "find", "n": "Free finds", "lede": "Lying around the map. No fight needed for most of them." },
-    { "id": "gang", "n": "Gang operations", "lede": "Key valuables inside illegal operations. Take them while you clear the place." },
-    { "id": "story", "n": "Story missions", "lede": "Handed out or picked up during a main mission." },
-    { "id": "side", "n": "Side jobs", "lede": "Rewards from strangers and side contacts." },
-    { "id": "shop", "n": "Gun stores", "lede": "Bought like any other gun, but each store has its own." },
-    { "id": "edition", "n": "Edition bonus", "lede": "Only with the Ultimate Edition." }
-  ],
-  "items": [
-    { "id": "assassin-nipper-38", "name": "Assassin Nipper .38", "type": "Pistol", "group": "find", "region": "mariana", "area": "Permit Keys", "where": "In a hidden hatch inside a derelict spy boat at the southern tip of the eastern island of the **Permit Keys**, near the military base. Focus mode shows you the hatch. It comes **silenced**, and there's no fight, so it's the easiest one to grab early." },
-    { "id": "turnt-nipper-38", "name": "Turnt Nipper .38", "type": "Pistol", "group": "find", "region": "mariana", "where": "Hanging from a tree with a crashed ultralight aircraft on the Mariana County coast." },
-    { "id": "crabshack-vf5", "name": "Crabshack VF5", "type": "SMG", "group": "find", "region": "mariana", "area": "Pelican Valley", "where": "At the abandoned research outpost in the Pelican Valley swamp. The safe code is **0072** and the door code **0212**; the SMG is in the locked boathouse." },
-    { "id": "swamp-bait-akulus", "name": "Swamp Bait Akulus", "type": "Revolver", "group": "find", "region": "mariana", "area": "Pelican Valley", "where": "On the floor of a wrecked hunter's cabin in the middle of the Pelican Valley swamp." },
-    { "id": "cruel-huntsmans-sm-69", "name": "Cruel Huntsman's SM-69", "type": "Sniper rifle", "group": "find", "region": "mariana", "area": "Pelican Valley", "where": "Outside the same cabin as the Swamp Bait Akulus, on the boardwalk next to some sniper ammo. Get both in one trip." },
-    { "id": "marabunta-grande-hobo", "name": "Marabunta Grande Hobo", "type": "Shotgun", "group": "find", "region": "vicedale", "area": "Hamlet", "where": "In a storage building near the Hamlet pawn shop. Follow the screams: a gang is holding the manager inside, and the sawed-off is in a weapon case." },
-    { "id": "couch-potato-mustang-357", "name": "Couch Potato Mustang .357", "type": "Revolver", "group": "find", "region": "kelly", "area": "Port Gellhorn", "where": "Off **Tanglewood Lane** in Port Gellhorn, in front of Dunk's trailer, where an old couch hangs in a tree. Shoot the rope holding it, then sit on it." },
-    { "id": "brontasaurus-bat", "name": "Brontasaurus Bat", "type": "Melee", "group": "find", "region": "kelly", "area": "Frogswater", "where": "In the batting cages of the abandoned **Dino Golf** in Frogswater." },
-    { "id": "cargo-hl-38", "name": "Cargo H&L .38", "type": "Revolver", "group": "find", "region": "vicedale", "area": "Port Vice City", "where": "Inside a yellow shipping container at the north end of the Port Vice City cargo yard. Climb the container stacks to reach it." },
-    { "id": "lyles-hl-38", "name": "Lyle's H&L .38", "type": "Revolver", "group": "find", "region": "lummox", "area": "Bonanza", "where": "In the trunk of an abandoned car inside an old barn at the end of a road in Bonanza. The car is **Martha's Vamos**, one of the [Standout vehicles](/vehicles/standouts/)." },
-    {"id": "explorers-knife", "name": "Explorer's Knife", "type": "Melee", "group": "find", "region": "kelly", "area": "Emerald Springs", "where": "Underwater in **Selkie Hole**, the flooded cave system under Emerald Springs. Free scuba gear waits at the little shack by the cave entrance: put it on, go down to the water and follow the route through the cave. The knife lies on the cave floor, so sweep your flashlight over the bottom when its marker shows. There are meteorites down there too."},
-    {"id": "marthas-1922", "name": "Martha's 1922", "type": "Pistol", "group": "find", "region": "lummox", "area": "Moreau", "where": "Inside the **Outlaw's Cabin** in the hills north of Moreau. Get in through the cellar at the back, climb up into the cabin and check the **fireplace**: the pistol drops out. The cabin also holds a Jack of Hearts card ([Brianna Blue](/collectibles/collectible-cards/jack-of-hearts/))."},
-    {"id": "low-point-nipper-38", "name": "Low Point Nipper .38", "type": "Pistol", "group": "find", "region": "vicedale", "area": "Little Cuba", "who": "Lucia", "where": "On the roof of the **Payday Loans** store in Little Cuba, lying on a big round vent among the air-con units. Climb up from the back. Play as Lucia: Jason can't find it."},
-    {"id": "cold-war-556", "name": "Cold War 556", "type": "Assault rifle", "group": "find", "region": "mariana", "where": "In a hidden bunker in the woods by Tola Bay, the third stop in the [President Russo secret](/guides/mysteries/#russo) that starts in Vice City. In a clump of pines, the thickest trunk has a green keypad: the code is **085355**, and the hatch is a few steps away. Inside, switch the power on at the power box, then open the garage from the control panel. The rifle leans against a crate in the garage, and the **Hauners Ridgway** armoured vehicle parked there is yours to drive away."},
-    {"id": "russos-1922", "name": "Russo's 1922", "type": "Pistol", "group": "find", "region": "leonard", "area": "Sharktooth Island", "where": "In the safe in the presidential bunker on **Sharktooth Island**, the small island north of Waning Sands. The bunker door takes **010317** and the safe **2975**. [Step by step](/guides/mysteries/#russo)."},
-    {"id": "brainwasher-1922", "name": "Brainwasher 1922", "type": "Pistol", "group": "find", "region": "mariana", "where": "Next to the TV when you wake up from the brainwashing program, in the same bunker as the Cold War 556. It's the last prize in the [President Russo secret](/guides/mysteries/#rumba), so pick it up before you climb out."},
-    {"id": "cursed-knife", "name": "Cursed Knife", "type": "Melee", "group": "find", "region": "leonard", "area": "Little Hardin Island", "where": "In a small sunken boat off **Little Hardin Island**, at the end of the haunted lighthouse mystery. It only turns up at night, in the fog. [Step by step](/guides/mysteries/#lighthouse)."},
-
-    { "id": "kingfishers-w-22", "name": "Kingfishers W-22", "type": "Rifle", "group": "gang", "region": "mariana", "area": "Wetman Bay", "op": "Fishing Shacks", "opGang": "kingfishers", "where": "In a weapon case in the main shack of the **Fishing Shacks** operation in Wetman Bay." },
-    { "id": "kingfishers-akulus", "name": "Kingfishers Akulus", "type": "Revolver", "group": "gang", "region": "mariana", "area": "Cottonmouth Lake", "op": "Sunrise RV Park", "opGang": "kingfishers", "where": "In a trailer in the middle of the **Sunrise RV Park** operation by Cottonmouth Lake." },
-    { "id": "kingfishers-laird-350", "name": "Kingfishers Laird 350", "type": "Sniper rifle", "group": "gang", "region": "mariana", "op": "Manatee Motel", "opGang": "kingfishers", "where": "At the Kingfishers' run-down **Manatee Motel**, which you can raid in Chapter 1. A bolt-action hunting rifle." },
-    { "id": "gutterball-moreland-850", "name": "Gutterball Moreland 850", "type": "Shotgun", "group": "gang", "region": "kelly", "area": "Port Gellhorn", "op": "Kingpin Bowling", "opGang": "kolts", "where": "On a pool table in the games area of **Kingpin Bowling**. It's one of the three valuables for [Let's Go Bowling](/trophies/lets-go-bowling/).", "u": "/trophies/lets-go-bowling/" },
-    { "id": "scrapper-vf5c", "name": "Scrapper VF5C", "type": "SMG", "group": "gang", "region": "kelly", "area": "Port Gellhorn", "op": "La Cascara Motel", "opGang": "kolts", "where": "On the top floor of the **La Cascara Motel** operation in Port Gellhorn." },
-    { "id": "kolt-associates-vatra", "name": "Kolt & Associates Vatra", "type": "SMG", "group": "gang", "region": "kelly", "area": "Port Gellhorn", "op": "June Warehouse", "opGang": "kolts", "where": "Inside the **June Warehouse** operation in Port Gellhorn." },
-    { "id": "kolt-associates-556", "name": "Kolt & Associates 556", "type": "Assault rifle", "group": "gang", "region": "kelly", "op": "Stash House", "opGang": "kolts", "where": "Inside the Kolts' **Stash House** operation. A fully automatic carbine." },
-    { "id": "the-guardian-es18", "name": "The Guardian ES18", "type": "Pistol", "group": "gang", "region": "vicedale", "area": "Little Cuba", "op": "Saber Shipping Yard", "opGang": "guardia", "where": "Part of the haul at the Guardia Brothers' **Saber Shipping Yard** in Little Cuba." },
-    { "id": "grx-556", "name": "GRX 556", "type": "Assault rifle", "group": "gang", "region": "vicedale", "area": "Balsero", "op": "Leonida Carrier Warehouse", "opGang": "other", "where": "Inside the **Leonida Carrier Warehouse** operation in Balsero." },
-
-    { "id": "donnies-hl-38", "name": "Donnie's H&L .38", "type": "Revolver", "group": "story", "region": "mariana", "mission": "Don Gone", "u": "/walkthrough/don-gone/", "missable": true, "where": "In the trunk of Donnie's car in **Don Gone** (Chapter 1). Open the trunk before anything happens to the car; once it's gone, so is the gun." },
-    { "id": "gils-kalinga-50", "name": "Gil's Kalinga .50", "type": "Pistol", "group": "story", "region": "vicedale", "mission": "Safe Word", "u": "/walkthrough/safe-word/", "missable": true, "where": "Inside the practice safe you steal and crack in **Safe Word**, together with $1,500. Finish all three stages before you quit out, or it's gone." },
-    { "id": "bae-luxes-bat", "name": "Bae-Luxe's Bat", "type": "Melee", "group": "story", "region": "vicedale", "mission": "Cooties", "u": "/walkthrough/cooties/", "where": "Your reward for finishing **Cooties**, the music video job in Crosstown." },
-    { "id": "roxys-w-10", "name": "Roxy's W-10", "type": "SMG", "group": "story", "region": "vicedale", "mission": "Photo/Shoot", "u": "/walkthrough/photo-shoot/", "where": "One of two SMGs you get for finishing **Photo/Shoot**." },
-    { "id": "bae-luxes-w-10", "name": "Bae-Luxe's W-10", "type": "SMG", "group": "story", "region": "vicedale", "mission": "Photo/Shoot", "u": "/walkthrough/photo-shoot/", "where": "The other SMG from **Photo/Shoot**." },
-    { "id": "franciscos-lmg-6", "name": "Francisco's LMG-6", "type": "Machine gun", "group": "story", "region": "vicedale", "mission": "VCIA Takedown", "u": "/walkthrough/vcia-takedown/", "missable": true, "who": "Jason", "where": "Lying on the ground during the last fight of **VCIA Takedown**. Pick it up as Jason before you leave, or it's gone." },
-    {"id": "montys-1922", "name": "Monty's 1922", "type": "Pistol", "group": "story", "region": "mariana", "mission": "The Missing Link", "u": "/walkthrough/the-missing-link/", "missable": true, "who": "Lucia", "where": "A gold pistol on the floor of the photo room in **The Missing Link** (Chapter 3). Go back for it before you leave the warehouse with Andrea: once you're out, the room is shut for good."},
-
-    { "id": "petes-kz-59", "name": "Pete's KZ-59", "type": "Assault rifle", "group": "side", "region": "leonard", "area": "Sundown Private Airfield", "who": "Jason", "u": "/guides/side-contacts/#pete", "where": "On the table behind the red door in the hangar at the Sundown Private Airfield, during Pilot Pete's first job, **Passing the Torch** (Chapter 4)." },
-    { "id": "mister-mangrove-laird-350", "name": "Mister Mangrove Laird 350", "type": "Rifle", "group": "side", "region": "mariana", "area": "Cottonmouth Lake", "u": "/guides/side-contacts/#kirk", "where": "A tranquilizer rifle Kirk hands you when you board his helicopter in his last job, **Help Kirk Find Mr. Mangrove** (from late Chapter 1, at night)." },
-    { "id": "killtelligence-sm-69", "name": "Killtelligence SM-69", "type": "Sniper rifle", "group": "side", "region": "lummox", "who": "Jason", "u": "/guides/side-contacts/#bret", "where": "Bret's reward for **Veteran Hunted**, Jason's first hunt in Lummox County (Chapter 2, after Coffee Break), together with $500." },
-    { "id": "tyrones-w-10", "name": "Tyrone's W-10", "type": "SMG", "group": "side", "region": "vicedale", "u": "/guides/side-contacts/#tyrone", "where": "Tyrone's gold SMG. Finish his last job, **Spin On This** (after 15 Kitty Litter labs), and he gives it to you at his place in Vice City.", "src": "GamesRadar (Nov 30) + PC Gamer (Nov 24) Kitty Litter lab guides, GTABase weapon page for the name; read Dec 3, 2026." },
-    {"id": "cpd-moreland-850", "name": "CPD Moreland 850", "type": "Shotgun", "group": "side", "region": "mariana", "area": "Capri", "where": "From the secret Capri mission **By Invitation Only** (no marker, either character). In the middle of Capri, get a 1- or 2-star wanted level from the local police, or let an officer who comes up to you start the trouble, and **surrender** instead of running. You wake up in a cage: break out, then look for the police car with its trunk open. Your gear and the shotgun are inside. The mission doesn't hand it to you at the end, so **take it before you leave**, or it may be gone for good.", "src": "GTABase + GTA Boom + gta6.house + gta6zoom + VGC (via The LA Globe), read Nov 30, 2026. Prompted by a visitor comment (Blue, Nov 30)."},
-    {"id": "furry-dw-9", "name": "Furry DW-9", "type": "SMG", "group": "side", "region": "vicedale", "area": "Crosstown", "where": "From a random street encounter in **Crosstown**: the police are after a man in a furry costume. Give him a ride, lose the cops, and at his group's hideout you choose between this SMG and a cash reward. Pick the gun if you want it on your list."},
-
-    { "id": "mahi-nipper-38", "name": "Mahi Nipper .38", "type": "Pistol", "group": "shop", "region": "mariana", "area": "Key Lento", "store": "Chuck's Tackle & Shot", "u": "/guides/shops/#ammu-nation", "where": "Sold at **Chuck's Tackle & Shot** in Key Lento." },
-    { "id": "iron-oak-wcr-1", "name": "Iron & Oak WCR-1", "type": "Revolver", "group": "shop", "region": "vicedale", "store": "Iron & Oak", "price": 1260, "u": "/guides/shops/#ammu-nation", "where": "Sold at **Iron & Oak** in Vice City." },
-    { "id": "backdoor-hobo", "name": "Backdoor Hobo", "type": "Shotgun", "group": "shop", "region": "vicedale", "area": "La Perle", "store": "Zenon's Pawn Shop", "price": 2502, "u": "/guides/shops/#ammu-nation", "where": "Sold at **Zenon's Pawn Shop** in La Perle." },
-    { "id": "honky-tonk-mustang-357", "name": "Honky Tonk Mustang .357", "type": "Revolver", "group": "shop", "region": "vicedale", "area": "Southside", "store": "Phil's Ammu-Nation", "price": 3780, "u": "/guides/shops/#ammu-nation", "where": "Sold at **Phil's Ammu-Nation** in Southside." },
-
-    { "id": "duval-signature-es9", "name": "Duval Signature ES9", "type": "Pistol", "group": "edition", "region": null, "u": "/guides/launch-guide/#editions", "where": "Comes with the **Ultimate Edition**. Edition weapons wait in the weapon locker at any Ammu-Nation." }
-  ],
-  "src": [
-    { "label": "PC Gamer: Best unique weapons to grab early in GTA 6", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/", "note": "Read Nov 25, 2026 (published Nov 24). Trusted. 127 weapon variants in Menu > Progress > Weapons > Variants. Assassin Nipper .38 (spy craft cache, south tip of eastern Permit Keys island near military base, Focus Mode, suppressor, no combat), Kingfishers Laird 350 (Chapter 1 Kingfisher hideout, no silencer). Only the first ~40k characters came through verbatim; Scrapper VF5C at La Cascara Motel top floor verbatim; Kolt & Associates 556 (Kolt stash house, near the pill safe, full auto, no suppressor) and the gold map icon came from the fetch summary and are only used where Detonated agrees." },
-    { "label": "Detonated: All GTA 6 Unique Weapon Variant Locations", "url": "https://detonated.com/gta-6-weapon-variant-locations", "note": "Read Nov 25, 2026 (updated Nov 20). 127 variants + 2 Ultimate Edition extras, 123 listed by class with how to get. Illegal operation names match PowerPyx's gang operations list. Used only where a second independent source agrees (or for counts PC Gamer confirms). /all-127-weapon-variant-locations/ refused the fetch." },
-    { "label": "Output Lag: GTA 6 Unique Weapons, Every Gold Gun Location", "url": "https://outputlag.com/guides/gta-6-unique-weapons-locations/", "note": "Read Nov 25, 2026 (updated Nov 22). 9 free finds with codes (Crabshack 0072/0212), Donnie's missable, gold name and icon, can't be modified, recover from any Ammu-Nation weapon locker or the vehicle trunk loadout. Disagrees with Detonated on Conspiracist Type 9 and Turnt Nipper details (Turnt kept at coast + crashed ultralight in a tree, which both say)." },
-    { "label": "Screen Rant: GTA 6 All Unique Weapons & Where To Find Them", "url": "https://screenrant.com/gta-6-unique-weapons-locations/", "note": "Read Nov 25, 2026 (Nov 23). 28 weapons. The Game Haus (Nov 23) has the same table row for row, so the two count as one source. Single-source details left out: Guardian ES18 safe code 8046, Gil's Kalinga (we use PowerPyx's Safe Word), Pete's KZ-59 Jason/Ch 4 (we use PowerPyx), Bae-Luxe's W-10 location, Jack Sheep(e) H&L .38 (spelling and edition status differ), Ride Free H&L .38 (Screen Rant east of Ambrosia vs Detonated Leonard County), Mahi Nipper price ($1,160 vs Space4games $1,044)." },
-    { "label": "Space4games: GTA 6 All Unique Weapons", "url": "https://space4games.com/en/games-en/gta-6-unique-weapons-locations-stats/", "note": "Read Nov 25, 2026 (modified Nov 24). 12 rows from own play: Marabunta Grande Hobo (Hamlet Storage, gang holding the manager), Gutterball, Scrapper, Brontasaurus Bat (spelling agrees with Detonated; Screen Rant writes Buntosaurus), Mahi Nipper at Chuck's, Crabshack codes, Kingfishers Akulus, Kolt & Associates Vatra (June warehouse). Stats table not used (6cheats says no stat advantage found). Final Chapter KVGA-12 left out: Space4games says Moses's Western Nightblade job, Detonated says Irons Building Supply." },
-    { "label": "AltChar: GTA 6 All Unique Weapons and their Locations", "url": "https://www.altchar.com/guides/grand-theft-auto-6-all-unique-weapons-and-their-locations-aFx9t7u4EV7n", "note": "Read Nov 25, 2026 (modified Nov 25). Names and types by region only; says 102 total but lists 68. Used as a name/region cross-check, not for locations." },
-    { "label": "6cheats: GTA 6 Unique and Legendary Weapons", "url": "https://www.6cheats.com/en/guides/gta-6-unique-legendary-weapons-locations", "note": "Read Nov 25, 2026 (Nov 21). Aggregates Output Lag, KeenGamer, Game Rant and Detonated (its store table matches Detonated), so not counted as independent." },
-    { "label": "President Russo secret: Push Square, GameSpot, TheGamer, VGC", "url": "https://www.pushsquare.com/guides/gta-6-president-russo-conspiracy-walkthrough", "note": "Read Dec 18, 2026. Russo's 1922 in the Sharktooth Island safe (2975) and the Brainwasher 1922 by the TV after the brainwashing program: full sources on /guides/mysteries/." },
-    { "label": "GameSpot: GTA 6 Missable Unique And Standout Weapon Locations", "url": "https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/", "note": "Read Dec 16, 2026 (published Dec 1). Trusted. 15 standout weapons by county. Added: Monty's 1922 (The Missing Link, photo room, gone once you leave; agrees with our mission page), Explorer's Knife (Selkie Hole, Emerald Springs), Low Point Nipper .38 (Little Cuba Payday Loans, Lucia only), Furry DW-9 (Crosstown encounter, SMG or cash), Cold War 556 (secret hunt from Vice City to a bunker with a Hauners Ridgway), Cursed Knife (Haunted Lighthouse, St. Lucia Lighthouse, Little Hardin Island), Martha's 1922 (Outlaw's Cabin, card then fireplace). Lyle's H&L .38 in the trunk of a Vamos in a shed south of Bonanza. Left out: Raul's 1922 (Chapter 5 free roam, spoiler-heavy, one line only), the furry cash figure ($15,000 here, $12,500 on Beebom), whether the Ridgway respawns." },
-    { "label": "GameSpot: You Can Get Bonnie And Clyde's Weapons And Car In GTA 6", "url": "https://www.gamespot.com/articles/gta-6-bonnie-clyde-martha-lyle/", "note": "Read Dec 16, 2026 (published Dec 2). Trusted. Outlaw Cabin north-west Lummox near Moreau: cellar at the back, mantle up, fireplace drops Martha's 1922. Lyle's H&L .38 in the trunk of the car south of Bonanza; the car is Martha's Vamos (Standout)." },
-    { "label": "Cross-checks for the Dec 16 additions", "url": "https://www.gtaboom.com/gta-6-russo-easter-egg-iaa-bunker-8aec", "note": "Read Dec 16, 2026. Cold War 556: GTA Boom (Dec 13) + gta6.house (Dec 13) agree: pines on the shore east of Tola Bay (Big Pine), keypad on the thickest trunk, code 085355, hatch, power box, control panel opens the garage, rifle by a crate, Hauners Ridgway to keep. Explorer's Knife: Magic Game World (Dec 2) + Gfinity (Nov 26, upd. Dec 8): scuba gear at the shack by the entrance, knife on the floor, meteorites in the cave (how far in: Magic Game World 'close to the entrance' vs GameSpot 'deep', left out). Low Point Nipper: GTA Boom (Nov 25): roof above the Little Cuba payday loans store, round vent among AC units. Furry DW-9: Beebom (Dec 1): Crosstown, Chase, ride, three stars, hideout, gun or cash (night 9 PM-4 AM and Starfish Island hideout single source, left out). Cursed Knife: TheGamer (Dec 10) + KeenGamer (Dec 7), see the mysteries page sources." },
-    { "label": "Our mission and side contact pages", "url": "/guides/mission-rewards/", "note": "Story and side job weapons come from the PowerPyx mission and strand pages already used on the site (Don Gone, Safe Word, Cooties, Photo/Shoot, VCIA Takedown, Passing the Torch, Help Kirk Find Mr. Mangrove, Veteran Hunted)." }
-  ]
+ "updated": "2026-12-19",
+ "total": 127,
+ "regions": [
+  {
+   "id": "mariana",
+   "n": "Mariana County"
+  },
+  {
+   "id": "vicedale",
+   "n": "Vice City and Vice-Dale"
+  },
+  {
+   "id": "kelly",
+   "n": "Kelly County"
+  },
+  {
+   "id": "lummox",
+   "n": "Lummox County"
+  },
+  {
+   "id": "leonard",
+   "n": "Leonard County"
+  }
+ ],
+ "groups": [
+  {
+   "id": "find",
+   "n": "Free finds",
+   "lede": "Lying around the map. No fight needed for most of them."
+  },
+  {
+   "id": "gang",
+   "n": "Gang operations",
+   "lede": "Key valuables inside illegal operations. Take them while you clear the place."
+  },
+  {
+   "id": "story",
+   "n": "Story missions",
+   "lede": "Handed out or picked up during a main mission."
+  },
+  {
+   "id": "side",
+   "n": "Side jobs and secrets",
+   "lede": "From strangers, side contacts, random events and hidden missions."
+  },
+  {
+   "id": "shop",
+   "n": "Gun stores",
+   "lede": "Bought like any other gun, but each one is only sold in one store."
+  },
+  {
+   "id": "edition",
+   "n": "Edition bonus",
+   "lede": "Only with the Ultimate Edition."
+  }
+ ],
+ "items": [
+  {
+   "id": "assassin-nipper-38",
+   "name": "Assassin Nipper .38",
+   "type": "Pistol",
+   "group": "find",
+   "region": "mariana",
+   "area": "Permit Keys",
+   "where": "In a hidden hatch inside a derelict spy boat at the southern tip of the eastern island of the **Permit Keys**, near the military base. Focus mode shows you the hatch. It comes **silenced**, and there's no fight, so it's the easiest one to grab early."
+  },
+  {
+   "id": "turnt-nipper-38",
+   "name": "Turnt Nipper .38",
+   "type": "Pistol",
+   "group": "find",
+   "region": "mariana",
+   "where": "Hanging from a tree with a crashed powered glider at the north-west tip of the **Bobcat Keys**. Shoot the glider or its ropes until the gun drops.",
+   "area": "Bobcat Keys"
+  },
+  {
+   "id": "crabshack-vf5",
+   "name": "Crabshack VF5",
+   "type": "SMG",
+   "group": "find",
+   "region": "mariana",
+   "area": "Pelican Valley",
+   "where": "At the abandoned research outpost in the Pelican Valley swamp. The safe code is **0072** and the door code **0212**; the SMG is in the locked boathouse."
+  },
+  {
+   "id": "swamp-bait-akulus",
+   "name": "Swamp Bait Akulus",
+   "type": "Revolver",
+   "group": "find",
+   "region": "mariana",
+   "area": "Pelican Valley",
+   "where": "On the floor of a wrecked hunter's cabin in the middle of the Pelican Valley swamp."
+  },
+  {
+   "id": "cruel-huntsmans-sm-69",
+   "name": "Cruel Huntsman's SM-69",
+   "type": "Sniper rifle",
+   "group": "find",
+   "region": "mariana",
+   "area": "Pelican Valley",
+   "where": "Outside the same cabin as the Swamp Bait Akulus, on the boardwalk next to some sniper ammo. Get both in one trip."
+  },
+  {
+   "id": "marabunta-grande-hobo",
+   "name": "Marabunta Grande Hobo",
+   "type": "Shotgun",
+   "group": "find",
+   "region": "vicedale",
+   "area": "Hamlet",
+   "where": "In a storage building near the Hamlet pawn shop. Follow the screams: a gang is holding the manager inside, and the sawed-off is in a weapon case in the side office. It's only there while this **random event** is running, so take it before you leave.",
+   "missable": true
+  },
+  {
+   "id": "couch-potato-mustang-357",
+   "name": "Couch Potato Mustang .357",
+   "type": "Revolver",
+   "group": "find",
+   "region": "kelly",
+   "area": "Port Gellhorn",
+   "where": "Off **Tanglewood Lane** in Port Gellhorn, in front of Dunk's trailer, where an old couch hangs in a tree. Shoot the rope holding it, then sit on it."
+  },
+  {
+   "id": "brontasaurus-bat",
+   "name": "Brontasaurus Bat",
+   "type": "Melee",
+   "group": "find",
+   "region": "kelly",
+   "area": "Frogswater",
+   "where": "In the batting cages of the abandoned **Dino Golf** in Frogswater."
+  },
+  {
+   "id": "cargo-hl-38",
+   "name": "Cargo H&L .38",
+   "type": "Revolver",
+   "group": "find",
+   "region": "vicedale",
+   "area": "Port Vice City",
+   "where": "Inside a yellow SCOOP container at the north end of the Port Vice City cargo yard. Climb the container stacks to reach it and open it with the [Cut-Off Tool](/guides/equipment/#cut-off-tool)."
+  },
+  {
+   "id": "lyles-hl-38",
+   "name": "Lyle's H&L .38",
+   "type": "Revolver",
+   "group": "find",
+   "region": "lummox",
+   "area": "Bonanza",
+   "where": "In the trunk of an abandoned car inside an old barn at the end of a road in Bonanza. The car is **Martha's Vamos**, one of the [Standout vehicles](/vehicles/standouts/)."
+  },
+  {
+   "id": "explorers-knife",
+   "name": "Explorer's Knife",
+   "type": "Melee",
+   "group": "find",
+   "region": "kelly",
+   "area": "Emerald Springs",
+   "where": "Underwater in **Selkie Hole**, the flooded cave system under Emerald Springs. Free scuba gear waits at the little shack by the cave entrance: put it on, go down to the water and follow the route through the cave. The knife lies on the cave floor, so sweep your flashlight over the bottom when its marker shows. There are meteorites down there too."
+  },
+  {
+   "id": "marthas-1922",
+   "name": "Martha's 1922",
+   "type": "Pistol",
+   "group": "find",
+   "region": "lummox",
+   "area": "Moreau",
+   "where": "Inside the **Outlaw's Cabin** in the hills north of Moreau. Get in through the cellar at the back, climb up into the cabin and check the **fireplace**: the pistol drops out. The cabin also holds a Jack of Hearts card ([Brianna Blue](/collectibles/collectible-cards/jack-of-hearts/))."
+  },
+  {
+   "id": "low-point-nipper-38",
+   "name": "Low Point Nipper .38",
+   "type": "Pistol",
+   "group": "find",
+   "region": "vicedale",
+   "area": "Little Cuba",
+   "who": "Lucia",
+   "where": "On the roof of the **Payday Loans** store in Little Cuba, lying on a big round vent among the air-con units. Climb up from the back. Play as Lucia: Jason can't find it."
+  },
+  {
+   "id": "cold-war-556",
+   "name": "Cold War 556",
+   "type": "Assault rifle",
+   "group": "find",
+   "region": "mariana",
+   "where": "In a hidden bunker in the woods by Tola Bay, the third stop in the [President Russo secret](/guides/mysteries/#russo) that starts in Vice City. In a clump of pines, the thickest trunk has a green keypad: the code is **085355**, and the hatch is a few steps away. Inside, switch the power on at the power box, then open the garage from the control panel. The rifle leans against a crate in the garage, and the **Hauners Ridgway** armoured vehicle parked there is yours to drive away."
+  },
+  {
+   "id": "russos-1922",
+   "name": "Russo's 1922",
+   "type": "Pistol",
+   "group": "find",
+   "region": "leonard",
+   "area": "Sharktooth Island",
+   "where": "In the safe in the presidential bunker on **Sharktooth Island**, the small island north of Waning Sands. The bunker door takes **010317** and the safe **2975**. [Step by step](/guides/mysteries/#russo)."
+  },
+  {
+   "id": "brainwasher-1922",
+   "name": "Brainwasher 1922",
+   "type": "Pistol",
+   "group": "find",
+   "region": "mariana",
+   "where": "Next to the TV when you wake up from the brainwashing program, in the same bunker as the Cold War 556. It's the last prize in the [President Russo secret](/guides/mysteries/#rumba), so pick it up before you climb out."
+  },
+  {
+   "id": "cursed-knife",
+   "name": "Cursed Knife",
+   "type": "Melee",
+   "group": "find",
+   "region": "leonard",
+   "area": "Little Hardin Island",
+   "where": "In a small sunken boat off **Little Hardin Island**, at the end of the haunted lighthouse mystery. It only turns up at night, in the fog. [Step by step](/guides/mysteries/#lighthouse)."
+  },
+  {
+   "id": "convict-kalinga-50",
+   "name": "Convict Kalinga .50",
+   "type": "Pistol",
+   "group": "find",
+   "region": "kelly",
+   "where": "In the escape tunnel under an old shack near the **Leonida State Prison**, west of the highway and across from the Emerald River. Break the door, follow the tunnel to the end and look by the body."
+  },
+  {
+   "id": "black-eagle-import-kalinga-50",
+   "name": "Black Eagle Import Kalinga .50",
+   "type": "Pistol",
+   "group": "find",
+   "region": "vicedale",
+   "area": "Balsero",
+   "where": "In the safe in the warehouse right next to the **Black Eagle** gun store, on its west side. The door code is **789987** and the safe code **031462**. The staff call the police if they see you."
+  },
+  {
+   "id": "black-eagle-import-m306-tmr",
+   "name": "Black Eagle Import M306 TMR",
+   "type": "Rifle",
+   "group": "find",
+   "region": "vicedale",
+   "area": "Balsero",
+   "where": "In the locked cage in the same warehouse next to **Black Eagle**. Use the forklift to move the two stacks of boxes and get in. Take it together with the Black Eagle Import Kalinga .50."
+  },
+  {
+   "id": "stoner-k17-mcd",
+   "name": "Stoner K17 MCD",
+   "type": "Pistol",
+   "group": "find",
+   "region": "kelly",
+   "area": "Ambrosia",
+   "where": "In room **115** on the south side of the **Big Day Motel**, on the table by the bed. Three people are in there. The safe by the bathroom opens with **4242** and holds cash and a collectible card."
+  },
+  {
+   "id": "deadringer-1922",
+   "name": "Deadringer 1922",
+   "type": "Pistol",
+   "group": "find",
+   "region": "lummox",
+   "area": "East Lummox County",
+   "where": "In the trailer west of **The Steel Drop** bar, next to two bodies. The Money Bag 1922 is in the same trailer."
+  },
+  {
+   "id": "money-bag-1922",
+   "name": "Money Bag 1922",
+   "type": "Pistol",
+   "group": "find",
+   "region": "lummox",
+   "area": "East Lummox County",
+   "where": "On the couch in the same trailer as the Deadringer 1922, west of **The Steel Drop**."
+  },
+  {
+   "id": "brians-1922",
+   "name": "Brian's 1922",
+   "type": "Pistol",
+   "group": "find",
+   "region": "vicedale",
+   "area": "Hamlet",
+   "where": "After the story, go back to the garage from [Unwanted Attention](/walkthrough/unwanted-attention/). It's open now, and the pistol is on the desk in the back office."
+  },
+  {
+   "id": "rauls-1922",
+   "name": "Raul's 1922",
+   "type": "Pistol",
+   "group": "find",
+   "region": "vicedale",
+   "area": "Stockyard",
+   "where": "Upstairs in the planning room at the **Stockyard**. It only turns up late in Chapter 5, so go back for it then."
+  },
+  {
+   "id": "the-patriarch-drx",
+   "name": "The Patriarch DRX",
+   "type": "Pistol",
+   "group": "find",
+   "region": "lummox",
+   "area": "Mount Kalaga National Park",
+   "where": "In the south-west corner of the **Kalaga Reservoir**, by a sunken car. Follow the trail of luggage into the water."
+  },
+  {
+   "id": "conspiracist-type-9",
+   "name": "Conspiracist Type 9",
+   "type": "SMG",
+   "group": "find",
+   "region": "vicedale",
+   "area": "Balsero",
+   "where": "In the trailer south-west of the **Griffin Shooting Range**. Open the hatch in the floor: the gun is in the bunker underneath."
+  },
+  {
+   "id": "little-friend-w-10",
+   "name": "Little Friend W-10",
+   "type": "SMG",
+   "group": "find",
+   "region": "vicedale",
+   "area": "Ocean Beach",
+   "where": "In a second-floor room at the **Sunlite Motel**, off Shore Drive. You can't mistake it: it's a crime scene."
+  },
+  {
+   "id": "double-cross-vatra",
+   "name": "Double Cross Vatra",
+   "type": "SMG",
+   "group": "find",
+   "region": "mariana",
+   "where": "On the seabed west of **Bobcat Key**. Three bodies float at the surface near a yacht; dive straight down below them."
+  },
+  {
+   "id": "midlife-crisis-vf5",
+   "name": "Midlife Crisis VF5",
+   "type": "SMG",
+   "group": "find",
+   "region": "kelly",
+   "where": "At an airstrip in Kelly County, when smugglers are there with a plane. Clear them out and search the area."
+  },
+  {
+   "id": "unpacked-comshot-12",
+   "name": "Unpacked Comshot 12",
+   "type": "Shotgun",
+   "group": "find",
+   "region": "mariana",
+   "area": "Key Lento",
+   "where": "In the house north-west of the Key Lento mini mart. Go upstairs to the south-east bedroom: it stands behind the bathroom door."
+  },
+  {
+   "id": "smuggler-gorse-425",
+   "name": "Smuggler Gorse 425",
+   "type": "Shotgun",
+   "group": "find",
+   "region": "mariana",
+   "area": "Permit Keys",
+   "where": "Next to a small wrecked boat on the north-west island of the **Permit Keys**. Pick it up on the same trip as the Assassin Nipper .38."
+  },
+  {
+   "id": "dirty-drifter",
+   "name": "Dirty Drifter",
+   "type": "Shotgun",
+   "group": "find",
+   "region": "lummox",
+   "area": "Bonanza",
+   "where": "In the trunk of a blue car that's nearly buried in a mudslide, south of the road in **Bonanza**."
+  },
+  {
+   "id": "drug-mule-kz-59",
+   "name": "Drug Mule KZ-59",
+   "type": "Assault rifle",
+   "group": "find",
+   "region": "mariana",
+   "area": "Riquezas Keys",
+   "where": "Under the north side of a sunken speedboat full of cocaine, off the **Riquezas Keys**. You need to dive for it."
+  },
+  {
+   "id": "cockroach-xtreme-556",
+   "name": "Cockroach Xtreme 556",
+   "type": "Assault rifle",
+   "group": "find",
+   "region": "vicedale",
+   "area": "Tequesta",
+   "where": "In a garage behind the **Sunrise Motel**. Push through the wall of toilet paper; the rifle is at the back."
+  },
+  {
+   "id": "mercenary-lmg-6",
+   "name": "Mercenary LMG 6",
+   "type": "Machine gun",
+   "group": "find",
+   "region": "vicedale",
+   "area": "Port Vice City",
+   "where": "In a yellow SCOOP container in **Port Vice City**. You need the [Cut-Off Tool](/guides/equipment/#cut-off-tool), and the port is well guarded, so come in from the water."
+  },
+  {
+   "id": "twins-laird-350",
+   "name": "Twin's Laird 350",
+   "type": "Sniper rifle",
+   "group": "find",
+   "region": "lummox",
+   "area": "Mount Kalaga National Park",
+   "where": "In the woods east of the **Kalaga Reservoir**, on the ground below a hunting stand with a dead hunter."
+  },
+  {
+   "id": "gun-nut-sms-01",
+   "name": "Gun Nut SMS-01",
+   "type": "Sniper rifle",
+   "group": "find",
+   "region": "mariana",
+   "area": "Key Lento",
+   "where": "In a weapon case in the gun collector's beach house in south-east **Key Lento**. He's home, and he's armed."
+  },
+  {
+   "id": "redneck-w-22",
+   "name": "Redneck W-22",
+   "type": "Rifle",
+   "group": "find",
+   "region": "lummox",
+   "area": "Moreau",
+   "where": "On the floor at the back of the yellow train car south-west of **Top Fun Drones** in Moreau, where the old cars are used for target practice."
+  },
+  {
+   "id": "copperheads-w-14",
+   "name": "Copperheads W-14",
+   "type": "Rifle",
+   "group": "find",
+   "region": "lummox",
+   "area": "Millport",
+   "where": "In a SCOOP container on the western stack in the north-east corner of the **Millport** container yard. Climb up from a vehicle and open it with the [Cut-Off Tool](/guides/equipment/#cut-off-tool)."
+  },
+  {
+   "id": "candy-suxxx-bat",
+   "name": "Candy Suxxx Bat",
+   "type": "Melee",
+   "group": "find",
+   "region": "vicedale",
+   "area": "Peacock Bay",
+   "where": "In the garage of Gil's mansion in Peacock Estates, by the rack of pool cues on the back wall. It isn't there until you've finished [Safe Word](/walkthrough/safe-word/)."
+  },
+  {
+   "id": "soldiers-combat-knife",
+   "name": "Soldier's Combat Knife",
+   "type": "Melee",
+   "group": "find",
+   "region": "mariana",
+   "area": "Bobcat Key",
+   "where": "In the hatch of the wrecked tank on the west shore of **Bobcat Key**. If you can't reach it, wait for low tide."
+  },
+  {
+   "id": "shark-knife",
+   "name": "Shark Knife",
+   "type": "Melee",
+   "group": "find",
+   "region": "lummox",
+   "where": "Stuck in the seabed next to a shark cage, in the underwater ravine north of the **Saint Attaway Islands** in the far north. Bring scuba gear."
+  },
+  {
+   "id": "donnies-knife",
+   "name": "Donnie's Knife",
+   "type": "Melee",
+   "group": "find",
+   "region": "mariana",
+   "area": "Big Pine",
+   "where": "Stuck in a table in the north-west building of the farm from [Swamped](/walkthrough/swamped/). Go back for it after the mission."
+  },
+  {
+   "id": "tallaloko-knife",
+   "name": "Tallaloko Knife",
+   "type": "Melee",
+   "group": "find",
+   "region": "lummox",
+   "area": "Lake Tallaloko",
+   "where": "Upstairs in the **Evergreen** cabin, one of the cabins on the west side of Lake Tallaloko."
+  },
+  {
+   "id": "kingfishers-w-22",
+   "name": "Kingfishers W-22",
+   "type": "Rifle",
+   "group": "gang",
+   "region": "mariana",
+   "area": "Wetman Bay",
+   "op": "Fishing Shacks",
+   "opGang": "kingfishers",
+   "where": "In a weapon case in the main shack of the **Fishing Shacks** operation in Wetman Bay."
+  },
+  {
+   "id": "kingfishers-akulus",
+   "name": "Kingfishers Akulus",
+   "type": "Revolver",
+   "group": "gang",
+   "region": "mariana",
+   "area": "Cottonmouth Lake",
+   "op": "Sunrise RV Park",
+   "opGang": "kingfishers",
+   "where": "In the RV in the middle of the **Sunrise RV Park** operation by Cottonmouth Lake."
+  },
+  {
+   "id": "kingfishers-laird-350",
+   "name": "Kingfishers Laird 350",
+   "type": "Sniper rifle",
+   "group": "gang",
+   "region": "mariana",
+   "op": "Manatee Motel",
+   "opGang": "kingfishers",
+   "where": "In the western room of the Kingfishers' run-down **Manatee Motel**, which you can raid in Chapter 1. A bolt-action hunting rifle.",
+   "area": "Grassrivers"
+  },
+  {
+   "id": "gutterball-moreland-850",
+   "name": "Gutterball Moreland 850",
+   "type": "Shotgun",
+   "group": "gang",
+   "region": "kelly",
+   "area": "Port Gellhorn",
+   "op": "Kingpin Bowling",
+   "opGang": "kolts",
+   "where": "On a pool table in the games area of **Kingpin Bowling**. It's one of the three valuables for [Let's Go Bowling](/trophies/lets-go-bowling/).",
+   "u": "/trophies/lets-go-bowling/"
+  },
+  {
+   "id": "scrapper-vf5c",
+   "name": "Scrapper VF5C",
+   "type": "SMG",
+   "group": "gang",
+   "region": "kelly",
+   "area": "Port Gellhorn",
+   "op": "La Cascara Motel",
+   "opGang": "kolts",
+   "where": "On the top floor of the **La Cascara Motel** operation in Port Gellhorn."
+  },
+  {
+   "id": "kolt-associates-vatra",
+   "name": "Kolt & Associates Vatra",
+   "type": "SMG",
+   "group": "gang",
+   "region": "kelly",
+   "area": "Port Gellhorn",
+   "op": "June Warehouse",
+   "opGang": "kolts",
+   "where": "In the garage building of the **June Warehouse** operation in Port Gellhorn, by the south wall."
+  },
+  {
+   "id": "kolt-associates-556",
+   "name": "Kolt & Associates 556",
+   "type": "Assault rifle",
+   "group": "gang",
+   "region": "kelly",
+   "op": "Stash House",
+   "opGang": "kolts",
+   "where": "In the kitchen of the Kolts' **Stash House** in Port Gellhorn. A fully automatic carbine.",
+   "area": "Port Gellhorn"
+  },
+  {
+   "id": "the-guardian-es18",
+   "name": "The Guardian ES18",
+   "type": "Pistol",
+   "group": "gang",
+   "region": "vicedale",
+   "area": "Little Cuba",
+   "op": "Saber Shipping Yard",
+   "opGang": "guardia",
+   "where": "In the north-west building of the Guardia Brothers' **Saber Shipping Yard** in Little Cuba, next to the ladder up to the roof."
+  },
+  {
+   "id": "grx-556",
+   "name": "GRX 556",
+   "type": "Assault rifle",
+   "group": "gang",
+   "region": "vicedale",
+   "area": "Balsero",
+   "op": "Leonida Carrier Warehouse",
+   "opGang": "other",
+   "where": "In the central room of the main building at the **Leonida Carrier Warehouse** operation in Balsero."
+  },
+  {
+   "id": "clunker-556",
+   "name": "Clunker 556",
+   "type": "Assault rifle",
+   "group": "gang",
+   "region": "kelly",
+   "area": "Port Gellhorn",
+   "op": "Brooks Boatworks",
+   "opGang": "kolts",
+   "where": "In the small office on the second floor at **Brooks Boatworks**, on the east side."
+  },
+  {
+   "id": "marabunta-grande-kz-59",
+   "name": "Marabunta Grande KZ-59",
+   "type": "Assault rifle",
+   "group": "gang",
+   "region": "vicedale",
+   "area": "Hamlet",
+   "op": "M7 Compound",
+   "opGang": "m7",
+   "where": "Under the roof on the north side of the **Nova Auto Junkyard**, M7's compound in Hamlet."
+  },
+  {
+   "id": "marabunta-grande-type-9",
+   "name": "Marabunta Grande Type 9",
+   "type": "SMG",
+   "group": "gang",
+   "region": "lummox",
+   "area": "East Lummox County",
+   "op": "Weed Grow",
+   "opGang": "m7",
+   "where": "In the back office of the big south building at M7's **Weed Grow** near Lake Tallaloko."
+  },
+  {
+   "id": "la-polilla-negra-kz-59",
+   "name": "La Polilla Negra KZ-59",
+   "type": "Assault rifle",
+   "group": "gang",
+   "region": "mariana",
+   "area": "Bobcat Key",
+   "op": "Palmer Fishing Warehouse",
+   "opGang": "polilla",
+   "where": "Upstairs in the central building of the **Palmer Fishing Warehouse**, where the safe is."
+  },
+  {
+   "id": "la-polilla-negra-vf-g1",
+   "name": "La Polilla Negra VF-G1",
+   "type": "Assault rifle",
+   "group": "gang",
+   "region": "mariana",
+   "area": "Watson Bay",
+   "op": "Watson Bay Safehouse",
+   "opGang": "polilla",
+   "where": "Upstairs in the **Watson Bay Safehouse**, next to the kitchen."
+  },
+  {
+   "id": "throttler-verro",
+   "name": "Throttler Verro",
+   "type": "Shotgun",
+   "group": "gang",
+   "region": "leonard",
+   "area": "Belville",
+   "op": "Farm Fix Meth Lab",
+   "opGang": "final-chapter",
+   "where": "On the upper walkway in the big warehouse at the **Farm Fix Meth Lab**."
+  },
+  {
+   "id": "ride-free-hl-38",
+   "name": "Ride Free H&L .38",
+   "type": "Revolver",
+   "group": "gang",
+   "region": "leonard",
+   "area": "Belville",
+   "op": "Biker Hideout",
+   "opGang": "final-chapter",
+   "where": "In the north room of the bar at the Final Chapter's **Biker Hideout**."
+  },
+  {
+   "id": "final-chapter-shortstraw",
+   "name": "Final Chapter Shortstraw",
+   "type": "Shotgun",
+   "group": "gang",
+   "region": "kelly",
+   "area": "Ambrosia",
+   "op": "Hog Stars Garage",
+   "opGang": "final-chapter",
+   "where": "In the middle of the **Hog Stars Garage**, across from the bar."
+  },
+  {
+   "id": "final-chapter-kvga-12",
+   "name": "Final Chapter KVGA-12",
+   "type": "Shotgun",
+   "group": "gang",
+   "region": "kelly",
+   "area": "Ambrosia",
+   "op": "Irons Building Supply",
+   "opGang": "final-chapter",
+   "where": "On the ground floor of **Irons Building Supply**, by the north wall."
+  },
+  {
+   "id": "san4san-k17",
+   "name": "San4San K17",
+   "type": "Pistol",
+   "group": "gang",
+   "region": "vicedale",
+   "area": "Stockyard",
+   "op": "Sound4Sond Studio",
+   "opGang": "san4san",
+   "where": "In the small storage room in the south-west of the **Sound4Sound Studio**."
+  },
+  {
+   "id": "chromium-w-10",
+   "name": "Chromium W-10",
+   "type": "SMG",
+   "group": "gang",
+   "region": "vicedale",
+   "area": "La Perle",
+   "op": "La Perle Trap House",
+   "opGang": "san4san",
+   "where": "In the south-east bedroom of the **La Perle Trap House**."
+  },
+  {
+   "id": "san4san-kz-59",
+   "name": "San4San KZ-59",
+   "type": "Assault rifle",
+   "group": "gang",
+   "region": "vicedale",
+   "area": "La Perle",
+   "op": "JanJak's Garage",
+   "opGang": "san4san",
+   "where": "In the north-east corner of **JanJak's Garage**."
+  },
+  {
+   "id": "san4san-gorse-425",
+   "name": "San4San Gorse 425",
+   "type": "Shotgun",
+   "group": "gang",
+   "region": "vicedale",
+   "area": "Rockridge",
+   "op": "Parlor Apartments",
+   "opGang": "san4san",
+   "where": "In the kitchen of the middle apartment at **Parlor Apartments**."
+  },
+  {
+   "id": "ptt-youngins-k17",
+   "name": "PTT Youngin$ K17",
+   "type": "Pistol",
+   "group": "gang",
+   "region": "vicedale",
+   "area": "Southside",
+   "op": "Kamar Devon Community Center",
+   "opGang": "ptt",
+   "where": "In the kitchen on the south side of the **Kamar Devon Community Center**."
+  },
+  {
+   "id": "guardia-brothers-fra",
+   "name": "Guardia Brothers FRA",
+   "type": "Assault rifle",
+   "group": "gang",
+   "region": "vicedale",
+   "area": "Little Cuba",
+   "op": "Casa Guardia",
+   "opGang": "guardia",
+   "where": "In the armory on the ground floor of **Casa Guardia**, in the south-west."
+  },
+  {
+   "id": "guardia-brothers-vf5",
+   "name": "Guardia Brothers VF5",
+   "type": "SMG",
+   "group": "gang",
+   "region": "vicedale",
+   "area": "Balsero",
+   "op": "Saber Shipping Facility",
+   "opGang": "guardia",
+   "where": "Upstairs at the **Saber Shipping Facility**, near the office with the safe."
+  },
+  {
+   "id": "hostile-super400",
+   "name": "Hostile Super400",
+   "type": "Shotgun",
+   "group": "gang",
+   "region": "mariana",
+   "area": "Grassrivers",
+   "op": "Mill Station Radar Base",
+   "opGang": "other",
+   "where": "In the larger southern room of the **Mill Station Radar Base**, the one you drop into from the roof hatch. While you're here, look for the [Experimental Drug](/guides/stat-boosts/#mill-station): it raises your maximum health for good."
+  },
+  {
+   "id": "chronic-vatra",
+   "name": "Chronic Vatra",
+   "type": "SMG",
+   "group": "gang",
+   "region": "mariana",
+   "area": "North Mariana County",
+   "op": "Industrial Weed Grow",
+   "opGang": "other",
+   "where": "In the fenced-off part of the ground floor at the **Industrial Weed Grow**, on the south side."
+  },
+  {
+   "id": "quarter-mile-es9",
+   "name": "Quarter Mile ES9",
+   "type": "Pistol",
+   "group": "gang",
+   "region": "vicedale",
+   "area": "Waxman Island",
+   "op": "Chatfield Storage & Logistics",
+   "opGang": "other",
+   "where": "Just inside the door of the office building at **Chatfield Storage & Logistics**."
+  },
+  {
+   "id": "zodiac-nipper-38",
+   "name": "Zodiac Nipper .38",
+   "type": "Pistol",
+   "group": "gang",
+   "region": "vicedale",
+   "area": "Ocean Beach",
+   "op": "Ocean Beach Lab",
+   "opGang": "other",
+   "where": "On a table in the back room on the east side of the **Ocean Beach Lab**."
+  },
+  {
+   "id": "kingpin-heathen",
+   "name": "Kingpin Heathen",
+   "type": "Assault rifle",
+   "group": "gang",
+   "region": "vicedale",
+   "area": "Vespucci Island",
+   "op": "Vespucci Mansion",
+   "opGang": "other",
+   "where": "On the second floor of the **Vespucci Mansion**, in the room with the safe."
+  },
+  {
+   "id": "donnies-hl-38",
+   "name": "Donnie's H&L .38",
+   "type": "Revolver",
+   "group": "story",
+   "region": "mariana",
+   "mission": "Don Gone",
+   "u": "/walkthrough/don-gone/",
+   "missable": true,
+   "where": "In the trunk of Donnie's car in **Don Gone** (Chapter 1). Open the trunk before anything happens to the car; once it's gone, so is the gun."
+  },
+  {
+   "id": "gils-kalinga-50",
+   "name": "Gil's Kalinga .50",
+   "type": "Pistol",
+   "group": "story",
+   "region": "vicedale",
+   "mission": "Safe Word",
+   "u": "/walkthrough/safe-word/",
+   "missable": true,
+   "where": "Inside the practice safe you steal and crack in **Safe Word**, together with $1,500. Finish all three stages before you quit out, or it's gone."
+  },
+  {
+   "id": "bae-luxes-bat",
+   "name": "Bae-Luxe's Bat",
+   "type": "Melee",
+   "group": "story",
+   "region": "vicedale",
+   "mission": "Cooties",
+   "u": "/walkthrough/cooties/",
+   "where": "Your reward for finishing **Cooties**, the music video job in Crosstown."
+  },
+  {
+   "id": "roxys-w-10",
+   "name": "Roxy's W-10",
+   "type": "SMG",
+   "group": "story",
+   "region": "vicedale",
+   "mission": "Photo/Shoot",
+   "u": "/walkthrough/photo-shoot/",
+   "where": "One of two SMGs you get for finishing **Photo/Shoot**."
+  },
+  {
+   "id": "bae-luxes-w-10",
+   "name": "Bae-Luxe's W-10",
+   "type": "SMG",
+   "group": "story",
+   "region": "vicedale",
+   "mission": "Photo/Shoot",
+   "u": "/walkthrough/photo-shoot/",
+   "where": "The other SMG from **Photo/Shoot**."
+  },
+  {
+   "id": "franciscos-lmg-6",
+   "name": "Francisco's LMG-6",
+   "type": "Machine gun",
+   "group": "story",
+   "region": "vicedale",
+   "mission": "VCIA Takedown",
+   "u": "/walkthrough/vcia-takedown/",
+   "missable": true,
+   "who": "Jason",
+   "where": "Lying on the ground during the last fight of **VCIA Takedown**. Pick it up as Jason before you leave, or it's gone."
+  },
+  {
+   "id": "montys-1922",
+   "name": "Monty's 1922",
+   "type": "Pistol",
+   "group": "story",
+   "region": "mariana",
+   "mission": "The Missing Link",
+   "u": "/walkthrough/the-missing-link/",
+   "missable": true,
+   "who": "Lucia",
+   "where": "A gold pistol on the floor of the photo room in **The Missing Link** (Chapter 3). Go back for it before you leave the warehouse with Andrea: once you're out, the room is shut for good. Depending on how you deal with Monty afterwards, there can be one more chance at the side of the pool."
+  },
+  {
+   "id": "dwnplys-k17",
+   "name": "DWNPLY's K17",
+   "type": "Pistol",
+   "group": "story",
+   "region": "vicedale",
+   "area": "Washington Beach",
+   "mission": "Headliners",
+   "u": "/walkthrough/headliners/",
+   "missable": true,
+   "where": "In the back room of Club VYB where you deal with DWNPLY in **Headliners** (Chapter 4). At the end of the night, choose to **stay** at the club and go back for it. Head off instead and it's gone."
+  },
+  {
+   "id": "rauls-cqb-556",
+   "name": "Raul's CQB 556",
+   "type": "Assault rifle",
+   "group": "story",
+   "region": "vicedale",
+   "mission": "Sunset",
+   "u": "/walkthrough/sunset/",
+   "where": "You're given it during **Sunset** (Chapter 4). Nothing to look for."
+  },
+  {
+   "id": "rauls-heist-556",
+   "name": "Raul's Heist 556",
+   "type": "Assault rifle",
+   "group": "story",
+   "region": "vicedale",
+   "mission": "Sunset",
+   "u": "/walkthrough/sunset/",
+   "where": "The second rifle from **Sunset**. It comes by itself too."
+  },
+  {
+   "id": "petes-kz-59",
+   "name": "Pete's KZ-59",
+   "type": "Assault rifle",
+   "group": "side",
+   "region": "leonard",
+   "area": "Sundown Private Airfield",
+   "who": "Jason",
+   "u": "/guides/side-contacts/#pete",
+   "where": "On the table behind the red door in the hangar at the Sundown Private Airfield, during Pilot Pete's first job, **Passing the Torch** (Chapter 4). Take it before you fly off: you don't get another chance.",
+   "missable": true
+  },
+  {
+   "id": "mister-mangrove-laird-350",
+   "name": "Mister Mangrove Laird 350",
+   "type": "Rifle",
+   "group": "side",
+   "region": "mariana",
+   "area": "Cottonmouth Lake",
+   "u": "/guides/side-contacts/#kirk",
+   "where": "A tranquilizer rifle Kirk hands you when you board his helicopter in his last job, **Help Kirk Find Mr. Mangrove** (from late Chapter 1, at night)."
+  },
+  {
+   "id": "killtelligence-sm-69",
+   "name": "Killtelligence SM-69",
+   "type": "Sniper rifle",
+   "group": "side",
+   "region": "lummox",
+   "who": "Jason",
+   "u": "/guides/side-contacts/#bret",
+   "where": "Bret's reward for **Veteran Hunted**, Jason's first hunt in Lummox County (Chapter 2, after Coffee Break), together with $500."
+  },
+  {
+   "id": "tyrones-w-10",
+   "name": "Tyrone's W-10",
+   "type": "SMG",
+   "group": "side",
+   "region": "vicedale",
+   "u": "/guides/side-contacts/#tyrone",
+   "where": "Tyrone's gold SMG. Finish his last job, **Spin On This** (after 15 Kitty Litter labs), and he gives it to you at his place in Vice City.",
+   "src": "GamesRadar (Nov 30) + PC Gamer (Nov 24) Kitty Litter lab guides, GTABase weapon page for the name; read Dec 3, 2026."
+  },
+  {
+   "id": "cpd-moreland-850",
+   "name": "CPD Moreland 850",
+   "type": "Shotgun",
+   "group": "side",
+   "region": "mariana",
+   "area": "Capri",
+   "where": "From the secret Capri mission **By Invitation Only** (no marker, either character). In the middle of Capri, get a 1- or 2-star wanted level from the local police, or let an officer who comes up to you start the trouble, and **surrender** instead of running. You wake up in a cage: break out, then look for the police car with its trunk open. Your gear and the shotgun are inside. The mission doesn't hand it to you at the end, so **take it before you leave**, or it's gone.",
+   "src": "GTABase + GTA Boom + gta6.house + gta6zoom + VGC (via The LA Globe), read Nov 30, 2026. Prompted by a visitor comment (Blue, Nov 30).",
+   "missable": true
+  },
+  {
+   "id": "furry-dw-9",
+   "name": "Furry DW-9",
+   "type": "SMG",
+   "group": "side",
+   "region": "vicedale",
+   "area": "Crosstown",
+   "where": "From **No Paws Clause**, a hidden mission that starts with a street encounter in **Crosstown** after 9 PM: the police have a man in a fox costume surrounded. Give him a ride, get his friends home and pick the gun over the cash. [Step by step](/guides/secret-missions/#no-paws-clause).",
+   "missable": true
+  },
+  {
+   "id": "ejs-k17",
+   "name": "EJ's K17",
+   "type": "Pistol",
+   "group": "side",
+   "region": "kelly",
+   "area": "Manifest Canyon",
+   "u": "/guides/side-contacts/#billy",
+   "where": "Finish Billy's **Twist Wrist, Smash, Grab**, then look for the crashed bike on the north-east edge of Manifest Canyon, south of the tracks. EJ and his pistol are further down the slope."
+  },
+  {
+   "id": "dumpster-k17-mcd",
+   "name": "Dumpster K17 MCD",
+   "type": "Pistol",
+   "group": "side",
+   "region": null,
+   "where": "From the lawyer who lives in a dumpster, a random encounter you can run into more than once. After a few meetings he asks for drugs or jewelry: have some in a stash bag, hand it over and he gives you the gun."
+  },
+  {
+   "id": "hunters-laird-350",
+   "name": "Hunter's Laird 350",
+   "type": "Sniper rifle",
+   "group": "side",
+   "region": "mariana",
+   "area": "Grassrivers",
+   "where": "From a random event on the roads south of **Richardson Hunting Supplies**: two hunters have had an accident. Drive them to the hospital and the rifle is your thanks."
+  },
+  {
+   "id": "hellspawn-comshot-12",
+   "name": "Hellspawn Comshot 12",
+   "type": "Shotgun",
+   "group": "side",
+   "region": "kelly",
+   "area": "North Kelly County",
+   "where": "By the wooden throne at the campsite once you've beaten **Circles of Hell**. It isn't handed to you, so pick it up before you go. [Step by step](/guides/secret-missions/#circles-of-hell)."
+  },
+  {
+   "id": "island-poacher-ff-50",
+   "name": "Island Poacher FF-50",
+   "type": "Sniper rifle",
+   "group": "side",
+   "region": "lummox",
+   "area": "Hyde Island",
+   "missable": true,
+   "where": "On the hunter's body at the end of the **Hyde Island** hunt. Take it before you go to the boathouse. [Step by step](/guides/secret-missions/#hyde-island)."
+  },
+  {
+   "id": "iaa-sms-01",
+   "name": "IAA SMS-01",
+   "type": "Sniper rifle",
+   "group": "side",
+   "region": "vicedale",
+   "area": "Washington Beach",
+   "where": "On the roof of **Aichi Condominiums**. The snipers are only there once you've seen the shooting on the parking deck next door. [Step by step](/guides/secret-missions/#three-snipers)."
+  },
+  {
+   "id": "internal-affairs-ff-sr",
+   "name": "Internal Affairs FF-SR",
+   "type": "Sniper rifle",
+   "group": "side",
+   "region": "vicedale",
+   "area": "Washington Beach",
+   "where": "On the roof of **Crimson Palms**, the tall red-lit tower. It comes with a suppressor. Part of the same [three snipers secret](/guides/secret-missions/#three-snipers)."
+  },
+  {
+   "id": "fib-sm-69",
+   "name": "FIB SM-69",
+   "type": "Sniper rifle",
+   "group": "side",
+   "region": "vicedale",
+   "area": "Washington Beach",
+   "where": "On the roof of the tower south of Crimson Palms, at the end of the same [three snipers secret](/guides/secret-missions/#three-snipers)."
+  },
+  {
+   "id": "mahi-nipper-38",
+   "name": "Mahi Nipper .38",
+   "type": "Pistol",
+   "group": "shop",
+   "region": "mariana",
+   "area": "Key Lento",
+   "store": "Chuck's Tackle & Shot",
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Chuck's Tackle & Shot** in Key Lento.",
+   "price": 1160
+  },
+  {
+   "id": "iron-oak-wcr-1",
+   "name": "Iron & Oak WCR-1",
+   "type": "Revolver",
+   "group": "shop",
+   "region": "vicedale",
+   "store": "Iron & Oak",
+   "price": 1260,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Iron & Oak** in Stockyard.",
+   "area": "Stockyard"
+  },
+  {
+   "id": "backdoor-hobo",
+   "name": "Backdoor Hobo",
+   "type": "Shotgun",
+   "group": "shop",
+   "region": "vicedale",
+   "area": "La Perle",
+   "store": "Zenon's Pawn Shop",
+   "price": 2780,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Zenon's Pawn Shop** in La Perle."
+  },
+  {
+   "id": "honky-tonk-mustang-357",
+   "name": "Honky Tonk Mustang .357",
+   "type": "Revolver",
+   "group": "shop",
+   "region": "vicedale",
+   "area": "Southside",
+   "store": "Phil's Ammu-Nation",
+   "price": 3780,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Phil's Ammu-Nation** in Southside."
+  },
+  {
+   "id": "sand-storm-es9",
+   "name": "Sand Storm ES9",
+   "type": "Pistol",
+   "group": "shop",
+   "region": "vicedale",
+   "area": "Hamlet",
+   "store": "Big Shots",
+   "price": 1470,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Big Shots** in Hamlet."
+  },
+  {
+   "id": "the-silver-1922",
+   "name": "The Silver 1922",
+   "type": "Pistol",
+   "group": "shop",
+   "region": "vicedale",
+   "area": "Hamlet",
+   "store": "Big Shots",
+   "price": 2210,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Big Shots** in Hamlet."
+  },
+  {
+   "id": "nite-raptor-k17",
+   "name": "NITE Raptor K17",
+   "type": "Pistol",
+   "group": "shop",
+   "region": "vicedale",
+   "area": "Balsero",
+   "store": "Black Eagle",
+   "price": 2050,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Black Eagle** in Balsero."
+  },
+  {
+   "id": "nitepower-az1200",
+   "name": "Nitepower AZ1200",
+   "type": "Shotgun",
+   "group": "shop",
+   "region": "vicedale",
+   "area": "Balsero",
+   "store": "Black Eagle",
+   "price": 4830,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Black Eagle** in Balsero."
+  },
+  {
+   "id": "rogue-alpha-drx",
+   "name": "Rogue Alpha DRX",
+   "type": "Pistol",
+   "group": "shop",
+   "region": "vicedale",
+   "area": "Downtown",
+   "store": "Quickscope",
+   "price": 4410,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Quickscope** in Downtown."
+  },
+  {
+   "id": "jack-sheepe-hl-38",
+   "name": "Jack Sheepe H&L .38",
+   "type": "Revolver",
+   "group": "shop",
+   "region": "kelly",
+   "area": "Ambrosia",
+   "store": "Biff's Gun Supply",
+   "price": 2260,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Biff's Gun Supply** in Ambrosia."
+  },
+  {
+   "id": "dazzler-dw-9",
+   "name": "Dazzler DW-9",
+   "type": "SMG",
+   "group": "shop",
+   "region": "vicedale",
+   "area": "Stockyard",
+   "store": "Iron & Oak",
+   "price": 3680,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Iron & Oak** in Stockyard."
+  },
+  {
+   "id": "spangled-vatra",
+   "name": "Spangled Vatra",
+   "type": "SMG",
+   "group": "shop",
+   "region": "vicedale",
+   "area": "Balsero",
+   "store": "Jackson Firearms",
+   "price": 2520,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Jackson Firearms** in Balsero."
+  },
+  {
+   "id": "neon-sunset-type-9",
+   "name": "Neon Sunset Type 9",
+   "type": "SMG",
+   "group": "shop",
+   "region": "vicedale",
+   "area": "Salton",
+   "store": "Vice City Firearms",
+   "price": 2310,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Vice City Firearms** in Salton."
+  },
+  {
+   "id": "moneymaker-w-10",
+   "name": "Moneymaker W-10",
+   "type": "SMG",
+   "group": "shop",
+   "region": "vicedale",
+   "area": "Tequesta",
+   "store": "Tequesta Guns & Ammo",
+   "price": 1730,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Tequesta Guns & Ammo** in Tequesta."
+  },
+  {
+   "id": "pocketblast-dsg",
+   "name": "Pocketblast DSG",
+   "type": "SMG",
+   "group": "shop",
+   "region": "vicedale",
+   "area": "Balsero",
+   "store": "Griffin Shooting Range",
+   "price": 2840,
+   "u": "/guides/races-and-ranges/#ranges",
+   "where": "Sold at **Griffin Shooting Range** in Balsero. It goes on sale once you have **every gold medal** there. [The medals](/guides/races-and-ranges/#ranges)."
+  },
+  {
+   "id": "woodhatch-longshot",
+   "name": "Woodhatch Longshot",
+   "type": "Shotgun",
+   "group": "shop",
+   "region": "mariana",
+   "area": "Capri",
+   "store": "Woodhatch",
+   "price": 2990,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Woodhatch** in Capri."
+  },
+  {
+   "id": "watcher-pro-moreland-850",
+   "name": "Watcher Pro Moreland 850",
+   "type": "Shotgun",
+   "group": "shop",
+   "region": "leonard",
+   "area": "Belville",
+   "store": "Tactical Outlet Guns",
+   "price": 1470,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Tactical Outlet Guns** in Belville."
+  },
+  {
+   "id": "basher-gorse-425",
+   "name": "Basher Gorse 425",
+   "type": "Shotgun",
+   "group": "shop",
+   "region": "kelly",
+   "area": "Port Gellhorn",
+   "store": "Pawn & Gun",
+   "price": 1790,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Pawn & Gun** in Port Gellhorn."
+  },
+  {
+   "id": "darknite-drifter",
+   "name": "Darknite Drifter",
+   "type": "Shotgun",
+   "group": "shop",
+   "region": "kelly",
+   "area": "Port Gellhorn",
+   "store": "Gellhorn Outfitters",
+   "price": 2420,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Gellhorn Outfitters** in Port Gellhorn."
+  },
+  {
+   "id": "bruiser-super400",
+   "name": "Bruiser Super400",
+   "type": "Shotgun",
+   "group": "shop",
+   "region": "vicedale",
+   "area": "Rockridge",
+   "store": "Vice City Gun & Pawn",
+   "price": 5930,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Vice City Gun & Pawn** in Rockridge."
+  },
+  {
+   "id": "little-cuba-hind",
+   "name": "Little Cuba Hind",
+   "type": "Assault rifle",
+   "group": "shop",
+   "region": "vicedale",
+   "area": "Little Cuba",
+   "store": "Martez Empenos",
+   "price": 3570,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Martez Empenos** in Little Cuba."
+  },
+  {
+   "id": "vice-city-heathen",
+   "name": "Vice City Heathen",
+   "type": "Assault rifle",
+   "group": "shop",
+   "region": "vicedale",
+   "area": "Ocean Beach",
+   "store": "Prestige Firearms",
+   "price": 5150,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Prestige Firearms** in Ocean Beach."
+  },
+  {
+   "id": "star-spangled-556",
+   "name": "Star Spangled 556",
+   "type": "Assault rifle",
+   "group": "shop",
+   "region": "vicedale",
+   "area": "Southside",
+   "store": "Phil's Ammu-Nation",
+   "price": 3050,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Phil's Ammu-Nation** in Southside."
+  },
+  {
+   "id": "nightmare-kz-59",
+   "name": "Nightmare KZ-59",
+   "type": "Assault rifle",
+   "group": "shop",
+   "region": "kelly",
+   "area": "Port Gellhorn",
+   "store": "Rodgers Ranch",
+   "price": 2630,
+   "u": "/guides/races-and-ranges/#ranges",
+   "where": "Sold at **Rodgers Ranch & Shooting Range** on the edge of Port Gellhorn, once you have **every gold medal** on its ranges. [The medals](/guides/races-and-ranges/#ranges)."
+  },
+  {
+   "id": "fincredible-laird-350",
+   "name": "Fincredible Laird 350",
+   "type": "Sniper rifle",
+   "group": "shop",
+   "region": "mariana",
+   "area": "Watson Bay",
+   "store": "Guns Aplenty!",
+   "price": 2000,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Guns Aplenty!** in Watson Bay."
+  },
+  {
+   "id": "firebreak-sm-69",
+   "name": "Firebreak SM-69",
+   "type": "Sniper rifle",
+   "group": "shop",
+   "region": "lummox",
+   "area": "Mount Kalaga National Park",
+   "store": "Rusty Willis Jr. Hunting Supplies",
+   "price": 3890,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Rusty Willis Jr. Hunting Supplies** in Mount Kalaga National Park."
+  },
+  {
+   "id": "mossy-mediator",
+   "name": "Mossy Mediator",
+   "type": "Rifle",
+   "group": "shop",
+   "region": "mariana",
+   "store": "Barrage Gun Supply",
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Barrage Gun Supply** in Mariana County."
+  },
+  {
+   "id": "shack-attack-w-14",
+   "name": "Shack Attack W-14",
+   "type": "Assault rifle",
+   "group": "shop",
+   "region": "mariana",
+   "area": "Grassrivers",
+   "store": "Richardson Hunting Supplies",
+   "price": 2940,
+   "u": "/guides/shops/#ammu-nation",
+   "where": "Sold at **Richardson Hunting Supplies** in Grassrivers."
+  },
+  {
+   "id": "duval-signature-es9",
+   "name": "Duval Signature ES9",
+   "type": "Pistol",
+   "group": "edition",
+   "region": null,
+   "u": "/guides/launch-guide/#editions",
+   "where": "Comes with the **Ultimate Edition**, from the start of the game. Edition weapons wait in the weapon locker at any Ammu-Nation."
+  },
+  {
+   "id": "caminos-signature-k17",
+   "name": "Caminos Signature K17",
+   "type": "Pistol",
+   "group": "edition",
+   "region": null,
+   "u": "/guides/launch-guide/#editions",
+   "where": "Comes with the **Ultimate Edition**. Lucia's pistol, so you can use it from Chapter 2."
+  },
+  {
+   "id": "eris-fresh-dsg",
+   "name": "Eris Fresh DSG",
+   "type": "SMG",
+   "group": "edition",
+   "region": "vicedale",
+   "area": "Southside",
+   "u": "/guides/launch-guide/#editions",
+   "where": "Only with the **Ultimate Edition**. In the smaller office on the east side of PTT Youngin$'s **Illegal Goods Store**, the extra gang operation that edition adds."
+  }
+ ],
+ "src": [
+  {
+   "label": "PowerPyx: GTA 6 All Weapon Variants Locations",
+   "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+   "note": "Read Dec 19, 2026 (published Dec 15). Trusted. Numbers 130 = 127 in Progress > Weapons > Variants + 3 Ultimate Edition (Duval Signature ES9, Caminos Signature K17, Eris Fresh DSG). Not needed for 100%. County > area, spot, price and Missable flag per weapon; no location text for Crabshack VF5, Midlife Crisis VF5, Double Cross Vatra, Little Friend W-10, Hellspawn Comshot 12, Nightmare KZ-59, Gun Nut SMS-01, Shark Knife and Tallaloko Knife. Its prices are the full ones: the older 2,502 for Backdoor Hobo was a 10% discount price. Differences: it files Palmer Fishing Warehouse under Watson Bay (four lists: Bobcat Key) and Sound4Sound under La Perle (four lists: Stockyard). It writes Sprangled Vatra / Star Sprangled 556; GTABase, Dexerto and tracker.gg write Spangled. Mossy Mediator $1,890 vs tracker.gg $1,980: no price shown. Low Point Nipper 'during the prologue' not used. Gil's Kalinga: says the practice can be redone until the end of Chapter 3; our mission page keeps the safer advice."
+  },
+  {
+   "label": "tracker.gg: GTA 6 Unique Weapons (128)",
+   "url": "https://tracker.gg/gta6/unique-weapon-variants",
+   "note": "Read Dec 19, 2026. Full list with class and short location; agrees with PowerPyx on names, stores and places. Classes come from here. With MetaForge (updated Dec 3), Beebom (Nov 24) and TechWiser (Nov 30) it covers PowerPyx's nine blanks: Midlife Crisis (Kelly County airstrip), Double Cross Vatra (seabed west of Bobcat Key, three bodies; GameRiv too), Little Friend (Sunlite Motel, 2nd floor), Hellspawn (Circles of Hell), Nightmare (Rodgers Ranch, $2,630 after all golds), Gun Nut (south-east Key Lento; Beebom also lists a second house in Ambrosia, left out), Shark Knife, Tallaloko Knife (west side of the lake; Beebom says east)."
+  },
+  {
+   "label": "PC Gamer: Best unique weapons to grab early in GTA 6",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
+   "note": "Read Nov 25, 2026 (published Nov 24). Trusted. 127 weapon variants in Menu > Progress > Weapons > Variants. Assassin Nipper .38 (spy craft cache, south tip of eastern Permit Keys island near military base, Focus Mode, suppressor, no combat), Kingfishers Laird 350 (Chapter 1 Kingfisher hideout, no silencer). Only the first ~40k characters came through verbatim; Scrapper VF5C at La Cascara Motel top floor verbatim; Kolt & Associates 556 (Kolt stash house, near the pill safe, full auto, no suppressor) and the gold map icon came from the fetch summary and are only used where Detonated agrees."
+  },
+  {
+   "label": "Detonated: All GTA 6 Unique Weapon Variant Locations",
+   "url": "https://detonated.com/gta-6-weapon-variant-locations",
+   "note": "Read Nov 25, 2026 (updated Nov 20). 127 variants + 2 Ultimate Edition extras, 123 listed by class with how to get. Illegal operation names match PowerPyx's gang operations list. Used only where a second independent source agrees (or for counts PC Gamer confirms). /all-127-weapon-variant-locations/ refused the fetch."
+  },
+  {
+   "label": "Output Lag: GTA 6 Unique Weapons, Every Gold Gun Location",
+   "url": "https://outputlag.com/guides/gta-6-unique-weapons-locations/",
+   "note": "Read Nov 25, 2026 (updated Nov 22). 9 free finds with codes (Crabshack 0072/0212), Donnie's missable, gold name and icon, can't be modified, recover from any Ammu-Nation weapon locker or the vehicle trunk loadout. Disagrees with Detonated on Conspiracist Type 9 and Turnt Nipper details (Turnt kept at coast + crashed ultralight in a tree, which both say)."
+  },
+  {
+   "label": "Screen Rant: GTA 6 All Unique Weapons & Where To Find Them",
+   "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+   "note": "Read Nov 25, 2026 (Nov 23). 28 weapons. The Game Haus (Nov 23) has the same table row for row, so the two count as one source. Single-source details left out: Guardian ES18 safe code 8046, Gil's Kalinga (we use PowerPyx's Safe Word), Pete's KZ-59 Jason/Ch 4 (we use PowerPyx), Bae-Luxe's W-10 location, Jack Sheep(e) H&L .38 (spelling and edition status differ), Ride Free H&L .38 (Screen Rant east of Ambrosia vs Detonated Leonard County), Mahi Nipper price ($1,160 vs Space4games $1,044)."
+  },
+  {
+   "label": "Space4games: GTA 6 All Unique Weapons",
+   "url": "https://space4games.com/en/games-en/gta-6-unique-weapons-locations-stats/",
+   "note": "Read Nov 25, 2026 (modified Nov 24). 12 rows from own play: Marabunta Grande Hobo (Hamlet Storage, gang holding the manager), Gutterball, Scrapper, Brontasaurus Bat (spelling agrees with Detonated; Screen Rant writes Buntosaurus), Mahi Nipper at Chuck's, Crabshack codes, Kingfishers Akulus, Kolt & Associates Vatra (June warehouse). Stats table not used (6cheats says no stat advantage found). Final Chapter KVGA-12 left out: Space4games says Moses's Western Nightblade job, Detonated says Irons Building Supply."
+  },
+  {
+   "label": "AltChar: GTA 6 All Unique Weapons and their Locations",
+   "url": "https://www.altchar.com/guides/grand-theft-auto-6-all-unique-weapons-and-their-locations-aFx9t7u4EV7n",
+   "note": "Read Nov 25, 2026 (modified Nov 25). Names and types by region only; says 102 total but lists 68. Used as a name/region cross-check, not for locations."
+  },
+  {
+   "label": "6cheats: GTA 6 Unique and Legendary Weapons",
+   "url": "https://www.6cheats.com/en/guides/gta-6-unique-legendary-weapons-locations",
+   "note": "Read Nov 25, 2026 (Nov 21). Aggregates Output Lag, KeenGamer, Game Rant and Detonated (its store table matches Detonated), so not counted as independent."
+  },
+  {
+   "label": "President Russo secret: Push Square, GameSpot, TheGamer, VGC",
+   "url": "https://www.pushsquare.com/guides/gta-6-president-russo-conspiracy-walkthrough",
+   "note": "Read Dec 18, 2026. Russo's 1922 in the Sharktooth Island safe (2975) and the Brainwasher 1922 by the TV after the brainwashing program: full sources on /guides/mysteries/."
+  },
+  {
+   "label": "GameSpot: GTA 6 Missable Unique And Standout Weapon Locations",
+   "url": "https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/",
+   "note": "Read Dec 16, 2026 (published Dec 1). Trusted. 15 standout weapons by county. Added: Monty's 1922 (The Missing Link, photo room, gone once you leave; agrees with our mission page), Explorer's Knife (Selkie Hole, Emerald Springs), Low Point Nipper .38 (Little Cuba Payday Loans, Lucia only), Furry DW-9 (Crosstown encounter, SMG or cash), Cold War 556 (secret hunt from Vice City to a bunker with a Hauners Ridgway), Cursed Knife (Haunted Lighthouse, St. Lucia Lighthouse, Little Hardin Island), Martha's 1922 (Outlaw's Cabin, card then fireplace). Lyle's H&L .38 in the trunk of a Vamos in a shed south of Bonanza. Left out: Raul's 1922 (Chapter 5 free roam, spoiler-heavy, one line only), the furry cash figure ($15,000 here, $12,500 on Beebom), whether the Ridgway respawns."
+  },
+  {
+   "label": "GameSpot: You Can Get Bonnie And Clyde's Weapons And Car In GTA 6",
+   "url": "https://www.gamespot.com/articles/gta-6-bonnie-clyde-martha-lyle/",
+   "note": "Read Dec 16, 2026 (published Dec 2). Trusted. Outlaw Cabin north-west Lummox near Moreau: cellar at the back, mantle up, fireplace drops Martha's 1922. Lyle's H&L .38 in the trunk of the car south of Bonanza; the car is Martha's Vamos (Standout)."
+  },
+  {
+   "label": "Cross-checks for the Dec 16 additions",
+   "url": "https://www.gtaboom.com/gta-6-russo-easter-egg-iaa-bunker-8aec",
+   "note": "Read Dec 16, 2026. Cold War 556: GTA Boom (Dec 13) + gta6.house (Dec 13) agree: pines on the shore east of Tola Bay (Big Pine), keypad on the thickest trunk, code 085355, hatch, power box, control panel opens the garage, rifle by a crate, Hauners Ridgway to keep. Explorer's Knife: Magic Game World (Dec 2) + Gfinity (Nov 26, upd. Dec 8): scuba gear at the shack by the entrance, knife on the floor, meteorites in the cave (how far in: Magic Game World 'close to the entrance' vs GameSpot 'deep', left out). Low Point Nipper: GTA Boom (Nov 25): roof above the Little Cuba payday loans store, round vent among AC units. Furry DW-9: Beebom (Dec 1): Crosstown, Chase, ride, three stars, hideout, gun or cash (night 9 PM-4 AM and Starfish Island hideout single source, left out). Cursed Knife: TheGamer (Dec 10) + KeenGamer (Dec 7), see the mysteries page sources."
+  },
+  {
+   "label": "Our mission and side contact pages",
+   "url": "/guides/mission-rewards/",
+   "note": "Story and side job weapons come from the PowerPyx mission and strand pages already used on the site (Don Gone, Safe Word, Cooties, Photo/Shoot, VCIA Takedown, Passing the Torch, Help Kirk Find Mr. Mangrove, Veteran Hunted)."
+  }
+ ]
 }

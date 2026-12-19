@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-12-19",
  "total": 39,
  "groups": [
   {
@@ -10,7 +10,9 @@
      "n": 1,
      "id": "fishing-shacks",
      "name": "Fishing Shacks",
+     "region": "mariana",
      "area": "Wetman Bay",
+     "where": "On the islands in the bay, so bring a boat.",
      "weapons": [
       {
        "id": "kingfishers-w-22",
@@ -22,18 +24,24 @@
      "n": 2,
      "id": "sunrise-rv-park",
      "name": "Sunrise RV Park",
+     "region": "mariana",
      "area": "Cottonmouth Lake",
+     "where": "On the north side of the lake. Two safes.",
      "weapons": [
       {
        "id": "kingfishers-akulus",
        "name": "Kingfishers Akulus"
       }
-     ]
+     ],
+     "code": "6769"
     },
     {
      "n": 3,
      "id": "manatee-motel",
      "name": "Manatee Motel",
+     "region": "mariana",
+     "area": "Grassrivers",
+     "where": "South of Hamlet.",
      "weapons": [
       {
        "id": "kingfishers-laird-350",
@@ -51,23 +59,36 @@
      "n": 4,
      "id": "kingpin-bowling",
      "name": "Kingpin Bowling",
+     "region": "kelly",
      "area": "Port Gellhorn",
+     "where": "The bowling alley in the south of town.",
      "weapons": [
       {
        "id": "gutterball-moreland-850",
        "name": "Gutterball Moreland 850"
       }
-     ]
+     ],
+     "watches": [
+      "Crowex Octane 'Orca'"
+     ],
+     "code": "0300"
     },
     {
      "n": 5,
      "id": "june-warehouse",
      "name": "June Warehouse",
+     "region": "kelly",
      "area": "Port Gellhorn",
      "weapons": [
       {
        "id": "kolt-associates-vatra",
        "name": "Kolt & Associates Vatra"
+      }
+     ],
+     "cars": [
+      {
+       "n": "Truth & Justice Caracara",
+       "u": "/vehicles/standouts/patriot/"
       }
      ]
     },
@@ -75,23 +96,51 @@
      "n": 6,
      "id": "la-cascara-motel",
      "name": "La Cascara Motel",
+     "region": "kelly",
      "area": "Port Gellhorn",
+     "where": "The ruined motel on the west side.",
      "weapons": [
       {
        "id": "scrapper-vf5c",
        "name": "Scrapper VF5C"
       }
-     ]
+     ],
+     "cars": [
+      {
+       "n": "Firebug Dominator",
+       "u": "/vehicles/standouts/ripped-and-shredded/"
+      }
+     ],
+     "code": "6969"
     },
     {
      "n": 7,
      "id": "brooks-boatworks",
-     "name": "Brooks Boatworks"
+     "name": "Brooks Boatworks",
+     "region": "kelly",
+     "area": "Port Gellhorn",
+     "where": "On the waterfront in the north. Two safes.",
+     "weapons": [
+      {
+       "id": "clunker-556",
+       "name": "Clunker 556"
+      }
+     ],
+     "cars": [
+      {
+       "n": "Smuggler Caracara",
+       "u": "/vehicles/standouts/all-terrain/"
+      }
+     ],
+     "code": "6823"
     },
     {
      "n": 8,
      "id": "stash-house",
      "name": "Stash House",
+     "region": "kelly",
+     "area": "Port Gellhorn",
+     "where": "A house in the north of town.",
      "weapons": [
       {
        "id": "kolt-associates-556",
@@ -108,12 +157,43 @@
     {
      "n": 9,
      "id": "m7-compound",
-     "name": "M7 Compound"
+     "name": "M7 Compound",
+     "region": "vicedale",
+     "area": "Hamlet",
+     "where": "The Nova Auto Junkyard, in the north-east of Hamlet.",
+     "weapons": [
+      {
+       "id": "marabunta-grande-kz-59",
+       "name": "Marabunta Grande KZ-59"
+      }
+     ],
+     "cars": [
+      {
+       "n": "Teniente Manana",
+       "u": "/vehicles/standouts/lowriders/"
+      }
+     ],
+     "code": "7777"
     },
     {
      "n": 10,
      "id": "weed-grow",
-     "name": "Weed Grow"
+     "name": "Weed Grow",
+     "region": "lummox",
+     "area": "East Lummox County",
+     "where": "The warehouse by Lake Tallaloko. Two safes.",
+     "weapons": [
+      {
+       "id": "marabunta-grande-type-9",
+       "name": "Marabunta Grande Type 9"
+      }
+     ],
+     "cars": [
+      {
+       "n": "Verdant Buccaneer",
+       "u": "/vehicles/standouts/lowriders/"
+      }
+     ]
     }
    ]
   },
@@ -124,12 +204,43 @@
     {
      "n": 11,
      "id": "palmer-fishing-warehouse",
-     "name": "Palmer Fishing Warehouse"
+     "name": "Palmer Fishing Warehouse",
+     "region": "mariana",
+     "area": "Bobcat Key",
+     "where": "Off Watson Bay.",
+     "weapons": [
+      {
+       "id": "la-polilla-negra-kz-59",
+       "name": "La Polilla Negra KZ-59"
+      }
+     ],
+     "watches": [
+      "Crowex Octane 'Elite'"
+     ],
+     "code": "1886"
     },
     {
      "n": 12,
      "id": "watson-bay-safehouse",
-     "name": "Watson Bay Safehouse"
+     "name": "Watson Bay Safehouse",
+     "region": "mariana",
+     "area": "Watson Bay",
+     "weapons": [
+      {
+       "id": "la-polilla-negra-vf-g1",
+       "name": "La Polilla Negra VF-G1"
+      }
+     ],
+     "cars": [
+      {
+       "n": "Black Moth Kamacho",
+       "u": "/vehicles/standouts/all-terrain/"
+      }
+     ],
+     "watches": [
+      "B&G Ark Royal Quantum"
+     ],
+     "code": "1819"
     }
    ]
   },
@@ -140,22 +251,75 @@
     {
      "n": 13,
      "id": "farm-fix-meth-lab",
-     "name": "Farm Fix Meth Lab"
+     "name": "Farm Fix Meth Lab",
+     "region": "leonard",
+     "area": "Belville",
+     "where": "The farm machinery yard north of town.",
+     "weapons": [
+      {
+       "id": "throttler-verro",
+       "name": "Throttler Verro"
+      }
+     ],
+     "cars": [
+      {
+       "n": "Searing Zombie Bobber",
+       "u": "/vehicles/standouts/chopper/"
+      }
+     ],
+     "code": "2121"
     },
     {
      "n": 14,
      "id": "biker-hideout",
-     "name": "Biker Hideout"
+     "name": "Biker Hideout",
+     "region": "leonard",
+     "area": "Belville",
+     "weapons": [
+      {
+       "id": "ride-free-hl-38",
+       "name": "Ride Free H&L .38"
+      }
+     ],
+     "cars": [
+      {
+       "n": "Monarch Avarus",
+       "u": "/vehicles/standouts/chopper/"
+      }
+     ],
+     "code": "1982"
     },
     {
      "n": 15,
      "id": "hog-stars-garage",
-     "name": "Hog Stars Garage"
+     "name": "Hog Stars Garage",
+     "region": "kelly",
+     "area": "Ambrosia",
+     "weapons": [
+      {
+       "id": "final-chapter-shortstraw",
+       "name": "Final Chapter Shortstraw"
+      }
+     ],
+     "cars": [
+      {
+       "n": "Devil’s Rope Gauntlet",
+       "u": "/vehicles/standouts/ripped-and-shredded/"
+      }
+     ]
     },
     {
      "n": 16,
      "id": "irons-building-supply",
-     "name": "Irons Building Supply"
+     "name": "Irons Building Supply",
+     "region": "kelly",
+     "area": "Ambrosia",
+     "weapons": [
+      {
+       "id": "final-chapter-kvga-12",
+       "name": "Final Chapter KVGA-12"
+      }
+     ]
     }
    ]
   },
@@ -166,27 +330,84 @@
     {
      "n": 17,
      "id": "sound4sond-studio",
-     "name": "Sound4Sond Studio"
+     "name": "Sound4Sond Studio",
+     "region": "vicedale",
+     "area": "Stockyard",
+     "where": "The recording studio.",
+     "weapons": [
+      {
+       "id": "san4san-k17",
+       "name": "San4San K17"
+      }
+     ],
+     "cars": [
+      {
+       "n": "Bourbon Windsor",
+       "u": "/vehicles/standouts/donks/"
+      }
+     ]
     },
     {
      "n": 18,
      "id": "la-perle-trap-house",
-     "name": "La Perle Trap House"
+     "name": "La Perle Trap House",
+     "region": "vicedale",
+     "area": "La Perle",
+     "weapons": [
+      {
+       "id": "chromium-w-10",
+       "name": "Chromium W-10"
+      }
+     ],
+     "cars": [
+      {
+       "n": "Charred Toros",
+       "u": "/vehicles/standouts/donks/"
+      }
+     ]
     },
     {
      "n": 19,
      "id": "illegal-sneaker-trade",
-     "name": "Illegal Sneaker Trade"
+     "name": "Illegal Sneaker Trade",
+     "region": "vicedale",
+     "area": "La Perle",
+     "where": "Behind the Drip Drops store. The code is for the second safe, across the alley.",
+     "code": "4124"
     },
     {
      "n": 20,
      "id": "janjaks-garage",
-     "name": "JanJak's Garage"
+     "name": "JanJak's Garage",
+     "region": "vicedale",
+     "area": "La Perle",
+     "where": "On the edge towards Rockridge.",
+     "weapons": [
+      {
+       "id": "san4san-kz-59",
+       "name": "San4San KZ-59"
+      }
+     ],
+     "cars": [
+      {
+       "n": "Pink Gin Tulip",
+       "u": "/vehicles/standouts/donks/"
+      }
+     ],
+     "code": "4444"
     },
     {
      "n": 21,
      "id": "parlor-apartments",
-     "name": "Parlor Apartments"
+     "name": "Parlor Apartments",
+     "region": "vicedale",
+     "area": "Rockridge",
+     "weapons": [
+      {
+       "id": "san4san-gorse-425",
+       "name": "San4San Gorse 425"
+      }
+     ]
     }
    ]
   },
@@ -197,12 +418,29 @@
     {
      "n": 22,
      "id": "southside-trap-house",
-     "name": "Southside Trap House"
+     "name": "Southside Trap House",
+     "region": "vicedale",
+     "area": "Southside",
+     "where": "Next to the Xero car wash.",
+     "watches": [
+      "B&G Ark Royal Ashore"
+     ]
     },
     {
      "n": 23,
      "id": "kamar-devon-community-center",
-     "name": "Kamar Devon Community Center"
+     "name": "Kamar Devon Community Center",
+     "region": "vicedale",
+     "area": "Southside",
+     "weapons": [
+      {
+       "id": "ptt-youngins-k17",
+       "name": "PTT Youngin$ K17"
+      }
+     ],
+     "watches": [
+      "Novak Laurent Argonaut"
+     ]
     }
    ]
   },
@@ -214,23 +452,62 @@
      "n": 24,
      "id": "saber-shipping-yard",
      "name": "Saber Shipping Yard",
+     "region": "vicedale",
      "area": "Little Cuba",
      "weapons": [
       {
        "id": "the-guardian-es18",
        "name": "The Guardian ES18"
       }
-     ]
+     ],
+     "cars": [
+      {
+       "n": "Cherry Bomb Chino",
+       "u": "/vehicles/standouts/ripped-and-shredded/"
+      }
+     ],
+     "code": "8046"
     },
     {
      "n": 25,
      "id": "casa-guardia",
-     "name": "Casa Guardia"
+     "name": "Casa Guardia",
+     "region": "vicedale",
+     "area": "Little Cuba",
+     "weapons": [
+      {
+       "id": "guardia-brothers-fra",
+       "name": "Guardia Brothers FRA"
+      }
+     ],
+     "cars": [
+      {
+       "n": "Nightlight Schafter",
+       "u": "/vehicles/standouts/street-racer/"
+      }
+     ],
+     "watches": [
+      "Crowex Ambassador"
+     ],
+     "code": "1965"
     },
     {
      "n": 26,
      "id": "saber-shipping-facility",
-     "name": "Saber Shipping Facility"
+     "name": "Saber Shipping Facility",
+     "region": "vicedale",
+     "area": "Balsero",
+     "where": "On the east side, by the river.",
+     "weapons": [
+      {
+       "id": "guardia-brothers-vf5",
+       "name": "Guardia Brothers VF5"
+      }
+     ],
+     "watches": [
+      "B&G Ark Royal Ashore"
+     ],
+     "code": "1122"
     }
    ]
   },
@@ -241,75 +518,173 @@
     {
      "n": 27,
      "id": "exotic-animals-front",
-     "name": "Exotic Animals Front"
+     "name": "Exotic Animals Front",
+     "region": "mariana",
+     "area": "Key Lento",
+     "where": "Behind Three Sheets Liquor. The valuable is the safe."
     },
     {
      "n": 28,
      "id": "mill-station-radar-base",
-     "name": "Mill Station Radar Base"
+     "name": "Mill Station Radar Base",
+     "region": "mariana",
+     "area": "Grassrivers",
+     "where": "North of Watson Bay. Also hides a [permanent health boost](/guides/stat-boosts/#mill-station).",
+     "weapons": [
+      {
+       "id": "hostile-super400",
+       "name": "Hostile Super400"
+      }
+     ]
     },
     {
      "n": 29,
      "id": "industrial-weed-grow",
-     "name": "Industrial Weed Grow"
+     "name": "Industrial Weed Grow",
+     "region": "mariana",
+     "area": "North Mariana County",
+     "where": "Near Tola Bay.",
+     "weapons": [
+      {
+       "id": "chronic-vatra",
+       "name": "Chronic Vatra"
+      }
+     ],
+     "cars": [
+      {
+       "n": "Cultivator Sandking",
+       "u": "/vehicles/standouts/all-terrain/"
+      }
+     ]
     },
     {
      "n": 30,
      "id": "slator-towing-inc",
-     "name": "Slator Towing Inc"
+     "name": "Slator Towing Inc",
+     "region": "vicedale",
+     "area": "Salton",
+     "cars": [
+      {
+       "n": "Bloodbath Phoenix",
+       "u": "/vehicles/standouts/ripped-and-shredded/"
+      }
+     ]
     },
     {
      "n": 31,
      "id": "leonida-carrier-warehouse",
      "name": "Leonida Carrier Warehouse",
+     "region": "vicedale",
      "area": "Balsero",
      "weapons": [
       {
        "id": "grx-556",
        "name": "GRX 556"
       }
-     ]
+     ],
+     "cars": [
+      {
+       "n": "Gunrunner Kamacho",
+       "u": "/vehicles/standouts/all-terrain/"
+      }
+     ],
+     "watches": [
+      "Crowex Octane 'Midas'"
+     ],
+     "code": "9256"
     },
     {
      "n": 32,
      "id": "cigar-import-front",
-     "name": "Cigar Import Front"
+     "name": "Cigar Import Front",
+     "region": "vicedale",
+     "area": "La Perle",
+     "where": "The valuable is the safe."
     },
     {
      "n": 33,
      "id": "chatfield-storage-logistics",
-     "name": "Chatfield Storage & Logistics"
+     "name": "Chatfield Storage & Logistics",
+     "region": "vicedale",
+     "area": "Waxman Island",
+     "weapons": [
+      {
+       "id": "quarter-mile-es9",
+       "name": "Quarter Mile ES9"
+      }
+     ],
+     "cars": [
+      {
+       "n": "Purple Drank Emerus",
+       "u": "/vehicles/standouts/ultra-luxe/"
+      }
+     ],
+     "code": "5800"
     },
     {
      "n": 34,
      "id": "ocean-beach-lab",
-     "name": "Ocean Beach Lab"
+     "name": "Ocean Beach Lab",
+     "region": "vicedale",
+     "area": "Ocean Beach",
+     "weapons": [
+      {
+       "id": "zodiac-nipper-38",
+       "name": "Zodiac Nipper .38"
+      }
+     ]
     },
     {
      "n": 35,
      "id": "vespucci-mansion",
-     "name": "Vespucci Mansion"
+     "name": "Vespucci Mansion",
+     "region": "vicedale",
+     "area": "Vespucci Island",
+     "where": "Two safes.",
+     "weapons": [
+      {
+       "id": "kingpin-heathen",
+       "name": "Kingpin Heathen"
+      }
+     ],
+     "cars": [
+      {
+       "n": "Royal Ruby Emerus",
+       "u": "/vehicles/standouts/ultra-luxe/"
+      }
+     ]
     },
     {
      "n": 36,
      "id": "gas-station-meth-front",
      "name": "Gas Station Meth Front",
-     "area": "Emerald Springs"
+     "region": "kelly",
+     "area": "Emerald Springs",
+     "where": "At the gas station by the highway. The valuable is the safe."
     },
     {
      "n": 37,
      "id": "walker-farm",
-     "name": "Walker Farm"
+     "name": "Walker Farm",
+     "region": "kelly",
+     "area": "Frogswater",
+     "where": "The valuable is the safe."
     },
     {
      "n": 38,
      "id": "backroom-weed-front",
-     "name": "Backroom Weed Front"
+     "name": "Backroom Weed Front",
+     "region": "kelly",
+     "area": "Port Gellhorn",
+     "where": "In the back of a hair salon. The valuable is the safe."
     },
     {
      "n": 39,
      "id": "carter-mining-boathouse",
-     "name": "Carter Mining Boathouse"
+     "name": "Carter Mining Boathouse",
+     "region": "lummox",
+     "area": "Bonanza",
+     "where": "On the coast north of town. The valuable is the safe."
     }
    ]
   }
@@ -324,6 +699,33 @@
    "label": "Unique weapon sources (see uniqueWeapons.json)",
    "url": "/guides/unique-weapons/",
    "note": "Nov 25, 2026: areas for 7 operations where two independent unique-weapon guides agree (Detonated with Screen Rant, Space4games or Output Lag): Fishing Shacks Wetman Bay, Sunrise RV Park by Cottonmouth Lake, Kingpin Bowling / June Warehouse / La Cascara Motel Port Gellhorn, Saber Shipping Yard Little Cuba, Leonida Carrier Warehouse Balsero. Manatee Motel (Gullet Marsh vs south of Hamlet), Biker Hideout (east of Ambrosia vs Leonard County) and Stash House left without an area."
+  },
+  {
+   "label": "Areas, key valuables and safe codes (Dec 19, 2026)",
+   "url": "https://gamerant.com/gta-6-all-illegal-gang-operations-locations-key-valuables/",
+   "note": "Read Dec 19, 2026. Areas and unique weapon per operation: PowerPyx All Weapon Variants (Dec 15, trusted), MetaForge (updated Dec 3), Game Rant (Dec 3), Output Lag (updated Dec 16), Open Leonida (updated Dec 4); all 39 places agree apart from Palmer (PowerPyx Watson Bay, the other four Bobcat Key) and Sound4Sound (PowerPyx La Perle, the other four Stockyard). Standouts and watches: MetaForge + Game Rant, matched to our own standouts.json and watch rows. Safe codes only where MetaForge and Output Lag agree (Open Leonida too for all but 1886, 1122 and 5800; Screen Rant for 8046). Left out: front door code 1426 at the Cigar Import Front (MetaForge only, 'reported'), which side of Watson Bay the safehouse is on (sources disagree), the second safe at Brooks Boatworks. Where-lines only where two lists describe the same spot."
+  }
+ ],
+ "regions": [
+  {
+   "id": "mariana",
+   "n": "Mariana County"
+  },
+  {
+   "id": "vicedale",
+   "n": "Vice City and Vice-Dale"
+  },
+  {
+   "id": "kelly",
+   "n": "Kelly County"
+  },
+  {
+   "id": "lummox",
+   "n": "Lummox County"
+  },
+  {
+   "id": "leonard",
+   "n": "Leonard County"
   }
  ]
 }

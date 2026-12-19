@@ -158,7 +158,7 @@ sources:
 
 <h2 id="more">Related</h2>
 
-- [Unique weapons](/guides/unique-weapons/#shop): the gold guns, including the gun store exclusives we can place so far.
+- [Unique weapons](/guides/unique-weapons/#shop): the gold guns, with every gun store exclusive and its price.
 - [All 80 challenges](/guides/challenges/#shopping): the Shopping group is mostly done at these shops.
 - [Discovered Styles](/collectibles/discovered-styles/): the tattoo magazines and watches that count for 100%.
 - [Pool opponents](/guides/races-and-ranges/#pool): several of them wait in bars on this list, such as The Rusty Anchor, Zotico's, The Thirsty Wolf and Jacob's Tavern.

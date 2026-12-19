@@ -3,15 +3,15 @@ layout: layouts/base.njk
 title: Guides
 seoTitle: "GTA 6 Guides: 100% Route, Missables, Money, Cars, Side Contacts and More"
 description: "Every GTA 6 guide in one place, grouped by what you're doing: first steps, the 100% route and checklists, story and side content, money and cars, and things to do between jobs."
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 {#- Groups are listed by file name. A guide that isn't in any group still shows up under "More guides", so new guides never go missing. #}
 {%- set groups = [
   { id: "start", t: "Getting started", d: "First steps, what's in each edition and what each update fixed.", slugs: ["beginner-tips", "launch-guide", "patch-notes"] },
   { id: "completion", t: "100% and trophies", d: "The route, the checklists and everything the in-game Progress menu counts.", slugs: ["100-percent-route", "100-percent-checklist", "missables", "challenges", "activities-and-collectibles", "stunts", "races-and-ranges", "gang-operations", "animal-log"] },
-  { id: "story", t: "Story and side content", d: "Optional jobs, the people who hand them out, choices and what the story gives you.", slugs: ["optional-jobs", "side-contacts", "story-choices", "mission-rewards", "mysteries", "after-the-story"] },
+  { id: "story", t: "Story and side content", d: "Optional jobs, the people who hand them out, choices and what the story gives you.", slugs: ["optional-jobs", "side-contacts", "story-choices", "mission-rewards", "mysteries", "secret-missions", "after-the-story"] },
   { id: "money", t: "Money, cars and gear", d: "Making and keeping money, getting cars, and where to buy what.", slugs: ["money", "robberies", "fences", "cars", "garages", "classic-cars", "shops", "equipment", "unique-weapons"] },
-  { id: "between", t: "Between jobs", d: "Hobbies, stats and cheats for when you're not chasing a checklist.", slugs: ["fishing-and-hunting", "golf-and-video-games", "fitness", "cheats"] }
+  { id: "between", t: "Between jobs", d: "Hobbies, stats and cheats for when you're not chasing a checklist.", slugs: ["fishing-and-hunting", "golf-and-video-games", "fitness", "stat-boosts", "cheats"] }
 ] %}
 {%- set listed = [] %}{% for gr in groups %}{% for sl in gr.slugs %}{% set listed = (listed.push(sl), listed) %}{% endfor %}{% endfor %}
 {%- set rest = [] %}{% for g in collections.guides %}{% if g.fileSlug not in listed %}{% set rest = (rest.push(g), rest) %}{% endif %}{% endfor %}

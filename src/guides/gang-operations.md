@@ -1,22 +1,24 @@
 ---
 title: All 39 gang operations
-headline: Every Gang Operation, Gang by Gang
+headline: Every Gang Operation, With Areas and Safe Codes
 kicker: Robberies
-seoTitle: "GTA 6 Gang Operations: All 39 Illegal Operations and Pest Control"
-description: "Every illegal gang operation in GTA 6: all 39 by gang, how to find them on the map, what counts as cleared, what's inside and how to get Pest Control. With a tracker."
-summary: All 39 illegal operations sorted by gang, how to find and clear them, and the trophy, cheat and 100% items they count toward. Tick them off as you go.
+seoTitle: "GTA 6 Gang Operations: All 39 Locations, Safe Codes and Key Valuables"
+description: "All 39 illegal gang operations in GTA 6 with the area, the safe codes we know, the unique weapon, Standout car and watch inside each one, and how to get Pest Control. Filter by county and tick them off."
+summary: All 39 illegal operations sorted by gang, with the area, safe codes and what's worth taking in each. Plus how to clear them and the trophy, cheat and 100% items they count toward.
 order: 4
 glow: pink
 spoilerFree: true
-updated: 2026-11-25
+updated: 2026-12-19
 facts:
   - { k: Operations, v: "39", status: Reported }
   - { k: Groups, v: "8 gangs + other criminals", status: Reported }
   - { k: Trophy, v: "Pest Control", status: Confirmed }
+  - { k: Safe codes, v: "16", status: Reported }
   - { k: 100% checklist, v: "All 39", status: Reported }
 tldr:
   - "**There are 39 illegal operations**, split between eight gangs and a group of smaller outfits. The 100% checklist wants every one of them."
   - "**To find them:** open the map and filter **Robberies** (the money bag) › **Illegal Operations**. Ones you haven't been to show as *Robbery Opportunity*."
+  - "**Safes:** where we know the code it's on the row. No code listed? Clear the place and crack the safe by hand, or blow it open with a sticky bomb."
   - "**An operation only counts once you've taken every key valuable.** Hover over its map icon to see the list."
   - "**Pest Control** needs one operation from each gang. Clearing 25 with your partner unlocks the **Pinhole** cheat."
 faq:
@@ -24,6 +26,8 @@ faq:
     a: "39. Kolts & Associates and San4San have five each, Final Chapter four, the Kingfishers and the Guardia Brothers three each, and M7, La Polilla Negra and PTT Youngin$ two each. The other 13 belong to smaller outfits, grouped as other criminals."
   - q: "How do you find gang operations in GTA 6?"
     a: "On the map, filter Robberies (the money bag icon) and pick Illegal Operations. A place you haven't visited is labelled Robbery Opportunity; once you've been there it shows its own name and a yellow icon. Progress › Gangs shows how many you've found and cleared for each gang."
+  - q: "What are the gang operation safe codes in GTA 6?"
+    a: "Sunrise RV Park 6769, Kingpin Bowling 0300, La Cascara Motel 6969, Brooks Boatworks 6823, M7's Nova Auto Junkyard 7777, Palmer Fishing Warehouse 1886, Watson Bay Safehouse 1819, Farm Fix Meth Lab 2121, Biker Hideout 1982, Illegal Sneaker Trade 4124, JanJak's Garage 4444, Saber Shipping Yard 8046, Casa Guardia 1965, Saber Shipping Facility 1122, Leonida Carrier Warehouse 9256 and Chatfield Storage & Logistics 5800."
   - q: "Why doesn't a gang operation count as completed?"
     a: "You left a key valuable behind. Each operation has a short list of them, which you can see by hovering over its icon on the map: usually unique weapon variants, luxury watches and a safe with cash. Take all of them."
   - q: "How do you get the Pest Control trophy?"
@@ -41,7 +45,7 @@ sources:
     note: "Pest Control text from the trophy list (Confirmed). Pinhole unlock from cheats.json (PowerPyx All Cheats)."
 ---
 
-> **Note:** Areas are listed for the operations we can place so far. Where we know the unique weapon inside, it's linked; the full list is in the [unique weapons guide](/guides/unique-weapons/#gang).
+> **Note:** Each row lists the valuables worth naming: the unique weapon, the [Standout car](/vehicles/standouts/) and the [luxury watch](/collectibles/discovered-styles/). Most places have a safe as well, and it counts too. Check the map icon for the full list before you leave.
 
 <div class="progress" data-progress="gangop:" data-total="{{ gangOps.total }}">
 <div class="row"><span class="lab">Operations you've cleared</span><span class="pct"><span data-done>0</span> / {{ gangOps.total }} · <span data-pct>0%</span></span></div>
@@ -70,18 +74,25 @@ sources:
 
 <div class="finder">
 <label class="vh" for="q-gangop">Search gang operations</label>
-<input class="search" type="search" id="q-gangop" data-search="gangop" placeholder="Search 39 operations" autocomplete="off">
+<input class="search" type="search" id="q-gangop" data-search="gangop" placeholder="Search 39 operations, areas or weapons" autocomplete="off">
 <div class="filters" data-filter-group="gangop" role="group" aria-label="Filter gang operations">
 <button type="button" class="fchip is-on" data-filter="*" aria-pressed="true">All</button>
 <button type="button" class="fchip" data-filter="todo" aria-pressed="false">Not cleared</button>
+<button type="button" class="fchip" data-filter="code" aria-pressed="false">Safe code known</button>
+</div>
+<div class="filters" data-filter-group="gangop" role="group" aria-label="Filter gang operations by region">
+<span class="fchip-lab">By region</span>
+{%- for r in gangOps.regions %}
+<button type="button" class="fchip" data-filter="{{ r.id }}" aria-pressed="false">{{ r.n }}</button>
+{%- endfor %}
 </div>
 </div>
 
 <div class="trophies chal-list gangop-list" data-filter-list="gangop">
 {%- for g in gangOps.groups %}
-<h3 class="chal-h" id="{{ g.id }}" data-tags="head">{{ g.n }} <small>{{ g.items.length }} operation{% if g.items.length != 1 %}s{% endif %}</small></h3>
+<h3 class="chal-h" id="{{ g.id }}" data-tags="head{% for i in g.items %} {{ i.region }}{% if i.code %} code{% endif %}{% endfor %}">{{ g.n }} <small>{{ g.items.length }} operation{% if g.items.length != 1 %}s{% endif %}</small></h3>
 {%- for i in g.items %}
-<label class="tr" data-track-row id="{{ i.id }}" for="go-{{ i.id }}" data-tags="{{ g.id }}" data-text="{{ (i.name + ' ' + g.n + ' ' + (i.area or '')) | lower }}{% for w in i.weapons or [] %} {{ w.name | lower }}{% endfor %}"><input class="cb" type="checkbox" id="go-{{ i.id }}" data-track="gangop:{{ g.id }}:{{ i.id }}"><div class="body"><div class="name">{{ i.name }}</div>{% if i.area or i.weapons %}<span class="go-meta">{% if i.area %}{{ i.area }}{% endif %}{% if i.area and i.weapons %} · {% endif %}{% if i.weapons %}Unique weapon: {% for w in i.weapons %}<a href="/guides/unique-weapons/#{{ w.id }}">{{ w.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}{% endif %}</span>{% endif %}</div><div class="side"><span class="need">#{{ i.n }}</span></div></label>
+<label class="tr go-row{% if i.code %} has-code{% endif %}" data-track-row id="{{ i.id }}" for="go-{{ i.id }}" data-tags="{{ g.id }} {{ i.region }}{% if i.code %} code{% endif %}" data-text="{{ (i.name + ' ' + g.n + ' ' + (i.area or '') + ' ' + (i.where or '')) | lower }}{% for w in i.weapons or [] %} {{ w.name | lower }}{% endfor %}{% for c in i.cars or [] %} {{ c.n | lower }}{% endfor %}{% for w in i.watches or [] %} {{ w | lower }}{% endfor %}"><input class="cb" type="checkbox" id="go-{{ i.id }}" data-track="gangop:{{ g.id }}:{{ i.id }}" aria-label="Mark {{ i.name }} cleared"><div class="body"><div class="name">{{ i.name }}</div><div class="desc"><b>{{ i.area }}.</b>{% if i.where %} {{ i.where | md | safe }}{% endif %}</div>{% if i.weapons or i.cars or i.watches %}<span class="go-meta">{% for w in i.weapons or [] %}<a href="/guides/unique-weapons/#{{ w.id }}">{{ w.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}{% if i.weapons and (i.cars or i.watches) %}, {% endif %}{% for c in i.cars or [] %}<a href="{{ c.u }}">{{ c.n }}</a>{% if not loop.last %}, {% endif %}{% endfor %}{% if i.cars and i.watches %}, {% endif %}{% for w in i.watches or [] %}{{ w }} watch{% if not loop.last %}, {% endif %}{% endfor %}</span>{% endif %}</div><div class="side">{% if i.code %}<span class="go-code"><small>Safe</small>{{ i.code }}</span>{% else %}<span class="need">#{{ i.n }}</span>{% endif %}</div></label>
 {%- endfor %}
 {%- endfor %}
 </div>

@@ -10,6 +10,33 @@
     "cta": "Create a free account"
   },
   {
+    "date": "2026-12-19",
+    "tag": "Complete",
+    "title": "All 130 unique weapons",
+    "text": "Every gold gun with its location, price and code, and the ten you can miss.",
+    "url": "/guides/unique-weapons/",
+    "img": "/assets/img/full/ue-weapon-variants-01.webp",
+    "pos": "50% 50%"
+  },
+  {
+    "date": "2026-12-19",
+    "tag": "Secrets",
+    "title": "Seven secret missions",
+    "text": "The ones your map never shows, with rewards and every step.",
+    "url": "/guides/secret-missions/",
+    "img": "/assets/img/full/vice-city-12.webp",
+    "pos": "50% 50%"
+  },
+  {
+    "date": "2026-12-19",
+    "tag": "New",
+    "title": "More health, stamina and focus",
+    "text": "All 11 permanent boosts, in the order you can get them.",
+    "url": "/guides/stat-boosts/",
+    "img": "/assets/img/full/act-gym.webp",
+    "pos": "50% 50%"
+  },
+  {
     "date": "2026-12-18",
     "tag": "New",
     "title": "Which car is fastest? Full stat table",
@@ -52,42 +79,6 @@
     "text": "Who makes the guide, the fresh 100% run that's under way, and how you can help.",
     "url": "/support/",
     "img": "/assets/img/full/art-jl-02.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-12-15",
-    "tag": "Checklist",
-    "title": "All 280 Standout vehicles",
-    "text": "Every rare one-off car, bike, boat and plane by style, with where to find it.",
-    "url": "/vehicles/standouts/",
-    "img": "/assets/img/full/act-carmeet.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-12-14",
-    "tag": "Checklist",
-    "title": "All 255 animals, with where to look",
-    "text": "Tick off every animal in the log, group by group, toward the 100 you need.",
-    "url": "/guides/animal-log/",
-    "img": "/assets/img/full/wl-gator.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-12-12",
-    "tag": "Guide",
-    "title": "Golf, mini golf and video games",
-    "text": "All five courses with prices and par, the golf controls, and where to play every in-game video game.",
-    "url": "/guides/golf-and-video-games/",
-    "img": "/assets/img/full/act-minigolf.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-12-09",
-    "tag": "Guide",
-    "title": "Tips for all 80 challenges",
-    "text": "Every challenge now has a short how-to line, so the hard ones on the way to 70 are easier to plan.",
-    "url": "/guides/challenges/",
-    "img": "/assets/img/full/act-gym.webp",
     "pos": "50% 50%"
   }
 ]

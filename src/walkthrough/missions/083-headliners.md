@@ -9,7 +9,9 @@ appears: [drequan-priest, real-dimez]
 difficulty: 3
 summary: Dre'Quan's big launch night at Club VYB. Jason and Lucia run the room, pick the VIPs, look after the guests and then deal with trouble when the night goes sideways, ending in the toughest fist fight in the game. Pays up to about $50,000 depending on your picks, plus Brass Knuckles and the DWNFALL trophy.
 description: "Headliners (Help With The Launch Party) walkthrough for GTA 6: test the lights, choose the three VIP tables (Donatello Lambrini, the Game Developer and KD), look after Maleek Rivers and KD, meet the cars, free up a table, grab DWNPLY off the stage and win the brass-knuckle fight. Rewards up to about $50,000, Brass Knuckles and DWNFALL."
-updated: 2026-11-22
+updated: 2026-12-19
+missables:
+  - "**DWNPLY's K17** (a [unique weapon](/guides/unique-weapons/#dwnplys-k17)): choose to **stay** at the club at the end and go back to the room where Lucia knocks DWNPLY out. If you head off with Dre'Quan instead, it's gone."
 objectives:
   - Test the lights
   - Assign the VIP tables
@@ -27,6 +29,7 @@ objectives:
 rewards:
   - { label: Cash, value: "Up to about $50,000 (depends on your picks)" }
   - { label: Weapon, value: "Brass Knuckles" }
+  - { label: Weapon, value: "DWNPLY's K17 (if you stay and pick it up)" }
   - { label: Trophy, value: "DWNFALL" }
 choices:
   - q: "Which three guests get the VIP tables?"
@@ -38,6 +41,8 @@ choices:
     options:
       - { pick: "The Game Developers", result: "The easy one: you already have their $50,000, they add few followers, and they take the \"upgrade\" without a fuss." }
 faq:
+  - q: "How do you get DWNPLY's K17 in GTA 6?"
+    a: "At the end of Headliners, tell Dre'Quan you want to stay at the club. Then go back to the room where Lucia knocked DWNPLY out: his pistol is there. If you leave the club instead, you can't get it later."
   - q: "How do you start Headliners in GTA 6?"
     a: "Finish all the other Chapter 4 setup missions for VCIA Takedown. Dre'Quan then gets in touch; meet him by the entrance of **Club VYB** in Washington Beach, Vice Beach. Jason or Lucia can start it."
   - q: "Who should you pick for the VIP tables in Headliners?"
@@ -49,6 +54,7 @@ faq:
   - q: "What trophy do you get for Headliners?"
     a: "**DWNFALL**, a hidden bronze for finishing the mission. You also get **Brass Knuckles** as a melee weapon."
 sources:
+  - { label: "PowerPyx: GTA 6 All Weapon Variants Locations", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", note: "Read Dec 19, 2026 (Dec 15). Trusted. DWNPLY's K17, missable: at the end choose to stay, the gun is in the back room where DWNPLY was knocked out." }
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-headliners-help-with-the-launch-party-walkthrough", note: "Read Nov 22, 2026 (published Nov 21). Chapter 4, giver Dre'Quan, Lucia or Jason, start Vice Beach > Washington Beach, Club VYB (Dimez premiere), Dre'Quan near the entrance; requires all other Chapter 4 main missions before VCIA Takedown (Dre'Quan calls after the setup missions). Reward up to around $50,000 depending on outcome, Brass Knuckles (melee), DWNFALL. 13 objectives as listed. Lucia DJ booth lights, exit O / B; Jason picks 3 VIPs, OFFER (up front) vs FOLLOWERS (later money); suggested Donatello Lambrini (most followers), Game Developer (highest offer, $50,000), KD (next most followers, brings ladies, helped Dre'Quan before); confirm holding O / B; Lucia: Maleek Rivers at the marked booth wants the lights on him; Check on KD only if let in, photo of him at the table; Jason in the lobby: a guy says he was already inside, boot him or not; front door to Dre'Quan; open the door of the car to the right of Dre'Quan; follow him in; escort Sexxy Red's group down to the lower dance floor and VIP area; free up a table, recommends the Game Developers; Lucia follows Jason to the balcony over the dance floor; drop down, front right under DWNPLY on stage, R2 / RT to pull him off; mash Square / X to break free, fight his crew; Jason upstairs vs big guy, strongest melee opponent, brass knuckles, dodge, later knife from the bar counter, ends when Jason takes a brass knuckle; Lucia green room: melee DWNPLY quickly for his gun; watch the show, dance or watch; Dre'Quan asks stay or leave; final scene. Spoiler: DWNPLY holds the Dimez hostage in the green room; Dre'Quan goes on tour with the Dimez." }
 ---
 
@@ -112,6 +118,8 @@ As Lucia in the green room, hit DWNPLY quickly to take his gun off him and knock
 
 ## Enjoy the show
 
-Jason and Lucia end up on the dance floor. Dance together or just watch the Dimez play. Dre'Quan then asks if you want to stay or head off; answer either way and a last scene with him ends the mission. **DWNFALL** pops when it's over.
+Jason and Lucia end up on the dance floor. Dance together or just watch the Dimez play. Dre'Quan then asks if you want to stay or head off. Either answer ends the mission and **DWNFALL** pops.
+
+> **Missable:** Choose to **stay**. You can then walk back to the room where Lucia knocked DWNPLY out and pick up **DWNPLY's K17**, a unique pistol you can't get anywhere else.
 
 > **Spoiler:** Dre'Quan tells them he's going on tour with the Real Dimez and thanks the pair for the night.

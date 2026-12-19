@@ -10,6 +10,34 @@
   },
   "entries": [
     {
+      "date": "2026-12-19",
+      "kind": "collectibles",
+      "title": "All 130 unique weapons, with every location",
+      "text": "The unique weapons list is complete: all 127 in the menu plus the three from the Ultimate Edition, with where each one is, gun store prices and the codes you need. Ten can be missed, and there's a filter that shows only those.",
+      "url": "/guides/unique-weapons/"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "guide",
+      "title": "Gang operations: areas, valuables and safe codes",
+      "text": "All 39 gang operations now say where they are and what's worth taking inside: the unique weapon, the Standout car and the luxury watch. Sixteen of them have the safe code too. Filter by county to plan a round.",
+      "url": "/guides/gang-operations/"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "guide",
+      "title": "Secret missions, step by step",
+      "text": "A new guide to the seven missions that never show on your map, from a boss fight in Port Gellhorn to a portal back to 2002 Vice City with all 12 stops in order. Each one is on the 100% route as well, where you pass it.",
+      "url": "/guides/secret-missions/"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "guide",
+      "title": "Every permanent stat boost",
+      "text": "Eleven things in the game raise your maximum health, stamina or focus for good. The new guide lists them in the order you can get them, with a checklist. One of them is only there in Chapter 1.",
+      "url": "/guides/stat-boosts/"
+    },
+    {
       "date": "2026-12-18",
       "kind": "guide",
       "title": "Vehicle stats for every car and bike",

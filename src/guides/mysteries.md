@@ -8,7 +8,7 @@ summary: The alien secret from the roadside abduction to the rescue, step by ste
 order: 4
 glow: violet
 spoilerFree: true
-updated: 2026-12-18
+updated: 2026-12-19
 image: /assets/img/full/grassrivers-08.webp
 facts:
   - { k: Parts, v: "3", status: Reported }
@@ -292,13 +292,14 @@ It's one long puzzle in first person. You walk in a loop through a hospital with
 
 You wake up in the chair with your maximum **Focus raised for good**. Before you leave, take the **Brainwasher 1922** pistol from beside the TV. Every [tattoo studio](/guides/shops/#tattoo-studios) now has the **Brainwashed** design too, for both Jason and Lucia.
 
-> **Tip:** Two more jobs raise your stats for good: the [alien rescue](#rescue) and [The Final Flush](/guides/side-contacts/#merle). The [fitness guide](/guides/fitness/#boosts) has them together.
+> **Tip:** There are ten more ways to raise your stats for good. The [stat boosts guide](/guides/stat-boosts/) has them all, with a checklist.
 
 <h2 id="more">More of Leonida's mysteries</h2>
 
-These are jobs from strangers with a strange story behind them. Each is written up in full on the side contacts page, and four of them count toward the **Strangers & Freaks** trophy.
+The missions that never show on the map have [their own page](/guides/secret-missions/). The rest here are jobs from strangers with a strange story behind them, written up in full on the side contacts page. All four of them count toward the **Strangers & Freaks** trophy.
 
 <div class="cards two myst-cards">
+<a class="card link" href="/guides/secret-missions/"><span class="pin">Seven of them</span><h3>Secret missions</h3><p>Circles of Hell, the portal to 2002 Vice City, the mushroom trip, Hyde Island, No Paws Clause and the three snipers, step by step.</p></a>
 <a class="card link" href="/guides/side-contacts/#kirk"><span class="pin">Chapter 1 · Night</span><h3>The Skunk Ape</h3><p>Kirk hunts a creature in the Mariana County swamps. Three jobs from his flyers: a night search, three tree effigies (any time of day), and a night helicopter hunt for Mr. Mangrove that can come up from late Chapter 1.</p></a>
 <a class="card link" href="/guides/side-contacts/#alvan"><span class="pin">Chapter 2</span><h3>Gellhorn's missing tourists</h3><p>A missing persons poster in Port Gellhorn leads to three bodies around town and a tip line that is not what it seems. The second part needs both leads.</p></a>
 <a class="card link" href="/guides/side-contacts/#merle"><span class="pin">Any chapter</span><h3>The Final Flush</h3><p>A No Flushers poster leads to Dr. Merle and a very odd experiment. It raises your maximum stamina permanently.</p></a>

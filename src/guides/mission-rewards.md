@@ -15,7 +15,7 @@ tldr:
   - "**Many missions pay nothing.** The real money comes from jobs between missions. See the [money guide](/guides/money/)."
 faq:
   - q: "What unique weapons can you get in GTA 6 story missions?"
-    a: "So far: Donnie's H&L .38 from the trunk in **Don Gone**, Gil's Kalinga .50 from **Safe Word**, Monty's 1922 from the photo room in **The Missing Link**, Bae-Luxe's Bat from **Cooties**, Roxy's and Bae-Luxe's W-10 SMGs from **Photo/Shoot**, and Francisco's LMG-6 from **VCIA Takedown** (pick it up during the last fight). The list on this page grows as the walkthrough does. The [unique weapons guide](/guides/unique-weapons/) has the ones you find outside the story too."
+    a: "So far: Donnie's H&L .38 from the trunk in **Don Gone**, Gil's Kalinga .50 from **Safe Word**, Monty's 1922 from the photo room in **The Missing Link**, Bae-Luxe's Bat from **Cooties**, Roxy's and Bae-Luxe's W-10 SMGs from **Photo/Shoot**, DWNPLY's K17 from **Headliners** (stay at the club and go back for it), Francisco's LMG-6 from **VCIA Takedown** (pick it up during the last fight), and Raul's CQB 556 and Raul's Heist 556 from **Sunset**. The list on this page grows as the walkthrough does. The [unique weapons guide](/guides/unique-weapons/) has the ones you find outside the story too."
   - q: "Which GTA 6 story mission pays the most?"
     a: "Of the missions covered so far, **VCIA Takedown** at the end of Chapter 4, with $250,000. Before that, **The Cartel Heist** closes Chapter 3 with $150,000 if you manage the Perfect Heist, and $100,000 to $120,000 if you don't."
   - q: "Can you miss mission rewards in GTA 6?"

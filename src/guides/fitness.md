@@ -8,7 +8,7 @@ summary: "What Strength, Cardio and Focus do and the quickest way to raise each,
 order: 6
 glow: lime
 spoilerFree: true
-updated: 2026-12-18
+updated: 2026-12-19
 image: /assets/img/full/act-gym.webp
 facts:
   - { k: Stats, v: "3", status: Reported }
@@ -134,11 +134,14 @@ At a gym you can bring your partner along. While you work out as one, the other 
 
 <h2 id="boosts">Boosts that stay</h2>
 
-Three side stories raise maximum stats for good, on top of training:
+Eleven secrets, jobs and challenges raise one of the three maximums for good, on top of training. The easiest ones to pick up early:
 
-- **The alien rescue** raises maximum health, stamina and focus for both Jason and Lucia. Step by step on [mysteries](/guides/mysteries/#aliens).
-- **The Final Flush**, Dr. Merle's strange job, raises maximum stamina. See [side contacts](/guides/side-contacts/#merle).
-- **The President Russo secret** raises maximum focus, for the lead who sits down in the chair at the end. See [mysteries](/guides/mysteries/#russo).
+- **Shirley's Rum** (Focus, Jason): a quick errand in Key Lento that's only there in Chapter 1.
+- **The Experimental Drug** (health): in the lab at Mill Station Radar Base in Grassrivers.
+- **[The Final Flush](/guides/side-contacts/#merle)** (stamina): Dr. Merle's strange job, open in any chapter.
+- **[The alien rescue](/guides/mysteries/#aliens)** (all three, for both leads): from Chapter 2.
+
+[All 11 permanent stat boosts, with a checklist →](/guides/stat-boosts/)
 
 <h2 id="tick-list">Fitness tick list</h2>
 

@@ -8,7 +8,7 @@ summary: Where the game drops you after the credits, what opens up, and a sensib
 order: 4
 glow: cyan
 spoilerFree: true
-updated: 2026-11-24
+updated: 2026-12-19
 facts:
   - { k: After the credits, v: "Back before Protective Custody", status: Reported }
   - { k: 100% checklist, v: "35 items", status: Reported }
@@ -67,6 +67,13 @@ This is only a suggestion; nothing after the story is locked to an order.
 4. **Do the [stunts](/guides/stunts/) and [challenges](/guides/challenges/)** when you want a break from collecting. Many cheats unlock from these too.
 5. **Finish what the [side contacts](/guides/side-contacts/) still have**, and the [gang operations](/guides/gang-operations/) you haven't hit.
 6. **Check the [trophy list](/trophies/)** last. Reaching 100% earns A Long Road, the last gold on the way to the platinum.
+
+## Two weapons that only turn up now
+
+- **Brian's 1922** is on the desk in the back office of the garage from Unwanted Attention. The garage is open after the story.
+- **Raul's 1922** is upstairs in the planning room at the Stockyard.
+
+The rest of the named guns are on the [unique weapons list](/guides/unique-weapons/), and the [secret missions](/guides/secret-missions/) and [stat boosts](/guides/stat-boosts/) you skipped are all still open, apart from Shirley's Rum.
 
 ## Money for the clean-up
 

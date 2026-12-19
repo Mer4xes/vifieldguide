@@ -31,7 +31,7 @@ faq:
   - q: "What is missable in Chapter 3 of GTA 6?"
     a: "Vanessa's Growler and its free garage in La Perle (the laptop in the Bayside apartment has the code), the Perfect Heist in The Cartel Heist (it depends on how you play the missions before it), Monty's gold pistol in The Missing Link, Gil's Kalinga .50 and $1,500 in Safe Word, Race Against Yago, the later parts of the Halifax job, the 1010 Snapmatic post and the magazines in the apartment."
   - q: "What is missable in Chapter 4 of GTA 6?"
-    a: "Two optional jobs: This Is a Free Call From…, which is Lucia only and limited-time, and Bad Driver!, which Andrea gives you after Party Hard if you didn't get the Perfect Heist, and which is gone once Power Play starts. In the heist mission VCIA Takedown, Francisco's LMG-6 is only yours if you pick it up during the last fight."
+    a: "Two optional jobs: This Is a Free Call From…, which is Lucia only and limited-time, and Bad Driver!, which Andrea gives you after Party Hard if you didn't get the Perfect Heist, and which is gone once Power Play starts. DWNPLY's K17 is only yours if you stay at the club after Headliners and go back for it, and Francisco's LMG-6 only if you pick it up during the last fight of VCIA Takedown."
   - q: "Can you replay missions in GTA 6?"
     a: "No. Keep manual saves at the start and end of each chapter in slots you don't overwrite. There are 15. [How saving works](/guides/beginner-tips/#saving)."
 sources:
@@ -55,7 +55,7 @@ sources:
   "donnie-38": "Weapon", "bank-ch1": "Cash", "bank-ch2": "Cash", "motel": "Home",
   "pool-delights": "Activity", "halifax": "Choice", "1010-post": "Activity",
   "donnie-sell": "Fence", "vicki-dance": "Activity", "linda-necklace": "Item", "vanessa-growler": "Vehicle",
-  "perfect-heist": "Cash", "monty-pistol": "Weapon", "gil-kalinga": "Weapon", "francisco-lmg": "Weapon"
+  "perfect-heist": "Cash", "monty-pistol": "Weapon", "gil-kalinga": "Weapon", "francisco-lmg": "Weapon", "dwnplys-k17": "Weapon"
 } %}
 These are the things in GTA 6 that are gone once you move past a certain point. Each chapter below lists them in the order you meet them, with the last mission you can safely play first. For the whole game in order, use the [100% route](/guides/100-percent-route/); this page is the same warnings with everything else taken out.
 

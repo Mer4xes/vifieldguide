@@ -1832,3 +1832,13 @@ html.has-acct .tipbar-in{display:inline}
 @media (max-width:520px){.vs-table{font-size:13px}.vs-table th,.vs-table td{padding:7px 8px}}
 @media (max-width:620px){.vs-table{min-width:560px}.vs-table .vs-cls{display:none}.vs-table tbody th,.vs-table thead th:first-child{position:sticky;left:0;z-index:1;background:var(--bg,#0d0b14)}.vs-name{min-width:140px;max-width:150px}.vs-picks{grid-template-columns:repeat(2,minmax(0,1fr))}.vs-pick{padding:11px 12px}.vs-pick b{font-size:14.5px}}
 .vc-st{font-family:var(--mono);font-size:11px;color:var(--faint);margin-top:3px;letter-spacing:.02em}
+/* Gang operations: area, valuables and safe code per row (Dec 19) */
+.go-row .desc{font-size:14px}
+.go-code{display:flex;flex-direction:column;align-items:flex-end;font-family:var(--mono);font-size:16px;font-weight:700;color:var(--gold);line-height:1.2}
+.go-code small{font-size:10px;font-weight:400;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+@media(max-width:520px){.chal-list .go-row.has-code{grid-template-columns:22px minmax(0,1fr) auto}.chal-list .go-row.has-code .side{display:flex}}
+/* Secret missions: the substation table (Dec 19) */
+.sub-list{display:grid;gap:8px;margin:16px 0 20px;padding:0;list-style:none}
+.sub-list .tr .side{min-width:96px;text-align:right}
+.sub-key{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--gold);white-space:nowrap}
+.sub-key small{display:block;font-size:10.5px;font-weight:400;color:var(--faint)}

@@ -219,7 +219,7 @@
       {
        "k": "shirley-rum",
        "tag": "limited",
-       "t": "**Get Shirley's Rum.** Optional, and only exists in Chapter 1.",
+       "t": "**Get Shirley's Rum.** Optional, and only exists in Chapter 1. Buy the bottle at Three Sheets Liquor in Key Lento. Worth doing: it raises Jason's **maximum Focus** for good, and it closes with Tourist Trap. [All stat boosts](/guides/stat-boosts/).",
        "near": [
         "collectible-cards:nine-georgia"
        ]
@@ -413,6 +413,12 @@
        "t": "**Search for Tree Effigies (Kirk).** He texts after Down to Earth. Three effigies in the swamp, any time of day. [Kirk's strand](/guides/side-contacts/#kirk)."
       },
       {
+       "k": "mill-station",
+       "tag": "side",
+       "track": "boost:mill-station",
+       "t": "**Mill Station Radar Base, for the health boost.** A gang operation in Grassrivers, north of Watson Bay, so you clear it for the checklist at the same time. In the lab, next to the medical chair, is the **Experimental Drug**: it raises maximum health for good. Bring a body vest and plenty of ammo, or save it for later if it's too much for you now. [How to get in](/guides/stat-boosts/#mill-station)."
+      },
+      {
        "m": 15,
        "near": [
         "cocaine-flamingos:abismo-bridge-shore",
@@ -488,7 +494,7 @@
       {
        "k": "donnie-38",
        "tag": "limited",
-       "t": "**Take Donnie's H&L .38** from the trunk before you get rid of his car. It is a unique revolver, one of the four [unique weapons](/guides/unique-weapons/) you can miss."
+       "t": "**Take Donnie's H&L .38** from the trunk before you get rid of his car. It is a unique revolver, one of the ten [unique weapons](/guides/unique-weapons/) you can miss."
       },
       {
        "k": "donnie-aviators",
@@ -762,7 +768,7 @@
       {
        "k": "kyle-2",
        "tag": "side",
-       "t": "**Collect Chemicals for Kyle.** His text came straight after Girls' Trip, about a day after the first job."
+       "t": "**Collect Chemicals for Kyle.** His text came straight after Girls' Trip, about a day after the first job. When Kyle offers you a **strawberry** afterwards, eat it there and then: it raises maximum stamina for good. [Stat boosts](/guides/stat-boosts/#strawberry)."
       },
       {
        "c": "criminal:mugging-spree"
@@ -826,7 +832,7 @@
       {
        "k": "north-kelly-loop",
        "tag": "collect",
-       "t": "**North Kelly and Manifest Canyon loop after Twist Wrist.** Billy's job leaves you in north Frogswater: head north past the Hoffman Observatory and hoop 95 at Avery Allen Aviation, then west through Manifest Canyon (Three Needles, the cave, the treehouse camp, the apple orchard) and up to the monument. The North Kelly County Railroad, Manifest Canyon Trail East and West and Manifest Canyon stunt jumps sit on the same loop; the challenges on stunt jumps aren't needed. Bunch Farms is a stick up on the way.",
+       "t": "**North Kelly and Manifest Canyon loop after Twist Wrist.** Billy's job leaves you in north Frogswater: head north past the Hoffman Observatory and hoop 95 at Avery Allen Aviation, then west through Manifest Canyon (Three Needles, the cave, the treehouse camp, the apple orchard) and up to the monument. The North Kelly County Railroad, Manifest Canyon Trail East and West and Manifest Canyon stunt jumps sit on the same loop; the challenges on stunt jumps aren't needed. Bunch Farms is a stick up on the way. On the north-east edge of Manifest Canyon, south of the tracks, look for EJ's crashed bike: his unique [K17 pistol](/guides/unique-weapons/#ejs-k17) is down the slope.",
        "near": [
         "waink-locations:landmark-hoffman",
         "collectible-cards:nine-braelynn",
@@ -950,6 +956,23 @@
        ]
       },
       {
+       "k": "mushroom-trip",
+       "tag": "side",
+       "track": "secret:mushroom-trip",
+       "t": "**The mushroom trip, Lake Tallaloko.** On the east shore, north of Millport, eat the package marked ??? in the open orange container and finish the obstacle course for a permanent **maximum stamina** boost. It goes to whoever eats it. No fighting, about six minutes, and you can do it any time you're in the area. [Step by step](/guides/secret-missions/#mushroom-trip).",
+       "near": [
+        "collectible-cards:panic-11",
+        "collectible-cards:ed-11",
+        "collectible-cards:ratface-20"
+       ]
+      },
+      {
+       "k": "hyde-island",
+       "tag": "side",
+       "track": "uw:side:island-poacher-ff-50",
+       "t": "**Hyde Island.** Land on the island off the far north of Lummox County, alone, and you wake up as the prey. Beat the hunter for $15,000 and the unique **Island Poacher FF-50**, which you have to take from his body before you go to the boathouse. You lose nothing much by failing, so it can wait until you're stronger. [Step by step](/guides/secret-missions/#hyde-island)."
+      },
+      {
        "c": "vehicle:wheelie",
        "n": "You keep the Sanchez from Billy's job."
       }
@@ -996,6 +1019,21 @@
        "tag": "side",
        "t": "**The alien secret.** Go alone in the evening or at night to the dirt roads north-west of the Starlet Motel and look for an abandoned car with flashing lights. We found it around 7 PM; if it isn't there, try another night. The dream and the rescue south of Hamlet can wait, but the reward (more maximum health, stamina and focus for both leads) helps with everything after. [Step by step](/guides/mysteries/#aliens).",
        "track": "myst:alien-rescue"
+      },
+      {
+       "k": "iguana-contest",
+       "tag": "side",
+       "track": "boost:iguana-contest",
+       "t": "**The iguana contest.** In the daytime, follow the gunshots into the woods east of Port Gellhorn, by the road works. Outshoot the three ecologists for a permanent **maximum Focus** boost. They aren't always there. [How to win](/guides/stat-boosts/#iguanas)."
+      },
+      {
+       "k": "circles-of-hell",
+       "tag": "side",
+       "track": "uw:side:hellspawn-comshot-12",
+       "t": "**Circles of Hell.** Go alone to the red-lit garage on Gellhorn Avenue in the north of Port Gellhorn between midnight and 4 AM. It ends in a boss fight, a permanent **maximum health** boost and the unique Hellspawn Comshot 12, which you pick up by the wooden throne. [Step by step](/guides/secret-missions/#circles-of-hell).",
+       "near": [
+        "discovered-styles:circles-of-hell-skull"
+       ]
       },
       {
        "k": "med-swamp",
@@ -1513,6 +1551,18 @@
         "waink-locations:landmark-7",
         "waink-locations:landmark-8"
        ]
+      },
+      {
+       "k": "no-paws-clause",
+       "tag": "side",
+       "track": "secret:no-paws-clause",
+       "t": "**No Paws Clause.** Some nights after 9 PM the police have a man in a fox costume surrounded near the Bayside apartment in Crosstown. Offer him a ride straight away: if they shoot him, the mission is gone. Take the **Furry DW-9** if you want every unique weapon, or cash. [Step by step](/guides/secret-missions/#no-paws-clause)."
+      },
+      {
+       "k": "three-snipers",
+       "tag": "side",
+       "track": "uw:side:internal-affairs-ff-sr",
+       "t": "**The three snipers of Washington Beach.** Be on the top deck of the parking garage by Aichi Condominiums after 9 PM. After the shooting, three roofs nearby each have a unique sniper rifle. [Which roof has what](/guides/secret-missions/#three-snipers)."
       }
      ]
     },
@@ -1815,7 +1865,7 @@
       {
        "k": "pete",
        "tag": "side",
-       "t": "**Pilot Pete.** Jason only. He calls early in the chapter. Passing the Torch, Backseat Pilot, then three timed Pete's Deliveries; they count toward Strangers & Freaks. [Pete's jobs](/guides/side-contacts/#pete).",
+       "t": "**Pilot Pete.** Jason only. He calls early in the chapter. Passing the Torch (take **Pete's KZ-59** from the hangar's back room before you fly, it's a one-time chance), Backseat Pilot, then three timed Pete's Deliveries; they count toward Strangers & Freaks. [Pete's jobs](/guides/side-contacts/#pete).",
        "track": "sf:pete"
       },
       {
@@ -1936,6 +1986,12 @@
       },
       {
        "m": 83
+      },
+      {
+       "k": "dwnplys-k17",
+       "tag": "limited",
+       "track": "uw:story:dwnplys-k17",
+       "t": "**DWNPLY's K17**, at the end of Headliners: choose to **stay** at the club, then go back to the room where Lucia dealt with DWNPLY and pick up his pistol. Head off instead and it's gone. [Headliners](/walkthrough/headliners/#step-12)."
       },
       {
        "k": "save-ch4-heist",
@@ -2129,7 +2185,7 @@
        "k": "fr-gang",
        "track": "pct:gang-operations-cleared",
        "tag": "collect",
-       "t": "**Gang operations.** One from each of the nine gangs earns Pest Control. [All 39 by gang](/guides/gang-operations/).",
+       "t": "**Gang operations.** One from each of the nine gangs earns Pest Control. [All 39 with areas, valuables and safe codes](/guides/gang-operations/).",
        "g": "39 of 39",
        "guide": "/guides/gang-operations/"
       },
@@ -2327,6 +2383,15 @@
        ]
       },
       {
+       "k": "vice-city-portal",
+       "tag": "side",
+       "track": "secret:vice-city-portal",
+       "t": "**The portal to 2002 Vice City.** As Jason, switch on the Badger radio tower in Key Lento, then visit 12 substations in the right order without fast travelling or switching character. Go to the Turtle Head Power Station between 7 PM and 6 AM for Tommy Vercetti's shirt and bike. Bring a helicopter. [All 12 in order](/guides/secret-missions/#vice-city-portal).",
+       "near": [
+        "waink-locations:landmark-badger"
+       ]
+      },
+      {
        "k": "t-goodtime",
        "track": "trophy:the-goodtime-state",
        "tag": "trophy",
@@ -2502,6 +2567,11 @@
        "t": "**Standard issue weapons.** Any 50 of the 66; snipers, launchers and machine guns only at the Expanded gun stores. [Weapons checklist](/weapons/).",
        "g": "50 of 66",
        "guide": "/weapons/"
+      },
+      {
+       "k": "fr-variants",
+       "tag": "note",
+       "t": "**Unique weapons (not needed for 100%).** Two only turn up at the end: Raul's 1922 upstairs in the planning room at the Stockyard, and Brian's 1922 in the garage from Unwanted Attention, which is open after the story. [All 130 unique weapons](/guides/unique-weapons/)."
       },
       {
        "c": "shopping:serious-modder"

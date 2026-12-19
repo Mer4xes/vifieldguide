@@ -29,8 +29,8 @@
       "track": "route:shirley-rum",
       "name": "Get Shirley's Rum",
       "when": "Between Pipework and Hey Arnold!",
-      "d": "A small job for Shirley, Jason's neighbour in Key Lento.",
-      "u": "/guides/missables/#chapter-1",
+      "d": "A small job for Shirley, Jason's neighbour in Key Lento: buy a bottle at Three Sheets Liquor and bring it back. It raises Jason's maximum Focus for good.",
+      "u": "/guides/stat-boosts/#shirleys-rum",
       "pay": "Chapter 1 only",
       "tags": "missable"
     },
