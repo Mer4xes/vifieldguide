@@ -1,0 +1,65 @@
+---
+layout: layouts/page.njk
+permalink: /app/
+title: Install and offline
+headline: Use the Guide Like an App
+kicker: Home screen and offline
+seoTitle: "Install The VI Field Guide: GTA 6 Guide on Your Home Screen, Offline"
+description: "Put the GTA 6 guide on your phone's home screen and save it for offline use: walkthrough, 100% route and checklists without a connection. Free, nothing to download from a store."
+summary: Put the guide on your home screen and it opens full screen, like an app. Save it once and the walkthrough, the 100% route and every checklist work without a connection.
+glow: cyan
+updated: 2026-12-19
+faq:
+  - q: Is this a download from an app store?
+    a: No. The guide installs straight from this site, so there is nothing to find in a store and nothing to update by hand. It is the same guide, opened from its own icon.
+  - q: Does it cost anything?
+    a: No. Installing and saving for offline use are free, like the rest of the guide.
+  - q: Do my ticks carry over?
+    a: On Android and on a computer, yes, the installed guide shares what you ticked in the browser. On iPhone and iPad the home-screen guide keeps its own copy, so log in to your [free account](/account/) there, or [move your progress with a code](/progress/), and everything comes along.
+  - q: How do I get new content when the guide is updated?
+    a: Online, you always get the newest pages by themselves. Your saved offline copy stays as it was until you press Save the guide again; this page tells you when a newer version is ready.
+  - q: How much space does it take?
+    a: All the pages take about {{ offlineSize.pagesMb }} MB. The pictures add about {{ offlineSize.imgMb }} MB, so save those on Wi-Fi. You can remove the saved copy on this page at any time, and your ticks stay.
+  - q: Why are some pictures missing offline?
+    a: Pictures are only kept if you have seen them while online, or if you pressed Save the pictures too. Videos are played from YouTube and always need a connection.
+  - q: What does not work offline?
+    a: Logging in, syncing ticks between devices, comments, page ratings and the contact form all need a connection. Ticks you make offline are saved on the device and sync the next time you're online if you are logged in.
+---
+<div class="appbox" data-app>
+  <h2 id="install">1. Put it on your home screen</h2>
+  <p class="app-state" data-app-installed hidden><b>You're using the installed guide.</b> Nothing more to do here.</p>
+  <p data-app-prompt hidden><button type="button" class="btn primary" data-app-install>Install the guide</button></p>
+  <ul class="app-how">
+    <li data-app-os="ios"><b>iPhone and iPad (Safari):</b> tap the Share button, then <b>Add to Home Screen</b>.</li>
+    <li data-app-os="android"><b>Android (Chrome):</b> tap the <b>⋮</b> menu, then <b>Add to Home screen</b> or <b>Install app</b>.</li>
+    <li data-app-os="desktop"><b>Computer (Chrome or Edge):</b> click the install icon at the right end of the address bar.</li>
+  </ul>
+  <p>The guide then opens full screen from its own icon, with a back button in the top bar.</p>
+
+  <h2 id="offline">2. Save it for offline use</h2>
+  <p>Pages you open are kept by themselves. To have the whole guide with you, save it here while you're online.</p>
+  <p class="app-state" data-off-state role="status" aria-live="polite"></p>
+  <p class="app-btns">
+    <button type="button" class="btn primary" data-off-pages>Save the guide (about {{ offlineSize.pagesMb }} MB)</button>
+    <button type="button" class="btn" data-off-img>Save the pictures too (about {{ offlineSize.imgMb }} MB)</button>
+  </p>
+  <div class="app-bar" data-off-bar hidden><i></i></div>
+  <p class="xfer-msg" data-off-msg role="status" aria-live="polite"></p>
+  <p data-off-clear-wrap hidden><button type="button" class="btn" data-off-clear>Remove the saved copy</button> <span class="app-note">Your ticks are not touched.</span></p>
+  <p class="app-note" data-off-none hidden>This browser can't save pages for offline use. Try Chrome, Edge, Firefox or Safari without private browsing.</p>
+
+  <h2>Good to know</h2>
+  <ul>
+    <li><b>Your ticks work offline.</b> They are stored on the device, with or without a connection.</li>
+    <li><b>Online, pages are always the newest.</b> The saved copy is only used when there is no connection.</li>
+    <li><b>Pictures are the heavy part.</b> Save them on Wi-Fi, or skip them and keep the text and checklists.</li>
+  </ul>
+</div>
+
+<h2 id="faq">Questions</h2>
+<div class="faq">
+  {%- for q in faq %}
+  <details{% if loop.first %} open{% endif %}><summary>{{ q.q }}</summary><div>{{ q.a | md | safe }}</div></details>
+  {%- endfor %}
+</div>
+<script type="application/ld+json">{{ faq | faqld | safe }}</script>

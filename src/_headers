@@ -6,3 +6,12 @@
 
 /version.json
   Cache-Control: no-store
+
+/sw.js
+  Cache-Control: no-cache
+
+/offline.json
+  Cache-Control: no-cache
+
+/offline-img.json
+  Cache-Control: no-cache

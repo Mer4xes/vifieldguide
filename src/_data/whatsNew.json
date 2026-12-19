@@ -11,6 +11,15 @@
   },
   {
     "date": "2026-12-19",
+    "tag": "New",
+    "title": "Install the guide, use it offline",
+    "text": "Put the guide on your home screen and save it for the times you have no connection.",
+    "url": "/app/",
+    "img": "/assets/img/full/feat-phone.webp",
+    "pos": "50% 50%"
+  },
+  {
+    "date": "2026-12-19",
     "tag": "Complete",
     "title": "All 130 unique weapons",
     "text": "Every gold gun with its location, price and code, and the ten you can miss.",
@@ -70,15 +79,6 @@
     "text": "Our picks for each part of Leonida, plus where to eat, drink and shop.",
     "url": "/places/",
     "img": "/assets/img/full/vice-city-05.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-12-16",
-    "tag": "Support",
-    "title": "One person, one guide",
-    "text": "Who makes the guide, the fresh 100% run that's under way, and how you can help.",
-    "url": "/support/",
-    "img": "/assets/img/full/art-jl-02.webp",
     "pos": "50% 50%"
   }
 ]

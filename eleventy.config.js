@@ -440,6 +440,38 @@ export default function (eleventyConfig) {
     await fs.writeFile(path.join(dir.output, "search.json"), JSON.stringify(out));
   });
 
+  // Lists for "Save the guide" on /app/: every page (offline.json) and every picture (offline-img.json).
+  eleventyConfig.on("eleventy.after", async ({ dir, results }) => {
+    const fs = await import("node:fs/promises");
+    const path = await import("node:path");
+    const skip = ["/offline/", "/carry/", "/account/", "/contact/", "/404.html"];
+    const pages = [];
+    let bytes = 0;
+    for (const r of results || []) {
+      if (!r.url || !r.url.endsWith("/") || !r.content || skip.includes(r.url)) continue;
+      pages.push(r.url);
+      bytes += Buffer.byteLength(r.content);
+    }
+    pages.sort();
+    const walk = async (d) => (await fs.readdir(d, { withFileTypes: true }).catch(() => [])).reduce(async (acc, e) => {
+      const f = path.join(d, e.name);
+      return (await acc).concat(e.isDirectory() ? await walk(f) : [f]);
+    }, Promise.resolve([]));
+    const root = path.join(dir.output, "assets", "img");
+    const img = [];
+    let imgBytes = 0;
+    for (const f of await walk(root)) {
+      if (!/\.(webp|png|jpe?g|svg|avif)$/i.test(f)) continue;
+      imgBytes += (await fs.stat(f)).size;
+      img.push("/assets/img/" + path.relative(root, f).split(path.sep).join("/"));
+    }
+    img.sort();
+    const extra = ["/search.json", "/collectibles/collectible-cards/cards.json"];
+    await fs.writeFile(path.join(dir.output, "offline.json"), JSON.stringify({ build: site.buildId, pages, extra, bytes, img: img.length, imgBytes }));
+    await fs.writeFile(path.join(dir.output, "offline-img.json"), JSON.stringify(img));
+    console.log(`[offline] ${pages.length} pages, ${(bytes / 1048576).toFixed(1)} MB; ${img.length} pictures, ${(imgBytes / 1048576).toFixed(1)} MB`);
+  });
+
   return {
     dir: { input: "src", output: outputDir(), includes: "_includes", data: "_data" },
     templateFormats: ["njk", "md"],

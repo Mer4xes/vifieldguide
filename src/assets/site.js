@@ -1696,3 +1696,139 @@ document.addEventListener("click", (e) => {
   }
   btns.forEach(function (b) { b.addEventListener("click", function () { sortBy(b.getAttribute("data-vsort")); }); });
 })();
+
+/* ----- Installable + offline (Dec 19). Registers /sw.js (see src/sw.njk) and runs /app/:
+   the install button, and "Save the guide", which copies every page (and, if asked, every picture)
+   into the same caches the service worker reads. vfg.offline.v1 = {build, at, pages, img} is a
+   note about the saved copy in this browser: a preference, not progress, never synced. ----- */
+(function () {
+  "use strict";
+  var canSW = "serviceWorker" in navigator && window.top === window &&
+    (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1");
+  if (canSW) {
+    window.addEventListener("load", function () { navigator.serviceWorker.register("/sw.js").catch(function () {}); });
+  }
+
+  var deferred = null;
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    deferred = e;
+    var w = document.querySelector("[data-app-prompt]");
+    if (w) w.hidden = false;
+  });
+
+  var box = document.querySelector("[data-app]");
+  if (!box) return;
+  var $ = function (s) { return box.querySelector(s); };
+
+  /* install */
+  var standalone = false;
+  try { standalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true; } catch (e) {}
+  var ua = navigator.userAgent || "";
+  var os = /iPad|iPhone|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? "ios" : /Android/.test(ua) ? "android" : "desktop";
+  Array.prototype.forEach.call(box.querySelectorAll("[data-app-os]"), function (li) {
+    if (li.getAttribute("data-app-os") === os) li.classList.add("is-me");
+  });
+  if (standalone) {
+    $("[data-app-installed]").hidden = false;
+    $(".app-how").hidden = true;
+  }
+  $("[data-app-install]").addEventListener("click", function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; $("[data-app-prompt]").hidden = true; });
+  });
+  window.addEventListener("appinstalled", function () {
+    $("[data-app-prompt]").hidden = true;
+    $("[data-app-installed]").hidden = false;
+  });
+
+  /* offline copy */
+  var PAGES = "vfg-pages-v1", STATIC = "vfg-static-v1", IMG = "vfg-img-v1", KEY = "vfg.offline.v1";
+  var bPages = $("[data-off-pages]"), bImg = $("[data-off-img]"), bar = $("[data-off-bar]"), msg = $("[data-off-msg]"),
+    state = $("[data-off-state]"), clearWrap = $("[data-off-clear-wrap]");
+  if (!canSW || !window.caches) {
+    bPages.disabled = bImg.disabled = true;
+    $("[data-off-none]").hidden = false;
+    return;
+  }
+  var mine = document.documentElement.getAttribute("data-build");
+  function saved() { try { return JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) { return null; } }
+  function paint() {
+    var s = saved();
+    clearWrap.hidden = !s;
+    if (!s) { state.textContent = "Nothing saved on this device yet."; return; }
+    var d = new Date(s.at).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
+    var t = "Saved on this device: " + s.pages + " pages" + (s.img ? " and " + s.img + " pictures" : "") + ", " + d + ".";
+    if (s.build !== mine) t += " The guide has been updated since then. Save again to get the new pages.";
+    state.textContent = t;
+    bPages.textContent = s.build !== mine ? "Update the saved guide" : "Save the guide again";
+  }
+  function say(t, bad) { msg.textContent = t; msg.classList.toggle("bad", !!bad); }
+  function progress(done, total) {
+    bar.hidden = false;
+    bar.firstElementChild.style.width = Math.round(done / total * 100) + "%";
+  }
+  /* fetch a list into one cache, six at a time; returns how many were stored */
+  function fill(name, urls, keyOf, onStep) {
+    return caches.open(name).then(function (cache) {
+      var i = 0, okN = 0, done = 0;
+      function next() {
+        if (i >= urls.length) return Promise.resolve();
+        var u = urls[i++];
+        return fetch(u, { cache: "no-cache" }).then(function (r) {
+          if (r.ok && !r.redirected) { okN++; return cache.put(keyOf(u), r); }
+        }).catch(function () {}).then(function () { onStep(++done); return next(); });
+      }
+      var lanes = [];
+      for (var k = 0; k < 6; k++) lanes.push(next());
+      return Promise.all(lanes).then(function () { return okN; });
+    });
+  }
+  var busy = false;
+  function run(withImg) {
+    if (busy) return;
+    if (!navigator.onLine) { say("You're offline. Connect and try again.", true); return; }
+    busy = true; bPages.disabled = bImg.disabled = true;
+    say("Getting the list of pages…");
+    try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) {}
+    var list, pics = [], nPages = 0, nImg = 0;
+    fetch("/offline.json", { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (d) {
+        list = d;
+        if (!withImg) return;
+        return fetch("/offline-img.json", { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (a) { pics = a; });
+      })
+      .then(function () {
+        var total = list.pages.length + list.extra.length + pics.length, base = 0;
+        say("Saving pages…");
+        return fill(PAGES, list.pages, function (u) { return u; }, function (n) { progress(n, total); })
+          .then(function (n) { nPages = n; base = list.pages.length;
+            return fill(STATIC, list.extra, function (u) { return u; }, function (n2) { progress(base + n2, total); }); })
+          .then(function () { base += list.extra.length;
+            if (!pics.length) return 0;
+            say("Saving pictures… keep this page open.");
+            return fill(IMG, pics, function (u) { return u; }, function (n3) { progress(base + n3, total); }); })
+          .then(function (n) { nImg = n; });
+      })
+      .then(function () {
+        if (nPages < list.pages.length * 0.9) throw 0;
+        var prev = saved();
+        try { localStorage.setItem(KEY, JSON.stringify({ build: list.build, at: Date.now(), pages: nPages, img: nImg || (prev && prev.img) || 0 })); } catch (e) {}
+        say(withImg ? "Done. The whole guide, pictures included, now works without a connection." : "Done. Every page now works without a connection.");
+      })
+      .catch(function () { say("That didn't finish. Check your connection, and that the device has free space, then try again.", true); })
+      .then(function () { busy = false; bPages.disabled = bImg.disabled = false; bar.hidden = true; paint(); });
+  }
+  bPages.addEventListener("click", function () { run(false); });
+  bImg.addEventListener("click", function () { run(true); });
+  $("[data-off-clear]").addEventListener("click", function () {
+    Promise.all([caches.delete(PAGES), caches.delete(IMG)]).then(function () {
+      try { localStorage.removeItem(KEY); } catch (e) {}
+      say("The saved copy is removed. Your ticks are untouched.");
+      bPages.textContent = bPages.textContent.replace(/^(Update the saved guide|Save the guide again)$/, "Save the guide");
+      paint();
+    });
+  });
+  paint();
+})();

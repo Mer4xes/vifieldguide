@@ -1,0 +1,101 @@
+---
+permalink: /sw.js
+eleventyExcludeFromCollections: true
+---
+/* Service worker for vifieldguide.com: makes the guide installable and readable offline.
+   - Pages: network first (always the newest text when online), the saved copy when offline.
+   - CSS, JS, fonts, images: saved copy first.
+   - Never touched: /api/ (accounts, comments, ratings), /version.json, /carry/, anything not GET, other sites.
+   Cache names carry no build id on purpose: saved pages and pictures must survive a new build. */
+const BUILD = "{{ site.buildId }}";
+const PAGES = "vfg-pages-v1";
+const STATIC = "vfg-static-v1";
+const IMG = "vfg-img-v1";
+const SHELL = [
+  "/offline/",
+  "/assets/site.css?v=" + BUILD,
+  "/assets/site.js?v=" + BUILD,
+  "/assets/favicon.svg",
+  "/assets/fonts/anton-latin-400-normal.woff2",
+  "/assets/fonts/hanken-grotesk-latin-wght-normal.woff2",
+  "/assets/fonts/space-mono-latin-400-normal.woff2",
+  "/assets/fonts/space-mono-latin-700-normal.woff2"
+];
+
+self.addEventListener("install", (e) => {
+  e.waitUntil(
+    caches.open(STATIC).then(async (c) => {
+      await Promise.all(SHELL.map((u) => c.add(new Request(u, { cache: "reload" })).catch(() => {})));
+      const home = await fetch("/", { cache: "reload" }).catch(() => null);
+      if (home && home.ok) await (await caches.open(PAGES)).put("/", home);
+    }).then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener("activate", (e) => {
+  e.waitUntil((async () => {
+    // Drop older builds of the versioned CSS and JS.
+    const c = await caches.open(STATIC);
+    for (const req of await c.keys()) {
+      const u = new URL(req.url);
+      if (u.searchParams.has("v") && u.searchParams.get("v") !== BUILD) await c.delete(req);
+    }
+    await self.clients.claim();
+  })());
+});
+
+const ok = (r) => r && r.ok && r.type === "basic";
+
+async function pageFirstNetwork(req) {
+  const cache = await caches.open(PAGES);
+  const key = new URL(req.url).pathname;
+  try {
+    const ctl = new AbortController();
+    const t = setTimeout(() => ctl.abort(), 6000);
+    const res = await fetch(req, { signal: ctl.signal });
+    clearTimeout(t);
+    if (ok(res) && !res.redirected) cache.put(key, res.clone());
+    return res;
+  } catch (err) {
+    return (await cache.match(key)) || (await caches.match("/offline/")) || Response.error();
+  }
+}
+
+async function cacheFirst(req, name) {
+  const cache = await caches.open(name);
+  const hit = await cache.match(req);
+  if (hit) return hit;
+  try {
+    const res = await fetch(req);
+    if (ok(res)) cache.put(req, res.clone());
+    return res;
+  } catch (err) {
+    // An older page asks for an older ?v= of the CSS or JS: any saved copy is better than none.
+    return (await cache.match(req, { ignoreSearch: true })) || Response.error();
+  }
+}
+
+async function networkFirst(req, name) {
+  const cache = await caches.open(name);
+  try {
+    const res = await fetch(req);
+    if (ok(res)) cache.put(req.url.split("?")[0], res.clone());
+    return res;
+  } catch (err) {
+    return (await cache.match(req.url.split("?")[0])) || Response.error();
+  }
+}
+
+self.addEventListener("fetch", (e) => {
+  const req = e.request;
+  if (req.method !== "GET") return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return;
+  const p = url.pathname;
+  if (p.startsWith("/api/") || p.startsWith("/carry") || p.startsWith("/__") || p === "/version.json" || p === "/sw.js" ||
+      p === "/offline.json" || p === "/offline-img.json" || req.headers.has("range")) return;
+  if (req.mode === "navigate") { e.respondWith(pageFirstNetwork(req)); return; }
+  if (p.startsWith("/assets/img/")) { e.respondWith(cacheFirst(req, IMG)); return; }
+  if (p.startsWith("/assets/")) { e.respondWith(cacheFirst(req, STATIC)); return; }
+  if (p.endsWith(".json")) { e.respondWith(networkFirst(req, STATIC)); return; }
+});

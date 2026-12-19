@@ -1842,3 +1842,16 @@ html.has-acct .tipbar-in{display:inline}
 .sub-list .tr .side{min-width:96px;text-align:right}
 .sub-key{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--gold);white-space:nowrap}
 .sub-key small{display:block;font-size:10.5px;font-weight:400;color:var(--faint)}
+
+/* /app/: install and offline (Dec 19) */
+.appbox h2{margin-top:34px}
+.app-how{list-style:none;padding:0;display:grid;gap:8px}
+.app-how li{padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.app-how li.is-me{border-color:var(--cyan);order:-1}
+.app-state{font-weight:700;color:var(--cyan)}
+.app-btns{display:flex;flex-wrap:wrap;gap:10px}
+.app-btns .btn{cursor:pointer}
+.app-btns .btn:disabled{opacity:.55;cursor:default}
+.app-bar{height:8px;border-radius:99px;background:var(--surface);border:1px solid var(--line);overflow:hidden;margin:14px 0}
+.app-bar i{display:block;height:100%;width:0;background:linear-gradient(92deg,var(--pink),var(--violet));transition:width .2s}
+.app-note{color:var(--muted);font-size:14px}

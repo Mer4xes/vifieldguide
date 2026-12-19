@@ -11,6 +11,13 @@
   "entries": [
     {
       "date": "2026-12-19",
+      "kind": "site",
+      "title": "Install the guide and use it offline",
+      "text": "The guide can now sit on your home screen and open full screen, like an app. Press Save the guide once and the walkthrough, the 100% route and every checklist work without a connection. Pictures can be saved too.",
+      "url": "/app/"
+    },
+    {
+      "date": "2026-12-19",
       "kind": "collectibles",
       "title": "All 130 unique weapons, with every location",
       "text": "The unique weapons list is complete: all 127 in the menu plus the three from the Ultimate Edition, with where each one is, gun store prices and the codes you need. Ten can be missed, and there's a filter that shows only those.",
