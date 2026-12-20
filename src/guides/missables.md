@@ -8,7 +8,7 @@ summary: The short list of things that disappear for good, sorted by the chapter
 order: 2
 glow: pink
 spoilerFree: true
-updated: 2026-12-18
+updated: 2026-12-20
 facts:
   - { k: Missable for 100%, v: "Nothing", status: Reported }
   - { k: Mission replay, v: "None", status: Reported }
@@ -32,6 +32,8 @@ faq:
     a: "Vanessa's Growler and its free garage in La Perle (the laptop in the Bayside apartment has the code), the Perfect Heist in The Cartel Heist (it depends on how you play the missions before it), Monty's gold pistol in The Missing Link, Gil's Kalinga .50 and $1,500 in Safe Word, Race Against Yago, the later parts of the Halifax job, the 1010 Snapmatic post and the magazines in the apartment."
   - q: "What is missable in Chapter 4 of GTA 6?"
     a: "Two optional jobs: This Is a Free Call From…, which is Lucia only and limited-time, and Bad Driver!, which Andrea gives you after Party Hard if you didn't get the Perfect Heist, and which is gone once Power Play starts. DWNPLY's K17 is only yours if you stay at the club after Headliners and go back for it, and Francisco's LMG-6 only if you pick it up during the last fight of VCIA Takedown."
+  - q: "What is missable in Chapter 5 of GTA 6?"
+    a: "The best ending. The relationship level locks when you go in at Abe's office for the last two missions, and you need both criminal profiles and your Family Savings in order by then as well. [Endings](/guides/endings/#before) has the checklist, without spoilers."
   - q: "Can you replay missions in GTA 6?"
     a: "No. Keep manual saves at the start and end of each chapter in slots you don't overwrite. There are 15. [How saving works](/guides/beginner-tips/#saving)."
 sources:
@@ -55,7 +57,7 @@ sources:
   "donnie-38": "Weapon", "bank-ch1": "Cash", "bank-ch2": "Cash", "motel": "Home",
   "pool-delights": "Activity", "halifax": "Choice", "1010-post": "Activity",
   "donnie-sell": "Fence", "vicki-dance": "Activity", "linda-necklace": "Item", "vanessa-growler": "Vehicle",
-  "perfect-heist": "Cash", "monty-pistol": "Weapon", "gil-kalinga": "Weapon", "francisco-lmg": "Weapon", "dwnplys-k17": "Weapon"
+  "perfect-heist": "Cash", "monty-pistol": "Weapon", "gil-kalinga": "Weapon", "francisco-lmg": "Weapon", "dwnplys-k17": "Weapon", "ending-setup": "Ending"
 } %}
 These are the things in GTA 6 that are gone once you move past a certain point. Each chapter below lists them in the order you meet them, with the last mission you can safely play first. For the whole game in order, use the [100% route](/guides/100-percent-route/); this page is the same warnings with everything else taken out.
 
@@ -71,6 +73,8 @@ These are the things in GTA 6 that are gone once you move past a certain point. 
 <h2 id="{{ c.id }}">{{ c.title }}</h2>
 {%- if c.dl %}
 <p class="miss-dl"><span class="lab">Last safe mission</span> <a href="{{ c.dl.warn.u }}">{{ c.dl.t }}</a> <span class="mno">Mission {{ c.dl.no }}</span><small>{{ c.dl.warn.t }}.</small></p>
+{%- elif c.id == 'chapter-5' %}
+<p class="miss-dl"><span class="lab">When</span> Before you confirm at Abe's office for <a href="/walkthrough/protective-custody/#before-you-start">mission 92</a>.</p>
 {%- else %}
 <p class="miss-dl"><span class="lab">When</span> We don't yet know where these sit in the chapter, so do them as soon as they appear.</p>
 {%- endif %}

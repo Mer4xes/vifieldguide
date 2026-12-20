@@ -90,7 +90,15 @@ The first rule matters more than any method: **cash in your pocket is not safe.*
 - **End of Chapter 2:** [Checking Out](/walkthrough/checking-out/#before-you-start) won't start until you have **$15,000**, and it should be in BuckMe rather than your pocket.
 - **Chapter 4:** straight after [Party Hard](/walkthrough/party-hard/#step-14), Abe's law firm asks for **$75,000** (Pay Abe's Fee). You pay it through BuckMe, and the story waits until you do.
 - **Chapter 5:** Abe's office asks again, this time for **$150,000** through BuckMe. The [second-to-last mission](/walkthrough/protective-custody/#before-you-start) doesn't open until it's paid. [Mission 91](/walkthrough/operation-savage-glory/) pays **$50,000** towards it.
-- **Before the ending:** money you hold outside Family Savings is lost once the ending starts at Abe's office, and Family Savings is still there after the story. Move everything you want to keep into Family Savings before you confirm [Protective Custody](/walkthrough/protective-custody/#before-you-start). The savings target Abe's office hints at is not needed.
+- **Before the ending:** money you hold outside Family Savings is lost once the ending starts at Abe's office, and Family Savings is still there after the story. Move everything you want to keep into Family Savings before you confirm [Protective Custody](/walkthrough/protective-custody/#before-you-start). The story ends whatever the amount, but the [best ending](/guides/endings/) needs **$2,000,000** in there.
+
+<h3 id="two-million">$2,000,000 for the best ending</h3>
+
+Family Savings holds **$2,000,000** at most, and the [best ending](/guides/endings/) needs all of it. Abe's fee of **$150,000** comes out of checking, so plan for **$2,150,000** in total before you go in for the last two missions.
+
+- **The limit goes up with the story.** [Another Life](/walkthrough/another-life/) at the start of Chapter 4 gives you the account that can hold this much.
+- **Banks are the fastest way there.** The eight [large vaults](#vaults) open at the end of Chapter 4. Launder the marked bills, deposit the cash, then move it across in BuckMe.
+- **It only goes one way.** Nothing can be taken out of Family Savings, so buy garages, cars and guns first or keep that money in checking.
 
 <h2 id="by-chapter">Money by chapter</h2>
 

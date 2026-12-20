@@ -140,7 +140,7 @@
       "end": "The last two missions run back to back. After the credits you're put back in free roam just before the second-to-last one, so nothing is lost.",
       "before": [
         "Have $150,000 ready for Abe's office: the second-to-last mission doesn't open until it's paid through BuckMe.",
-        "Move your money into Family Savings before the second-to-last mission. Anything outside it is lost when the ending starts.",
+        "Move your money into Family Savings before the second-to-last mission. Anything outside it is lost when the ending starts, and the best ending needs $2,000,000 in there.",
         "Make a manual save in a slot of its own before the last two missions; there's no mission replay."
       ],
       "faq": [
@@ -153,7 +153,11 @@
           "a": "Yes. After the credits the game puts you back in free roam just before the second-to-last mission, with your Family Savings, the 100% checklist and the cheats list. [After the story](/guides/after-the-story/)."
         },
         {
-          "q": "Do you lose money at the end of GTA 6?",
+          "q": "What do you need for the best ending in GTA 6?",
+     "a": "A Professional criminal profile for both leads, their relationship at Hot Together and $2,000,000 in Family Savings, all in place before the second-to-last mission. [Endings](/guides/endings/)."
+    },
+    {
+     "q": "Do you lose money at the end of GTA 6?",
           "a": "Money outside Family Savings is lost once the ending starts. Move it there first. [Money guide](/guides/money/#keep-it)."
         }
       ]

@@ -8,7 +8,7 @@ giver: Jason and Lucia
 difficulty: 3
 summary: The final mission. It follows straight on from Protective Custody, starts in the Keys and ends with one choice that decides how the story finishes. Air support from a helicopter, a tower fight, a falling crane, a garage shoot-out and a chase all come before it.
 description: "The End of the Road walkthrough for GTA 6, the last story mission: gear up, the helicopter turret on the tower, the office computer, the crane jump, the garage fight, the car chase and the final choice. Trophy and what happens after the credits."
-updated: 2026-11-23
+updated: 2026-12-20
 prepKicker: "This is the last mission"
 prepLede: "It starts by itself as soon as Protective Custody ends, so there is no break to get ready in between."
 prep:
@@ -39,13 +39,13 @@ choices:
   - q: "The final choice"
     spoiler: true
     options:
-      - { pick: "Swim For It", result: "One of the two endings. Earns the story trophy." }
-      - { pick: "No Surrender", result: "The other ending. Earns the same trophy." }
+      - { pick: "Swim For It", result: "The way to the [best ending](/guides/endings/#best-ending), if you prepared for it. Press **Exit** when it comes up right after. Earns the story trophy." }
+      - { pick: "No Surrender", result: "A bad end for both, whatever you did before. Earns the same trophy." }
 faq:
   - q: "How do you start The End of the Road in GTA 6?"
     a: "You don't need to. It begins on its own straight after **Protective Custody**, which is why the game asks you to confirm before that mission starts."
   - q: "What is the final choice in GTA 6?"
-    a: "Near the very end two options come up on screen, and each leads to a different ending. Make a manual save before Protective Custody if you want to see both, because there is no mission replay."
+    a: "Near the very end two options come up on screen, and they lead to different endings. What you get also depends on your criminal profiles, the relationship and how much is in Family Savings: see [Endings](/guides/endings/). Make a manual save before Protective Custody if you want to see both, because there is no mission replay."
   - q: "How do you escape the helicopter in the car?"
     a: "Keep the accelerator held and race round the outside of the building to stay out of its line of fire. When enemies land on the car, shoot the two in the helicopter to bring it down."
   - q: "Can you keep playing after the ending?"
@@ -55,6 +55,7 @@ faq:
 sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-the-end-of-the-road-walkthrough", note: "Read Nov 23, 2026. Final main mission, Chapter 5, giver Jason or Lucia, start Mariana County > Key Lento, requires Protective Custody (starts automatically). Reward: 100% checklist unlocks, You Gotta Know When to Get Off trophy. 16 objectives (we list 15: the last one names the final place, which Output Lag gives differently). Hangar weapon pick, body armor and explosives, walk out of the area; Lucia on the turret, balconies; Jason to the office at the back of the floor; computer behind the desk, Cal's equipment plugged in automatically; Lucia flying, shoot the enemy helicopter, cover Jason; Jason: far side, climb the collapsed floor, round the elevators on the top floor; hard drive; Lucia on the crane, run to the end and jump as it falls; Jason down the elevator shaft to the garage, kill the enemies shooting at Lucia, free her from rubble; both, switch, armor, car at the far side to climb up; hold accelerate round the exterior, enemies jump on the car, shoot the two in the helicopter; elevator at the construction site; drive to Cal's house, keep south to Fleming Key, choice when the car stops. Ending outcomes described (not used, see Output Lag)." }
   - { label: "Output Lag", url: "https://outputlag.com/guides/gta-6-endings/", note: "Read Nov 23, 2026 (modified Nov 22), with its Chapter 5 walkthrough. Cross-check: follows Protective Custody, starts in the Keys, 'Choose weapons and leave the area', body armor and grenades, helicopter turret cover at a high-rise with enemies on several balconies, Jason goes in for the office, a computer and the hard drive, garage, construction site and elevator, drive south, police stop the car, two prompts 'Swim for it' and 'No Surrender'; gold You Gotta Know When to Get Off on the Story Complete screen; free roam before the finale. Disagrees with PowerPyx on where the drive goes into the computer, who is trapped in the garage, the final location (bridge roadblock, South Point airfield) and the endings (three or four outcomes and unconfirmed conditions), so the start location, the car colour, the final place and all ending outcomes are left out." }
+  - { label: "Endings guides (Dec 20)", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/", note: "Read Dec 20, 2026: PC Gamer, VGC, GamesRadar, Push Square and PowerPyx now agree on the main outcomes; they're on src/guides/endings.md." }
   - { label: "PlayStation trophy list (site data)", note: "You Gotta Know When to Get Off: Complete the final mission (hidden gold), already in trophies.json." }
 ---
 
@@ -104,9 +105,11 @@ At the construction site, walk into the **elevator**. After the scenes you're pu
 
 ## The choice
 
-When the car is stopped, two options come up on screen. Each leads to a different ending, and the story is over either way.
+When the car is stopped, two options come up on screen. They lead to different endings, and how good yours can get was settled before the last two missions: [all eight endings](/guides/endings/).
 
-> **Spoiler:** The two options are **Swim For It** and **No Surrender**.
+> **Spoiler:** The two options are **Swim For It** and **No Surrender**. Pick Swim For It for the best ending, and press **Exit** when that prompt shows a moment later.
+
+> **Spoiler:** If Jason and Lucia split up before the mission, the story ends earlier, outside the tower, and this choice never comes.
 
 > **Note:** Both choices earn **You Gotta Know When to Get Off**, the gold trophy for finishing the story. To see the other ending, load the save you made before Protective Custody and play both missions again.
 

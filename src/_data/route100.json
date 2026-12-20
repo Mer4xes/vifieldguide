@@ -259,7 +259,7 @@
       {
        "k": "console-ch1",
        "tag": "collect",
-       "t": "**Start the three games on the home TV:** Tenebrae Lux, Street Trash III and Time Jackers Rewind. The console only comes into play when Cal comes over in Feng Shui, where you play the first two; start Time Jackers Rewind on the same TV afterwards. Starting each one counts, and the console is out of reach in Chapter 2."
+       "t": "**Start the three games on the home TV:** Tenebrae Lux, Street Trash III and Time Jackers Rewind. The console only comes into play when Cal comes over in Feng Shui, where you play the first two; start Time Jackers Rewind on the same TV afterwards. Starting each one counts, and the console is out of reach in Chapter 2. If you want Stick Fiddler now, the [Tenebrae Lux walkthrough](/guides/tenebrae-lux/) takes you through it."
       },
       {
        "k": "house-repairs",
@@ -1889,6 +1889,11 @@
        "m": 63
       },
       {
+       "k": "savings-start",
+       "tag": "note",
+       "t": "**Start filling Family Savings.** The account can now hold **$2,000,000**, and the best ending needs all of it. Whatever you don't plan to spend can go in from here on; it can't be taken out again. [How to get there](/guides/money/#two-million)."
+      },
+      {
        "m": 64,
        "n": "Afterwards the **Thompson Court Garage** in Ocean Beach is yours: two more spaces for [On the Spot](/trophies/on-the-spot/)."
       },
@@ -1927,7 +1932,7 @@
       {
        "k": "together-lock",
        "tag": "note",
-       "t": "**Finish what needs Jason and Lucia together before the next mission:** Hot Together, Retail Therapy, gym sessions as a pair and the meditations. After Making Gainz they can't be seen together in public until VCIA Takedown is done."
+       "t": "**Finish what needs Jason and Lucia together before the next mission:** Hot Together, Retail Therapy, gym sessions as a pair and the meditations. After Making Gainz they can't be seen together in public until VCIA Takedown is done. Get their [relationship](/guides/relationship/) up while you can, too."
       },
       {
        "m": 69,
@@ -2082,7 +2087,12 @@
       {
        "k": "savings-final",
        "tag": "note",
-       "t": "**Move your money into Family Savings** before you confirm mission 92. Money outside it is lost once the ending starts; Family Savings is kept for after the story. The savings target Abe's office texts you about isn't needed. [Money guide](/guides/money/#keep-it)."
+       "t": "**Move your money into Family Savings** before you confirm mission 92. Money outside it is lost once the ending starts; Family Savings is kept for after the story. The best ending needs it full, at **$2,000,000**. [Money guide](/guides/money/#two-million)."
+      },
+      {
+       "k": "ending-setup",
+       "tag": "limited",
+       "t": "**Set up the ending you want.** Before mission 92, have Jason and Lucia both at Professional, their relationship at Hot Together and $2,000,000 in Family Savings. The relationship locks when you go in. It changes the ending, not the 100%. [Checklist, no spoilers](/guides/endings/#before)."
       },
       {
        "k": "save-final",
@@ -2644,8 +2654,8 @@
        "k": "t-stick",
        "track": "trophy:stick-fiddler",
        "tag": "trophy",
-       "t": "**Stick Fiddler:** beat every level of one game, on the home TV or a Bang For Your Buck cabinet (one is outside Bargain World in Port Gellhorn). The home console can't be used in Chapter 2. [Video games](/guides/golf-and-video-games/#video-games).",
-       "guide": "/guides/golf-and-video-games/#video-games"
+       "t": "**Stick Fiddler:** beat every level of one game, on the home TV or a Bang For Your Buck cabinet (one is outside Bargain World in Port Gellhorn). The home console can't be used in Chapter 2. [Tenebrae Lux walkthrough](/guides/tenebrae-lux/), with a calculator for the phone code.",
+       "guide": "/trophies/stick-fiddler/"
       },
       {
        "k": "t-tank",

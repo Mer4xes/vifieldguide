@@ -8,7 +8,7 @@ summary: Where the game drops you after the credits, what opens up, and a sensib
 order: 4
 glow: cyan
 spoilerFree: true
-updated: 2026-12-19
+updated: 2026-12-20
 facts:
   - { k: After the credits, v: "Back before Protective Custody", status: Reported }
   - { k: 100% checklist, v: "35 items", status: Reported }
@@ -18,7 +18,7 @@ tldr:
   - "**You keep playing.** After the credits the game puts you back in free roam at the point just before [Protective Custody](/walkthrough/protective-custody/), with everything you hadn't done still there."
   - "**Two new lists appear in the pause menu:** the [100% checklist](/guides/100-percent-checklist/) under Progress, and the [cheats](/guides/cheats/) list. Three cheats are yours straight away."
   - "**Nothing the 100% checklist counts can be missed**, so all of it can still be done now."
-  - "**To see the other ending**, load the manual save from before Protective Custody. There is no mission replay."
+  - "**To see the other ending**, load the manual save from before Protective Custody. There is no mission replay. [All eight endings](/guides/endings/)."
 tipsKicker: "Right after the credits"
 tipsTitle: "Five things to do first"
 tipsLede: "In this order, so you don't lose your save or a trophy along the way."
@@ -47,7 +47,7 @@ faq:
   - q: "Can you keep playing GTA 6 after the ending?"
     a: "Yes. The game returns you to free roam, so you can finish side jobs, collectibles, stunts and challenges and work towards 100%."
   - q: "How do you see the other ending in GTA 6?"
-    a: "Load a manual save from before Protective Custody and play the last two missions again, then pick the other option at the final choice. There is no mission replay, so that save is the only way."
+    a: "Load a manual save from before Protective Custody and play the last two missions again. Some endings only need another choice; others need a different criminal profile, relationship level or savings, and the relationship is locked after the credits. [All eight endings](/guides/endings/) and what each one takes."
   - q: "What unlocks after finishing the story in GTA 6?"
     a: "The 100% checklist (35 items) and the cheats list, both under Progress in the pause menu. Three cheats are known to need only the story: $250,000, Unlimited Focus and Attack Force."
   - q: "Can you miss anything for 100% before the ending?"

@@ -1832,3 +1832,44 @@ document.addEventListener("click", (e) => {
   });
   paint();
 })();
+
+/* Tenebrae Lux: bunker phone code calculator (/guides/tenebrae-lux/#calculator, Dec 20).
+   Each date gets the same list of changes; the option's value is its digit. Nothing is stored. */
+(function () {
+  var box = document.querySelector("[data-tl-calc]");
+  if (!box) return;
+  var num = function (a, b, label) { var r = []; for (var i = a; i <= b; i++) r.push([label(i), i]); return r; };
+  var morse = function (i) { return i === 0 ? "5 long" : i === 5 ? "5 short" : i < 5 ? i + " short, " + (5 - i) + " long" : (i - 5) + " long, " + (10 - i) + " short"; };
+  var groups = [
+    ["Photo", [["A fourth figure", 4]]],
+    ["Phone", num(1, 9, function (i) { return i + (i === 1 ? " ring" : " rings"); })],
+    ["Painting", [["Shows VIII", 8], ["Shows XIII", 4]]],
+    ["Record price", [["50 cents", 5], ["85 cents", 4]]],
+    ["Music", [["Plays too slowly", 6]]],
+    ["Protocol", [["Shows 42", 6]]],
+    ["Tape", [["Says 1927", 7], ["Says the 15th", 5], ["Says the 20th", 2], ["Says the 27th", 9]]],
+    ["Lamp", num(0, 9, morse)],
+    ["Clock", num(1, 12, function (i) { return i + " o'clock"; }).map(function (o) { return [o[0], o[1] === 12 ? 0 : [9, 6, 3][o[1] % 3]]; })],
+    ["Greek letter", [["Alpha", 1], ["Beta", 2], ["Gamma", 3], ["Delta", 4], ["Epsilon", 5]]]
+  ];
+  var sels = [].slice.call(box.querySelectorAll("[data-tl-date]")), out = box.querySelector("[data-tl-code]");
+  sels.forEach(function (s) {
+    groups.forEach(function (g) {
+      var og = document.createElement("optgroup"); og.label = g[0];
+      g[1].forEach(function (o) {
+        var op = document.createElement("option");
+        op.value = o[1]; op.textContent = g[0] + ": " + o[0].charAt(0).toLowerCase() + o[0].slice(1);
+        og.appendChild(op);
+      });
+      s.appendChild(og);
+    });
+    s.addEventListener("change", paint);
+  });
+  function paint() {
+    var d = sels.map(function (s) { var v = s.value === "" ? "–" : s.value; s.parentNode.querySelector("output").textContent = v; return v; });
+    out.textContent = d.join(" ") + " #";
+    box.classList.toggle("is-full", d.indexOf("–") < 0);
+  }
+  box.querySelector("[data-tl-clear]").addEventListener("click", function () { sels.forEach(function (s) { s.value = ""; }); paint(); });
+  paint(); /* a browser may restore earlier picks on reload */
+})();

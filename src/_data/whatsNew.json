@@ -10,6 +10,33 @@
     "cta": "Create a free account"
   },
   {
+    "date": "2026-12-20",
+    "tag": "New guide",
+    "title": "How to get the best ending",
+    "text": "What to have ready before the last two missions. No spoilers unless you tap.",
+    "url": "/guides/endings/",
+    "img": "/assets/img/full/feat-switch.webp",
+    "pos": "50% 50%"
+  },
+  {
+    "date": "2026-12-20",
+    "tag": "New guide",
+    "title": "What the devil icons mean",
+    "text": "The five criminal profile levels, and the way back to Professional.",
+    "url": "/guides/criminal-profile/",
+    "img": "/assets/img/full/art-jl-robbery.webp",
+    "pos": "50% 50%"
+  },
+  {
+    "date": "2026-12-20",
+    "tag": "New tool",
+    "title": "Tenebrae Lux code calculator",
+    "text": "Every puzzle in the game on your TV, and your own phone code.",
+    "url": "/guides/tenebrae-lux/",
+    "img": "/assets/img/full/leonida-keys-07.webp",
+    "pos": "50% 50%"
+  },
+  {
     "date": "2026-12-19",
     "tag": "New",
     "title": "Install the guide, use it offline",
@@ -52,33 +79,6 @@
     "text": "Speed, acceleration, handling and more for 194 cars and bikes, sortable by class.",
     "url": "/vehicles/stats/",
     "img": "/assets/img/full/act-carmeet.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-12-18",
-    "tag": "Secrets",
-    "title": "Two hidden bunkers, one free tank",
-    "text": "Every code and step for the President Russo secret and its permanent Focus boost.",
-    "url": "/guides/mysteries/#russo",
-    "img": "/assets/img/full/grassrivers-03.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-12-18",
-    "tag": "Walkthrough",
-    "title": "Get the Perfect Heist",
-    "text": "What the end of Chapter 3 needs for $150,000 and a clean getaway.",
-    "url": "/walkthrough/the-cartel-heist/",
-    "img": "/assets/img/full/vice-city-03.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-12-17",
-    "tag": "New guide",
-    "title": "Top things to do in every county",
-    "text": "Our picks for each part of Leonida, plus where to eat, drink and shop.",
-    "url": "/places/",
-    "img": "/assets/img/full/vice-city-05.webp",
     "pos": "50% 50%"
   }
 ]

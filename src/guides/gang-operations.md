@@ -68,7 +68,7 @@ sources:
 <li><b>Keep count</b> under <b>Progress › Gangs</b> in the pause menu, which shows what you've found and cleared for each gang.</li>
 </ol>
 
-> **Tip:** Cleared operations come back. After a while the icon stops being grey and you can rob the place again, so a favourite one doubles as a steady earner.
+> **Tip:** Cleared operations come back. After a while the icon stops being grey and you can rob the place again, so a favourite one doubles as a steady earner. Doing one without killing anyone or being seen is also the quickest way to repair your [criminal profile](/guides/criminal-profile/#lower).
 
 <h2 id="list">The list</h2>
 

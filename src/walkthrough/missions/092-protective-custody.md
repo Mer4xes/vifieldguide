@@ -8,13 +8,14 @@ giver: Abe
 difficulty: 3
 summary: The long one before the finale. It opens with a visit to Abe's office and a quiet evening at the penthouse, then splits Jason and Lucia up and turns into a running fight across Hamlet. The last two missions play back to back, so read the warning first.
 description: "Protective Custody walkthrough for GTA 6: the $150,000 fee that unlocks it, the back-to-back warning, the trick shot at the pool table, the drop, Lucia's escape, getting out of the precinct, the armory and warehouse fights, crossing Hamlet and the final task force fight."
-updated: 2026-11-24
+updated: 2026-12-20
 prepKicker: "The last two missions run back to back"
 prepLede: "Once you go in at Abe's office, this mission leads straight into the final one. The game asks you to confirm first, and Postpone gives you more time."
 prep:
   - "**Pay the fee first.** The mission only opens once Abe's office has had **$150,000** through BuckMe. Then go back to Abe."
   - "**Make a manual save in a slot of its own** before you confirm. There is no mission replay."
-  - "**Move your money into Family Savings.** Money you hold outside it is lost once the ending starts; Family Savings stays yours after the story. The text from Abe's office that hints at a big savings target is not a requirement."
+  - "**Move your money into Family Savings.** Money you hold outside it is lost once the ending starts; Family Savings stays yours after the story."
+  - "**Want the best ending?** It's decided here. You need **$2,000,000 in Family Savings**, both leads at a Professional [criminal profile](/guides/criminal-profile/) and the [relationship](/guides/relationship/) at Hot Together before you press Proceed. The full checklist is on [Endings](/guides/endings/#before)."
   - "**You don't lose free roam.** After the final mission the game puts you back at the point just before this one, so anything left on the map can wait."
 objectives:
   - Go to the penthouse
@@ -39,13 +40,21 @@ objectives:
 rewards:
   - { label: Cost, value: "$150,000 to Abe's office (BuckMe) before it opens" }
   - { label: Next, value: "Leads straight into The End of the Road" }
+choices:
+  - q: "What to do with the man in the truck"
+    spoiler: true
+    options:
+      - { pick: "Shoot", result: "Méndez dies and the story goes on. The [best ending](/guides/endings/#best-ending) needs this." }
+      - { pick: "Take Deal", result: "Only comes up if you let him talk for about a minute. Leads to the worst ending." }
 faq:
+  - q: "What do you need before Protective Custody for the best ending?"
+    a: "$2,000,000 in Family Savings, another $150,000 in checking for Abe's fee, a Professional criminal profile for both Jason and Lucia, and their relationship at Hot Together. None of it can be changed once you press Proceed."
   - q: "How do you unlock Protective Custody in GTA 6?"
     a: "Abe's office asks for a second fee in Chapter 5: send **$150,000** through **BuckMe**, then go back to Abe's office in Downtown Vice City. The mission starts there."
   - q: "Is Protective Custody a point of no return?"
     a: "Sort of. It runs straight into the final mission, so you can't stop between them. But after the final mission the game returns you to the moment just before Protective Custody, so free roam isn't lost. You get a confirm prompt at the start, and **Postpone** lets you leave it for later."
   - q: "Do you lose your money when the GTA 6 ending starts?"
-    a: "Money you hold outside **Family Savings** is lost once the ending starts, so move what you want to keep into Family Savings in the BuckMe app before you confirm at Abe's office. Family Savings is kept and is there after the story. You don't need to reach the savings target Abe's office hints at in its text."
+    a: "Money you hold outside **Family Savings** is lost once the ending starts, so move what you want to keep into Family Savings in the BuckMe app before you confirm at Abe's office. Family Savings is kept and is there after the story. You can finish the story with any amount in it, but the best ending needs the full **$2,000,000**."
   - q: "How do you make the pool shot in Protective Custody?"
     a: "It's a set shot, not a full game. Bank the cue ball off the cushions **three times** before it reaches the ball."
   - q: "How does Lucia get out of the van in Protective Custody?"
@@ -56,6 +65,7 @@ sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-protective-custody-walkthrough", note: "Read Nov 22, 2026 (published Nov 22 18:25 UTC). Chapter 5, giver Abe, Lucia or Jason, start Vice City > Downtown (Abe's office). Requires the Chapter 5 Pay Abe's Fee: send Abe's office $150,000 through BuckMe, return to Abe. Reward none. Warning: final two missions back to back; after the final mission you return to before this mission for post-game free roam; confirm prompt with Postpone. 19 objectives (Go to the penthouse ... Take out Mendez' task force). Pool: bank off the walls 3 times. Jason: far south-east corner of Panos Plaza, sit on the marked benches, back to Dardan. Jason to the marked cell with Fitzroy at the station; Lucia in the police transport, hold L2/LT + R2/RT and mash X/A, unlock cuffs, shoot the gang members at the door, take a dropped weapon, run until you lose them. Lucia on a bike, highway south to Jason. Fitzroy lets Jason out, hallway to the left; room on the left, close the door, push a locker; Jason gets a gun on the stairs; east, side rooms and stairs, one magazine so take ammo; railing in the far room; back down the hallway, room on the right is the armory; long guns at the street and buildings opposite, armor and weapons at the locker; outside, warehouse in the alley, ground-level enemies; Fitzroy shot at the door; hold the door against NOOSE in vehicles. Lucia at the edge of Hamlet: patrol cars, cross the yards, spotting allowed but enemies come for you, can rush. Task force: Mendez on the truck roof, cover while he fires, kill adds so he pops out, trunks with weapons, armor, healing; finish him after a scene. Spoiler (quest description): Giorgio betrays them, both taken into custody separately, prosecutor Danica Howard tells Lucia they need the hard drive from Giorgio, dirty cops try to kill them, confrontation with Mendez." }
   - { label: "Output Lag", url: "https://outputlag.com/guides/gta-6-protective-custody-mission/", note: "Read Nov 22, 2026 (modified Nov 22). Cross-check: Chapter 5, Jason and Lucia, from Abe after Honest Abe; Abe's office, pardon papers, back to the penthouse, pool trick shot off the rails, drop, arrest, Hamlet Police Department, M7 attack, lockers, east exit and railing, armory, warehouse next to Marianne's Bakery, NOOSE assault, Lucia: Get to Jason, Méndez's task force; next is The End of the Road from Cal's place. Gives no fee amount. Its drop spot (waterfront railing across from a pink-lit bridge) is not used: no second source. Its savings advice (checking lost when the deal goes through) now agrees with PowerPyx Unfinished Business (Nov 24) and is used." }
   - { label: "PowerPyx: Unfinished Business", url: "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough", note: "Read Nov 24, 2026 (published Nov 24 06:41 UTC). Any money you hold is lost when you start the ending; Family Savings safe and returned after the story; the firm's $2 million Family Savings hint is not needed to trigger the ending." }
+  - { label: "Endings guides (Dec 20)", url: "https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/", note: "Read Dec 20, 2026: VGC, PC Gamer, GamesRadar, Push Square, PowerPyx endings guides agree that $2M in Family Savings, the profiles, the relationship and the Shoot / Take Deal choice here decide the ending. This replaces the old line that the $2M hint isn't needed (it isn't needed to finish the story). Details in src/guides/endings.md." }
 ---
 
 The second-to-last mission, and the longest stretch of fighting in Chapter 5. [Jason](/characters/jason-duval/) and [Lucia](/characters/lucia-caminos/) both play, and for most of it they're apart.
@@ -112,4 +122,4 @@ Outside the warehouse, kill every marked enemy. Then **Méndez** climbs out thro
 
 > **Tip:** The **trunks** of the cars around the area hold weapons, body armor and health items.
 
-After enough damage there's a scene, then you finish him off and the mission ends. [The End of the Road](/walkthrough/the-end-of-the-road/), the final mission, follows straight on.
+After enough damage he stops fighting and there's a scene with a choice in it (see [the choice](#choices) above). Then the mission ends. [The End of the Road](/walkthrough/the-end-of-the-road/), the final mission, follows straight on.

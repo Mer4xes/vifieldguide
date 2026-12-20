@@ -121,7 +121,7 @@ export default function (eleventyConfig) {
   });
   // /guides/missables/: the "limited" route items of Chapters 1-4, with each chapter's point-of-no-return mission.
   eleventyConfig.addFilter("missablesByChapter", (route, story, skip = []) => {
-    const parts = ((route && route.parts) || []).slice(0, 4);
+    const parts = ((route && route.parts) || []).slice(0, 5);
     return parts.map((p, i) => {
       const ch = ((story && story.chapters) || [])[i] || { missions: [] };
       const dl = (ch.missions || []).find((m) => m.warn && !m.warn.k) || null;

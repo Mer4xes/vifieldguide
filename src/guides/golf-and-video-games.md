@@ -8,7 +8,7 @@ summary: "Every golf and mini golf course with prices and par, how a round works
 order: 5
 glow: lime
 spoilerFree: true
-updated: 2026-12-12
+updated: 2026-12-20
 image: /assets/img/full/act-minigolf.webp
 facts:
   - { k: Mini golf courses, v: "3", status: Reported }
@@ -163,7 +163,7 @@ Four games are playable inside GTA 6. Three are on the **JoySystem** console at 
 <label class="tr" data-track-row for="vg-trophy"><input class="cb" type="checkbox" id="vg-trophy" data-track="trophy:stick-fiddler"><div class="body"><div class="name">Stick Fiddler</div><div class="desc">Beat every level of any one of the four games. <a class="more" href="/trophies/stick-fiddler/">Help →</a></div></div><div class="side"><span class="pin">Trophy</span></div></label>
 </div>
 
-> **Tip:** For the 100% checklist it is enough to start each game once and quit. Only Stick Fiddler asks you to see one game through to the end.
+> **Tip:** For the 100% checklist it is enough to start each game once and quit. Only Stick Fiddler asks you to see one game through to the end. If you pick Tenebrae Lux for it, our [Tenebrae Lux walkthrough](/guides/tenebrae-lux/) explains every puzzle and works out the phone code for you.
 
 > **Note:** The totals on the [100% checklist](/guides/100-percent-checklist/) are separate from the ticks on this page, so tick those too when a category is done.
 

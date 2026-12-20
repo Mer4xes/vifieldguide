@@ -36,7 +36,7 @@ Move the TV, coffee table, couch and chair with Cal.
 
 ## Tenebrae Lux
 
-A black-and-white first-person game. You can't win it: head for the door on the right and climb the slope until Jason gets bored and it ends.
+A black-and-white first-person game. You can't win it: head for the door on the right and climb the slope until Jason gets bored and it ends. To play it properly later, go back to the console in free roam: [Tenebrae Lux walkthrough](/guides/tenebrae-lux/).
 
 ## Street Trash III
 

@@ -290,9 +290,9 @@
    "tags": [
     "open-world"
    ],
-   "how": "Beat every level of one of the four in-game video games. Three are on the console by the TV at home (not playable in Chapter 2); Bang For Your Buck is on arcade cabinets, such as the one outside Bargain World in Port Gellhorn.",
-   "link": "/guides/golf-and-video-games/#video-games",
-   "linkLabel": "Video games"
+   "how": "Beat every level of one of the four in-game video games. Three are on the console by the TV at home (not playable in Chapter 2); Bang For Your Buck is on arcade cabinets, such as the one outside Bargain World in Port Gellhorn. Tenebrae Lux at home counts as soon as you reach its normal ending: four puzzles, and our walkthrough explains each one.",
+   "link": "/guides/tenebrae-lux/",
+   "linkLabel": "Tenebrae Lux walkthrough"
   },
   {
    "id": "road-to-rehabilitation",
@@ -638,7 +638,7 @@
    "hidden": true,
    "target": "500",
    "how": "PSN counts 500 choices that shape your criminal profile. They add up as you play.",
-   "link": "/guides/beginner-tips/#criminal-profile",
+   "link": "/guides/criminal-profile/",
    "linkLabel": "Criminal Profile"
   },
   {

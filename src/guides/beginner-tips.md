@@ -192,13 +192,13 @@ Once you've got away, the area around where you were last seen stays marked on t
 You control two leads. Once **Coffee Break** is done you can switch between them whenever you're in free roam, and play either one alone or the two together. On missions the other is usually at your side.
 
 - **Stay in touch.** When you're playing one lead, you can text or call the other from the phone.
-- **The relationship is yours to shape.** Small things build it: holding hands, opening a door for the other, picking up the phone, answering texts quickly and saying yes to plans. Pulling jobs together builds it too. It can stay friendly or turn romantic, but they can't break up.
+- **The relationship is yours to shape.** Small things build it: holding hands, opening a door for the other, picking up the phone, answering texts quickly and saying yes to plans. Pulling jobs together builds it too. It can stay friendly or turn romantic, and it plays a part in how the story ends. [Relationship levels](/guides/relationship/).
 - **Robberies work alone or as a pair**, quietly or loudly. The louder a job gets, the harder the police come.
 - **If either one is caught, you're busted**, even when the other got away.
 
 <h3 id="criminal-profile">Criminal profile</h3>
 
-The game keeps track of how you behave as criminals, and the story takes it into account. Killing police and bystanders, and wrecking things you didn't need to, all push it the wrong way. If you'd like to keep it clean, break line of sight instead of shooting, and aim for a leg, a knee or an elbow: that puts someone down without killing them.
+The game keeps track of how you behave as criminals, and the story takes it into account. Killing police and bystanders, and wrecking things you didn't need to, all push it the wrong way. If you'd like to keep it clean, break line of sight instead of shooting, and aim for a leg, a knee or an elbow: that puts someone down without killing them. The [criminal profile guide](/guides/criminal-profile/) has all five levels, the icons and how to get back to the top one.
 
 <h3 id="focus">Focus</h3>
 

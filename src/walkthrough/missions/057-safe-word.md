@@ -85,7 +85,7 @@ When Lucia backs the truck up to the house, open the window. Attach the winch to
 
 Drive off with the safe dragging behind you. Steer left and right to swing it into the cars chasing you, and keep heading west to the marker where Felipe is waiting. The police join in on the way.
 
-> **Watch out:** Hitting cyclists with the safe, or knocking over gravestones when the route takes you through the cemetery, pushes your [criminal profile](/guides/beginner-tips/#criminal-profile) towards Psychopath.
+> **Watch out:** Hitting cyclists with the safe, or knocking over gravestones when the route takes you through the cemetery, pushes your [criminal profile](/guides/criminal-profile/) towards Psycho.
 
 ## Drop it with Felipe
 

@@ -200,6 +200,8 @@ St. Lucia Lighthouse stands on Little Hardin Island, off the north-east coast of
 <li><b>See the ghost ship.</b> Go back up the lighthouse and look out to sea through your binoculars. A ghost ship shows for a moment and then it's gone, which ends the mystery.</li>
 </ol>
 
+> **Tip:** There's a second lighthouse oddity for people who have beaten [Tenebrae Lux](/guides/tenebrae-lux/#real-lighthouse) on the TV at home.
+
 > **Tip:** If the sun comes up before you're done, nothing is lost. Come back the next night and carry on where you stopped; the fog comes back too.
 
 > **Tip:** While you're on the island, scan St. Lucia Lighthouse with WAiNK: it's one of the [landmarks](/collectibles/waink-locations/). A Jack of Hearts card is on the beach at the island's south-west tip ([Leonard County checklist](/collectibles/area/leonard-county/)).

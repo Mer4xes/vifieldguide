@@ -47,7 +47,7 @@ You can also fix up Jason's house, which Lucia notices when she gets there. The 
 
 > **Tip:** Lucia's call doesn't come until the next day, so the errand day is yours. Run the errands, then pick up collectibles or do side jobs before you sleep.
 
-> **Tip:** Do all five errands before the pickup and the relationship starts at three of four hearts. You can check it in the Jason and Lucia menu.
+> **Tip:** Do all five errands before the pickup and the relationship starts at three of four hearts. You can check it in the Jason and Lucia menu. [How the levels work](/guides/relationship/).
 
 > **Watch out:** Buy the necklace. It comes back later, in Chapter 2.
 
