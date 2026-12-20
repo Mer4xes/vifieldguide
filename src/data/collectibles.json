@@ -704,7 +704,7 @@
         },
         {
           "id": "panic-8",
-          "name": "Nikkander Orlov",
+          "name": "Nikkander Orlov (Yellow)",
           "county": "vice-dale-county",
           "area": "Southside",
           "where": "Go round the back of a pink house in Southside. The card is on the wooden railing of the back porch.",
@@ -713,7 +713,7 @@
         },
         {
           "id": "panic-9",
-          "name": "Nikkander Orlov",
+          "name": "Nikkander Orlov (Purple)",
           "county": "leonard-county",
           "area": "Waning Sands",
           "where": "A large white villa in the south of Waning Sands. In its garage, the card is on the counter by the back wall, next to a magazine.",
@@ -758,7 +758,7 @@
         },
         {
           "id": "panic-14",
-          "name": "Damarion Carter",
+          "name": "Damarion Carter (Yellow)",
           "county": "leonard-county",
           "area": "Waning Sands",
           "where": "The billboard behind the gas station, above the I-97 in Waning Sands. Climb up to its walkway; the card is on the floor in the corner, by a chair.",
@@ -1388,7 +1388,7 @@
         },
         {
           "id": "futbol-5",
-          "name": "Oskar Wolff",
+          "name": "Oskar Wolff (Teal)",
           "county": "leonard-county",
           "area": "Belville",
           "where": "In the front yard of a mansion on the east side of Belville. The card lies on a metal grate next to a football goal.",
@@ -3487,7 +3487,7 @@
         },
         {
           "id": "corkers-17",
-          "name": "Franklin Turner",
+          "name": "Franklin Turner (Silver)",
           "county": "leonard-county",
           "area": "Waning Sands",
           "where": "In a garage, on the counter at the back.",
@@ -4289,7 +4289,7 @@
         },
         {
           "id": "rightwing-32",
-          "name": "Right Wing and Flamer (White)",
+          "name": "Flamer & Right Wing (White)",
           "county": "leonard-county",
           "area": "Waning Sands",
           "where": "In the garage south of Waning Sands, up on a high shelf by a door.",
@@ -5115,6 +5115,10 @@
           "label": "LibertyCity map: Diagnosis (Orange)",
           "url": "https://libertycity.net/map/gta6/5163-ed-comics-universe-card-diagnosis-orange.html",
           "note": "Read Dec 18, 2026. Roof, in a nest; helicopter or climb a stack of three barrels. Hauk took it by the barrels in his own run (route-chapter-1 in the Claude project), and a visitor comment (Dec 17) climbed up from an outdoor table as well, so 'helicopter only' is gone."
+        },
+        {
+          "label": "Hauk, own play",
+          "note": "Dec 20, 2026: in-game names with colours from his captures: Damarion Carter (Yellow), Franklin Turner (Silver) in Waning Sands, Nikkander Orlov (Purple) and (Yellow), Oskar Wolff (Teal), Flamer & Right Wing (White)."
         }
       ],
       "faq": [
@@ -9154,6 +9158,14 @@
           "where": "On the couch by the pool behind the northernmost house in Leaf Links. Expect a guard out back: get in and out before anyone calls the police."
         },
         {
+          "id": "endowed-waning-sands",
+          "name": "Endowed (Waning Sands)",
+          "county": "leonard-county",
+          "area": "Waning Sands",
+          "where": "On the bookshelf in a house in Waning Sands.",
+          "alt": "endowed"
+        },
+        {
           "id": "help-me-belville",
           "name": "Help Me Help You Help Me (Belville)",
           "county": "leonard-county",
@@ -9277,6 +9289,10 @@
           "label": "GTABase map + Hauk's captures (Dec 16, 2026)",
           "url": "https://www.gtabase.com/gta-6/map/",
           "note": "Hauk's own captures matched to GTABase pins: Capri hoops 50 and 52 are mar-yellow-open-garage and mar-tall-trees (area set to Capri); hoop 51 (by the villa with Lev Volkov) doesn't match a row's description, so left out. GTABase 'La Perle #2' flamingo = balsero-bridge-walkway. Second spots for Driveshaft (south Crosstown) and Pêche (by Augie's Accounting, Rockridge) from his captures + GTABase pins."
+        },
+        {
+          "label": "Hauk, own play + GTABase map pin",
+          "note": "Dec 20, 2026: a second Endowed on a bookshelf in a Waning Sands house (his capture; GTABase has a pin there)."
         }
       ],
       "updated": "2026-12-03"
