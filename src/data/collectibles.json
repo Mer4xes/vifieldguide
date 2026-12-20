@@ -7303,7 +7303,7 @@
           "name": "North of the community center",
           "county": "vice-dale-county",
           "area": "Southside",
-          "where": "Straight north of the Kamar Devon Community Center (a robbery spot), in front of a house."
+          "where": "Straight north of the Kamar Devon Community Center (a robbery spot), in front of the brick and white house with hearts on the wall."
         },
         {
           "id": "peacock-colossus",
@@ -10378,6 +10378,12 @@
           "where": "In a courtyard round the back, against a wall covered in graffiti."
         },
         {
+          "id": "city-alley-wall",
+          "name": "Alley wall",
+          "area": "Vice City and Vice-Dale",
+          "where": "On the wall of a big building in a side street, next to a No Parking sign. It is easy to miss at night."
+        },
+        {
           "id": "city-hideout-garage",
           "name": "Hideout car port",
           "area": "Vice City and Vice-Dale",
@@ -10855,6 +10861,10 @@
         {
           "label": "Hauk, own play (Dec 16, 2026)",
           "note": "Capri hoop 51 (GTABase numbering) is right by the garage where Lev Volkov (Silver) lies (his words + captures). None of the four unplaced Mariana rows matches its look, so it has its own row; if one of those turns out to be this hoop, fold them together."
+        },
+        {
+          "label": "Hauk, own play + GTABase map pin",
+          "note": "Dec 20, 2026: GTABase's hoop 24 (between Southside and Little Haiti), from his captures; he confirmed the spot. This makes 100 of 100."
         }
       ],
       "updated": "2026-11-26"
