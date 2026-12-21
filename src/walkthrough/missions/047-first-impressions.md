@@ -7,7 +7,7 @@ giver: Raul
 difficulty: 2
 summary: Raul's first real job for Jason and Lucia is the getaway car. Pick him up, survive a police chase, jump a rising bridge and swap cars before you drop him off in Bayside.
 description: "First Impressions walkthrough for GTA 6: the garage keypad code (2404), picking up Raul, the police chase, the bridge jump, the switch to the van and the drop-off in Bayside."
-updated: 2026-11-19
+updated: 2026-12-21
 objectives:
   - Enter the code at the garage keypad
   - Drive to the meeting point and pick up Raul
@@ -25,6 +25,7 @@ faq:
   - q: "When does First Impressions end?"
     a: "Only once Raul gets out of the van in Bayside. Park at the marker and wait for him to leave."
 sources:
+  - { label: "Hauk, own play", note: "Dec 21, 2026: map entry Meet Raul, Waxman Island lockup, code 2404, call Jason, Ocean Beach meetup, four-star chase, car swap. GTA Boom, allthings.how and gta6bible agree on Waxman Island and Ocean Beach." }
   - { label: "Promptowy (Polish)", url: "https://promptowy.com/gta-6-solucja-first-impressions/", note: "Mission walkthrough, Nov 19, 2026. Raul; keypad 2404 by the garage; Lucia drives to pick up Raul (south of Ocean Beach); chase, Jason's part, back to Lucia; partly raised bridge jump; marked parking area, switch to a van; drive Raul to Bayside, ends when he gets out. Also: Waxman Island garage and $3,000 reward (single source, left out)." }
   - { label: "Output Lag", url: "https://outputlag.com/guides/gta-6-first-impressions-mission/", note: "Mission walkthrough, Nov 19, 2026. Keypad 2404; Lucia drives to the meetup; Raul gets in; Jason shoots from the car during the chase, Lucia drives; rising bridge jump in a cutscene; parking garage, switch to a Burrito van; Bayside drop-off. Also: torch the car at Redwood Suites, Dynamix Gym (single source, left out)." }
 ---
@@ -33,7 +34,7 @@ A Chapter 3 story mission with both leads in the same car: [Lucia](/characters/l
 
 ## The garage code
 
-The mission starts at a garage with a keypad by the door. The code is **2404**. Enter it, open the garage and get in the car.
+Raul texts you to collect the V12 from the Savannah lockup on Waxman Island and bring it to him in Ocean Beach; on the map it shows as Meet Raul. The lockup has a keypad by the door. The code is **2404**. Enter it, open the garage and get in the car.
 
 ## Pick up Raul
 
