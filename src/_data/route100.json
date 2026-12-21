@@ -1529,7 +1529,12 @@
         "waink-locations:peewees-vice-dale",
         "collectible-cards:delights-perla",
         "collectible-cards:nine-19",
-        "collectible-cards:rightwing-36"
+        "collectible-cards:rightwing-36",
+        "collectible-cards:hooker-4",
+        "collectible-cards:corkers-14",
+        "collectible-cards:nine-14",
+        "collectible-cards:corkers-24",
+        "collectible-cards:ratface-24"
        ]
       },
       {
@@ -2743,24 +2748,19 @@
        "track": "sf:merle",
        "t": "**The Final Flush (Dr. Merle):** scan a No Flushers poster in a public bathroom, reply TRUTH, meet him at Frank's Waffles. Open in any chapter and it raises max stamina for good, so do it early if you like. Counts toward Strangers & Freaks. [Dr. Merle](/guides/side-contacts/#merle).",
        "near": [
-        "collectible-cards:panic-2",
-        "collectible-cards:hooker-4",
-        "collectible-cards:panic-12",
-        "collectible-cards:corkers-14",
-        "collectible-cards:pounders-8",
-        "collectible-cards:ed-1",
         "collectible-cards:hearts-5",
         "collectible-cards:hooker-5",
-        "collectible-cards:nine-14",
-        "collectible-cards:flamingos-23",
-        "collectible-cards:manatees-9",
-        "collectible-cards:pounders-24",
-        "collectible-cards:futbol-26",
-        "collectible-cards:corkers-24",
-        "collectible-cards:ratface-24",
+        "collectible-cards:ed-1",
+        "collectible-cards:pounders-8",
         "collectible-cards:penetrators-1",
         "waink-locations:sculpture-16",
+        "collectible-cards:futbol-26",
+        "collectible-cards:panic-2",
+        "collectible-cards:pounders-24",
         "cocaine-flamingos:tequesta-water-feature",
+        "collectible-cards:flamingos-23",
+        "collectible-cards:panic-12",
+        "collectible-cards:manatees-9",
         "discovered-styles:hipster-mustache"
        ]
       },
