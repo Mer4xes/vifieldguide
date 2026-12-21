@@ -1354,7 +1354,11 @@
       {
        "k": "dodos-chimp",
        "tag": "side",
-       "t": "**Bring Out the Chimp (Dodos Rising)** can be on the map by now: the activists' protest is south of the airport in Southside, right next to this loop, so give your details while you're there. [Dodos Rising](/guides/side-contacts/#dodos)."
+       "t": "**Bring Out the Chimp (Dodos Rising)** can be on the map by now: the activists' protest is south of the airport in Southside, right next to this loop, so give your details while you're there. [Dodos Rising](/guides/side-contacts/#dodos).",
+       "near": [
+        "collectible-cards:corkers-12",
+        "discovered-styles:green-red-shards-buzz-cut"
+       ]
       },
       {
        "m": 40,
@@ -1614,7 +1618,10 @@
        "m": 45
       },
       {
-       "m": 46
+       "m": 46,
+       "near": [
+        "discovered-styles:watch-ambassador-breakfast"
+       ]
       },
       {
        "k": "yasmani-1",
@@ -1795,7 +1802,21 @@
        "c": "vehicle:winning-streak"
       },
       {
-       "m": 52
+       "m": 52,
+       "near": [
+        "collectible-cards:futbol-8",
+        "collectible-cards:futbol-9",
+        "collectible-cards:ratface-9",
+        "collectible-cards:narcos-6",
+        "collectible-cards:narcos-13",
+        "collectible-cards:narcos-16",
+        "waink-locations:landmark-7",
+        "waink-locations:landmark-periscope",
+        "waink-locations:landmark-21",
+        "waink-locations:landmark-28",
+        "waink-locations:sculpture-1",
+        "cocaine-flamingos:downtown-drone-start"
+       ]
       },
       {
        "m": 53
@@ -2720,7 +2741,28 @@
        "k": "sf-merle",
        "tag": "side",
        "track": "sf:merle",
-       "t": "**The Final Flush (Dr. Merle):** scan a No Flushers poster in a public bathroom, reply TRUTH, meet him at Frank's Waffles. Open in any chapter and it raises max stamina for good, so do it early if you like. Counts toward Strangers & Freaks. [Dr. Merle](/guides/side-contacts/#merle)."
+       "t": "**The Final Flush (Dr. Merle):** scan a No Flushers poster in a public bathroom, reply TRUTH, meet him at Frank's Waffles. Open in any chapter and it raises max stamina for good, so do it early if you like. Counts toward Strangers & Freaks. [Dr. Merle](/guides/side-contacts/#merle).",
+       "near": [
+        "collectible-cards:panic-2",
+        "collectible-cards:hooker-4",
+        "collectible-cards:panic-12",
+        "collectible-cards:corkers-14",
+        "collectible-cards:pounders-8",
+        "collectible-cards:ed-1",
+        "collectible-cards:hearts-5",
+        "collectible-cards:hooker-5",
+        "collectible-cards:nine-14",
+        "collectible-cards:flamingos-23",
+        "collectible-cards:manatees-9",
+        "collectible-cards:pounders-24",
+        "collectible-cards:futbol-26",
+        "collectible-cards:corkers-24",
+        "collectible-cards:ratface-24",
+        "collectible-cards:penetrators-1",
+        "waink-locations:sculpture-16",
+        "cocaine-flamingos:tequesta-water-feature",
+        "discovered-styles:hipster-mustache"
+       ]
       },
       {
        "k": "sf-freddie",
