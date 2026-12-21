@@ -2,13 +2,13 @@
 title: Mysteries and Secrets
 headline: Aliens, Secret Bunkers and Leonida's Other Mysteries
 kicker: Secrets
-seoTitle: "GTA 6 Secrets: President Russo Bunker Codes, Aliens, Pet Cemetery, Haunted Lighthouse"
-description: "How to find the aliens in GTA 6: where and when the UFO abduction happens, how to trigger the alien dream, how to read your own keypad code, where the alien is held and the permanent health, stamina and focus reward. Plus the President Russo bunkers with every code (010317, 2975, 085355, 090607), the free tank and the brainwashing program, the ghost cat and the Pet Cemetery in Grayson (Zombie Deer tattoo), the haunted lighthouse and the Cursed Knife, the Skunk Ape, the missing tourists and Leonida's other secrets."
-summary: The alien secret from the roadside abduction to the rescue, step by step, with a checklist that saves. Then President Russo's hidden bunkers with every code, the ghost cat of Grayson and its Pet Cemetery, the haunted lighthouse that hides the Cursed Knife, the Skunk Ape, the missing tourists and the other strange jobs worth hunting down.
+seoTitle: "GTA 6 Secrets: Four Horses Code 7304, Russo Bunker Codes, Aliens, Pet Cemetery, Haunted Lighthouse"
+description: "How to find the aliens in GTA 6: where and when the UFO abduction happens, how to trigger the alien dream, how to read your own keypad code, where the alien is held and the permanent health, stamina and focus reward. Plus the President Russo bunkers with every code (010317, 2975, 085355, 090607), the free tank and the brainwashing program, the four horses monument and the Lake Tallaloko door code (7304, Tallaloko Knife), the ghost cat and the Pet Cemetery in Grayson (Zombie Deer tattoo), the haunted lighthouse and the Cursed Knife, the Skunk Ape, the missing tourists and Leonida's other secrets."
+summary: The alien secret from the roadside abduction to the rescue, step by step, with a checklist that saves. Then President Russo's hidden bunkers with every code, the four horses monument and the locked room at Lake Tallaloko, the ghost cat of Grayson and its Pet Cemetery, the haunted lighthouse that hides the Cursed Knife, the Skunk Ape, the missing tourists and the other strange jobs worth hunting down.
 order: 4
 glow: violet
 spoilerFree: true
-updated: 2026-12-19
+updated: 2026-12-21
 image: /assets/img/full/grassrivers-08.webp
 facts:
   - { k: Parts, v: "3", status: Reported }
@@ -21,6 +21,7 @@ tldr:
   - "**The rescue:** the Earth in the dream shows a fenced compound with a tall radio tower **south of Hamlet**. Ram the gate, go down to the keypad, use the dream code and do the same panel and milk again. Have full health before you pick the alien up, then run for the lift."
   - "**The reward** is a permanent rise in maximum **health, stamina and focus** for both Jason and Lucia. There's no ray gun and no UFO to fly."
   - "**President Russo's bunkers:** from Chapter 3, talk to the man at the Downtown memorial in the daytime. The door codes are **010317** (Sharktooth Island) and **085355** (by Tola Bay), the safe is **2975**. You get three unique guns, a tank to drive and a permanent Focus boost. [Step by step](#russo)."
+  - "**The four horses:** two emails turn the symbols on the horse monument north of Port Gellhorn into a door code. Photograph Marcus Fielding's email at Poppers in Watson Bay and Zanda Burg's in Burg Facility 5, then enter **7304** upstairs in the Evergreen cabin at Lake Tallaloko for the Tallaloko Knife and about $67,000 in jewellery. [Step by step](#four-horses)."
   - "**The ghost cat:** in Grayson (Lummox County), spot the black cat twice, then follow it at night from an office north-east of the bait shop to the [Pet Cemetery](#pet-cemetery). It opens the **Zombie Deer** tattoo magazine and the Pet Cemetery curiosity."
   - "**The haunted lighthouse:** at night, take a boat to St. Lucia Lighthouse on Little Hardin Island (Leonard County), watch the ghosts from the top around midnight, read the journal in the ruins, then dive in the fog east of the lighthouse for the [Cursed Knife](#lighthouse)."
 faq:
@@ -46,6 +47,12 @@ faq:
     a: "Use the clock at reception to switch between the tidy and the ruined hospital. Enter 090607 at reception, log in with President, Russo, 0612 and choose Find the Source, take the pistol from the lab in the ruined version, then go back and choose Break the Cycle. You wake up with more maximum Focus and the Brainwasher 1922 next to the TV."
   - q: "Who gets the Focus boost from the brainwashing program?"
     a: "The character who sits down in the chair. The new tattoo design is for both Jason and Lucia."
+  - q: "What is the code for the locked room at Lake Tallaloko in GTA 6?"
+    a: "7304. It's the keypad door upstairs in the Evergreen cabin on the west shore of Lake Tallaloko. The door only takes the code once you have photographed two emails: Marcus Fielding's on the computer in the back office of Poppers in Watson Bay, and Zanda Burg's in Burg Facility 5 under the sea east of Key Lento."
+  - q: "How do you solve the four horses monument puzzle in GTA 6?"
+    a: "Zanda Burg's poem names the horses in the order gold, bronze, black, green. Each colour's symbol is also at a place on the map: the Blanco Memorial on Salton Memorial Island (7), the Big Entrance on Dalton Island (3), the bell at Tallaloko Amphitheater (0) and the green horse itself under its traffic cone (4). Marcus Fielding's table turns the symbols into those digits, so the code is 7304."
+  - q: "What is in the Tallaloko cabin room in GTA 6?"
+    a: "A ring of candles, a projector showing strange pictures, the unique Tallaloko Knife on the floor and a lockbox of jewellery worth about $67,000. Yasmani pays the most for the jewellery."
   - q: "How do you do the Pet Cemetery easter egg in GTA 6?"
     a: "Go to Grayson in Lummox County and find the black cat twice (it hangs around the bait shop and the bike shop, and vanishes when you get close). After dark it waits outside an office north-east of the bait shop. Go in, scan the magazine under the desk with WAiNK, then follow the cat south into the woods to the Pet Cemetery, scan the altar in the middle and light the one unlit candle in the circle."
   - q: "How do you get the Zombie Deer tattoo in GTA 6?"
@@ -70,6 +77,8 @@ sources:
   - { label: "TheGamer + KeenGamer: St. Lucia Lighthouse ghosts and the Cursed Knife", url: "https://www.thegamer.com/grand-theft-auto-6-haunted-lighthouse-ghost-ship-cursed-knife-location-guide/", note: "Read Dec 16, 2026 (TheGamer Dec 10; KeenGamer https://www.keengamer.com/articles/guides/gta-6-ghost-ship-walkthrough-and-cursed-knife-location/ Dec 7). Agree: Little Hardin Island, boat needed; night, top of the lighthouse by midnight, two keepers argue and one falls; photo at the foot of the stairs; journal at the fireplace in the ruins west/north-west; scuba gear on the small boat at the north end (Key Cloner, else your own boat); east of the lighthouse near shore, fog, voices, engine stalls, dive; small sunken boat, metal detector; knife; boat works again; back to the top, binoculars, ghost ship; can continue the next night. GameSpot (Dec 1, trusted) confirms the Cursed Knife in a submerged boat after the Haunted Lighthouse mystery at St. Lucia Lighthouse, Little Hardin Island, Leonard County. Left out: Chapter 3 requirement (TheGamer only), the keepers' names and 1909 (KeenGamer only), 1:30 AM storm time, direction of the ship (north-east), Waning Sands start, Jason-only advice, the knife's green glow, reward claims." }
   - { label: "President Russo: Push Square + GameSpot (trusted)", url: "https://www.pushsquare.com/guides/gta-6-president-russo-conspiracy-walkthrough", note: "Read Dec 18, 2026. Push Square (Dec 6), whole chain: memorial on Catalan Blvd by day, drunk man, 'What really happened?', NW 4th Ave Little Cuba, January 3rd 1917, Sharktooth Island north bunker 010317, 5297 + Protocol 2 = 2975, Russo's 1922 + OBSESS photo, hatch NE of the bunker by Tola Bay/Big Pine 085355, shutter, panel, tank, chair; hospital: phone, clock L2, office phone, beds 09 06 07, 090607, President Russo 0612, Find the Source, lab photo, Duke 1922, Break the Cycle; permanent Focus, Brainwasher 1922, Brainwashed tattoo ($2,230). GameSpot (Nov 25, https://www.gamespot.com/articles/gta-6-bunker-president-russo/): same codes; protocols 4132/2341/3124; Ridgway can't be saved but respawns; Cold War 556 on a crate at the back." }
   - { label: "President Russo: VGC, TheGamer, Windows Central, GTABase, GTA Boom, GamingBolt, MetaForge", url: "https://www.videogameschronicle.com/guide/gta-6-brainwashing-questline-walkthrough-how-to-get-a-permanent-focus-boost/", note: "Read Dec 18, 2026 (Nov 28 to Dec 13). All agree on codes and order. TheGamer + NoobFeed: around 9 AM, the man may be gone late in the afternoon. Chapter 3: GamingBolt, NoobFeed, GTABoss. Focus boost only for the lead who does it, tattoo for both: Windows Central + JokingJoystick. Russo must be killed, a wound doesn't count: Windows Central, MetaForge, GTABoss. Yesteryear cheat from the Ridgway: NoobFeed + our cheat list (discover the Ridgway). Left out, single source: (grenade and ammo in the bay, wrap-up file on José's couch, 'six stars you can't lose', what happens if Russo escapes), door side of the island (west, GamingBolt only), whether it can be repeated." }
+  - { label: "GameSpot: How to solve the Four Horses Monument puzzle", url: "https://www.gamespot.com/articles/gta-6-four-horses-monument-leonidan-supremacy/", note: "Read Dec 21, 2026 (Dec 5, trusted). Monument north of Port Gellhorn on SR-73 toward Lummox; vibration; WAiNK sculpture; after midnight, thunder, lightning cracks the orb; green/gold/black/bronze horses, head and plinth symbols; Poppers SE Watson Bay, office laptop, Marcus Fielding email, cipher table, photograph (X/A); Zanda Burg poem in the fifth Burg facility; poem order gold, bronze, black, green; Blanco Memorial 7, Big Entrance 3, Tallaloko Amphitheater bell 0, green horse under the cone (shoot it) 4; 7304; guarded, swim across the lake; sixth of six cabins, upstairs keypad; knife on the floor, case worth $67,000 for Yasmani. Left out: the letter values per symbol (leonidadecoded's summary gives other letters), the @ReaLeonida Snapmatic as a second poem source, the card in the ground-floor living room (can't be matched to one of our rows for sure), Rita the fortune teller." }
+  - { label: "Game Rant + Into Indie Games + gta6.house: Tallaloko door code", url: "https://gamerant.com/gta-6-four-horsemen-ritual-room-code-location/", note: "Read Dec 21, 2026. Game Rant (Nov 26): 7304, house west of the lake, read and photograph Zanda Burg's and Marcus Fielding's emails or the door stays locked, $67,200 lockbox, Yasmani, knife. Into Indie Games (Nov 27, https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-secret-ritual-room-tallaloko-knife-landmark-symbols-easter-egg/): Salton Memorial Island 7, Dalton Island Big Entrance 3, amphitheater 0, monument 4; Poppers Employees Only office; west side, upper floor keypad; candles, slide projector, knife on the ground, over $60,000, Yasmani; stealth near the cabin. gta6.house (Nov 30): Evergreen Cabin, west side; one horse wears a traffic cone; photo needed, reading isn't enough; both emails; summoning circle, projector, lockbox. Left out: 'after Chapter 2' (gta6.house and a summary page only), Game Rant's dive directions to the facility (they don't match our Burg numbering)." }
   - { label: "Other mysteries", url: "/guides/side-contacts/", note: "Skunk Ape, missing tourists, The Final Flush and Freddie's bunker are summarised from side contacts (its sources are listed there)." }
 ---
 
@@ -295,6 +304,79 @@ It's one long puzzle in first person. You walk in a loop through a hospital with
 You wake up in the chair with your maximum **Focus raised for good**. Before you leave, take the **Brainwasher 1922** pistol from beside the TV. Every [tattoo studio](/guides/shops/#tattoo-studios) now has the **Brainwashed** design too, for both Jason and Lucia.
 
 > **Tip:** There are ten more ways to raise your stats for good. The [stat boosts guide](/guides/stat-boosts/) has them all, with a checklist.
+
+<h2 id="four-horses">The four horses and the room at Lake Tallaloko</h2>
+
+North of Port Gellhorn, four horse statues stand around a pillar with a globe on top: the **Monument of Leonidan Supremacy**. Each horse and each plinth carries a strange symbol. Two emails, one in a corner shop and one at the bottom of the sea, turn those symbols into a door code, and the door is in a cabin at the far north of the map. Behind it are a unique knife and a box of jewellery worth about **$67,000**. There's no marker for any of it.
+
+<div class="code-strip" role="list" aria-label="Code for the four horses mystery">
+<div role="listitem"><span>Door in the cabin</span><b>7304</b></div>
+<div role="listitem"><span>Gold · bronze · black · green</span><b>7 · 3 · 0 · 4</b></div>
+</div>
+
+<div class="progress" data-progress-in="#horses-list">
+<div class="row"><span class="lab">Four horses</span><span class="pct"><span data-done>0</span> / 4 · <span data-pct>0%</span></span></div>
+<div class="bar"><i></i></div>
+</div>
+
+<div class="trophies chal-list lab-list" id="horses-list">
+{%- for c in [
+  ["horses-orb","horses:orb","1. The monument","Manifest Canyon, Kelly County, after midnight","Wait in a storm until lightning cracks the globe open.","#horses-monument","Scene"],
+  ["horses-fielding","horses:fielding","2. The symbol table","Poppers, Watson Bay, Mariana County","Read Marcus Fielding's email in the back office and photograph it.","#horses-emails","Clue"],
+  ["horses-burg","horses:burg","3. The poem","Burg Facility 5, under the sea east of Key Lento","Read Zanda Burg's email and photograph it.","#horses-emails","Clue"],
+  ["horses-knife","uw:find:tallaloko-knife","4. The locked room","The Evergreen cabin, west shore of Lake Tallaloko","Enter 7304 upstairs, take the knife and empty the lockbox.","#horses-room","Weapon"]
+] %}
+<label class="tr" data-track-row for="myst-{{ c[0] }}"><input class="cb" type="checkbox" id="myst-{{ c[0] }}" data-track="{{ c[1] }}"><div class="body"><div class="name"><a href="{{ c[5] }}">{{ c[2] }}</a></div><div class="desc"><b>{{ c[3] }}.</b> {{ c[4] }}</div></div><div class="side"><span class="need">{{ c[6] }}</span></div></label>
+{%- endfor %}
+</div>
+
+> **Note:** The knife tick is the same one as on the [unique weapons list](/guides/unique-weapons/#tallaloko-knife).
+
+<h3 id="horses-monument">Step 1: the monument</h3>
+
+<ol class="cheat-steps">
+<li><b>Find the statues.</b> They're in the north of Manifest Canyon, just west of SR-73 on the way from Port Gellhorn up to Lummox County. Your controller starts to buzz as you get close. Scan the monument with WAiNK: it's one of the <a href="/collectibles/waink-locations/">sculptures</a>.</li>
+<li><b>Come back after midnight in bad weather.</b> Wait at the monument until the thunder starts. A bolt of lightning hits the globe on top of the pillar and cracks it open.</li>
+<li><b>Look at the horses.</b> One is gold, one bronze, one black and one green, and each has a symbol on its head and another on its plinth. The green one wears a traffic cone: shoot it off to see the symbol underneath.</li>
+</ol>
+
+<h3 id="horses-emails">Step 2: the two emails</h3>
+
+<ol class="cheat-steps">
+<li><b>The symbol table.</b> Go to <a href="/guides/shops/#convenience-stores">Poppers</a>, the convenience store in the south-east of Watson Bay. Walk into the Employees Only office at the back and read the email from <b>Marcus Fielding</b> on the computer. It has a table that turns each symbol into a number. Take a photo of the screen with your phone (X on PlayStation, A on Xbox).</li>
+<li><b>The poem.</b> Put on scuba gear and dive to <a href="/collectibles/underwater-discoveries/">Burg Facility 5</a>, under a yellow platform east of Key Lento. Read <b>Zanda Burg's</b> email on the computer inside and photograph it too. The poem in her signature names the four horses in order: gold, bronze, black, green.</li>
+</ol>
+
+> **Watch out:** Photograph both emails. Reading them isn't enough: without the photos the cabin door won't take the code.
+
+> **Tip:** While you're in Burg Facility 5, grab the [meteorite](/collectibles/meteorites/) next to the computer. The same computer gives you the safe code for Burg Facility 1.
+
+<h3 id="horses-code">Step 3: the code</h3>
+
+Each horse's colour points to a place where its symbol turns up again. Scan them with WAiNK on the way if you want the full picture; you don't need to visit them once you know the code.
+
+<div class="tablewrap"><table class="eq-table">
+<thead><tr><th>Horse</th><th>Where its symbol is</th><th>Digit</th></tr></thead>
+<tbody>
+<tr><td>Gold</td><td>The Blanco Memorial on Salton Memorial Island, Vice Beach</td><td><b>7</b></td></tr>
+<tr><td>Bronze</td><td>The Big Entrance on Dalton Island, down the stairs by the golden sculpture</td><td><b>3</b></td></tr>
+<tr><td>Black</td><td>The bell at Tallaloko Amphitheater, Lummox County</td><td><b>0</b></td></tr>
+<tr><td>Green</td><td>The green horse itself, under the traffic cone</td><td><b>4</b></td></tr>
+</tbody>
+</table></div>
+
+That makes the code **7304**.
+
+<h3 id="horses-room">Step 4: the cabin at Lake Tallaloko</h3>
+
+<ol class="cheat-steps">
+<li><b>Get to the lake unseen.</b> The cabins on the west shore of Lake Tallaloko are guarded. The quiet way in is to swim across the lake and climb the slope behind them.</li>
+<li><b>Go into the Evergreen cabin</b> and up the stairs to the locked door. Enter <b>7304</b> on the keypad.</li>
+<li><b>Take what's inside.</b> The room holds a ring of candles and a projector showing odd pictures. The <a href="/guides/unique-weapons/#tallaloko-knife">Tallaloko Knife</a> lies on the floor, and a lockbox holds jewellery worth about <b>$67,000</b>.</li>
+<li><b>Sell the jewellery.</b> Yasmani gives the best price for it: see <a href="/guides/fences/#jewelry">fences</a>.</li>
+</ol>
+
+> **Tip:** Lummox County has plenty more to pick up around the lake, cards and a luxury watch among them: check the [Lummox County checklist](/collectibles/area/lummox-county/).
 
 <h2 id="more">More of Leonida's mysteries</h2>
 

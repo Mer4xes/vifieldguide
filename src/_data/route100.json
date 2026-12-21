@@ -2433,6 +2433,20 @@
        ]
       },
       {
+       "k": "four-horses",
+       "tag": "side",
+       "track": "uw:find:tallaloko-knife",
+       "t": "**The four horses and the Lake Tallaloko room.** Photograph Marcus Fielding's email in the back office of Poppers in Watson Bay and Zanda Burg's in Burg Facility 5 east of Key Lento, then go to the Evergreen cabin on the west shore of Lake Tallaloko and enter **7304** at the door upstairs. Inside are the unique **Tallaloko Knife** and jewellery worth about $67,000. The monument north of Port Gellhorn and the three places with the matching symbols are all WAiNK scans. [Step by step](/guides/mysteries/#four-horses).",
+       "near": [
+        "waink-locations:sculpture-23",
+        "waink-locations:sculpture-14",
+        "waink-locations:curiosity-29",
+        "waink-locations:landmark-30",
+        "underwater-discoveries:burg-5",
+        "meteorites:burg-5"
+       ]
+      },
+      {
        "k": "vice-city-portal",
        "tag": "side",
        "track": "secret:vice-city-portal",
