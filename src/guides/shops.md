@@ -3,12 +3,12 @@ title: Shop locations
 headline: Guns, Clothes, Mods and Snacks
 kicker: Shops
 seoTitle: "GTA 6 Shop Locations: Ammu-Nation, Clothing, Salons, Tattoos, Bars, Fast Food, Gyms, Gas and Train Stations"
-description: "Where to find every Ammu-Nation, clothing and shoe store, hair salon, tattoo studio, electronics store, gas station, train station, convenience and liquor store, fast food place, bar, gym, mod shop, Pay 'n' Spray and car wash in GTA 6, by county, with what each one sells and the challenges they count toward."
-summary: All 24 gun stores, 67 clothing stores, 17 shoe stores, 18 salons, 11 tattoo studios, 15 electronics stores, 72 convenience stores, 14 liquor stores, 21 fast food places, 127 bars, 9 gyms, 57 gas stations, 25 train stations, 14 mod shops, 19 Pay 'n' Sprays and 6 car washes, sorted by county, with what each shop is good for and the challenges you finish there.
+description: "Where to find every Ammu-Nation, clothing and shoe store, hair salon, tattoo studio, electronics store, gas station, train station, ferry terminal, convenience and liquor store, fast food place, bar, gym, mod shop, Pay 'n' Spray and car wash in GTA 6, by county, with what each one sells and the challenges they count toward."
+summary: All 24 gun stores, 67 clothing stores, 17 shoe stores, 18 salons, 11 tattoo studios, 15 electronics stores, 72 convenience stores, 14 liquor stores, 21 fast food places, 127 bars, 9 gyms, 57 gas stations, 25 train stations, 2 ferry terminals, 14 mod shops, 19 Pay 'n' Sprays and 6 car washes, sorted by county, with what each shop is good for and the challenges you finish there.
 order: 4
 glow: cyan
 spoilerFree: true
-updated: 2026-12-13
+updated: 2026-12-22
 facts:
   - { k: Ammu-Nation, v: "24", status: Reported }
   - { k: Clothing stores, v: "67", status: Reported }
@@ -69,6 +69,8 @@ faq:
     a: "Yes. There are 25 train stations: two in Mariana County (Amloco Railway and Capri), 17 in and around Vice City, Waning Sands in Leonard County, Ambrosia, Port Gellhorn and Draper Island in Kelly County, and Grayson and Millport in Lummox County. Go to a station and wait for the train to arrive."
   - q: "How do you do the Rail Tour challenge in GTA 6?"
     a: "Rail Tour wants a train ride of at least a mile in each of the five counties on the same in-game day, without skipping the ride. Every county has at least one station, so plan the day around the list on this page."
+  - q: "Is there a ferry in GTA 6?"
+    a: "Yes, one line with two terminals in Vice City: Waxman Island and Dalton Island. Pay $50 at the ferry or at the sign in front of it and you go straight across to the other side. Dalton Island has no road, so the ferry, a boat or a helicopter are the only ways over."
   - q: "How many liquor stores are there in GTA 6?"
     a: "14: two in Mariana County (One Stop Liquor in Key Lento and Three Sheets Liquor), ten in and around Vice City and two in Kelly County (Uncle Jack's Liquor in Port Gellhorn and Ambrosia Liquors). Leonard and Lummox County have none. They sell drinks and snacks that boost your stats for a while, and robbing one pays from about $100 to $3,000."
   - q: "Where can you get fast food in GTA 6?"
@@ -120,6 +122,7 @@ sources:
 <div class="shop-what-c"><h3>Bars</h3><p>Buy a drink and have it at the bar. The blue drink icon marks them, and the map filter lists them under Food &amp; Drink (the cutlery icon) with a counter of 122, though a few more marked bars sit outside that count. Ocean Beach alone has 60, mostly hotel pool and rooftop bars.</p><p class="shop-ch">See also: <a href="/guides/races-and-ranges/#pool">pool opponents</a>, several of whom wait in bars</p></div>
 <div class="shop-what-c"><h3>Gyms</h3><p>Nine fitness centers, all in Vice City, from the free outdoor gym at Muscle Sands to the $1,800 Ajax Gym. You pay once and can train there as often as you like. Blue dumbbell icons; the map filter lists them under Activities, Fitness. Treadmills and bikes here are the quickest way to build Cardio.</p><p class="shop-ch">Challenge: <a href="/guides/challenges/#fitness">Gym Member</a>. How training works: <a href="/guides/fitness/">stats and fitness</a></p></div>
 <div class="shop-what-c"><h3>Train stations</h3><p>Ride the train around the map, much like taking the bus: go to a station and wait for the train to come in. The blue train icon marks them, with a counter under Vehicles in the map filter. Every county has at least one.</p><p class="shop-ch">Challenge: <a href="/guides/challenges/#exploration">Rail Tour</a> wants a mile by train in all five counties in one day</p></div>
+<div class="shop-what-c"><h3>Ferry terminals</h3><p>One ferry line, between <b>Waxman Island</b> and <b>Dalton Island</b> in Vice City. Pay $50 at the ferry, or at the sign in front of it, and you're taken straight across. The white boat icon marks both ends, with a counter under Vehicles in the map filter.</p><p class="shop-ch">See also: <a href="/guides/side-contacts/#randy-jobs">Randy's last car</a> is on Dalton Island</p></div>
 <div class="shop-what-c"><h3>Car washes</h3><p>Purely cosmetic and optional. All six are in Vice City, and any repair cleans the car as well, so you never have to go out of your way for one.</p></div>
 </div>
 
@@ -152,7 +155,7 @@ sources:
 
 > **Tip:** Type the area you're in (Ocean Beach, Capri, Waning Sands...) into the search box above to see every shop there at once: guns, clothes, shoes, snacks, drinks, fuel and repairs.
 
-> **Tip:** The map filter keeps a list and a counter of the shops you've found: clothes, shoes, hair, tattoos and electronics sit under Style (the T-shirt icon), gas and train stations under Vehicles. Shops show up on their own once that part of the map is uncovered, so exploring fills the list for you.
+> **Tip:** The map filter keeps a list and a counter of the shops you've found: clothes, shoes, hair, tattoos and electronics sit under Style (the T-shirt icon), gas and train stations and ferry terminals under Vehicles. Shops show up on their own once that part of the map is uncovered, so exploring fills the list for you.
 
 > **Tip:** Ammu-Nation's Expanded stores are the ones to visit for heavy weapons: Woodhatch is the only one in Mariana County, and five more are in and around Vice City.
 

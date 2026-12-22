@@ -3,12 +3,12 @@ title: Mysteries and Secrets
 headline: Aliens, Secret Bunkers and Leonida's Other Mysteries
 kicker: Secrets
 seoTitle: "GTA 6 Secrets: Four Horses Code 7304, Russo Bunker Codes, Aliens, Pet Cemetery, Haunted Lighthouse"
-description: "How to find the aliens in GTA 6: where and when the UFO abduction happens, how to trigger the alien dream, how to read your own keypad code, where the alien is held and the permanent health, stamina and focus reward. Plus the President Russo bunkers with every code (010317, 2975, 085355, 090607), the free tank and the brainwashing program, the four horses monument and the Lake Tallaloko door code (7304, Tallaloko Knife), the ghost cat and the Pet Cemetery in Grayson (Zombie Deer tattoo), the haunted lighthouse and the Cursed Knife, the Skunk Ape, the missing tourists and Leonida's other secrets."
-summary: The alien secret from the roadside abduction to the rescue, step by step, with a checklist that saves. Then President Russo's hidden bunkers with every code, the four horses monument and the locked room at Lake Tallaloko, the ghost cat of Grayson and its Pet Cemetery, the haunted lighthouse that hides the Cursed Knife, the Skunk Ape, the missing tourists and the other strange jobs worth hunting down.
+description: "How to find the aliens in GTA 6: where and when the UFO abduction happens, how to trigger the alien dream, how to read your own keypad code, where the alien is held and the permanent health, stamina and focus reward. Plus the President Russo bunkers with every code (010317, 2975, 085355, 090607), the free tank and the brainwashing program, the four horses monument and the Lake Tallaloko door code (7304, Tallaloko Knife), the ghost cat and the Pet Cemetery in Grayson (Zombie Deer tattoo), Rita the fortune teller, the haunted lighthouse and the Cursed Knife, the Skunk Ape, the missing tourists and Leonida's other secrets."
+summary: The alien secret from the roadside abduction to the rescue, step by step, with a checklist that saves. Then President Russo's hidden bunkers with every code, the four horses monument and the locked room at Lake Tallaloko, the ghost cat of Grayson and its Pet Cemetery, Rita the fortune teller, the haunted lighthouse that hides the Cursed Knife, the Skunk Ape, the missing tourists and the other strange jobs worth hunting down.
 order: 4
 glow: violet
 spoilerFree: true
-updated: 2026-12-21
+updated: 2026-12-22
 image: /assets/img/full/grassrivers-08.webp
 facts:
   - { k: Parts, v: "3", status: Reported }
@@ -23,6 +23,7 @@ tldr:
   - "**President Russo's bunkers:** from Chapter 3, talk to the man at the Downtown memorial in the daytime. The door codes are **010317** (Sharktooth Island) and **085355** (by Tola Bay), the safe is **2975**. You get three unique guns, a tank to drive and a permanent Focus boost. [Step by step](#russo)."
   - "**The four horses:** two emails turn the symbols on the horse monument north of Port Gellhorn into a door code. Photograph Marcus Fielding's email at Poppers in Watson Bay and Zanda Burg's in Burg Facility 5, then enter **7304** upstairs in the Evergreen cabin at Lake Tallaloko for the Tallaloko Knife and about $67,000 in jewellery. [Step by step](#four-horses)."
   - "**The ghost cat:** in Grayson (Lummox County), spot the black cat twice, then follow it at night from an office north-east of the bait shop to the [Pet Cemetery](#pet-cemetery). It opens the **Zombie Deer** tattoo magazine and the Pet Cemetery curiosity."
+  - "**Rita the fortune teller:** her house in Grayson has a PSYCHIC sign and no map marker. Go at night, alone, and don't fast travel to the door. A reading is $50, and after several visits her free reading is the last one. [How to find her](#rita)."
   - "**The haunted lighthouse:** at night, take a boat to St. Lucia Lighthouse on Little Hardin Island (Leonard County), watch the ghosts from the top around midnight, read the journal in the ruins, then dive in the fog east of the lighthouse for the [Cursed Knife](#lighthouse)."
 faq:
   - q: "How do you get abducted by aliens in GTA 6?"
@@ -59,6 +60,14 @@ faq:
     a: "It is a magazine tattoo inside the office north-east of the bait shop in Grayson, under the desk. The building is shut until you have seen the black ghost cat twice around town; then go back at night, when the cat sits outside and the door is open, and scan the magazine with WAiNK."
   - q: "Where is the Pet Cemetery in GTA 6?"
     a: "In the woods just south of Grayson, Lummox County: a clearing of small pet headstones around an altar. Scanning the altar with WAiNK logs the Pet Cemetery curiosity, and that works even if you walk there without the cat."
+  - q: "Where is the fortune teller in GTA 6?"
+    a: "Rita lives in Grayson, Lummox County. Head for the Pay 'n' Spray and the gas station, keep right and follow the road up the slope to a one-storey house with purple lights, a PSYCHIC sign and a red neon hand. Go at night, after about 9 PM, as Jason or Lucia on your own."
+  - q: "Why is Rita's door locked in GTA 6?"
+    a: "Usually because you fast travelled right to her house, came in the daytime or came as the pair. Get dropped at the Grayson Pay 'n' Spray and walk over, at night, as one character. If it still won't open, try another night."
+  - q: "What happens if you keep visiting Rita in GTA 6?"
+    a: "Her readings change as your game moves on. After enough visits she offers a free reading, and that is the last one: afterwards she is gone and the readings end. Save first if you want to hear more of them later."
+  - q: "Does Rita the fortune teller give a reward in GTA 6?"
+    a: "No. A reading costs $50, which you can decline after hearing it, and there's no item, money or trophy for it. It's just there for the stories."
   - q: "How do you do the haunted lighthouse in GTA 6?"
     a: "Take a boat to St. Lucia Lighthouse on Little Hardin Island, off the north-east coast of Leonard County, and be at the top before midnight. Watch the two ghostly keepers, then read the journal by the fireplace in the ruined stone house to the west, put on the scuba gear from the boat at the north end of the island, and sail slowly along the shore east of the lighthouse until fog rolls in and your engine dies. Dive there for the Cursed Knife, then look out to sea from the top of the lighthouse with binoculars to see the ghost ship."
   - q: "Where is the Cursed Knife in GTA 6?"
@@ -74,6 +83,7 @@ sources:
   - { label: "Game Rant: Grayson ghost cat's Pet Cemetery", url: "https://gamerant.com/gta-6-black-ghost-cat-grayson-pet-cemetery-sematary-easter-egg/", note: "Read Dec 10, 2026 (published Nov 24). Black Bombay cat in Grayson; spot it in two places (bait shop, bike shop, Pay 'n' Spray), it vanishes with a meow; daylight easier; sleep to refresh; locked building NE of the bait shop opens with the cat inside; WAiNK the magazine under the table = Zombie Deer (Jason); follow the cat to the Pet Cemetery; WAiNK the central altar = curiosity; at night the candles are lit and you can light the last one. Says the cat can trigger at various times (Mobalytics, Hold To Reset and Push Square say the office is a night step: kept as night). Pay 'n' Spray spot is Game Rant only (left out)." }
   - { label: "Mobalytics: Pet Cemetery easter egg", url: "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-pet-cemetery-easter-egg", note: "Read Dec 10, 2026 (updated Dec 2). Pet Cemetery south of Grayson, Lummox County; WAiNK = one of 35 curiosities; meet the cat twice in Grayson, it vanishes; at night the cat sits outside the (previously shut) office; scan inside = Zombie Deer; follow the cat to the cemetery; candle circle around a dead cat, interact for a secret cutscene. Calls it Benson Real Estate Office (Push Square: Belson Rentals), so the page doesn't name the building." }
   - { label: "Hold To Reset: Pet Cemetery easter egg", url: "https://holdtoreset.com/where-to-find-the-pet-cemetery-easter-egg-in-gta-6/", note: "Read Dec 10, 2026 (Dec 4, updated Dec 9). Grayson, SW Lummox on San Malo Bay, cemetery in the woods south of town near SR-73; cat twice by the bait shop and bike shop, daylight easier, sleep to reset; office NE of the bait shop at night (9 PM+), cat outside; magazine under the desk = Jason's Zombie Deer; cat waits for you; ghost warning sign; scan the altar (works without the cat); light the one unlit candle around the dead cat on the stone. Single-source details left out: 9 PM, the cat's name and what you can do with it afterwards, no cash reward, SR-73." }
+  - { label: "Rita the fortune teller: GameSpot (trusted) + KeenGamer + Hold To Reset", url: "https://www.gamespot.com/articles/gta-6-fortune-teller-psychic-rita-mystery/", note: "Read Dec 22, 2026. GameSpot (Dec 4, trusted): Grayson, Pay 'n' Spray and gas station, keep right, sloping path, lit one-storey house with Psychic sign; solo as Jason or Lucia; night after ~9 PM; fast travel to the door = locked, use RydeMe to the Pay 'n' Spray; wake her, sit, reading; readings on progress, Hot Together, BuckMe savings, criminal profile and mysteries (Pet Cemetery, missing tourists, lighthouse, Russo pool, Skunk Ape, aliens, NoFlushers); revisit for more; too many visits = something drastic. KeenGamer (https://www.keengamer.com/articles/guides/gta-6-how-to-find-rita-the-fortune-teller/, Dec 9) + Hold To Reset (https://holdtoreset.com/where-to-find-rita-the-fortune-teller-in-gta-6/, Dec 5, updated Dec 14) agree on all that and add: purple lights, red neon hand, $50 cash, reading before PAY/DECLINE, no reward, free reading after enough visits then she is gone for good; KeenGamer: save first, try another night. Left out: which side of Lummox (GameSpot north-west, others south-west), what happens to her in the last scene, the haunted car reading (Hold To Reset only), the Key Lento advice lady." }
   - { label: "TheGamer + KeenGamer: St. Lucia Lighthouse ghosts and the Cursed Knife", url: "https://www.thegamer.com/grand-theft-auto-6-haunted-lighthouse-ghost-ship-cursed-knife-location-guide/", note: "Read Dec 16, 2026 (TheGamer Dec 10; KeenGamer https://www.keengamer.com/articles/guides/gta-6-ghost-ship-walkthrough-and-cursed-knife-location/ Dec 7). Agree: Little Hardin Island, boat needed; night, top of the lighthouse by midnight, two keepers argue and one falls; photo at the foot of the stairs; journal at the fireplace in the ruins west/north-west; scuba gear on the small boat at the north end (Key Cloner, else your own boat); east of the lighthouse near shore, fog, voices, engine stalls, dive; small sunken boat, metal detector; knife; boat works again; back to the top, binoculars, ghost ship; can continue the next night. GameSpot (Dec 1, trusted) confirms the Cursed Knife in a submerged boat after the Haunted Lighthouse mystery at St. Lucia Lighthouse, Little Hardin Island, Leonard County. Left out: Chapter 3 requirement (TheGamer only), the keepers' names and 1909 (KeenGamer only), 1:30 AM storm time, direction of the ship (north-east), Waning Sands start, Jason-only advice, the knife's green glow, reward claims." }
   - { label: "President Russo: Push Square + GameSpot (trusted)", url: "https://www.pushsquare.com/guides/gta-6-president-russo-conspiracy-walkthrough", note: "Read Dec 18, 2026. Push Square (Dec 6), whole chain: memorial on Catalan Blvd by day, drunk man, 'What really happened?', NW 4th Ave Little Cuba, January 3rd 1917, Sharktooth Island north bunker 010317, 5297 + Protocol 2 = 2975, Russo's 1922 + OBSESS photo, hatch NE of the bunker by Tola Bay/Big Pine 085355, shutter, panel, tank, chair; hospital: phone, clock L2, office phone, beds 09 06 07, 090607, President Russo 0612, Find the Source, lab photo, Duke 1922, Break the Cycle; permanent Focus, Brainwasher 1922, Brainwashed tattoo ($2,230). GameSpot (Nov 25, https://www.gamespot.com/articles/gta-6-bunker-president-russo/): same codes; protocols 4132/2341/3124; Ridgway can't be saved but respawns; Cold War 556 on a crate at the back." }
   - { label: "President Russo: VGC, TheGamer, Windows Central, GTABase, GTA Boom, GamingBolt, MetaForge", url: "https://www.videogameschronicle.com/guide/gta-6-brainwashing-questline-walkthrough-how-to-get-a-permanent-focus-boost/", note: "Read Dec 18, 2026 (Nov 28 to Dec 13). All agree on codes and order. TheGamer + NoobFeed: around 9 AM, the man may be gone late in the afternoon. Chapter 3: GamingBolt, NoobFeed, GTABoss. Focus boost only for the lead who does it, tattoo for both: Windows Central + JokingJoystick. Russo must be killed, a wound doesn't count: Windows Central, MetaForge, GTABoss. Yesteryear cheat from the Ridgway: NoobFeed + our cheat list (discover the Ridgway). Left out, single source: (grenade and ammo in the bay, wrap-up file on José's couch, 'six stars you can't lose', what happens if Russo escapes), door side of the island (west, GamingBolt only), whether it can be repeated." }
@@ -175,6 +185,39 @@ Grayson, the little town on San Malo Bay in Lummox County, has a black cat that 
 </ol>
 
 > **Tip:** Grayson has other things to pick up while you're there: check the [Lummox County checklist](/collectibles/area/lummox-county/).
+
+<h2 id="rita">Rita the fortune teller</h2>
+
+Grayson has a second psychic besides [Scarlet](/guides/side-contacts/#scarlet) and her roadside stand. Rita reads palms in her own house, and there's no marker for her on the map. What she tells you depends on your game: how far the story has got, the relationship, the family savings, your criminal profile and the mysteries on this page you have already seen. There's no item or money in it, and she won't be around forever.
+
+<div class="progress" data-progress-in="#rita-list">
+<div class="row"><span class="lab">Rita</span><span class="pct"><span data-done>0</span> / 2 · <span data-pct>0%</span></span></div>
+<div class="bar"><i></i></div>
+</div>
+
+<div class="trophies chal-list lab-list" id="rita-list">
+{%- for c in [
+  ["rita-reading","rita:reading","1. A reading","Rita's house in Grayson, at night","Wake her, sit down and show your palm.","Scene"],
+  ["rita-last","rita:last","2. The last reading","The same house, after several visits","Accept the free reading she offers. After it she is gone for good.","Scene"]
+] %}
+<label class="tr" data-track-row for="myst-{{ c[0] }}"><input class="cb" type="checkbox" id="myst-{{ c[0] }}" data-track="{{ c[1] }}"><div class="body"><div class="name">{{ c[2] }}</div><div class="desc"><b>{{ c[3] }}.</b> {{ c[4] }}</div></div><div class="side"><span class="need">{{ c[5] }}</span></div></label>
+{%- endfor %}
+</div>
+
+<ol class="cheat-steps">
+<li><b>Find the house.</b> In Grayson, head for the Pay 'n' Spray and the gas station, keep to the right and follow the road up the slope. Rita's place is a one-storey house with purple lights, a neon <b>PSYCHIC</b> sign and a red neon hand on the porch wall.</li>
+<li><b>Come at night, on your own.</b> Go after about 9 PM as Jason or Lucia alone, not as the pair.</li>
+<li><b>Don't fast travel to her door.</b> Arriving by fast travel right outside leaves the door locked. Get dropped off at the Pay 'n' Spray instead (a RydeMe works) and cover the last stretch on foot or by car.</li>
+<li><b>Wake her up.</b> She's usually asleep at her table. Wake her, take the seat across from her and show your palm.</li>
+<li><b>Pay, or don't.</b> A reading costs <b>$50</b> in cash, but you hear it before you're asked to pay. Declining only saves you the fee, and paying gives you nothing extra.</li>
+<li><b>Come back later.</b> Her readings change as your game moves on, so return after big story moments or after another mystery. After enough visits she offers a reading for free. That one is the last: afterwards she is gone and the readings end.</li>
+</ol>
+
+> **Tip:** Save before you accept the free reading. If you want to hear more of what she has to say later, load that save.
+
+> **Tip:** If the door stays shut although it's night and you came alone, leave Grayson and try again another night.
+
+> **Note:** Her hints point at the ghost cat, the haunted lighthouse, the missing tourists, the Skunk Ape and the aliens. All of them are written up on this page, so she won't send you anywhere new.
 
 <h2 id="lighthouse">The haunted lighthouse and the Cursed Knife</h2>
 

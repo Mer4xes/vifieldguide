@@ -4157,6 +4157,27 @@
      "cn": "Lummox County"
     }
    ]
+  },
+  {
+   "id": "ferry-terminals",
+   "n": "Ferry terminals",
+   "short": "Ferry terminal",
+   "items": [
+    {
+     "n": 1,
+     "id": "waxman-island",
+     "name": "Waxman Island",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    },
+    {
+     "n": 2,
+     "id": "dalton-island",
+     "name": "Dalton Island",
+     "county": "vicedale",
+     "cn": "Vice City and Vice-Dale"
+    }
+   ]
   }
  ],
  "sources": [
@@ -4244,6 +4265,11 @@
    "label": "PowerPyx: GTA 6 All Fast Food Stores Locations",
    "url": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/",
    "note": "Published/modified Nov 18, 2026, read Dec 13. Trusted. 21 places (Mariana 1, Vice-Dale 11, Leonard 4, Kelly 3, Lummox 2) as brand + area; Frank's Waffles and Hank's Waffles have no area on this page (Frank's Waffles = Tequesta from PowerPyx's Final Flush page). PowerPyx files Pollo Diablo Hamlet under Vice-Dale; kept. Food boosts stats for a while; blue burger icon; Map > Food & Drink > Fast Food with a counter."
+  },
+  {
+   "label": "PowerPyx: GTA 6 All Ferry Terminals Locations",
+   "url": "https://www.powerpyx.com/gta-6-all-ferry-terminals-locations/",
+   "note": "Published/modified Nov 18, 2026, read Dec 22. Trusted. 2 terminals in Vice City: Waxman Island and Dalton Island; the ferry runs between them; pay $50 at the ferry or the sign in front of it and you are taken to the other side; white boat icon once the map is uncovered; Map > Vehicles > Transport has a counter. Tech4Gamers, theclick.gg and showgamer give the same two stops and $50 fare."
   }
  ]
 }

@@ -8,7 +8,7 @@ summary: All 12 tools, from the binoculars to the Key Cloner, with the mission t
 order: 3
 glow: pink
 spoilerFree: true
-updated: 2026-11-24
+updated: 2026-12-22
 facts:
   - { k: Equipment, v: "12", status: Reported }
   - { k: From the story, v: "10", status: Reported }
@@ -32,10 +32,13 @@ faq:
     a: "Yasmani gives it to you during his jewelry jobs in Chapter 3, when you bring him the first piece. It opens locked doors without setting off the alarm."
   - q: "Where do you buy masks and headphones in GTA 6?"
     a: "Masks are sold at some Ammu-Nation stores, and story robberies put one on you when you need it. Headphones come from electronics stores and let you listen to music on foot."
+  - q: "How do you get the camera in GTA 6?"
+    a: "Take it from the photographer at the Grassrivers Visitor Center in Mariana County. In the daytime he stands by the water in front of the building: sprint into him so he falls toward the water, then pick up the camera he drops. It stays in your item wheel for good. It zooms and scans vehicles and animals, but can't take photos."
   - q: "Can you miss any equipment in GTA 6?"
     a: "None of it is marked as missable. The ten tools come with missions in Chapters 1 to 3 (Gone Fishing, Lab Fees, Island Dreams, Moses, Meet the Heders, Credit Check, and Randy's and Yasmani's first jobs), and the other two are sold in shops."
 sources:
   - { label: "PowerPyx: GTA 6 All Equipment", url: "https://www.powerpyx.com/gta-6-all-equipment/", note: "See equipment.json for what was taken from it. Read Nov 22, 2026." }
+  - { label: "GameSpot (trusted) + Dexerto: the tourist's camera", url: "https://www.gamespot.com/articles/gta-6-dslr-camera-secret-hidden-device/", note: "Read Dec 22, 2026. GameSpot (Dec 17): not sold, taken from tourist NPCs, permanent; Grassrivers Visitor Center; sprint into him, camera drops, pick up; loadout wheel with binoculars, flashlight, fishing rod; zoom + WAiNK scan, no photos. Dexerto (https://www.dexerto.com/gta/gta-6-lets-you-steal-a-tourists-camera-and-keep-it-for-good-3436113/, Dec 11) agrees: daytime photographer on the grass by the water in front of the visitor center, run into him toward the water, pick up at the water's edge, fourth gadget slot, zoom/animals/WAiNK, no photos; attacking can make the camera vanish. PetaPixel (Dec 16) also has the visitor center. Left out: Marshland Animal Park and Ocean Beach marina (GameSpot only; PetaPixel says the zoo doesn't work), 'must land in shallow water', the viewing platform route, which character keeps it." }
   - { label: "GamesRadar+: All 12 pieces of equipment explained", url: "https://www.gamesradar.com/games/grand-theft-auto/all-gta-6-equipment-explained/", note: "See equipment.json. Read Nov 22, 2026." }
 ---
 
@@ -69,6 +72,21 @@ sources:
 </div>
 {%- endfor %}
 </div>
+
+<h2 id="camera">Not on the list: the tourist's camera</h2>
+
+There's one more gadget that isn't part of the 12 and isn't sold anywhere: a camera you take off a wildlife photographer. Once you have it, it's yours for good.
+
+<ol class="cheat-steps">
+<li><b>Go to the Grassrivers Visitor Center</b> in Mariana County in the daytime. A photographer stands on the grass by the water in front of the building, taking pictures of the wildlife.</li>
+<li><b>Knock him over.</b> Sprint straight into him so he falls toward the water. He drops his camera.</li>
+<li><b>Pick it up</b> at the water's edge when the prompt shows.</li>
+<li><b>Equip it from the item wheel.</b> It sits in the gadget slot with the <a href="#binoculars">binoculars</a>, the <a href="#flashlight">flashlight</a> and the fishing rod.</li>
+</ol>
+
+Through the viewfinder you can zoom in, study animals for the [animal log](/guides/animal-log/) and scan vehicles with WAiNK. It can't take pictures, though: for those you still need the phone or Photo Mode.
+
+> **Tip:** If the photographer isn't there, save, load the save and look again. Run into him rather than attacking him.
 
 <h2 id="more">Related</h2>
 

@@ -809,6 +809,8 @@ Eddie is a one-off. You first run into him at the Y Hotel pool in Chapter 4, in 
 
 Scarlet is a psychic with a spot on the main road through Grayson, Lummox County. She can be met in any chapter, by Jason or Lucia. Her strand is one follow-up reading; it doesn't count toward **Strangers & Freaks** and pays nothing.
 
+Grayson's other psychic, Rita, reads palms at night in her own house and isn't a contact: see [Rita the fortune teller](/guides/mysteries/#rita).
+
 <ol class="strand">
 <li><div class="strand-h">Meet Scarlet <span class="chip plain">Any chapter</span></div><p>Stop at her spot in Grayson and say yes to an aura reading. Either lead can do it.</p></li>
 <li><div class="strand-h">Scarlet Sun <span class="chip plain">A few days later</span></div><span class="strand-pay">$0</span><p>A few in-game days after the first reading, Scarlet sends you her results and asks you back for another. Go to her alone, as Jason or Lucia, and sit in the chair when she asks. She leaves once the reading is done, and that ends her strand.</p></li>

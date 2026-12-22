@@ -2535,6 +2535,12 @@
        "t": "**Scarlet's aura reading, also in Grayson.** Say yes to a reading at the psychic's spot on the main road; a few in-game days later she asks you back for Scarlet Sun (go alone, Jason or Lucia). No pay and it doesn't count toward Strangers & Freaks, so only for the completionist. [Scarlet](/guides/side-contacts/#scarlet)."
       },
       {
+       "k": "rita",
+       "tag": "side",
+       "track": "rita:reading",
+       "t": "**Rita the fortune teller, the third Grayson oddity.** Her house (PSYCHIC sign, red neon hand) is up the slope past the Pay 'n' Spray. Go at night, on your own, and don't fast travel to her door or it stays locked. Nothing counts toward 100%, but her readings change as you play; save before you take her free reading, because it's the last. [How to find her](/guides/mysteries/#rita)."
+      },
+      {
        "k": "lighthouse",
        "tag": "side",
        "track": "uw:find:cursed-knife",

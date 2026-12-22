@@ -108,6 +108,7 @@
       "counties": ["lummox-county"],
       "top": [
         { "id": "pet-cemetery", "t": "Follow the ghost cat to the Pet Cemetery", "a": "Grayson", "d": "Spot the black cat around Grayson, then follow it at night. It leads to the Pet Cemetery mystery and a tattoo you can't get any other way.", "url": "/guides/mysteries/#pet-cemetery", "tag": "Secret" },
+        { "id": "rita", "t": "Get your palm read by Rita", "a": "Grayson", "d": "The fortune teller's house has no map marker. Come at night, on your own, and her readings pick up on what you've done so far.", "url": "/guides/mysteries/#rita", "tag": "Secret" },
         { "id": "landmarks", "t": "Scan the landmarks in the wild", "a": "Bonanza, Moreau and Mount Kalaga NP", "d": "Bonanza Giant, Outlaw's Cabin and the Grayson Cairns are WAiNK landmarks, and the Chariot to Valhalla sculpture stands in the south-west of the county.", "url": "/collectibles/waink-locations/", "tag": "Explore" },
         { "id": "cycling", "t": "Ride the Kalaga Cycling Trial", "a": "Mount Kalaga", "d": "A cycling race challenge in the Mount Kalaga area.", "url": "/guides/races-and-ranges/#race-challenges", "tag": "Racing" },
         { "id": "races", "t": "Race with Animal Crackers in Grayson", "a": "Grayson", "d": "Animal Crackers races run in Mariana and Lummox counties, and two of them are in Grayson.", "url": "/guides/races-and-ranges/#races", "tag": "Racing" },

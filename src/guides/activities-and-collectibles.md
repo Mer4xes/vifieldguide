@@ -8,7 +8,7 @@ summary: What there is to do and find in Leonida, how many of each the trophies 
 order: 3
 glow: cyan
 spoilerFree: true
-updated: 2026-12-01
+updated: 2026-12-22
 facts:
   - { k: Meditation spots, v: "18", status: Reported }
   - { k: Drone race locations, v: "14", status: Reported }
@@ -17,7 +17,7 @@ facts:
 tldr:
   - "Most side activities feed **both a trophy and the 100% checklist**, and the two often want different numbers. We list both."
   - "Several activities also **unlock cheats** once you have done enough of them, like 50 meditations or 100 workouts."
-  - "Location lists are still being mapped by the community. We link the most complete ones in the sources at the bottom."
+  - "Every activity has its own page with the full list and locations, linked from each section below. For a quick picture of what there is to do, see [things to do in Leonida](/activities/)."
 faq:
   - q: "How many meditation spots are in GTA 6?"
     a: "18. The Positive Mental Attitude trophy needs all of them, while the 100% checklist only asks for 15."
@@ -179,7 +179,7 @@ Lures, controls, Bret's hunts and every related challenge are in [fishing, hunti
 
 - **Fishing:** 100 fish unlock the **Fisheye** cheat. **Baited My Tackle** is for beating Cal in [his fishing challenge](/guides/side-contacts/#cal).
 - **Hunting:** Bret runs a hunting business and hands out Target Decks. The 100% checklist needs all 15, and **Fair Game** is for hunting a unique animal for him.
-- **Gyms:** 100 workouts unlock the **Body Armor** cheat. See [Gyms](/activities/#gyms) for what Rockstar showed before launch.
+- **Gyms:** 100 workouts unlock the **Body Armor** cheat. Every gym and what it costs is in [stats and fitness](/guides/fitness/).
 
 <h2 id="cheats">Cheats and trophies</h2>
 

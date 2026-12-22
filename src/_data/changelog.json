@@ -10,6 +10,20 @@
   },
   "entries": [
     {
+      "date": "2026-12-22",
+      "kind": "guide",
+      "title": "Rita the fortune teller",
+      "text": "The mysteries guide now shows how to find Rita's house in Grayson, when she'll open the door and what her readings pick up on. Save before her free reading: it's the last one.",
+      "url": "/guides/mysteries/#rita"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "site",
+      "title": "Things to do in Leonida, now with links to every guide",
+      "text": "The activities page has been rewritten for the game as it is: each card says what there is to do and links to the full list, from races and stunts to golf, gyms and the zoo. The shops guide adds the two ferry terminals, and the equipment guide the camera you can take off a photographer.",
+      "url": "/activities/"
+    },
+    {
       "date": "2026-12-21",
       "kind": "guide",
       "title": "The four horses and the locked room at Lake Tallaloko",
