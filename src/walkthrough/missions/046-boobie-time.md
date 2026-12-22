@@ -23,7 +23,7 @@ faq:
   - q: "How do you get the bag back in Boobie Time?"
     a: "Chase the thieves on the Seashark until the bag ends up in the water, then ride straight over its marker to pick it up. Take the Seashark back to Boobie and get in his car."
   - q: "What does Boobie Time unlock in GTA 6?"
-    a: "It introduces Jason to Yasmani, who from then on buys stolen jewelry and marked bills. His own [jewelry jobs](/guides/side-contacts/#yasmani) open after this mission."
+    a: "It introduces Jason to Yasmani, who from then on buys stolen jewelry and marked bills. His own [jewelry jobs](/guides/side-contacts/#yasmani) come later: straight after this mission he is only a fence."
 sources:
   - { label: "Promptowy (Polish)", url: "https://promptowy.com/gta-6-solucja-boobie-time/", note: "Mission walkthrough, Nov 19, 2026. Jason, Boobie needs a driver, Jack of Hearts; wait at stops, honk at the second; thieves take the bag, Seashark chase on the river; ride over the bag marker; return to Boobie and his car; shop in Little Cuba, Yasmani buys valuables and marked bills. Prerequisite given as after part of Dubious Provenance (conflicts, left out)." }
   - { label: "Output Lag", url: "https://outputlag.com/guides/gta-6-boobie-time-mission/", note: "Mission walkthrough, Nov 19, 2026. Same flow: drive Boobie's car, two pickups, kids steal the cash bag, Seashark chase, drive over the bag, back to the dock and car, Tropik Haze smoke shop, Yasmani becomes a fence. Street names, Big Mike's club and the shop name are single source, left out." }
@@ -58,4 +58,4 @@ Take the Seashark back to where Boobie is waiting, get off at the shore and clim
 
 Drive to the last marker, a shop, and go inside. Boobie has someone he wants Jason to meet: Yasmani. The talk ends the mission, and you are left standing outside his shop.
 
-> **Note:** From now on Yasmani buys stolen jewelry and marked bills, so he joins your [fences](/guides/fences/). His own [jewelry jobs](/guides/side-contacts/#yasmani) open after this mission. Next on our list is [First Impressions](/walkthrough/first-impressions/).
+> **Note:** From now on Yasmani buys stolen jewelry and marked bills, so he joins your [fences](/guides/fences/). His own [jewelry jobs](/guides/side-contacts/#yasmani) come later: straight after this mission he is only a fence. Next on our list is [First Impressions](/walkthrough/first-impressions/).

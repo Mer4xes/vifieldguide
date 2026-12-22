@@ -1610,33 +1610,6 @@
        ]
       },
       {
-       "k": "yasmani-1",
-       "tag": "side",
-       "t": "**Yasmani, first store: Casa de Empeno.** Boobie Time ends outside Yasmani's shop, so start here. Hand the piece in straight away to get the [Snap Gun](/guides/equipment/#snap-gun). [Yasmani's jobs](/guides/side-contacts/#yasmani).",
-       "near": [
-        "collectible-cards:flamingos-18"
-       ]
-      },
-      {
-       "k": "yasmani-2",
-       "tag": "side",
-       "t": "**Yasmani, the other two stores**, through the back door with the Snap Gun."
-      },
-      {
-       "k": "t-sneakthief",
-       "track": "trophy:sneakthief",
-       "tag": "trophy",
-       "t": "**Sneakthief:** rob a jewelry store without being detected. Use the Snap Gun on a back door, find the note with the safe code in the back room and empty the safe. Richardson Jewelry is a good one for it.",
-       "guide": "/trophies/sneakthief/"
-      },
-      {
-       "k": "t-retail",
-       "track": "trophy:retail-therapy",
-       "tag": "trophy",
-       "t": "**Retail Therapy:** rob 3 shops back-to-back with your partner without losing your wanted level. The three jewelry stores in the north of Vice City are close enough together. If it doesn't unlock after the third, rob a fourth.",
-       "guide": "/trophies/retail-therapy/"
-      },
-      {
        "k": "sf-merle",
        "tag": "side",
        "track": "sf:merle",
@@ -1670,6 +1643,33 @@
       },
       {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
+      },
+      {
+       "k": "yasmani-1",
+       "tag": "side",
+       "t": "**Yasmani, first store: Casa de Empeno.** His jewelry jobs are not open straight after Boobie Time (only his fence is); start when he sends the first one. Hand the piece in straight away to get the [Snap Gun](/guides/equipment/#snap-gun). [Yasmani's jobs](/guides/side-contacts/#yasmani).",
+       "near": [
+        "collectible-cards:flamingos-18"
+       ]
+      },
+      {
+       "k": "yasmani-2",
+       "tag": "side",
+       "t": "**Yasmani, the other two stores**, through the back door with the Snap Gun."
+      },
+      {
+       "k": "t-sneakthief",
+       "track": "trophy:sneakthief",
+       "tag": "trophy",
+       "t": "**Sneakthief:** rob a jewelry store without being detected. Use the Snap Gun on a back door, find the note with the safe code in the back room and empty the safe. Richardson Jewelry is a good one for it.",
+       "guide": "/trophies/sneakthief/"
+      },
+      {
+       "k": "t-retail",
+       "track": "trophy:retail-therapy",
+       "tag": "trophy",
+       "t": "**Retail Therapy:** rob 3 shops back-to-back with your partner without losing your wanted level. The three jewelry stores in the north of Vice City are close enough together. If it doesn't unlock after the third, rob a fourth.",
+       "guide": "/trophies/retail-therapy/"
       },
       {
        "m": 41
