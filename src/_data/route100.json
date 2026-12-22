@@ -1202,8 +1202,7 @@
         "cocaine-flamingos:decor-rooftop",
         "discovered-styles:floral-bun-wavy-framing",
         "waink-locations:sculpture-oil",
-        "collectible-cards:ed-20",
-        "cocaine-flamingos:balsero-bridge-walkway"
+        "collectible-cards:ed-20"
        ]
       },
       {
@@ -1465,7 +1464,11 @@
       {
        "k": "hnr-la-perle",
        "tag": "side",
-       "t": "**Hit 'N Run races in La Perle** (Jason). They open soon after Shoreline, so run them while you are in La Perle for Tyrone. [Races](/guides/races-and-ranges/#race-hit-n-run)."
+       "t": "**Hit 'N Run races in La Perle** (Jason). They open soon after Shoreline, so run them while you are in La Perle for Tyrone. [Races](/guides/races-and-ranges/#race-hit-n-run).",
+       "near": [
+        "collectible-cards:nine-19",
+        "cocaine-flamingos:balsero-bridge-walkway"
+       ]
       },
       {
        "k": "tyrone-labs",
@@ -1516,7 +1519,6 @@
         "collectible-cards:flamingos-6",
         "waink-locations:peewees-vice-dale",
         "collectible-cards:delights-perla",
-        "collectible-cards:nine-19",
         "collectible-cards:rightwing-36",
         "collectible-cards:hooker-4",
         "collectible-cards:corkers-14",
