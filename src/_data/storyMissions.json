@@ -189,7 +189,13 @@
     },
     {
      "t": "Just Moved In",
-     "no": 25
+     "no": 25,
+     "opens": [
+      {
+       "t": "Overnight Charges: talk to the motel manager (needed for Girls' Trip)",
+       "u": "/walkthrough/just-moved-in/#step-4"
+      }
+     ]
     },
     {
      "t": "Girls' Trip",

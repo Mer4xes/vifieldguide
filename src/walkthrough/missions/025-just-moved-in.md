@@ -5,7 +5,7 @@ protagonist: lucia
 giver: Jason and Lucia
 difficulty: 1
 summary: A shopping trip across the road from the motel. Lucia picks up everything the two of them need to lie low.
-updated: 2026-11-18
+updated: 2026-12-22
 objectives:
   - Cross the road to the Alpha store
   - Pick up the eight items on the list
@@ -42,3 +42,7 @@ Eight things are on the list. They are on different shelves, so walk the aisles:
 ## Back to the room
 
 Carry the shopping back to the motel room. The mission ends when you get there.
+
+## Then: Overnight Charges
+
+Overnight Charges isn't a full mission: it's a short story step where you talk to the motel manager at the Starlet Motel reception. Do it before or after this mission. [Girls' Trip](/walkthrough/girls-trip/) only opens once both are done.
