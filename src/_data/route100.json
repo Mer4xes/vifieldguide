@@ -1221,7 +1221,7 @@
       {
        "k": "get-wheels",
        "tag": "side",
-       "t": "**Get Your Wheels.** Both cars were impounded after Chapter 2. Get one back with the Scooter Bros app, or register another car at a Pay 'n' Spray. [Optional jobs](/guides/optional-jobs/#get-wheels)."
+       "t": "**Get Your Wheels.** Both cars were impounded after Chapter 2. Open the Scooter Bros app: a message there gets your car back and it is waiting for you. Or register another car at a Pay 'n' Spray. [Optional jobs](/guides/optional-jobs/#get-wheels)."
       },
       {
        "k": "yago-1",
@@ -1262,17 +1262,6 @@
         "discovered-styles:80s-pop-shimmer",
         "discovered-styles:watch-submerge-green"
        ]
-      },
-      {
-       "k": "audacity-1",
-       "tag": "side",
-       "t": "**Papa Audacity's strand.** Jason or Lucia, from the park at the south end of Ocean Beach: The Unknown Stuntman, Trial by Tire (same character; beat x50 on the roof), Quit Your Job, Sell Your House (keep the AudaCity Sandking), then the seven AudaCity Stunts. [His jobs](/guides/side-contacts/#audacity)."
-      },
-      {
-       "k": "audacity-2",
-       "tag": "side",
-       "t": "**Catching a Whale, then The Audacity.** Sell your DacityCoin in the app before the bike jump at the launch party (about $25,000). The strand counts toward Strangers & Freaks.",
-       "track": "sf:audacity"
       },
       {
        "m": 38,
@@ -1474,6 +1463,11 @@
        "m": 43
       },
       {
+       "k": "hnr-la-perle",
+       "tag": "side",
+       "t": "**Hit 'N Run races in La Perle** (Jason). They open soon after Shoreline, so run them while you are in La Perle for Tyrone. [Races](/guides/races-and-ranges/#race-hit-n-run)."
+      },
+      {
        "k": "tyrone-labs",
        "tag": "side",
        "t": "**Take Out Kitty Litter.** Jason only. The labs are not on the map straight after Here, Kitty Kitty, so carry on with the story until they appear. Destroy the labs at the purple markers in Vice City (20 in all): after 15, Tyrone calls with his last job, and finishing that gets you his gold W-10. [Lab tracker](/guides/side-contacts/#kitty-litter-labs).",
@@ -1582,6 +1576,22 @@
        ]
       },
       {
+       "k": "hnr-ocean-beach",
+       "tag": "side",
+       "t": "**Hit 'N Run race in Ocean Beach** (Jason), while you are here for the Zorrusso. [Races](/guides/races-and-ranges/#race-hit-n-run)."
+      },
+      {
+       "k": "audacity-1",
+       "tag": "side",
+       "t": "**Papa Audacity's strand.** Jason or Lucia, from the park at the south end of Ocean Beach: The Unknown Stuntman, Trial by Tire (same character; beat x50 on the roof), Quit Your Job, Sell Your House (keep the AudaCity Sandking), then the seven AudaCity Stunts. [His jobs](/guides/side-contacts/#audacity)."
+      },
+      {
+       "k": "audacity-2",
+       "tag": "side",
+       "t": "**Catching a Whale, then The Audacity.** Sell your DacityCoin in the app before the bike jump at the launch party (about $25,000). The strand counts toward Strangers & Freaks.",
+       "track": "sf:audacity"
+      },
+      {
        "k": "randy-list",
        "tag": "side",
        "t": "**Randy's wish list.** High-end sports cars: scan a car with WAiNK to see if it is on the list, then deliver it to his garage (green RK icon, west Vice City). Vice Beach and Ocean Beach are good hunting grounds, and Randy points you to the next car after each delivery. The Vitello (Waning Sands) and Infernus (Crosstown police car park) have fixed spots. [Wish-list checklist](/guides/side-contacts/#randy-list).",
@@ -1590,6 +1600,38 @@
         "collectible-cards:nine-30",
         "basketball-hoops:peacock-mansion"
        ]
+      },
+      {
+       "k": "sf-merle",
+       "tag": "side",
+       "track": "sf:merle",
+       "t": "**The Final Flush (Dr. Merle):** scan a No Flushers poster in a public bathroom, reply TRUTH, then meet him at Frank's Waffles in Tequesta. Collect Tequesta before you go in: after the talk his van takes you to the sewage plant under the Gloriana Key bridge. Raises max stamina for good and counts toward Strangers & Freaks. [Dr. Merle](/guides/side-contacts/#merle).",
+       "near": [
+        "collectible-cards:hearts-5",
+        "collectible-cards:hooker-5",
+        "collectible-cards:ed-1",
+        "collectible-cards:pounders-8",
+        "collectible-cards:penetrators-1",
+        "waink-locations:sculpture-16",
+        "collectible-cards:futbol-26",
+        "collectible-cards:panic-2",
+        "collectible-cards:pounders-24",
+        "cocaine-flamingos:tequesta-water-feature",
+        "collectible-cards:flamingos-23",
+        "collectible-cards:panic-12",
+        "collectible-cards:manatees-9",
+        "discovered-styles:hipster-mustache"
+       ]
+      },
+      {
+       "k": "hnr-gloriana",
+       "tag": "side",
+       "t": "**Hit 'N Run race on Gloriana Key** (Jason). Randy texts about it around the Zorrusso job. Gloriana Key sits next to Tequesta and Catalan Key, so take it with the stops below. [Races](/guides/races-and-ranges/#race-hit-n-run)."
+      },
+      {
+       "k": "dodos-sisters",
+       "tag": "side",
+       "t": "**Sisters of the Sea (Dodos Rising):** once the chimp job is done, Rosebud's protest is outside the Oceanarium on Catalan Key, across the bridge from Gloriana Key. Give her your details; the job itself is at night. [Dodos Rising](/guides/side-contacts/#dodos)."
       },
       {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
@@ -2741,28 +2783,6 @@
        "tag": "trophy",
        "t": "**Strangers & Freaks:** 8 strands, and nine count, so you can skip one: Kirk, Kyle, the missing tourists, Yago, Papa Audacity, Pilot Pete, Dr. Merle, Freddie and Dodos Rising. Cal, Shirley, Kenton, Moses, Billy, Andy, Yasmani, Tyrone, Dunk, Eddie, Scarlet and Shayna don't. [Strand tracker](/guides/side-contacts/#strangers-and-freaks).",
        "guide": "/guides/side-contacts/#strangers-and-freaks"
-      },
-      {
-       "k": "sf-merle",
-       "tag": "side",
-       "track": "sf:merle",
-       "t": "**The Final Flush (Dr. Merle):** scan a No Flushers poster in a public bathroom, reply TRUTH, meet him at Frank's Waffles. Open in any chapter and it raises max stamina for good, so do it early if you like. Counts toward Strangers & Freaks. [Dr. Merle](/guides/side-contacts/#merle).",
-       "near": [
-        "collectible-cards:hearts-5",
-        "collectible-cards:hooker-5",
-        "collectible-cards:ed-1",
-        "collectible-cards:pounders-8",
-        "collectible-cards:penetrators-1",
-        "waink-locations:sculpture-16",
-        "collectible-cards:futbol-26",
-        "collectible-cards:panic-2",
-        "collectible-cards:pounders-24",
-        "cocaine-flamingos:tequesta-water-feature",
-        "collectible-cards:flamingos-23",
-        "collectible-cards:panic-12",
-        "collectible-cards:manatees-9",
-        "discovered-styles:hipster-mustache"
-       ]
       },
       {
        "k": "sf-freddie",
