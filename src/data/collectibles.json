@@ -1090,6 +1090,15 @@
           "n": 24
         },
         {
+          "id": "pounders-topolski-bluegrass",
+          "name": "Randolph Topolski (Bronze)",
+          "county": "vice-dale-county",
+          "area": "Bluegrass",
+          "where": "",
+          "set": "Los Santos Pounders",
+          "alt": "pounders-24"
+        },
+        {
           "id": "hearts-10",
           "name": "Brianna Blue (Red)",
           "county": "mariana-county",
@@ -3442,7 +3451,7 @@
         },
         {
           "id": "corkers-11",
-          "name": "Jonah Clemmons",
+          "name": "Jonah Clemmons (Red)",
           "county": "vice-city",
           "area": "Salton",
           "where": "On a chess table under the overhang.",
@@ -3451,7 +3460,7 @@
         },
         {
           "id": "corkers-12",
-          "name": "Jonah Clemmons",
+          "name": "Jonah Clemmons (Blue)",
           "county": "vice-dale-county",
           "area": "Southside",
           "where": "Up on the rooftops, on the ground next to a chair.",
