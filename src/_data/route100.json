@@ -1435,9 +1435,6 @@
        ]
       },
       {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
-      },
-      {
        "k": "belville",
        "tag": "collect",
        "t": "**While you are in Belville:** the magazine Foiled is on a bed in a break-in garage on the northern row of houses, west of Andy's house, Help Me Help You Help Me is in the house right next to Andy's, and The Thirsty Wolf has a pool opponent.",
@@ -1469,9 +1466,6 @@
         "collectible-cards:hooker-16",
         "collectible-cards:corkers-8"
        ]
-      },
-      {
-       "m": 41
       },
       {
        "m": 42
@@ -1536,6 +1530,72 @@
         "collectible-cards:corkers-24",
         "collectible-cards:ratface-24"
        ]
+      },
+      {
+       "m": 47
+      },
+      {
+       "m": 51,
+       "n": "Gets you the [Key Cloner](/guides/equipment/#key-cloner).",
+       "near": [
+        "collectible-cards:panic-15",
+        "collectible-cards:pounders-12",
+        "collectible-cards:pounders-18",
+        "collectible-cards:pounders-20",
+        "collectible-cards:flamingos-11",
+        "collectible-cards:futbol-1",
+        "collectible-cards:futbol-16",
+        "collectible-cards:futbol-18",
+        "collectible-cards:futbol-21",
+        "collectible-cards:swingers-4",
+        "collectible-cards:swingers-6",
+        "collectible-cards:swingers-20",
+        "collectible-cards:corkers-19",
+        "collectible-cards:hooker-6",
+        "collectible-cards:delights-17",
+        "collectible-cards:nine-36",
+        "collectible-cards:ed-33",
+        "collectible-cards:wrath-9",
+        "collectible-cards:wrath-13",
+        "collectible-cards:ratface-36",
+        "collectible-cards:penetrators-9",
+        "collectible-cards:penetrators-20",
+        "collectible-cards:hearts-8",
+        "collectible-cards:hearts-17",
+        "collectible-cards:manatees-19",
+        "collectible-cards:manatees-24",
+        "collectible-cards:narcos-21",
+        "waink-locations:curiosity-21",
+        "waink-locations:sculpture-lure",
+        "waink-locations:noflusher-1",
+        "waink-locations:noflusher-buckingham",
+        "cocaine-flamingos:ocean-thin-apartments",
+        "cocaine-flamingos:ocean-callus-balcony",
+        "cocaine-flamingos:ocean-park-house",
+        "discovered-styles:blonde-brown-side-part-curtains",
+        "discovered-styles:orange-purple-neon-cat-eye",
+        "discovered-styles:spiky-bun-framing",
+        "discovered-styles:watch-submerge-ratface",
+        "discovered-styles:watch-grandeur-green",
+        "discovered-styles:watch-grandeur-red",
+        "basketball-hoops:ob-park"
+       ]
+      },
+      {
+       "k": "randy-list",
+       "tag": "side",
+       "t": "**Randy's wish list.** High-end sports cars: scan a car with WAiNK to see if it is on the list, then deliver it to his garage (green RK icon, west Vice City). Vice Beach and Ocean Beach are good hunting grounds, and Randy points you to the next car after each delivery. The Vitello (Waning Sands) and Infernus (Crosstown police car park) have fixed spots. [Wish-list checklist](/guides/side-contacts/#randy-list).",
+       "near": [
+        "collectible-cards:pounders-15",
+        "collectible-cards:nine-30",
+        "basketball-hoops:peacock-mansion"
+       ]
+      },
+      {
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
+      },
+      {
+       "m": 41
       },
       {
        "k": "pool-zotico",
@@ -1656,9 +1716,6 @@
        "guide": "/trophies/retail-therapy/"
       },
       {
-       "m": 47
-      },
-      {
        "m": 48
       },
       {
@@ -1710,63 +1767,6 @@
     {
      "h": "Part C: missions 51 to 61",
      "items": [
-      {
-       "m": 51,
-       "n": "Gets you the [Key Cloner](/guides/equipment/#key-cloner).",
-       "near": [
-        "collectible-cards:panic-15",
-        "collectible-cards:pounders-12",
-        "collectible-cards:pounders-18",
-        "collectible-cards:pounders-20",
-        "collectible-cards:flamingos-11",
-        "collectible-cards:futbol-1",
-        "collectible-cards:futbol-16",
-        "collectible-cards:futbol-18",
-        "collectible-cards:futbol-21",
-        "collectible-cards:swingers-4",
-        "collectible-cards:swingers-6",
-        "collectible-cards:swingers-20",
-        "collectible-cards:corkers-19",
-        "collectible-cards:hooker-6",
-        "collectible-cards:delights-17",
-        "collectible-cards:nine-36",
-        "collectible-cards:ed-33",
-        "collectible-cards:wrath-9",
-        "collectible-cards:wrath-13",
-        "collectible-cards:ratface-36",
-        "collectible-cards:penetrators-9",
-        "collectible-cards:penetrators-20",
-        "collectible-cards:hearts-8",
-        "collectible-cards:hearts-17",
-        "collectible-cards:manatees-19",
-        "collectible-cards:manatees-24",
-        "collectible-cards:narcos-21",
-        "waink-locations:curiosity-21",
-        "waink-locations:sculpture-lure",
-        "waink-locations:noflusher-1",
-        "waink-locations:noflusher-buckingham",
-        "cocaine-flamingos:ocean-thin-apartments",
-        "cocaine-flamingos:ocean-callus-balcony",
-        "cocaine-flamingos:ocean-park-house",
-        "discovered-styles:blonde-brown-side-part-curtains",
-        "discovered-styles:orange-purple-neon-cat-eye",
-        "discovered-styles:spiky-bun-framing",
-        "discovered-styles:watch-submerge-ratface",
-        "discovered-styles:watch-grandeur-green",
-        "discovered-styles:watch-grandeur-red",
-        "basketball-hoops:ob-park"
-       ]
-      },
-      {
-       "k": "randy-list",
-       "tag": "side",
-       "t": "**Randy's wish list.** High-end sports cars: scan a car with WAiNK to see if it is on the list, then deliver it to his garage (green RK icon, west Vice City). Vice Beach and Ocean Beach are good hunting grounds, and Randy points you to the next car after each delivery. The Vitello (Waning Sands) and Infernus (Crosstown police car park) have fixed spots. [Wish-list checklist](/guides/side-contacts/#randy-list).",
-       "near": [
-        "collectible-cards:pounders-15",
-        "collectible-cards:nine-30",
-        "basketball-hoops:peacock-mansion"
-       ]
-      },
       {
        "k": "randy-mamba",
        "tag": "side",
