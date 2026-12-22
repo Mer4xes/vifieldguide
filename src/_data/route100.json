@@ -1202,7 +1202,14 @@
         "cocaine-flamingos:decor-rooftop",
         "discovered-styles:floral-bun-wavy-framing",
         "waink-locations:sculpture-oil",
-        "collectible-cards:ed-20"
+        "collectible-cards:ed-20",
+        "cocaine-flamingos:bayside-sumerian",
+        "discovered-styles:rainbow-leopard-buzz-cut",
+        "collectible-cards:ratface-28",
+        "collectible-cards:rightwing-15",
+        "collectible-cards:ed-16",
+        "collectible-cards:ed-31",
+        "collectible-cards:ed-30"
        ]
       },
       {
@@ -1419,7 +1426,9 @@
         "collectible-cards:pounders-15",
         "collectible-cards:penetrators-15",
         "collectible-cards:flamingos-14",
-        "collectible-cards:nine-26"
+        "collectible-cards:nine-26",
+        "collectible-cards:pounders-4",
+        "waink-locations:peewees-leonard"
        ]
       },
       {
@@ -1513,8 +1522,15 @@
         "collectible-cards:corkers-14",
         "collectible-cards:nine-14",
         "collectible-cards:corkers-24",
-        "collectible-cards:ratface-24"
+        "collectible-cards:ratface-24",
+        "collectible-cards:narcos-14",
+        "discovered-styles:watch-ashore-ceramic"
        ]
+      },
+      {
+       "k": "pool-zotico",
+       "tag": "collect",
+       "t": "**Pool at Zotico's,** Balsero, while you are at Randy's dealership."
       },
       {
        "m": 47
@@ -1595,7 +1611,9 @@
       {
        "m": 46,
        "near": [
-        "discovered-styles:watch-ambassador-breakfast"
+        "discovered-styles:watch-ambassador-breakfast",
+        "unique-playlists:jack-hearts",
+        "magazines-books-comics:high-rollerz"
        ]
       },
       {
@@ -1606,7 +1624,17 @@
         "collectible-cards:penetrators-7",
         "collectible-cards:hearts-7",
         "cocaine-flamingos:laperle-c-building",
-        "magazines-books-comics:ashes-la-perle"
+        "magazines-books-comics:ashes-la-perle",
+        "collectible-cards:panic-5",
+        "collectible-cards:wrestling-5",
+        "collectible-cards:ed-12",
+        "collectible-cards:wrath-18",
+        "collectible-cards:hearts-16",
+        "collectible-cards:manatees-1",
+        "collectible-cards:manatees-3",
+        "waink-locations:landmark-29",
+        "cocaine-flamingos:rockridge-river",
+        "cocaine-flamingos:rockridge-dorado-pawn"
        ]
       },
       {
@@ -1628,18 +1656,41 @@
         "collectible-cards:flamingos-23",
         "collectible-cards:panic-12",
         "collectible-cards:manatees-9",
-        "discovered-styles:hipster-mustache"
+        "discovered-styles:hipster-mustache",
+        "collectible-cards:nine-15",
+        "collectible-cards:penetrators-23"
        ]
       },
       {
        "k": "hnr-gloriana",
        "tag": "side",
-       "t": "**Hit 'N Run race on Gloriana Key** (Jason). Randy texts about it around the Zorrusso job. Gloriana Key sits next to Tequesta and Catalan Key, so take it with the stops below. [Races](/guides/races-and-ranges/#race-hit-n-run)."
+       "t": "**Hit 'N Run race on Gloriana Key** (Jason). Randy texts about it around the Zorrusso job. Gloriana Key sits next to Tequesta and Catalan Key, so take it with the stops below. [Races](/guides/races-and-ranges/#race-hit-n-run).",
+       "near": [
+        "collectible-cards:futbol-7",
+        "collectible-cards:wrestling-2",
+        "collectible-cards:wrath-4",
+        "collectible-cards:ratface-6",
+        "waink-locations:landmark-26",
+        "cocaine-flamingos:gloriana-beach",
+        "underwater-discoveries:kraken"
+       ]
       },
       {
        "k": "dodos-sisters",
        "tag": "side",
-       "t": "**Sisters of the Sea (Dodos Rising):** once the chimp job is done, Rosebud's protest is outside the Oceanarium on Catalan Key, across the bridge from Gloriana Key. Give her your details; the job itself is at night. [Dodos Rising](/guides/side-contacts/#dodos)."
+       "t": "**Sisters of the Sea (Dodos Rising):** once the chimp job is done, Rosebud's protest is outside the Oceanarium on Catalan Key, across the bridge from Gloriana Key. Give her your details; the job itself is at night. [Dodos Rising](/guides/side-contacts/#dodos).",
+       "near": [
+        "collectible-cards:manatees-21",
+        "discovered-styles:humanatee-seductive-mermaid",
+        "cocaine-flamingos:catalan-aquarium-1",
+        "cocaine-flamingos:catalan-aquarium-2",
+        "waink-locations:curiosity-10",
+        "waink-locations:landmark-31",
+        "collectible-cards:wrath-19",
+        "collectible-cards:rightwing-3",
+        "discovered-styles:light-blonde-wavy-spikes",
+        "discovered-styles:watch-argonaut-catalan"
+       ]
       },
       {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
@@ -1673,11 +1724,6 @@
       },
       {
        "m": 41
-      },
-      {
-       "k": "pool-zotico",
-       "tag": "collect",
-       "t": "**Pool at Zotico's,** Balsero, while you are at Randy's dealership."
       }
      ]
     },
@@ -1864,7 +1910,12 @@
         "waink-locations:landmark-21",
         "waink-locations:landmark-28",
         "waink-locations:sculpture-1",
-        "cocaine-flamingos:downtown-drone-start"
+        "cocaine-flamingos:downtown-drone-start",
+        "collectible-cards:futbol-20",
+        "collectible-cards:swingers-14",
+        "collectible-cards:ed-21",
+        "collectible-cards:narcos-11",
+        "unique-playlists:vault"
        ]
       },
       {
@@ -2802,11 +2853,7 @@
        "k": "sf-dodos",
        "tag": "side",
        "track": "sf:dodos",
-       "t": "**Dodos Rising (the activists):** give your details at their protests south of the airport in Southside (the chimp) and outside the Oceanarium on Catalan Key (the orca), then Twin Flames in Watson Bay and Dodo, Rise! in Emerald Springs. Open in any chapter, counts toward Strangers & Freaks. [Their four jobs](/guides/side-contacts/#dodos).",
-       "near": [
-        "collectible-cards:manatees-21",
-        "discovered-styles:humanatee-seductive-mermaid"
-       ]
+       "t": "**Dodos Rising (the activists):** give your details at their protests south of the airport in Southside (the chimp) and outside the Oceanarium on Catalan Key (the orca), then Twin Flames in Watson Bay and Dodo, Rise! in Emerald Springs. Open in any chapter, counts toward Strangers & Freaks. [Their four jobs](/guides/side-contacts/#dodos)."
       },
       {
        "k": "t-master",
