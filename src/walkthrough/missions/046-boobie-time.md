@@ -56,6 +56,6 @@ Take the Seashark back to where Boobie is waiting, get off at the shore and clim
 
 ## Meet Yasmani
 
-Drive to the last marker, a shop, and go inside. Boobie has someone he wants Jason to meet: Yasmani. The talk ends the mission.
+Drive to the last marker, a shop, and go inside. Boobie has someone he wants Jason to meet: Yasmani. The talk ends the mission, and you are left standing outside his shop.
 
 > **Note:** From now on Yasmani buys stolen jewelry and marked bills, so he joins your [fences](/guides/fences/). His own [jewelry jobs](/guides/side-contacts/#yasmani) open after this mission. Next on our list is [First Impressions](/walkthrough/first-impressions/).
