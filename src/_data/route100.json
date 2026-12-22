@@ -1208,7 +1208,7 @@
       {
        "k": "kenton-back",
        "tag": "collect",
-       "t": "**Kenton is back.** Carry on diving. With three sets done and the check-in at his shop behind you, he calls Jason with his last job, which opens the seventh treasure set. [Kenton's jobs](/guides/side-contacts/#kenton-jobs)."
+       "t": "**Kenton is back.** Carry on diving. With three sets done and the check-in call behind you, the next time you play as Jason he gets three more sets: Urca de Cinco Torres, Urca de Santa Sierra and Nuestra Señora Lujuriosa. After his last job (also Jason) the seventh set opens. [Kenton's jobs](/guides/side-contacts/#kenton-jobs)."
       },
       {
        "c": "exploration:underwater-discoveries",
@@ -1464,21 +1464,10 @@
       {
        "k": "hnr-la-perle",
        "tag": "side",
-       "t": "**Hit 'N Run races in La Perle** (Jason). They open soon after Shoreline, so run them while you are in La Perle for Tyrone. [Races](/guides/races-and-ranges/#race-hit-n-run).",
+       "t": "**Hit 'N Run races in La Perle** (Jason). They open soon after Shoreline, so run them while you are in La Perle for Tyrone. With the races before it on this route, these wins usually bring you to 20, which unlocks the Earn Cash, Not Kudos trophy. [Races](/guides/races-and-ranges/#race-hit-n-run).",
        "near": [
         "collectible-cards:nine-19",
         "cocaine-flamingos:balsero-bridge-walkway"
-       ]
-      },
-      {
-       "k": "tyrone-labs",
-       "tag": "side",
-       "t": "**Take Out Kitty Litter.** Jason only. The labs are not on the map straight after Here, Kitty Kitty, so carry on with the story until they appear. Destroy the labs at the purple markers in Vice City (20 in all): after 15, Tyrone calls with his last job, and finishing that gets you his gold W-10. [Lab tracker](/guides/side-contacts/#kitty-litter-labs).",
-       "near": [
-        "collectible-cards:penetrators-7",
-        "collectible-cards:hearts-7",
-        "cocaine-flamingos:laperle-c-building",
-        "magazines-books-comics:ashes-la-perle"
        ]
       },
       {
@@ -1604,6 +1593,23 @@
        ]
       },
       {
+       "m": 46,
+       "near": [
+        "discovered-styles:watch-ambassador-breakfast"
+       ]
+      },
+      {
+       "k": "tyrone-labs",
+       "tag": "side",
+       "t": "**Take Out Kitty Litter.** Jason only. The labs are not on the map straight after Here, Kitty Kitty: Tyrone calls with the job later in the chapter, around Boobie Time. Destroy the labs at the purple markers in Vice City (20 in all): after 15, Tyrone calls with his last job, and finishing that gets you his gold W-10. [Lab tracker](/guides/side-contacts/#kitty-litter-labs).",
+       "near": [
+        "collectible-cards:penetrators-7",
+        "collectible-cards:hearts-7",
+        "cocaine-flamingos:laperle-c-building",
+        "magazines-books-comics:ashes-la-perle"
+       ]
+      },
+      {
        "k": "sf-merle",
        "tag": "side",
        "track": "sf:merle",
@@ -1725,12 +1731,6 @@
      "items": [
       {
        "m": 45
-      },
-      {
-       "m": 46,
-       "near": [
-        "discovered-styles:watch-ambassador-breakfast"
-       ]
       },
       {
        "k": "yasmani-1",
