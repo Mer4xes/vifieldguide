@@ -8,18 +8,18 @@ summary: The short list of things that disappear for good, sorted by the chapter
 order: 2
 glow: pink
 spoilerFree: true
-updated: 2026-12-20
+updated: 2026-12-23
 facts:
   - { k: Missable for 100%, v: "Nothing", status: Reported }
   - { k: Mission replay, v: "None", status: Reported }
   - { k: Manual save slots, v: "15", status: Reported }
 tldr:
-  - "**Nothing the 100% checklist counts can be lost.** What can go are extras: a few collectibles inside the homes you leave behind, some optional jobs, one unique revolver and some mission cash."
+  - "**Nothing the 100% checklist counts can be lost.** What can go are extras: a few collectibles inside the homes you leave behind, some optional jobs, ten unique weapons and some mission cash."
   - "Most of it is tied to **a home you lose at the end of a chapter**: Jason's house in Chapter 1, the Starlet Motel in Chapter 2 and the Bayside apartment in Chapter 3."
   - "There is **no mission replay**. Make a manual save in a slot of its own before each chapter's last mission."
 faq:
   - q: "Are there missables in GTA 6?"
-    a: "Yes, but none of them block 100% completion. You can lose a handful of collectibles that sit inside homes you move out of, a few limited-time optional jobs, Donnie's unique revolver in Don Gone, Boobie's bricks in Bricked Up, the later parts of the Dubious Provenance job and the 1010 Snapmatic post that starts the 1010 Murals."
+    a: "Yes, but none of them block 100% completion. You can lose a handful of collectibles that sit inside homes you move out of, a few limited-time optional jobs, ten unique weapons with a one-time chance (Donnie's revolver in Don Gone among them), Boobie's bricks in Bricked Up, the later parts of the Dubious Provenance job and the 1010 Snapmatic post that starts the 1010 Murals."
   - q: "What is missable in Chapter 1 of GTA 6?"
     a: "The five magazines in Jason's house, Shirley's two optional jobs, Clock Out (if you turn Lucia's call down or miss her 4 PM deadline), Donnie's H&L .38 and Aviator sunglasses from Don Gone, Donnie's drop as a place to sell narcotics (gone after Swamped), and any cash you carry. Recalibration is the point of no return, so save and bank your money before it."
   - q: "Which collectibles are missable in GTA 6?"
@@ -32,6 +32,8 @@ faq:
     a: "Vanessa's Growler and its free garage in La Perle (the laptop in the Bayside apartment has the code), the Perfect Heist in The Cartel Heist (it depends on how you play the missions before it), Monty's gold pistol in The Missing Link, Gil's Kalinga .50 and $1,500 in Safe Word, Race Against Yago, the later parts of the Halifax job, the 1010 Snapmatic post and the magazines in the apartment."
   - q: "What is missable in Chapter 4 of GTA 6?"
     a: "Two optional jobs: This Is a Free Call From…, which is Lucia only and limited-time, and Bad Driver!, which Andrea gives you after Party Hard if you didn't get the Perfect Heist, and which is gone once Power Play starts. DWNPLY's K17 is only yours if you stay at the club after Headliners and go back for it, and Francisco's LMG-6 only if you pick it up during the last fight of VCIA Takedown."
+  - q: "Which unique weapons are missable in GTA 6?"
+    a: "Ten. Five come from story missions: Donnie's H&L .38 (Don Gone), Monty's 1922 (The Missing Link), Gil's Kalinga .50 (Safe Word), DWNPLY's K17 (Headliners) and Francisco's LMG-6 (VCIA Takedown). The other five are one-time chances on the side: the Marabunta Grande Hobo in the Hamlet storage event, Pete's KZ-59 in Passing the Torch, the CPD Moreland 850 in By Invitation Only, the Furry DW-9 in No Paws Clause (pick the gun, not the cash) and the Island Poacher FF-50 on Hyde Island. None of them counts for 100%."
   - q: "What is missable in Chapter 5 of GTA 6?"
     a: "The best ending. The relationship level locks when you go in at Abe's office for the last two missions, and you need both criminal profiles and your Family Savings in order by then as well. [Endings](/guides/endings/#before) has the checklist, without spoilers."
   - q: "Can you replay missions in GTA 6?"
@@ -62,7 +64,8 @@ sources:
 These are the things in GTA 6 that are gone once you move past a certain point. Each chapter below lists them in the order you meet them, with the last mission you can safely play first. For the whole game in order, use the [100% route](/guides/100-percent-route/); this page is the same warnings with everything else taken out.
 
 {%- set chs = route100 | missablesByChapter(storyMissions, skip) %}
-{%- set total = chs | sum("n") %}
+{%- set sideUw = uniqueWeapons | sideMissableWeapons %}
+{%- set total = (chs | sum("n")) + sideUw.length %}
 <div class="progress miss-prog" data-progress-in="#miss-list">
   <div class="row"><span class="lab">Secured</span><span class="pct"><span data-done>0</span> / {{ total }} · <span data-pct>0%</span></span></div>
   <div class="bar"><i></i></div>
@@ -87,6 +90,16 @@ These are the things in GTA 6 that are gone once you move past a certain point. 
 </ul>
 </div>
 {%- endfor %}
+
+<h2 id="any-chapter">Any chapter: unique weapons on the side</h2>
+<p class="miss-dl"><span class="lab">When</span> Whenever you run into them.<small>These come from random events, strangers and hidden missions, and each one gives you a single chance at the gun. None of them counts for 100%.</small></p>
+<div class="pnr route">
+<ul class="track">
+{%- for w in sideUw %}
+<li data-track-row><label><input class="cb" type="checkbox" data-track="uw:{{ w.group }}:{{ w.id }}"><span class="txt"><b><a href="/guides/unique-weapons/#{{ w.id }}">{{ w.name }}</a></b> ({{ w.type }}{% if w.area %}, {{ w.area }}{% endif %}{% if w.who %}, {{ w.who }} only{% endif %}). {{ w.where | md | safe }}</span><span class="goal rt rt-limited">Weapon</span></label></li>
+{%- endfor %}
+</ul>
+</div>
 </div>
 
 <h2 id="in-missions">Inside the missions</h2>

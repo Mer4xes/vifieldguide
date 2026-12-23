@@ -130,6 +130,8 @@ export default function (eleventyConfig) {
       return { id: p.id, title: p.title, dl, items, n: items.length };
     });
   });
+  // Missables page: unique weapons that can be lost outside the story missions (story ones are route rows already).
+  eleventyConfig.addFilter("sideMissableWeapons", (uw) => ((uw && uw.items) || []).filter((w) => w.missable && w.group !== "story"));
   // 100% route "While you're here": collectibles by "<type-slug>:<id>" key, with their type name and county.
   eleventyConfig.addFilter("routeNear", (collectibles, keys) => (keys || []).map((key) => {
     const [type, id] = String(key).split(":");

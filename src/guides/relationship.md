@@ -3,12 +3,12 @@ title: Relationship levels
 headline: Jason and Lucia's Relationship
 kicker: How it works
 seoTitle: "GTA 6 Relationship Levels: How to Reach Hot Together With Jason and Lucia"
-description: "The four relationship levels between Jason and Lucia in GTA 6, from Running on Empty to Hot Together: where to see the level, what raises and lowers it, the fastest way to 4 of 4, the story moments that count and when it locks."
+description: "The four relationship levels between Jason and Lucia in GTA 6, from Running on Empty to Hot Together: what raises and lowers it, the fastest way to 4 of 4, the story moments that count, the secret scenes together and when it locks."
 summary: Four levels, two people, and both have to make an effort. How to raise the relationship, what wears it down, the quickest way to Hot Together, and the moment it locks for good.
 order: 5
 glow: pink
 spoilerFree: true
-updated: 2026-12-20
+updated: 2026-12-23
 image: /assets/img/full/art-jl-beach.webp
 facts:
   - { k: Levels, v: "4", status: Reported }
@@ -35,12 +35,15 @@ faq:
     a: "No. The two of them are the only romance in the game."
   - q: "Does the relationship lock?"
     a: "Yes, when you go in at Abe's office for the last two missions. A padlock shows next to the level and it stays there after the credits."
+  - q: "Are there secret scenes between Jason and Lucia?"
+    a: "Yes. With the two of them together you can carve your initials into Old Goliath in Ambrosia (have a knife out), ride the Dock Ring Ferris wheel without pressing anything, get matching tattoos at Inkomplete Tattoo Co. and walk to the branch archway at Lovers Lookout. Most need Crazy in Love (3 of 4); Lovers Lookout works from 2 of 4."
   - q: "Do you get anything for a maxed relationship?"
     a: "More affection between them, a few extra private scenes and a way to the best ending. There's no stat boost, and the 100% checklist doesn't ask for it."
 sources:
   - { label: "Push Square: Endings and point of no return", url: "https://www.pushsquare.com/guides/gta-6-endings-and-point-of-no-return", note: "Dec 16, 2026, read Dec 20. Trusted. Four bond levels by name, Jason & Lucia menu, shared time, affection and the house repairs; locks after Honest Abe." }
   - { label: "Game Rant: How to farm relationship levels", url: "https://gamerant.com/gta-6-jason-lucia-farm-relationship-level-max-grand-theft-auto-6/", note: "Dec 1, 2026, read Dec 20. Kiss/cuddle once per character, switch, sleep, repeat; being apart lowers it; locked after the first completion; Rodgers Ranch beginner range as both gives a smaller boost (single source, left out); times per level left out." }
   - { label: "Rare Thief: Relationship levels", url: "https://rarethief.com/gta-vi-relationship-levels-how-to-improve-jason-and-lucias-relationship/", note: "Nov 23, modified Dec 9, 2026, read Dec 20. Same names, kiss counts once per character until you rest, short sleep resets it, text/selfie/Meet up, story moments, padlock after Proceed and after the credits. Left out: the Ambrosia tree carving, 2:20 PM pickup, 'Say Nothing' in Buck Me (single source)." }
+  - { label: "GameSpot: All secret romance scenes", url: "https://www.gamespot.com/articles/how-to-get-all-secret-romance-scenes-in-gta-6/", note: "Dec 9, 2026, read Dec 23. Trusted. Most scenes need Crazy in Love (3/4), mostly Chapters 3-4; Lovers Lookout 2/4 (white gate, red-railed heart trail, coin in the wishing well, branch archway). Old Goliath (NW Ambrosia, knife, carve initials; Rare Thief agrees on the carving), Dock Ring (sit, press nothing, conversation), Inkomplete Tattoo Co. (Jason in the chair, matching tattoos), 20-30 min of activities together then a pink safehouse icon, morning heart option. Left out: what they say on the wheel and at the parlor (story), the pole scene (Chapter 3, chance-based), explicit detail." }
   - { label: "KeenGamer + MetaForge + Space4Games", url: "https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/", note: "Nov 19-Dec 3, 2026, read Dec 20. Agree on four levels, raising and lowering, no other romance, no stat reward. KeenGamer and MetaForge call level 2 'Not So Hot'; Push Square, GTA Boom, Rare Thief, Space4Games and GamesRadar's older guide say Partners in Crime (used)." }
 ---
 
@@ -89,6 +92,28 @@ You find it in the pause menu under **Jason & Lucia**, by the heart at the botto
 | [It's A Date!](/guides/optional-jobs/#its-a-date) | Optional, in Chapter 4. A night out at the Courtyard Bar. |
 
 The [missing tourists case](/guides/side-contacts/#alvan) in Port Gellhorn gives a boost too.
+
+<h2 id="moments">Moments together</h2>
+
+A few places in Leonida have a small scene that only plays when Jason and Lucia are there **together**. None of them has a marker. Most need **Crazy in Love (3 of 4)** or higher, and they mostly turn up in Chapters 3 and 4, when the two of them are free to roam. Lovers Lookout already works at 2 of 4.
+
+<div class="progress" data-progress-in="#moments-list">
+<div class="row"><span class="lab">Seen together</span><span class="pct"><span data-done>0</span> / 4 · <span data-pct>0%</span></span></div>
+<div class="bar"><i></i></div>
+</div>
+
+<div class="trophies chal-list lab-list" id="moments-list">
+{%- for c in [
+  ["goliath","Old Goliath","Ambrosia, Kelly County","Walk up to the big tree with a knife in hand and your partner beside you. A prompt lets you carve your initials into the trunk.","/collectibles/waink-locations/#landmark-1","3 of 4"],
+  ["dock-ring","The Dock Ring","Downtown, Vice City","Ride the Ferris wheel together. Once you're seated, don't press anything, not even the prompt to talk: after a few seconds they start a conversation of their own.","/collectibles/waink-locations/#landmark-21","3 of 4"],
+  ["tattoo","Matching tattoos","Inkomplete Tattoo Co., Vice City","Go to the parlor as a pair (or as Lucia and ask Jason to meet you there), then put Jason in the chair. Say yes to Lucia's offer and you get a short scene.","/guides/shops/#tattoo-studios-inkomplete-tattoo-co","3 of 4"],
+  ["lookout","Lovers Lookout","Mount Kalaga NP, Lummox County","Go through the white gate and follow the red-railed trail with hearts and ribbons down the hill. Throw a coin into the wishing well, then walk on to the archway of woven branches.","/collectibles/waink-locations/#curiosity-18","2 of 4"]
+] %}
+<label class="tr" data-track-row for="together-{{ c[0] }}"><input class="cb" type="checkbox" id="together-{{ c[0] }}" data-track="together:{{ c[0] }}"><div class="body"><div class="name"><a href="{{ c[4] }}">{{ c[1] }}</a></div><div class="desc"><b>{{ c[2] }}.</b> {{ c[3] }}</div></div><div class="side"><span class="need">{{ c[5] }}</span></div></label>
+{%- endfor %}
+</div>
+
+> **Tip:** Spend 20 to 30 minutes doing things together in free roam (mini golf, a drink, the gym, a drive up the coast, a robbery) instead of story missions, and one of them may ask whether you want to head home. The safehouse icon turns pink with hearts; get there for a private scene. Later ones fade to black. More of these can start at home in the morning when you pick the heart option with your partner.
 
 <h2 id="lower">What lowers it</h2>
 

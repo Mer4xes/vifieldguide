@@ -11,6 +11,13 @@
   "entries": [
     {
       "date": "2026-12-23",
+      "kind": "guide",
+      "title": "Moments together for Jason and Lucia",
+      "text": "The relationship guide has a new section on the small scenes that only play when the two of them are together, with a checklist. The missables page now also lists the unique weapons you can lose on the side, from random events and hidden missions.",
+      "url": "/guides/relationship/#moments"
+    },
+    {
+      "date": "2026-12-23",
       "kind": "route",
       "title": "Chapter 3 stops now carry everything nearby",
       "text": "The Chapter 3 stretch of the 100% route was checked against a fresh playthrough. Street races, side jobs and collectibles now sit at the stop where you are first in that part of the city, so Rockridge comes with the lab run, Gloriana Key and Catalan Key with the race there, and Downtown with the bank mission.",
