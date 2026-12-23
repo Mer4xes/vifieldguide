@@ -667,7 +667,8 @@
         "collectible-cards:ed-10",
         "collectible-cards:hearts-20",
         "collectible-cards:narcos-12",
-        "cocaine-flamingos:pg-avery-inn"
+        "cocaine-flamingos:pg-avery-inn",
+        "collectible-cards:rightwing-35"
        ]
       },
       {
@@ -844,14 +845,24 @@
         "waink-locations:landmark-6",
         "magazines-books-comics:manly-gaze",
         "collectible-cards:pounders-23",
-        "waink-locations:sculpture-23"
+        "waink-locations:sculpture-23",
+        "collectible-cards:hooker-3",
+        "cocaine-flamingos:pg-river-mud"
        ]
       },
       {
        "k": "dunk-247",
        "track": "dunk:emerald-springs-247",
        "tag": "side",
-       "t": "**Dunk's tip at the 247 in Emerald Springs.** On the way south to Ambrosia. Press the button behind the till to open the back room; three armed men are inside. Take the crystal for Dunk and the cash on the table and in the safe. It also clears the Gas Station Meth Front operation. [Dunk's tips](/guides/side-contacts/#dunk)."
+       "t": "**Dunk's tip at the 247 in Emerald Springs.** On the way south to Ambrosia. Press the button behind the till to open the back room; three armed men are inside. Take the crystal for Dunk and the cash on the table and in the safe. It also clears the Gas Station Meth Front operation. [Dunk's tips](/guides/side-contacts/#dunk).",
+       "near": [
+        "collectible-cards:rightwing-34",
+        "collectible-cards:panic-24",
+        "collectible-cards:flamingos-12",
+        "waink-locations:landmark-skyride",
+        "waink-locations:landmark-tucker",
+        "waink-locations:curiosity-34"
+       ]
       },
       {
        "k": "kyle-3",
@@ -933,7 +944,10 @@
         "waink-locations:curiosity-11",
         "collectible-cards:rightwing-20",
         "waink-locations:curiosity-18",
-        "waink-locations:peewees-lummox"
+        "waink-locations:peewees-lummox",
+        "collectible-cards:wrath-20",
+        "waink-locations:sculpture-8",
+        "meditation-spots:water-wheel-1"
        ]
       },
       {
@@ -1038,17 +1052,50 @@
       {
        "k": "med-swamp",
        "tag": "collect",
-       "t": "**Swamp meditation:** the wooden dock by the lookout tower in Buckskin Swamp. Do it with both Jason and Lucia."
+       "t": "**Swamp meditation:** the wooden dock by the lookout tower in Buckskin Swamp. Do it with both Jason and Lucia.",
+       "near": [
+        "collectible-cards:nine-3",
+        "collectible-cards:ed-19",
+        "collectible-cards:ed-22",
+        "waink-locations:sculpture-15",
+        "cocaine-flamingos:buckskin-campsite",
+        "cocaine-flamingos:buckskin-broken-tree",
+        "collectible-cards:flamingos-9",
+        "collectible-cards:hearts-26",
+        "collectible-cards:hearts-14"
+       ]
       },
       {
        "k": "med-stone",
        "tag": "collect",
-       "t": "**Worn Stone meditation:** the bank of the Emerald River at Camp Moonflower. Both characters."
+       "t": "**Worn Stone meditation:** the bank of the Emerald River at Camp Moonflower. Both characters.",
+       "near": [
+        "meditation-spots:worn-stone-1",
+        "waink-locations:curiosity-5",
+        "waink-locations:curiosity-17"
+       ]
       },
       {
        "k": "med-red",
        "tag": "collect",
        "t": "**Red Rocks meditation:** near the train tracks crossing the highway in Manifest Canyon. Both characters."
+      },
+      {
+       "k": "west-kelly",
+       "tag": "collect",
+       "t": "**West Kelly: Gellhorn Raceway and the Sandbars.** One trip west of Port Gellhorn covers the cards around the raceway, the crashed hovercraft on the Sandbars with its tattoo magazine, the Selfie Circle dive and the flamingo on the rubbish island off Draper Island. The raceway's own events are in [Races](/guides/races-and-ranges/).",
+       "near": [
+        "collectible-cards:nine-4",
+        "collectible-cards:ed-23",
+        "collectible-cards:rightwing-6",
+        "collectible-cards:wrath-23",
+        "collectible-cards:nine-27",
+        "collectible-cards:ed-24",
+        "waink-locations:curiosity-1",
+        "discovered-styles:glide-or-die-hovercraft",
+        "underwater-discoveries:selfie-circle",
+        "cocaine-flamingos:pg-rubbish-island"
+       ]
       },
       {
        "c": "fitness:gym-member",
@@ -1215,7 +1262,10 @@
       {
        "k": "kenton-back",
        "tag": "collect",
-       "t": "**Kenton is back.** Carry on diving. With three sets done and the check-in call behind you, the next time you play as Jason he gets three more sets: Urca de Cinco Torres, Urca de Santa Sierra and Nuestra Señora Lujuriosa. After his last job (also Jason) the seventh set opens. [Kenton's jobs](/guides/side-contacts/#kenton-jobs)."
+       "t": "**Kenton is back.** Carry on diving. With three sets done and the check-in call behind you, the next time you play as Jason he gets three more sets: Urca de Cinco Torres, Urca de Santa Sierra and Nuestra Señora Lujuriosa. After his last job (also Jason) the seventh set opens. [Kenton's jobs](/guides/side-contacts/#kenton-jobs).",
+       "near": [
+        "collectible-cards:pounders-3"
+       ]
       },
       {
        "c": "exploration:underwater-discoveries",
@@ -1526,9 +1576,6 @@
         "collectible-cards:ratface-24",
         "collectible-cards:narcos-14",
         "discovered-styles:watch-ashore-ceramic",
-        "collectible-cards:hearts-14",
-        "collectible-cards:hearts-26",
-        "collectible-cards:flamingos-9",
         "collectible-cards:corkers-23"
        ]
       },
@@ -1938,7 +1985,11 @@
       },
       {
        "m": 55,
-       "n": "Don't lose a single crate off the truck: the Perfect Heist needs them all."
+       "n": "Don't lose a single crate off the truck: the Perfect Heist needs them all.",
+       "near": [
+        "collectible-cards:ed-6",
+        "collectible-cards:pounders-11"
+       ]
       },
       {
        "m": 56,
