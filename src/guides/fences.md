@@ -8,7 +8,7 @@ summary: Who buys what, where they are and which mission opens them, from Brian'
 order: 4
 glow: gold
 spoilerFree: true
-updated: 2026-12-03
+updated: 2026-12-25
 facts:
   - { k: Fences so far, v: "7", status: Reported }
   - { k: Vehicles for 100%, v: "$200,000", status: Reported }
@@ -25,9 +25,13 @@ faq:
     a: "Early on at Brian's lockup (from Lab Fees) and, until Swamped, the drop behind Donnie's trailer in Key Lento (from Clean Up After Donnie). Dunk's trailer in Port Gellhorn opens in Chapter 2 and Tyrone in Vice City after Here, Kitty Kitty in Chapter 3."
   - q: "Where do you sell jewelry and marked bills in GTA 6?"
     a: "Yasmani, whose shop is in Little Cuba, buys them. He gets in touch after the Chapter 3 mission Boobie Time."
+  - q: "Can you sell stolen goods from your garage in GTA 6?"
+    a: "Yes, in Chapter 3 once you've done Yasmani's jewelry jobs. Leave the goods in a garage you own and choose a fence; they're picked up for a fee."
   - q: "How much do you need to fence for 100% in GTA 6?"
     a: "$200,000 in vehicles and $100,000 each in narcotics and jewelry. The Marked Bills line wants $250,000 laundered, the same amount as the Dime on the Dollar trophy."
 sources:
+  - label: "Hauk's own play: garage pickup"
+    note: "Dec 25, 2026. Message about leaving goods in a garage for pickup against a fee came right after handing in Yasmani's three jewelry pieces. Rare Thief (yasmanis-jewelry-jobs-guide) and zero1gaming agree it opens during the jewelry jobs (zero1gaming: after the second sale); PC Gamer says after two Payday Loan jobs, which his play contradicts. Choosing the fence: Tech4Gamers, KeenGamer/PowerPyx via search. Check in the next save whether one or two sales is enough."
   - label: "Promptowy (Polish): Here, Kitty Kitty"
     url: "https://promptowy.com/gta-6-solucja-here-kitty-kitty/"
     note: "Tyrone becomes a drop for goods after the mission. Nov 19, 2026. Dec 3: GamesRadar + PC Gamer lab guides agree he pays more for narcotics after his last job."
@@ -75,6 +79,10 @@ You can sell drugs from Chapter 1. [Lab Fees](/walkthrough/lab-fees/) turns **Br
 <h2 id="jewelry">Selling jewelry and Marked Bills</h2>
 
 **Yasmani** gets in touch after [Boobie Time](/walkthrough/boobie-time/) in Chapter 3. He buys jewelry and Marked Bills, and his first jobs have you rob three jewelry stores for him; see [Yasmani's jewelry jobs](/guides/side-contacts/#yasmani).
+
+<h2 id="garage">Leaving goods in your garage</h2>
+
+Once you've sold **Yasmani** the pieces from his [jewelry jobs](/guides/side-contacts/#yasmani), a message opens garage pickups: leave stolen goods in a garage you own, choose which fence buys them, and they're collected for you. You get less than if you drive the bags over yourself, because the pickup costs a fee.
 
 <h2 id="totals">Fencing for 100% and trophies</h2>
 
