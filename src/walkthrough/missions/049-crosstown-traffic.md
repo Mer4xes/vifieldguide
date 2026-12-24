@@ -66,4 +66,4 @@ Jason drives and Lucia shoots from the back with an assault rifle. Guardia boats
 
 ## Meet Raul
 
-Follow the marker to Raul to hand over the haul. He pays **$3,000** and the mission ends. Next in the story is [Credit Check](/walkthrough/credit-check/).
+Follow the marker to Raul to hand over the haul. He pays **$3,000** and the mission ends at the harbor in Peacock Bay. Next in the story is [Credit Check](/walkthrough/credit-check/).

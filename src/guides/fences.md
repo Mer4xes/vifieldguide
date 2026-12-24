@@ -24,7 +24,7 @@ faq:
   - q: "Where do you sell drugs in GTA 6?"
     a: "Early on at Brian's lockup (from Lab Fees) and, until Swamped, the drop behind Donnie's trailer in Key Lento (from Clean Up After Donnie). Dunk's trailer in Port Gellhorn opens in Chapter 2 and Tyrone in Vice City after Here, Kitty Kitty in Chapter 3."
   - q: "Where do you sell jewelry and marked bills in GTA 6?"
-    a: "Yasmani, whose shop is on Ocean Beach, buys them. He gets in touch after the Chapter 3 mission Boobie Time."
+    a: "Yasmani, whose shop is in Little Cuba, buys them. He gets in touch after the Chapter 3 mission Boobie Time."
   - q: "How much do you need to fence for 100% in GTA 6?"
     a: "$200,000 in vehicles and $100,000 each in narcotics and jewelry. The Marked Bills line wants $250,000 laundered, the same amount as the Dime on the Dollar trophy."
 sources:
@@ -62,7 +62,7 @@ sources:
 | **Dunk** | Stolen goods, drugs | His trailer, Port Gellhorn | [Slam Dunk](/walkthrough/slam-dunk/), Chapter 2 |
 | **Tyrone** | Stolen goods, drugs | Vice City | [Here, Kitty Kitty](/walkthrough/here-kitty-kitty/), Chapter 3 |
 | **Randy** | Stolen cars | His dealership, Balsero | [Car Service](/walkthrough/car-service/), Chapter 3 |
-| **Yasmani** | Jewelry, Marked Bills | His shop, Ocean Beach | [Boobie Time](/walkthrough/boobie-time/), Chapter 3 |
+| **Yasmani** | Jewelry, Marked Bills | His shop, Little Cuba | [Boobie Time](/walkthrough/boobie-time/), Chapter 3 |
 
 <h2 id="cars">Selling stolen cars</h2>
 

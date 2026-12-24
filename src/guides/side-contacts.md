@@ -583,7 +583,7 @@ Andy is part of **Cellerica**, a wellness group with a compound in Belville and 
 
 <h2 id="yasmani">Yasmani's jewelry jobs</h2>
 
-After [Boobie Time](/walkthrough/boobie-time/) in Chapter 3, Yasmani gets in touch from his shop on Ocean Beach. He wants one piece from each of three stores, in any order, and Jason or Lucia can do it. Each piece is in a safe; destroy the security footage before you leave. Bring everything back to his shop to finish.
+After [Boobie Time](/walkthrough/boobie-time/) in Chapter 3, Yasmani gets in touch from his shop in Little Cuba. He wants one piece from each of three stores, in any order, and Jason or Lucia can do it. Each piece is in a safe; destroy the security footage before you leave. Bring everything back to his shop to finish.
 
 | Store | What he wants | Safe code | Way in |
 |---|---|---|---|
