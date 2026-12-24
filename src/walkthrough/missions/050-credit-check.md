@@ -7,7 +7,7 @@ giver: Raul
 difficulty: 2
 summary: Jason and Lucia meet the rest of Raul's crew and get their first taste of bank work, a quick run of small Fleeca branches. Masks on, no shooting, out before the police arrive.
 description: "Credit Check walkthrough for GTA 6: meet Raul's crew in Stockyard, pick masks, get the Dye Pack Jammer, rob the Fleeca banks and lose the cops. Unlocks bank jobs and payday loans."
-updated: 2026-11-20
+updated: 2026-12-25
 unlocks: "Dye Pack Jammer, small bank jobs, payday loans"
 objectives:
   - Go to Raul's place in Stockyard and meet the crew
@@ -29,6 +29,7 @@ faq:
   - q: "Can you shoot people in Credit Check?"
     a: "Raul's rule is no shooting. Threaten the staff and guards instead, take the cash and get out."
 sources:
+  - { label: "Hauk's own play", note: "Dec 25, 2026. You can stop at Ammu-Nation before the first bank; the mission ends in the apartment. Jason suggests the Stockyard store and body armor: vice-atlas (citing IGN), leonidadaily, gta6explained, Game8 agree. Whether sticky bombs are on sale before the mission ends is disputed (gta6.house and others say buy the maximum; IGN via vice-atlas and gta6explained say they unlock afterwards), so the page says skip them." }
   - { label: "PowerPyx: full walkthrough list", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", note: "Read Nov 20, 2026. Chapter 3 #20: Credit Check (Meet Raul's Crew), no character tag (both). Dedicated page not in search yet." }
   - { label: "PowerPyx: All Bank Jobs Locations", url: "https://www.powerpyx.com/gta-6-all-bank-jobs-locations-bank-vaults/", note: "Small bank jobs open after Credit Check (Meet Raul's Crew), which gives the Dye Pack Jammer. Recorded in the money guide." }
   - { label: "Output Lag", url: "https://outputlag.com/guides/gta-6-credit-check-mission/", note: "Mission walkthrough, Nov 19, 2026. Raul's place (gate buzzer, blue door); Raul introduces Andrea and Karim, Felipe drives; choose masks with Andrea; Karim gives the Dye Pack Jammer and sticky bombs; three Fleeca banks; rules: no shooting, out before cops; Threaten prompt; clear the tills on a timer; safe with sticky bomb or teller code at bank 2; alarm goes off at bank 3 regardless; lose the cops; apartment, Valentina collects the bags. Single-source details left out: bank addresses, timers, safe method, respray tip, Valentina's name, no payout." }
@@ -53,6 +54,14 @@ Karim hands over the **Dye Pack Jammer**, which stops the dye packs hidden in th
 
 > **Note:** You keep the Dye Pack Jammer after the mission. Without it, marked bills from a bank are worth nothing to a fence.
 
+## Stop at Ammu-Nation (optional)
+
+You can shop on the way to the first bank. The Ammu-Nation in Stockyard, close to Raul's place, is the easiest detour.
+
+- **Buy: body armor** for both Jason and Lucia. You have the police on you after the last bank.
+- **Worth a look: the weapon locker.** Pick up any gun you want with you for the getaway.
+- **Skip: sticky bombs, new guns and extra ammo.** Karim's table gives you the bombs you need, and the job is meant to be done without firing a shot.
+
 ## The first bank
 
 Drive to the first Fleeca branch. Raul's rules are simple: no shooting, and be gone before the police turn up. Masks on, go in, and use the threaten prompt on the guard, the staff and the customers to keep everyone down. Then empty the cash drawers and leave.
@@ -69,7 +78,7 @@ After the last bank the police are after you. Break line of sight and get away u
 
 ## Back to the apartment
 
-With the heat gone, drive back to the apartment. When someone knocks, answer the door. The mission ends there.
+With the heat gone, drive back to the apartment. When someone knocks, answer the door. The mission ends inside the Bayside apartment.
 
 > **Spoiler:** The cash doesn't stay in the apartment for long. The knock at the door is someone come to collect the bags.
 
