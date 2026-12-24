@@ -2652,6 +2652,12 @@
        "t": "**Rita the fortune teller, the third Grayson oddity.** Her house (PSYCHIC sign, red neon hand) is up the slope past the Pay 'n' Spray. Go at night, on your own, and don't fast travel to her door or it stays locked. Nothing counts toward 100%, but her readings change as you play; save before you take her free reading, because it's the last. [How to find her](/guides/mysteries/#rita)."
       },
       {
+       "k": "karen",
+       "tag": "side",
+       "track": "karen:house",
+       "t": "**The Lake Bonner killer, Waning Sands.** Once you have the Cut-Off Tool, go to Lake Bonner (south Waning Sands, Leonard County) after midnight, alone. Read the HOA note at all four bodies, the SCOOP container at the building site last, then take the side door of the house at the north-west end. Nothing counts toward 100%, but the Memorial Sanchez Standout waits there. [Step by step](/guides/mysteries/#karen)."
+      },
+      {
        "k": "lighthouse",
        "tag": "side",
        "track": "uw:find:cursed-knife",

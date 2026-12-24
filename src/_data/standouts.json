@@ -473,7 +473,7 @@
      "n": "Memorial Sanchez",
      "r": "leonard",
      "a": "Waning Sands",
-     "w": "Outside a house in Waning Sands."
+     "w": "At the house at the north-west end of Lake Bonner, the estate in the south of Waning Sands, where the [Lake Bonner killer](/guides/mysteries/#karen) secret ends."
     },
     {
      "id": "pacific-manchez",
@@ -2440,7 +2440,7 @@
  "sources": [
   {
    "label": "PowerPyx: 21 Standout style pages (gta-6-<style>-standout-vehicle-locations)",
-   "note": "Read Dec 15, 2026 (published Dec 12-13, a few modified Dec 14). Trusted. Ultra-Luxe, Street Racer, Stock Car, Race Bikes, Demolition Derby, Mudder, Donks, Lowriders, Hot Rods, Ripped & Shredded, Retro, All-Terrain, Driveshaft Famous, Chopper, Blinged Up, Patriot, Swamp Style, Leonida Man, Fine Art, Clout Chaser, Throwback: names, order (Progress menu), County > Area, spot text. General: scan or drive, fixed spawns, save/reload, Chapter 3 tools. Image-only entries have no spot here. Driveshaft Famous intro says 18 but lists 8 (hub says 8; kept 8). Street Racer lists 17 incl. GTA+ Venturas Blvd Elegy (hub 16; GTA+ kept outside the count). Names where PowerPyx has a typo and tracker.gg + game-checklists agree: Cultist Nightblade (PowerPyx Gultist), Hung Carbon RS (Carbons), Donk Verus (Versus), MyWays Manchez, DWNPLY's Schutzen, AudaCity Sanchez/Sandking. Left out: Memorial Sanchez 'reportedly after Alvan's strand', Berserker Sanchez 'possibly plus challenges'. Region from PowerPyx's county label, except where our counties.json files the area elsewhere (Hamlet = city, Lake Leonida = Leonard)."
+   "note": "Read Dec 15, 2026 (published Dec 12-13, a few modified Dec 14). Trusted. Ultra-Luxe, Street Racer, Stock Car, Race Bikes, Demolition Derby, Mudder, Donks, Lowriders, Hot Rods, Ripped & Shredded, Retro, All-Terrain, Driveshaft Famous, Chopper, Blinged Up, Patriot, Swamp Style, Leonida Man, Fine Art, Clout Chaser, Throwback: names, order (Progress menu), County > Area, spot text. General: scan or drive, fixed spawns, save/reload, Chapter 3 tools. Image-only entries have no spot here. Driveshaft Famous intro says 18 but lists 8 (hub says 8; kept 8). Street Racer lists 17 incl. GTA+ Venturas Blvd Elegy (hub 16; GTA+ kept outside the count). Names where PowerPyx has a typo and tracker.gg + game-checklists agree: Cultist Nightblade (PowerPyx Gultist), Hung Carbon RS (Carbons), Donk Verus (Versus), MyWays Manchez, DWNPLY's Schutzen, AudaCity Sanchez/Sandking. Left out: Memorial Sanchez 'reportedly after Alvan's strand', Berserker Sanchez 'possibly plus challenges'. Dec 24: Memorial Sanchez where-line = Karen's house at the north-west end of Lake Bonner (KeenGamer + Gfinity: dirt bike in her garage; PowerPyx: outside a house in Waning Sands), so it says 'at the house'. Region from PowerPyx's county label, except where our counties.json files the area elsewhere (Hamlet = city, Lake Leonida = Leonard)."
   },
   {
    "label": "tracker.gg + allthings.how + xboxplay.games / gamer.org / leonidainfo: Girlypop, Topper, Pedal Power, Law & Order",
