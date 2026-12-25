@@ -8,7 +8,7 @@ giver: Karim
 difficulty: 2
 summary: Karim wants the downtown phone network out of action when the bank job starts. Jason and Lucia take a van of explosives into the city and climb three rooftop cell towers to plant them, then get off the roofs before the police arrive.
 description: "Hidden Charges walkthrough for GTA 6: how many charges you get, the route up the East, South and West cell towers in downtown Vice City, and how each charge adds time to The Cartel Heist."
-updated: 2026-12-18
+updated: 2026-12-25
 objectives:
   - Get in the van
   - Drive to the garage
@@ -19,6 +19,8 @@ rewards:
   - { label: Heist, value: "More time in The Cartel Heist for every charge planted" }
   - { label: Next, value: "Bricked Up" }
 faq:
+  - q: "Why isn't Hidden Charges showing up in GTA 6?"
+    a: "Karim has to call first. Finish Company Property, Cooties, The Missing Link and Safe Word, then let some time pass: do a side job or sleep. When **Prepping the Explosives** in the story list turns into **Meet at the Planning Room**, go to Stockyard as Jason or Lucia."
   - q: "How many charges do you get in Hidden Charges?"
     a: "Up to **three**, one per tower. You lose one for every crate that fell off the truck in [Company Property](/walkthrough/company-property/)."
   - q: "What do the cell towers do in The Cartel Heist?"
@@ -33,7 +35,9 @@ sources:
   - { label: "PowerPyx: The Cartel Heist", url: "https://www.powerpyx.com/gta-6-the-cartel-heist-walkthrough/", note: "All three towers destroyed = just under 11 minutes before police respond." }
 ---
 
-The last bit of preparation for **The Cartel Heist**. Karim's plan is to knock out the phone towers around the bank, so the city has something else to deal with and the bank can't call for help. Either [Jason](/characters/jason-duval/) or [Lucia](/characters/lucia-caminos/) can start it from the planning room in Stockyard, once [Company Property](/walkthrough/company-property/) and [Cooties](/walkthrough/cooties/) are done.
+The last bit of preparation for **The Cartel Heist**. Karim's plan is to knock out the phone towers around the bank, so the city has something else to deal with and the bank can't call for help. Either [Jason](/characters/jason-duval/) or [Lucia](/characters/lucia-caminos/) can start it from the planning room in Stockyard, once [Company Property](/walkthrough/company-property/) and [Cooties](/walkthrough/cooties/) are done and Karim has called.
+
+> **Note:** Karim doesn't call straight after the last preparation job. Until he does, the story list says **Prepping the Explosives**; when it changes to **Meet at the Planning Room**, you can go.
 
 > **Spoiler:** Before you head out, Jason and Lucia tell Raul about Tomas and the hard drive. Raul promises to help with it once the bank is done.
 

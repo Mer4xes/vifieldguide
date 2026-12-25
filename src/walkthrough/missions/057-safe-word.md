@@ -99,7 +99,7 @@ You're taken to the practice safe. It comes in three stages:
 2. **Cable.** Move the cable in and out with the left stick and look around with the right. Follow the path without touching the cable or the walls, then hook the gold ring at the end with R2 / RT.
 3. **Hold the door.** Hold L2 + R2 and tap X / A to keep the door secure while Nicole drills and puts in the combination.
 
-Open the safe for **$1,500** and **Gil's Kalinga .50**. You can run the practice as many times as you like; quit out when you're done to finish the mission.
+Open the safe for **$1,500** and **Gil's Kalinga .50**. You can run the practice as many times as you like; quit out when you're done to finish the mission, which ends right outside the place where you practice.
 
 > **Tip:** The heist at the end of the chapter uses the same safe cracking, so keep going until Nicole says it was perfect. A clean cable hook is what decides the Perfect Heist in [The Cartel Heist](/walkthrough/the-cartel-heist/#step-5). If it's too fiddly, turn on **Simplified Mini Games** in the gameplay settings.
 
