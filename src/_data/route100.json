@@ -1936,12 +1936,6 @@
        "n": "Starts at the apartment door, with no marker or call. Nothing there after Credit Check? Leave the city for a job, then try the door again."
       },
       {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
-      },
-      {
-       "m": 41
-      },
-      {
        "k": "banks-open",
        "tag": "collect",
        "t": "**Bank jobs and payday loans are open**, and marked bills can be fenced. [Every bank and payday loan](/guides/robberies/#banks). [Fences](/guides/fences/)."
@@ -2067,6 +2061,17 @@
        ]
       },
       {
+       "m": 58,
+       "n": "Before the two heist jobs below: it's Lucia's too, and Mia's call comes right after."
+      },
+      {
+       "m": 41,
+       "n": "Listed as Meet Mia, Lucia only. It opens when Mia **calls**, which for us was right after Cooties; the text she sends earlier isn't it."
+      },
+      {
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
+      },
+      {
        "m": 56,
        "n": "Keep Monty out of the water until the game says *Fully Interrogated*, or the Perfect Heist is off."
       },
@@ -2089,9 +2094,6 @@
        "k": "gil-kalinga",
        "tag": "limited",
        "t": "**Gil's Kalinga .50 and $1,500**, in Safe Word: finish all three stages of the practice safe before you quit out. Leave it unopened and both are gone. [Safe Word](/walkthrough/safe-word/#step-10)."
-      },
-      {
-       "m": 58
       },
       {
        "k": "bond-hidden-charges",

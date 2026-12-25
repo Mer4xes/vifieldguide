@@ -68,4 +68,4 @@ When you have done enough damage, get back in Mia's car and drive to her real es
 
 > **Note:** Afterwards Lucia can call Lorena, and a step to send her $5,000 through BuckMe turns up in the story list. The money has to be in the checking account, not in cash or Family Savings.
 
-> **Note:** Next is [South Leonida Real Estate](/walkthrough/#chapter-3).
+> **Note:** Mia's next job is [South Leonida Real Estate](/walkthrough/south-leonida-real-estate/), but not yet: she calls much later in the chapter, around [Cooties](/walkthrough/cooties/).
