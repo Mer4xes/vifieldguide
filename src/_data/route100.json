@@ -1993,11 +1993,6 @@
        ]
       },
       {
-       "k": "mall-rats",
-       "tag": "side",
-       "t": "**Mall Rats.** Billy's next job arrives during this chapter."
-      },
-      {
        "k": "dunk-motel",
        "tag": "side",
        "track": "dunk:starlet-motel",
@@ -2083,12 +2078,17 @@
        "t": "**Monty's gold pistol**, in The Missing Link: it lies on the floor of the photo room. Pick it up before you leave with Andrea, or it's gone. It is the unique [Monty's 1922](/guides/unique-weapons/#montys-1922). [The Missing Link](/walkthrough/the-missing-link/)."
       },
       {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
-      },
-      {
        "k": "andy-label",
        "tag": "side",
        "t": "**Read the Label (Cellerica).** Lucia only. Cecilia's text came right after The Missing Link for us, and the van is in the north of Vice City, so do it before you switch to Jason. Listed as Retrieve the Cellerica Van. [How it goes](/guides/side-contacts/#andy-label)."
+      },
+      {
+       "k": "mall-rats",
+       "tag": "side",
+       "t": "**Mall Rats (Billy).** Billy texts around Company Property. Go alone as Jason: it starts behind the Malibu in Ocean Beach, ends in La Perle and pays $12,000. [How it goes](/guides/side-contacts/#billy-mall-rats)."
+      },
+      {
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
       },
       {
        "k": "bond-safe-word",
