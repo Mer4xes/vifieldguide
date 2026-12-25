@@ -6,7 +6,7 @@ region: leonida-keys
 giver: Brian
 difficulty: 2
 summary: Brian takes Jason out to the Kingfishers' camp to make peace. It does not go to plan, and the second half is a chase by helicopter and boat.
-updated: 2026-11-30
+updated: 2026-12-25
 missables:
   - "**Ring the Bell!** Cal texts Jason on the drive to the marina. Go to The Rusty Anchor before you meet Brian, or the job and its Rusty Anchor T-shirt and cap are gone for good."
 objectives:
@@ -14,6 +14,11 @@ objectives:
   - Escape the camp with Brian
   - Take the helicopter
   - Finish the chase on the water
+choices:
+  - q: "Tell Lucia about Brian's retirement?"
+    options:
+      - { pick: "Tell her", result: "Good for the relationship. The prompt is timed, so be quick." }
+      - { pick: "Keep it to yourself", result: "She finds out in Recalibration, and the relationship drops." }
 sources:
   - { label: "VGC", url: "https://www.videogameschronicle.com/guide/gta-6-swamped-mission-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-swamped-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }

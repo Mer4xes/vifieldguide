@@ -270,6 +270,12 @@
        "k": "ch1-errands",
        "tag": "side",
        "t": "**Optional errands before Coming Home:** Pick up Groceries and Buy Flowers near The Wonder Whale, Buy Lucia a Necklace and Get The Chop near the Key Lento Pay 'n' Spray, and Get Lucia's Clothes at Andy's shop past the 247 in north Key Lento. Get Lucia's Clothes has an hourglass on the map: it's time-limited, and Andy is at the shop at night too. Lucia's call only comes the next day, so the errand day is free for anything else in Key Lento."
+      },
+      {
+       "k": "bond-coming-home",
+       "tag": "bond",
+       "t": "**Before and during Coming Home:** do the house repairs and all five errands, and arrive for the pickup before 2 PM. Then open the car door for Lucia, get her the drink she asks for, dance with her and step in when another guy bothers her. Turn Donnie down in the bathroom. That can start the two of them at Crazy in Love, 3 of 4.",
+       "miss": true
       }
      ]
     },
@@ -333,6 +339,12 @@
        "n": "Lucia calls about it while you're out, and if the day runs out she texts that it has to be done tomorrow, so do it before a long trip. Her call can also come later in the day, so Clean Up After Donnie can go first."
       },
       {
+       "k": "bond-buck-me",
+       "tag": "bond",
+       "t": "**Buck Me:** tell Lucia you have cash saved, and sit down with her on the couch afterwards.",
+       "miss": true
+      },
+      {
        "k": "shirley-scooter",
        "tag": "limited",
        "t": "**Steal the Scooter.** Optional, and only exists in Chapter 1. It doesn't open straight after Get Shirley's Rum: Shirley gets back in touch later. In our game it opened the day after Buck Me."
@@ -393,7 +405,7 @@
       {
        "k": "balcony",
        "tag": "note",
-       "t": "**The first meditation.** At the end of Down to Earth, Lucia asks on the balcony whether you want to meditate; say yes and it happens down on the jetty. It's optional and isn't needed for Positive Mental Attitude: skip it and Learn to Meditate Together comes up in Chapter 2 instead, which opens the other spots.",
+       "t": "**The first meditation.** At the end of Down to Earth, Lucia asks on the balcony whether you want to meditate; say yes and it happens down on the jetty. It's optional and isn't needed for Positive Mental Attitude: skip it and Learn to Meditate Together comes up in Chapter 2 instead, which opens the other spots. The scene itself only plays in Chapter 1, so say yes if you want to see it.",
        "track": "col:meditation-spots:jasons-house"
       },
       {
@@ -447,6 +459,12 @@
        "n": "Drive there over Abismo Key and Maroon Key: their collectibles are first in the list below."
       },
       {
+       "k": "bond-day-release",
+       "tag": "bond",
+       "t": "**Day Release:** ride the jet ski together, take the photo at the bow of the yacht, and hold hands both outside NINE1NINE and on the balcony.",
+       "miss": true
+      },
+      {
        "m": 16
       },
       {
@@ -468,6 +486,12 @@
        "k": "donnie-sell",
        "tag": "limited",
        "t": "**Sell your narcotics at Donnie's drop** behind his trailer in Key Lento before Swamped. It pays more than Brian's lockup and stops buying once Swamped is over. [Fences](/guides/fences/)."
+      },
+      {
+       "k": "bond-swamped",
+       "tag": "bond",
+       "t": "**Swamped, back home:** tell Lucia about Brian's retirement when the prompt comes up. It's timed. Keep quiet and she finds out in Recalibration, and the relationship drops.",
+       "miss": true
       },
       {
        "m": 17
@@ -594,6 +618,12 @@
       },
       {
        "m": 23
+      },
+      {
+       "k": "bond-nurse",
+       "tag": "bond",
+       "t": "**Take Care of Jason:** go back to the motel room each day while he's hurt and sleep beside him. The first night gives the most. He also needs his pills, which come up around Slam Dunk.",
+       "miss": true
       },
       {
        "m": 24
@@ -779,6 +809,12 @@
        "n": "Should arrive on its own around here if you scan and study as you go."
       },
       {
+       "k": "bond-breakfast",
+       "tag": "bond",
+       "t": "**Breakfast Run:** have breakfast together when it comes up.",
+       "miss": true
+      },
+      {
        "m": 30
       }
      ]
@@ -817,6 +853,12 @@
       },
       {
        "m": 32
+      },
+      {
+       "k": "bond-thrillbillies",
+       "tag": "bond",
+       "t": "**Thrillbillies as a pair:** buy your partner something to wear at the Mud Club's merch stall and hold hands after the race.",
+       "miss": true
       },
       {
        "m": 33
@@ -1325,6 +1367,12 @@
        ]
       },
       {
+       "k": "bond-heders",
+       "tag": "bond",
+       "t": "**Meet the Heders:** order the Surf and Turf that Lucia suggests.",
+       "miss": true
+      },
+      {
        "m": 38,
        "n": "Gets you the [Pry Bar and Cut-Off Tool](/guides/equipment/#ch3): wooden crates and the yellow SCOOP containers."
       },
@@ -1445,7 +1493,7 @@
       {
        "k": "lorena",
        "tag": "note",
-       "t": "**Send money to Lorena.** After this mission Lucia can call her aunt, and a story step asks for $5,000 through BuckMe. Pay it from the checking account (not cash or Family Savings). A few in-game days later Lorena sends photos and asks for $5,000 more; send that too."
+       "t": "**Send money to Lorena.** After this mission Lucia can call her aunt, and a story step asks for $5,000 through BuckMe. Pay it from the checking account (not cash or Family Savings). A few in-game days later Lorena sends photos and asks for $5,000 more; send that too. The first $5,000 also raises Jason and Lucia's [relationship](/guides/relationship/)."
       },
       {
        "k": "andy-start",
@@ -1822,6 +1870,12 @@
      "h": "Part B: jewelry, boats and banks",
      "items": [
       {
+       "k": "bond-top-billing",
+       "tag": "bond",
+       "t": "**Top Billing:** as Lucia, help yourself to Jason's fries.",
+       "miss": true
+      },
+      {
        "m": 45
       },
       {
@@ -1853,6 +1907,12 @@
        "tag": "trophy",
        "t": "**Retail Therapy:** rob 3 shops back-to-back with your partner without losing your wanted level. The three jewelry stores in the north of Vice City are close enough together. If it doesn't unlock after the third, rob a fourth.",
        "guide": "/trophies/retail-therapy/"
+      },
+      {
+       "k": "bond-credit-check",
+       "tag": "bond",
+       "t": "**Credit Check:** hold hands at the start and kiss when the prompt comes up afterwards.",
+       "miss": true
       },
       {
        "m": 50,
@@ -2016,6 +2076,12 @@
        "t": "**Monty's gold pistol**, in The Missing Link: it lies on the floor of the photo room. Pick it up before you leave with Andrea, or it's gone. It is the unique [Monty's 1922](/guides/unique-weapons/#montys-1922). [The Missing Link](/walkthrough/the-missing-link/)."
       },
       {
+       "k": "bond-safe-word",
+       "tag": "bond",
+       "t": "**Safe Word:** pick **Don't Participate** when Jason is asked to go further in the shoot. Yes costs you with Lucia.",
+       "miss": true
+      },
+      {
        "m": 57,
        "n": "Practice until Nicole calls it perfect. The cable hook is what decides the heist."
       },
@@ -2026,6 +2092,12 @@
       },
       {
        "m": 58
+      },
+      {
+       "k": "bond-hidden-charges",
+       "tag": "bond",
+       "t": "**Hidden Charges:** ask your partner for help and plant the charges with both of them.",
+       "miss": true
       },
       {
        "m": 59,
@@ -2089,6 +2161,59 @@
       {
        "area": "leonard-county",
        "n": "Belville comes up with Andy's jobs; Waning Sands is on the coast to the north."
+      }
+     ]
+    },
+    {
+     "h": "Jason and Lucia: scenes for two",
+     "items": [
+      {
+       "k": "bond-level3",
+       "tag": "bond",
+       "t": "**Get to Crazy in Love, 3 of 4, first.** Most of the scenes below need it. Kiss or hug as one of them, switch and do it as the other, sleep in the same bed, repeat. [The quickest way](/guides/relationship/#fastest)."
+      },
+      {
+       "k": "bond-dance",
+       "tag": "bond",
+       "t": "**Lucia's dance, only in Chapter 3.** Play as Jason on his own and come home to the Bayside apartment in the evening, about 6 to 9 PM. If Lucia is in, there's a chance she's using the pole in the living room. Not there? Try again another evening before The Cartel Heist.",
+       "miss": true,
+       "track": "together:dance"
+      },
+      {
+       "k": "bond-home",
+       "tag": "bond",
+       "t": "**Wanna head home?** Spend 20 to 30 minutes on things together, like mini golf, a drink and the gym. Say yes when one of them suggests going home.",
+       "track": "together:home"
+      },
+      {
+       "k": "bond-coffee",
+       "tag": "bond",
+       "t": "**Morning at home.** When both are at the apartment, walk up to your partner and pick the heart option.",
+       "track": "together:morning"
+      },
+      {
+       "k": "bond-dock",
+       "tag": "bond",
+       "t": "**The Dock Ring, Downtown:** ride the Ferris wheel together and press nothing once you're seated.",
+       "track": "together:dock-ring"
+      },
+      {
+       "k": "bond-tattoo",
+       "tag": "bond",
+       "t": "**Matching tattoos at Inkomplete Tattoo Co.:** go as a pair, put Jason in the chair and say yes to Lucia's offer.",
+       "track": "together:tattoo"
+      },
+      {
+       "k": "bond-goliath",
+       "tag": "bond",
+       "t": "**Old Goliath, Ambrosia:** walk up to the big tree together with a knife in hand and carve your initials.",
+       "track": "together:goliath"
+      },
+      {
+       "k": "bond-lookout",
+       "tag": "bond",
+       "t": "**Lovers Lookout, Mount Kalaga:** through the white gate, down the red-railed trail, a coin in the wishing well, then on to the archway of branches. 2 of 4 is enough.",
+       "track": "together:lookout"
       }
      ]
     },
@@ -2164,6 +2289,12 @@
        "m": 63
       },
       {
+       "k": "bond-pool-day",
+       "tag": "bond",
+       "t": "**Pool Day, straight after Another Life:** say yes to the pool and bring Lucia her Tequila Sunrise from the bar.",
+       "miss": true
+      },
+      {
        "k": "savings-start",
        "tag": "note",
        "t": "**Start filling Family Savings.** The account can now hold **$2,000,000**, and the best ending needs all of it. Whatever you don't plan to spend can go in from here on; it can't be taken out again. [How to get there](/guides/money/#two-million)."
@@ -2207,7 +2338,7 @@
       {
        "k": "together-lock",
        "tag": "note",
-       "t": "**Finish what needs Jason and Lucia together before the next mission:** Hot Together, Retail Therapy, gym sessions as a pair and the meditations. After Making Gainz they can't be seen together in public until VCIA Takedown is done. Get their [relationship](/guides/relationship/) up while you can, too."
+       "t": "**Finish what needs Jason and Lucia together before the next mission:** Hot Together, Retail Therapy, gym sessions as a pair and the meditations. After Making Gainz they can't be seen together in public until VCIA Takedown is done. Get their [relationship](/guides/relationship/) to Hot Together while you can, and see the [scenes for two](/guides/relationship/#moments) you still want."
       },
       {
        "m": 69,
@@ -2274,7 +2405,7 @@
        "k": "dwnplys-k17",
        "tag": "limited",
        "track": "uw:story:dwnplys-k17",
-       "t": "**DWNPLY's K17**, at the end of Headliners: choose to **stay** at the club, then go back to the room where Lucia dealt with DWNPLY and pick up his pistol. Head off instead and it's gone. [Headliners](/walkthrough/headliners/#step-12)."
+       "t": "**DWNPLY's K17**, at the end of Headliners: choose to **stay** at the club, then go back to the room where Lucia dealt with DWNPLY and pick up his pistol. Head off instead and it's gone. Staying is good for Jason and Lucia's [relationship](/guides/relationship/) too. [Headliners](/walkthrough/headliners/#step-12)."
       },
       {
        "k": "save-ch4-heist",
@@ -2309,6 +2440,13 @@
       },
       {
        "m": 85
+      },
+      {
+       "k": "bond-starting",
+       "tag": "bond",
+       "t": "**Starting From Zero:** if their relationship is low, a talk about the two of them comes up. Pick staying together. Splitting up can't be undone and closes off endings. At 3 of 4 or higher the choice never appears.",
+       "miss": true,
+       "g": "only when it's low"
       },
       {
        "m": 86

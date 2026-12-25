@@ -8,7 +8,7 @@ giver: Dre'Quan
 difficulty: 1
 summary: Dre'Quan has a music video to shoot for Real Dimez, and the star of it is the car Jason took from DWNPLY. Lucia drives for the camera, the girls take it apart, and then you have to get it away from the people who want it back.
 description: "Cooties (Shoot the Music Video) walkthrough for GTA 6: meet Dre'Quan in Crosstown, drive DWNPLY's car for the Real Dimez video, wreck and spray it, lose DWNPLY's crew and drop the car at the studio for Bae-Luxe's Bat."
-updated: 2026-11-20
+updated: 2026-12-25
 objectives:
   - Meet Dre'Quan in Crosstown
   - Shoot the music video
@@ -55,6 +55,6 @@ DWNPLY and his people turn up to take the car back. Drive off and keep going unt
 
 ## Drop the car at the studio
 
-Drive to the studio marker and leave the car there. That ends the mission, and **Bae-Luxe's Bat** goes into your weapons.
+Head for the studio marker. The car breaks down on the way and gets towed the last stretch. The mission ends at the studio in Crosstown, near the Rialto Cswy - G bus stop, and **Bae-Luxe's Bat** goes into your weapons.
 
 See the [walkthrough list](/walkthrough/#chapter-3) for the rest of Chapter 3.

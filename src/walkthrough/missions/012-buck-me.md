@@ -7,7 +7,7 @@ giver: Lucia
 unlocks: BuckMe app (bank account)
 difficulty: 1
 summary: Jason tries to open a bank account in Key Lento and ends up with a banking app instead. This is where your money becomes safe to keep.
-updated: 2026-12-05
+updated: 2026-12-25
 objectives:
   - Go to the Fleeca bank in Key Lento
   - Ask about an account, then see the manager
@@ -23,6 +23,8 @@ sources:
 ---
 
 Lucia calls not long after **Coming Home**. It is a short mission, but it gives you the BuckMe app, the game's way of keeping money you can't lose.
+
+> **Tip:** Tell Lucia you have cash saved, and sit down with her on the couch afterwards. Both bring the two of them closer. [What moves the relationship](/guides/relationship/#story).
 
 ## Go to the bank
 

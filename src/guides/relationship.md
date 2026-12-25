@@ -8,7 +8,7 @@ summary: Four levels, two people, and both have to make an effort. How to raise 
 order: 5
 glow: pink
 spoilerFree: true
-updated: 2026-12-23
+updated: 2026-12-25
 image: /assets/img/full/art-jl-beach.webp
 facts:
   - { k: Levels, v: "4", status: Reported }
@@ -21,6 +21,8 @@ tldr:
   - "**It drops when you leave it alone.** Long stretches apart and unanswered calls or texts wear it down."
   - "**It decides part of the [ending](/guides/endings/)** and locks when you start the last two missions. Get it to Hot Together before you finish mission 91."
 faq:
+  - q: "Are there missable scenes with Jason and Lucia in GTA 6?"
+    a: "Yes. Lucia's dance only happens in the Chapter 3 apartment, the first meditation scene only in Chapter 1, and moments inside missions, like holding hands in Day Release or the Surf and Turf in Meet the Heders, come up once. The places around the map wait for you, but Jason and Lucia are kept apart for much of Chapter 4."
   - q: "What are the relationship levels in GTA 6?"
     a: "There are four. From the bottom: Running on Empty (1 of 4), Partners in Crime (2 of 4), Crazy in Love (3 of 4) and Hot Together (4 of 4)."
   - q: "How do you get Hot Together in GTA 6?"
@@ -40,6 +42,7 @@ faq:
   - q: "Do you get anything for a maxed relationship?"
     a: "More affection between them, a few extra private scenes and a way to the best ending. There's no stat boost, and the 100% checklist doesn't ask for it."
 sources:
+  - { label: "Mission moments: KeenGamer choices + TechWiser choices", url: "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/", note: "Read Dec 25, 2026, with gamelucia.com, and Beebom, BisectHosting, Leonida Hub, MetaForge, Game8 via search. A moment is in only when two agree. Left out (one source): kissing after The Missing Link, the text at $100,000 in Family Savings, leaving your partner in Bricked Up, V Hotel beach date, club slow dance, motel night, Mario's dance in Afternoon Delight. Arrival time in Coming Home: 2:20 PM (TechWiser, Rare Thief), page says before 2 PM. Tequila Sunrise: also gta6.house, viced.gg, gtacompanion. The dance: GameSpot (trusted; evening 6-9 PM, chance, 3/4, Chapter 3)." }
   - { label: "Push Square: Endings and point of no return", url: "https://www.pushsquare.com/guides/gta-6-endings-and-point-of-no-return", note: "Dec 16, 2026, read Dec 20. Trusted. Four bond levels by name, Jason & Lucia menu, shared time, affection and the house repairs; locks after Honest Abe." }
   - { label: "Game Rant: How to farm relationship levels", url: "https://gamerant.com/gta-6-jason-lucia-farm-relationship-level-max-grand-theft-auto-6/", note: "Dec 1, 2026, read Dec 20. Kiss/cuddle once per character, switch, sleep, repeat; being apart lowers it; locked after the first completion; Rodgers Ranch beginner range as both gives a smaller boost (single source, left out); times per level left out." }
   - { label: "Rare Thief: Relationship levels", url: "https://rarethief.com/gta-vi-relationship-levels-how-to-improve-jason-and-lucias-relationship/", note: "Nov 23, modified Dec 9, 2026, read Dec 20. Same names, kiss counts once per character until you rest, short sleep resets it, text/selfie/Meet up, story moments, padlock after Proceed and after the credits. Left out: the Ambrosia tree carving, 2:20 PM pickup, 'Say Nothing' in Buck Me (single source)." }
@@ -81,29 +84,33 @@ You find it in the pause menu under **Jason & Lucia**, by the heart at the botto
 
 <h2 id="story">Story moments that count</h2>
 
-| Mission | What to do |
-|---|---|
-| [Coming Home](/walkthrough/coming-home/) | Run all five errands and repair Jason's house before you pick Lucia up. Open the car door for her, and dance at the bar. |
-| [Buck Me](/walkthrough/buck-me/) | Sit down with Lucia on the couch afterwards. |
-| [Day Release](/walkthrough/day-release/) | Let Lucia ride the jet ski, and hold hands when you can. |
-| [Just Moved In](/walkthrough/just-moved-in/) | Gives a small boost by itself. |
-| [Safe Word](/walkthrough/safe-word/#choices) | Say no when Jason is asked to take part further. |
-| [Hidden Charges](/walkthrough/hidden-charges/) | Plant the charges with both of them. |
-| [It's A Date!](/guides/optional-jobs/#its-a-date) | Optional, in Chapter 4. A night out at the Courtyard Bar. |
+These come up inside missions, and most of them only come up once. The ticks are shared with the [100% route](/guides/100-percent-route/), where each one sits next to its mission.
 
-The [missing tourists case](/guides/side-contacts/#alvan) in Port Gellhorn gives a boost too.
+{% for p in route100.parts %}{% set n = 0 %}{% for g in p.groups %}{% for it in g.items %}{% if it.tag == "bond" and it.miss and not it.track %}{% set n = n + 1 %}{% endif %}{% endfor %}{% endfor %}{% if n %}
+<h3>{{ p.title.split(":")[0] }}</h3>
+<div class="trophies chal-list lab-list">
+{%- for g in p.groups %}{% for it in g.items %}{% if it.tag == "bond" and it.miss and not it.track %}
+<label class="tr" data-track-row for="{{ it.k }}"><input class="cb" type="checkbox" id="{{ it.k }}" data-track="route:{{ it.k }}"><div class="body"><div class="desc">{{ it.t | md | safe }}</div></div></label>
+{%- endif %}{% endfor %}{% endfor %}
+</div>
+{% endif %}{% endfor %}
+
+A few more add to it on the side: [Clock Out](/guides/optional-jobs/#clock-out) and [It's A Date!](/guides/optional-jobs/#its-a-date), the first $5,000 to Lorena after [Mami Knows Best](/walkthrough/mami-knows-best/), staying at the club at the end of [Headliners](/walkthrough/headliners/) and the [missing tourists case](/guides/side-contacts/#alvan). [Just Moved In](/walkthrough/just-moved-in/) gives a little by itself.
 
 <h2 id="moments">Moments together</h2>
 
-A few places in Leonida have a small scene that only plays when Jason and Lucia are there **together**. None of them has a marker. Most need **Crazy in Love (3 of 4)** or higher, and they mostly turn up in Chapters 3 and 4, when the two of them are free to roam. Lovers Lookout already works at 2 of 4.
+Some scenes only play when you set them up yourself, and none of them has a marker. **Lucia's dance can be missed for good:** it belongs to the Chapter 3 apartment. Most need **Crazy in Love (3 of 4)** or higher, and they mostly turn up in Chapters 3 and 4, when the two of them are free to roam. Lovers Lookout already works at 2 of 4.
 
 <div class="progress" data-progress-in="#moments-list">
-<div class="row"><span class="lab">Seen together</span><span class="pct"><span data-done>0</span> / 4 · <span data-pct>0%</span></span></div>
+<div class="row"><span class="lab">Seen together</span><span class="pct"><span data-done>0</span> / 7 · <span data-pct>0%</span></span></div>
 <div class="bar"><i></i></div>
 </div>
 
 <div class="trophies chal-list lab-list" id="moments-list">
 {%- for c in [
+  ["dance","Lucia's dance","The Bayside apartment, Chapter 3 only","Play as Jason on his own and come home in the evening, about 6 to 9 PM. If Lucia is in, there's a chance she's using the pole in the living room. Try another evening if she isn't.","/guides/100-percent-route/","3 of 4"],
+  ["home","Wanna head home?","Any safehouse","Spend 20 to 30 minutes on things together, and say yes when one of them suggests going home.","#raise","3 of 4"],
+  ["morning","Morning at home","Any safehouse","When both of them are home, walk up to your partner and pick the heart option.","#raise","3 of 4"],
   ["goliath","Old Goliath","Ambrosia, Kelly County","Walk up to the big tree with a knife in hand and your partner beside you. A prompt lets you carve your initials into the trunk.","/collectibles/waink-locations/#landmark-1","3 of 4"],
   ["dock-ring","The Dock Ring","Downtown, Vice City","Ride the Ferris wheel together. Once you're seated, don't press anything, not even the prompt to talk: after a few seconds they start a conversation of their own.","/collectibles/waink-locations/#landmark-21","3 of 4"],
   ["tattoo","Matching tattoos","Inkomplete Tattoo Co., Vice City","Go to the parlor as a pair (or as Lucia and ask Jason to meet you there), then put Jason in the chair. Say yes to Lucia's offer and you get a short scene.","/guides/shops/#tattoo-studios-inkomplete-tattoo-co","3 of 4"],

@@ -7,9 +7,14 @@ giver: Brian
 difficulty: 2
 summary: Brian and Lori invite Jason and Lucia to dinner on a Vice City rooftop. Afterwards Lucia takes on a job at the port, where the car she is after ends up on a truck and has to be chased down.
 description: "Meet the Heders walkthrough for GTA 6: dinner with Brian and Lori, then Lucia's job at the Port of Vice City, the SCOOP containers, the motorcycle chase after the truck and the drop-off in La Perle."
-updated: 2026-12-15
+updated: 2026-12-25
 rewards:
   - { label: Next, value: "Dubious Provenance" }
+choices:
+  - q: "What do you order?"
+    options:
+      - { pick: "Surf and Turf", result: "What Lucia suggests, and good for the relationship." }
+      - { pick: "Something else", result: "Nothing changes in the mission." }
 sources:
   - { label: "Hauk, own play", note: "Dec 15, 2026: several SCOOP containers; the top one starts a cutscene, the car is loaded on a truck; motorcycle chase, shoot guards from the bike, jump to the trailer, drive off; 3 stars; drive to the lockup in La Perle. Replaces the cut-it-open-and-drive-out steps." }
   - { label: "Promptowy (Polish)", url: "https://promptowy.com/gta-6-solucja-meet-the-heders/", note: "Mission walkthrough. Nov 19, 2026. Both protagonists; dinner on a rooftop; Lucia, van and port; SCOOP container; cutting minigame; escape with the car." }

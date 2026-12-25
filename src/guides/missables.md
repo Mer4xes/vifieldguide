@@ -112,6 +112,10 @@ Some missions have something you only get if you act during the mission itself. 
 {%- endif %}{% endfor %}
 </div>
 
+<h2 id="together">Moments between Jason and Lucia</h2>
+
+Small moments inside missions raise their relationship and only come up once, and one private scene belongs to the Chapter 3 apartment. None of it counts toward 100%, but the level helps decide the ending. [Every moment, chapter by chapter](/guides/relationship/#story).
+
 <h2 id="not-missable">Locked for a while, not lost</h2>
 
 - **Jason and Lucia together in public.** From the end of [Making Gainz](/walkthrough/making-gainz/) until VCIA Takedown they can't be seen together, apart from their room at the Y Hotel. Anything you want to do with both of them, do before Making Gainz.

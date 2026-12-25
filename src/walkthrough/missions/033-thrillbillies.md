@@ -6,7 +6,7 @@ giver: Billy
 sideJob: true
 difficulty: 1
 summary: An optional side job. Check out the Thrillbilly Mud Club, meet Billy and his dirt-bike crew, and race one of them for cash. You only have to avoid finishing last.
-updated: 2026-11-19
+updated: 2026-12-25
 objectives:
   - Buy a new outfit at the merch stall
   - Leave the store
@@ -26,6 +26,8 @@ sources:
 ---
 
 A side job, not part of the main story. It appears on the map during [Coffee Break](/walkthrough/coffee-break/), when Wyman mentions the dirt races at the motel cafeteria, along with the other optional jobs that open there. Either Jason or Lucia can start it at the Thrillbilly Mud Club in Kelly County. It is the first of Billy's jobs; see [side contacts](/guides/side-contacts/#contacts).
+
+> **Tip:** If you bring your partner, buy them something at the merch stall and hold hands after the race. [What moves the relationship](/guides/relationship/#story).
 
 ## New clothes
 

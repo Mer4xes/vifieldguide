@@ -5,7 +5,7 @@ protagonist: both
 region: vice-city
 difficulty: 1
 summary: Jason and Lucia take a day off with Mattia and Kat. A yacht, a jet ski race and the first night out in Vice City.
-updated: 2026-12-06
+updated: 2026-12-25
 missables:
   - "**Lucia's sunglasses.** A couple at the railing by the stairs down on the yacht's middle deck gives them to her for free. They are only there while you look for Mattia."
 objectives:
@@ -16,6 +16,11 @@ objectives:
   - Find Mattia on the yacht
   - Night out in Vice City
   - Get out of the hotel
+choices:
+  - q: "Together or on your own?"
+    options:
+      - { pick: "Ride the jet ski together, hold hands", result: "Brings Jason and Lucia closer. The same goes for the photo at the bow." }
+      - { pick: "Say no or ignore the prompts", result: "The day goes on the same, without the boost." }
 sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "nettoge (Japanese)", url: "https://nettoge.com/gta6-mission-day-release/", note: "Mission notes from launch-day streams. Nov 18, 2026." }

@@ -4,7 +4,7 @@ chapter: Chapter 2
 protagonist: both
 difficulty: 2
 summary: Jason is back on his feet, and the two of them need money fast. A string of quick stick-ups across Kelly County, against the clock.
-updated: 2026-11-18
+updated: 2026-12-25
 objectives:
   - Go to Hank's Waffles
   - Rob the diner
@@ -22,6 +22,8 @@ sources:
 ---
 
 Jason calls Lucia some time after [Slam Dunk](/walkthrough/slam-dunk/), roughly half an in-game day later. Playing other open missions in the meantime can bring the call on sooner.
+
+> **Tip:** Have breakfast together when it comes up; it's good for the relationship. [What moves the relationship](/guides/relationship/#story).
 
 ## Hank's Waffles
 

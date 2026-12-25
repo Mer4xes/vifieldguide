@@ -40,6 +40,8 @@ sources:
 
 The Chapter 3 mission where [Jason](/characters/jason-duval/) and [Lucia](/characters/lucia-caminos/) meet the rest of [Raul](/characters/raul-bautista/)'s crew. It's a warm-up: a run of small Fleeca branches before the big bank job Raul has in mind. It follows [Crosstown Traffic](/walkthrough/crosstown-traffic/).
 
+> **Tip:** Hold hands at the start and kiss when the prompt comes up afterwards; both are good for the relationship. [What moves the relationship](/guides/relationship/#story).
+
 ## Meet the crew
 
 Go to Raul's place in Stockyard, marked on the map. Inside, Raul introduces the people you'll be working with from here on: **Andrea**, who handles the cons and the disguises, **Karim** on tech, and **Felipe**, the driver.

@@ -1153,7 +1153,7 @@ document.addEventListener("click", (e) => {
   const rows = {};
   const seen = {};
   groups.forEach((g) => [...g.querySelectorAll(":scope > ul > li[data-track-row]")].forEach((li) => {
-    if (li.querySelector(".rt-mission, .rt-limited, .rt-save")) return;
+    if (li.querySelector(".rt-mission, .rt-limited, .rt-save, .rt-bond")) return;
     const input = li.querySelector(":scope > label > input[data-track]");
     if (!input) return;
     // The same tick key can sit on several rows (a trophy started in one chapter and finished later):

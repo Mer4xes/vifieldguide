@@ -8,7 +8,7 @@ appears: [real-dimez]
 difficulty: 1
 summary: Dre'Quan's rap duo walks out before their show at the Jack of Hearts. Lucia tracks them down across town, and Jason helps end a party the hard way.
 description: "Top Billing walkthrough for GTA 6: find the Real Dimez backstage at the Jack of Hearts, the car chase you can't win, the Peewees stop, and how Jason cuts the power at the house party."
-updated: 2026-11-19
+updated: 2026-12-25
 objectives:
   - Go backstage at the Jack of Hearts
   - Find the Dimez in the parking lot
@@ -32,6 +32,8 @@ sources:
 ---
 
 A short Chapter 3 story mission that is mostly about [Lucia](/characters/lucia-caminos/), with a quick switch to [Jason](/characters/jason-duval/) at the end. It starts at the Jack of Hearts club, where [Dre'Quan](/characters/drequan-priest/) has his act, the [Real Dimez](/characters/real-dimez/), on the bill. No fighting and no choices.
+
+> **Tip:** As Lucia, take some of Jason's fries. It's a small boost for the two of them. [What moves the relationship](/guides/relationship/#story).
 
 ## Backstage at the Jack of Hearts
 
