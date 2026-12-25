@@ -8,7 +8,7 @@ summary: "All 255 entries in the Progress › Animals log, group by group, with 
 order: 6
 glow: lime
 spoilerFree: true
-updated: 2026-12-14
+updated: 2026-12-25
 facts:
   - { k: Animals in the log, v: "255", status: Reported }
   - { k: Needed for 100%, v: "100", status: Reported }
@@ -48,6 +48,12 @@ sources:
   - label: "meowdb.com: GTA 6 Animal Database"
     url: "https://meowdb.com/gta6/wildlife"
     note: "Read Dec 14, 2026 (search extract). Mutated crocodile in a mangrove pond south of Cottonmouth Lake; mutated pelican on the ponds at T.H. Power Station east of Hamlet."
+  - label: "GamesRadar: Golden Fox, Leonida Black Panther, Nile monitor, Nutria pages"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-golden-fox/"
+    note: "Read Dec 25, 2026. Trusted. Golden Fox (Dec 17): Kelly County forests east of Port Gellhorn by the Kelly River, the area near Leonida State Prison Bret marks, also wetlands; looks like a red fox. Black Panther (Dec 17): Kelly County woods behind the Starlet Motel; Grassrivers wetlands incl. Pelican Valley and north of Watson Bay; often finds you first. Nile monitor (Dec 4): West/East Buckskin Swamp SE of Port Gellhorn, Pelican Valley south of Hamlet, road bridge in West Buckskin Swamp as a lookout. Nutria (Dec 16): Buckskin Swamp, Pelican Valley; muskrats and otters in the same areas. Payouts and weapon advice not used here (deck rows have their own)."
+  - label: "Festive Poodle: GameSpot animal spawns + Output Lag + Insider Gaming"
+    url: "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/"
+    note: "Read Dec 25, 2026. GameSpot (trusted): Christmas House in Key Lento, north of the police station, west of Nifty Threads. Output Lag (Dec 15) and Insider Gaming (Dec 1) agree on the house; Output Lag says it is decorated all year. GameSpot's table puts the Black Fox on Gloriana Key and the Mutated Mottled Duck in two different counties, so those stay out."
   - label: "Left out"
     url: ""
     note: "Single-source spots for most birds, dogs and wild animals (game-checklists' place lists), Patriot Cat, Gertrude, Gomez, Baby Bonnet Cat, Snowbird Raccoon, Pretty Pig, Mutated Mottled Duck (sources place the polluted lake differently), and the four with no known spot (Rainbow Poodle, Police Poodle, Bob-Cut Maltese, Star-Spangled Raccoon)."

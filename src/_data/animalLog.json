@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-25",
  "total": 255,
  "need": 100,
  "groups": [
@@ -107,7 +107,7 @@
      "id": "golden-fox",
      "n": "Golden Fox",
      "tag": "rare",
-     "w": "Forest, wetland."
+     "w": "Forest, wetland. In Kelly County, try the woods along the Kelly River east of Port Gellhorn and the patch by Leonida State Prison that Bret marks for his deck. It looks like an ordinary red fox, so check every fox you see."
     },
     {
      "id": "gray-fox",
@@ -140,7 +140,7 @@
      "id": "leonida-black-panther",
      "n": "Leonida Black Panther",
      "tag": "rare",
-     "w": "Forest."
+     "w": "Forest and wetland: the woods behind the Starlet Motel in Port Gellhorn, and Pelican Valley and the swamp north of Watson Bay in Grassrivers. It usually finds you first, and it attacks."
     },
     {
      "id": "leonida-cottonmouth",
@@ -187,7 +187,7 @@
     {
      "id": "nile-monitor",
      "n": "Nile Monitor",
-     "w": "Wetland."
+     "w": "Wetland: West and East Buckskin Swamp south-east of Port Gellhorn, and Pelican Valley south of Hamlet. Slow and well hidden, so look from the road bridge in West Buckskin Swamp with binoculars and Focus."
     },
     {
      "id": "nine-banded-armadillo",
@@ -230,7 +230,7 @@
     {
      "id": "nutria",
      "n": "Nutria",
-     "w": "Wetland."
+     "w": "Wetland, by fresh water: Buckskin Swamp south-east of Port Gellhorn and Pelican Valley south of Hamlet. Muskrats and otters live there too, so make sure it's the nutria you study."
     },
     {
      "id": "piebald-whitetail-buck",
@@ -1345,7 +1345,7 @@
     {
      "id": "festive-poodle",
      "n": "Festive Poodle",
-     "w": "A garden in Key Lento."
+     "w": "At the Christmas House in Key Lento, the red-and-white stilt house with Santa on the roof, north of the police station. It is there all year, and the house is a [WAiNK curiosity](/collectibles/waink-locations/) too."
     },
     {
      "id": "police-poodle",
