@@ -74,6 +74,6 @@ At the pool, take over the machine when the game tells you to. Lower Monty towar
 
 ## Deal with Monty
 
-Once he's fully interrogated, the last objective is to deal with Monty. What you do with him now makes no difference to the heist. The mission ends after that.
+Once he's fully interrogated, the last objective is to deal with Monty. What you do with him now makes no difference to the heist. The mission ends back at the apartment in Vice City.
 
 See the [walkthrough list](/walkthrough/#chapter-3) for the rest of Chapter 3.

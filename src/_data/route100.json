@@ -2069,12 +2069,9 @@
        "n": "Listed as Meet Mia, Lucia only. It opens when Mia **calls**, which for us was right after Cooties; the text she sends earlier isn't it."
       },
       {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
-      },
-      {
        "k": "dodos-twin",
        "tag": "side",
-       "t": "**Twin Flames (Dodos Rising).** With the chimp and the orca done, Tyler texts about shutting down the fracking site. He's in Watson Bay, on the way to Andrea for The Missing Link, so do it first. [How it goes](/guides/side-contacts/#dodos-twin)."
+       "t": "**Twin Flames (Dodos Rising).** With the chimp and the orca done, Tyler texts about shutting down the fracking site. He's in Watson Bay, on the way to Andrea for The Missing Link, and the job ends where it starts, so do it first. [How it goes](/guides/side-contacts/#dodos-twin)."
       },
       {
        "m": 56,
@@ -2084,6 +2081,14 @@
        "k": "monty-pistol",
        "tag": "limited",
        "t": "**Monty's gold pistol**, in The Missing Link: it lies on the floor of the photo room. Pick it up before you leave with Andrea, or it's gone. It is the unique [Monty's 1922](/guides/unique-weapons/#montys-1922). [The Missing Link](/walkthrough/the-missing-link/)."
+      },
+      {
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
+      },
+      {
+       "k": "andy-label",
+       "tag": "side",
+       "t": "**Read the Label (Cellerica).** Lucia only. Cecilia's text came right after The Missing Link for us, and the van is in the north of Vice City, so do it before you switch to Jason. Listed as Retrieve the Cellerica Van. [How it goes](/guides/side-contacts/#andy-label)."
       },
       {
        "k": "bond-safe-word",
