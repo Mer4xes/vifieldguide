@@ -59,6 +59,6 @@ Meet up in front of the apartment and drive south to Big House Storage, shown on
 
 ## The storage unit
 
-Follow Jason into the building and take the elevator up with him to the unit he has bought. The mission ends there.
+Follow Jason into the building and take the elevator up with him to the unit he has bought. The mission ends back at the apartment in Bayside.
 
 > **Note:** No money and no choices in this one. See the [walkthrough list](/walkthrough/#chapter-3) for what follows in Chapter 3.
