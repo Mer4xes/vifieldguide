@@ -26,7 +26,7 @@ faq:
   - q: "What if you lose the car in South Leonida Real Estate?"
     a: "Mia calls with the location: a garage down a back alley in Hamlet. Drive there and carry on."
 sources:
-  - { label: "Hauk's own play", note: "Dec 25, 2026: Mia texted before Credit Check, but her call and the mission came right after Cooties." }
+  - { label: "Hauk's own play", note: "Dec 25, 2026: Mia texted before Credit Check, but her call and the mission came right after Cooties. Viper is a woman; Mia distracts her for the shot; ends outside Mia's office in Hamlet." }
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-south-leonida-real-estate-meet-mia-walkthrough/", note: "Read Dec 25, 2026. Trusted. Note on the office door, tail arrow white/yellow, south door in the alley, property tour, backyard then front, pistol on Viper, $2,000 much later." }
   - { label: "GTA Boom", url: "https://www.gtaboom.com/gta-6-south-leonida-real-estate-walkthrough-5846", note: "Read Dec 25, 2026. Agrees; Mia's call if you lose the car, gray door, trauma kit in the master bedroom (single source, left out)." }
   - { label: "Promptowy (Polish)", url: "https://promptowy.com/gta-6-solucja-south-leonida-real-estate/", note: "Mission walkthrough. Nov 19, 2026. Starts at Mia's office in Hamlet after Mami Knows Best; abduction; follow M7; Terro; properties; Viper's crew; $2,000 commission paid after a few in-game days." }
@@ -71,10 +71,10 @@ Viper's crew turns up and opens fire. Take cover and clear the **backyard first,
 
 Go back inside.
 
-> **Spoiler (ending):** Viper is holding Mia. Draw your pistol while he talks and take the shot when it's clear. With him gone, Mia and Lucia are let go.
+> **Spoiler (ending):** Viper is holding Mia. Draw your pistol while she talks and wait: Mia distracts her, and that's your opening. With Viper gone, Mia and Lucia are let go.
 
 ## Mia's commission
 
-The mission pays **$2,000**, but not when it ends.
+The mission ends outside Mia's office in Hamlet. It pays **$2,000**, but not right away.
 
 > **Tip:** If the money isn't there, carry on playing. It comes many in-game days later.
