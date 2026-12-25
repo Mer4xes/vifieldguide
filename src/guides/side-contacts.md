@@ -692,7 +692,7 @@ The first wreck, **Nuestra Señora Del Ocio**, is part of Island Dreams: pick up
 
 <ol class="strand">
 <li><div class="strand-h">Check in with Kenton <span class="chip plain">Chapter 1</span> <span class="flag">Jason</span></div><span class="strand-pay">3 more sites</span><p>Once you've finished the first three sets, Kenton asks Jason to stop by his shop in Key Lento. It's a short scene and nothing more; shortly after, he gets back in touch and marks the next three dive sites.</p></li>
-<li><div class="strand-h">His last job <span class="chip plain">Chapter 3</span> <span class="flag">Jason</span></div><span class="strand-pay">Trophy + 7th site</span><p>Kenton isn't around in Chapter 2. Some way into Chapter 3 he contacts Jason again; go to his shop in Key Lento to start. You need at least three sets done and the check-in above. Most of it is underwater, and on the ship you start without your own guns. Finishing it earns <b>This Was No Boat Accident</b> and opens the seventh treasure set.</p>
+<li id="kenton-last"><div class="strand-h">His last job <span class="chip plain">Chapter 3</span> <span class="flag">Jason</span></div><span class="strand-pay">Trophy + 7th site</span><p>Kenton isn't around in Chapter 2. Some way into Chapter 3 he contacts Jason again; go to his shop in Key Lento to start. You need at least three sets done and the check-in above. Most of it is underwater, and on the ship you start without your own guns. Finishing it earns <b>This Was No Boat Accident</b> and opens the seventh treasure set.</p>
 <details class="spoiler"><summary><span class="sp-tag">Spoiler</span><span class="sp-what">Step by step</span><span class="sp-hint">Tap to reveal</span></summary><div class="sp-body"><ol>
 <li>Take Kenton's boat out toward Gambit Bay. About halfway the job moves on by itself, and Jason spots a cargo ship through binoculars. The boat pulls up alongside; climb the ladder.</li>
 <li>After the scene on deck, climb back down, put on the scuba gear on the platform and jump in.</li>
@@ -702,6 +702,12 @@ The first wreck, **Nuestra Señora Del Ocio**, is part of Island Dreams: pick up
 <li>At the wall marked D, turn left and use the door. Clear the room, reach Kenton and follow him to the exit, then hold the swim button to surface. A scene takes you back to dry land.</li>
 </ol></div></details></li>
 </ol>
+
+<div class="pnr">
+<label class="tr" data-track-row for="kenton-job-last"><input class="cb" type="checkbox" id="kenton-job-last" data-track="kentonjob:last"><div class="body"><div class="name">Kenton's last job done</div><div class="desc">Shared with the 100% route.</div></div></label>
+</div>
+
+Tick the trophy on [its own page](/trophies/this-was-no-boat-accident/).
 
 <h2 id="randy">Randy and the key cloner</h2>
 

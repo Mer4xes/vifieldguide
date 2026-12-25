@@ -1166,7 +1166,7 @@
    "lede": "Vice City opens, and with it Pay 'n' Spray, jewelry stores, bank jobs and most of the fences.",
    "groups": [
     {
-     "h": "Part A: missions 36 to 44",
+     "h": "Part A: settling into the city",
      "items": [
       {
        "k": "save-ch3",
@@ -1262,7 +1262,7 @@
       {
        "k": "kenton-back",
        "tag": "collect",
-       "t": "**Kenton is back.** Carry on diving. With three sets done and the check-in call behind you, the next time you play as Jason he gets three more sets: Urca de Cinco Torres, Urca de Santa Sierra and Nuestra Señora Lujuriosa. After his last job (also Jason) the seventh set opens. [Kenton's jobs](/guides/side-contacts/#kenton-jobs).",
+       "t": "**Kenton is back.** Carry on diving. With three sets done and the check-in call behind you, the next time you play as Jason he gets three more sets: Urca de Cinco Torres, Urca de Santa Sierra and Nuestra Señora Lujuriosa. His last job comes later in the chapter and opens the seventh set. [Kenton's jobs](/guides/side-contacts/#kenton-jobs).",
        "near": [
         "collectible-cards:pounders-3"
        ]
@@ -1743,39 +1743,6 @@
         "discovered-styles:light-blonde-wavy-spikes",
         "discovered-styles:watch-argonaut-catalan"
        ]
-      },
-      {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
-      },
-      {
-       "k": "yasmani-1",
-       "tag": "side",
-       "t": "**Yasmani, first store: Casa de Empeno.** His jewelry jobs are not open straight after Boobie Time (only his fence is); start when he sends the first one. Hand the piece in straight away to get the [Snap Gun](/guides/equipment/#snap-gun). [Yasmani's jobs](/guides/side-contacts/#yasmani).",
-       "near": [
-        "collectible-cards:flamingos-18"
-       ]
-      },
-      {
-       "k": "yasmani-2",
-       "tag": "side",
-       "t": "**Yasmani, the other two stores**, through the back door with the Snap Gun."
-      },
-      {
-       "k": "t-sneakthief",
-       "track": "trophy:sneakthief",
-       "tag": "trophy",
-       "t": "**Sneakthief:** rob a jewelry store without being detected. Use the Snap Gun on a back door, find the note with the safe code in the back room and empty the safe. Richardson Jewelry is a good one for it.",
-       "guide": "/trophies/sneakthief/"
-      },
-      {
-       "k": "t-retail",
-       "track": "trophy:retail-therapy",
-       "tag": "trophy",
-       "t": "**Retail Therapy:** rob 3 shops back-to-back with your partner without losing your wanted level. The three jewelry stores in the north of Vice City are close enough together. If it doesn't unlock after the third, rob a fourth.",
-       "guide": "/trophies/retail-therapy/"
-      },
-      {
-       "m": 41
       }
      ]
     },
@@ -1852,20 +1819,67 @@
      ]
     },
     {
-     "h": "Part B: missions 45 to 50",
+     "h": "Part B: jewelry, boats and banks",
      "items": [
       {
        "m": 45
       },
       {
-       "m": 48
+       "m": 49
       },
       {
-       "m": 49
+       "k": "yasmani-1",
+       "tag": "side",
+       "t": "**Yasmani, first store: Casa de Empeno.** His jewelry jobs are not open straight after Boobie Time (only his fence is); start when he sends the first one. Hand the piece in straight away to get the [Snap Gun](/guides/equipment/#snap-gun). [Yasmani's jobs](/guides/side-contacts/#yasmani).",
+       "near": [
+        "collectible-cards:flamingos-18"
+       ]
+      },
+      {
+       "k": "yasmani-2",
+       "tag": "side",
+       "t": "**Yasmani, the other two stores**, through the back door with the Snap Gun."
+      },
+      {
+       "k": "t-sneakthief",
+       "track": "trophy:sneakthief",
+       "tag": "trophy",
+       "t": "**Sneakthief:** rob a jewelry store without being detected. Use the Snap Gun on a back door, find the note with the safe code in the back room and empty the safe. Richardson Jewelry is a good one for it.",
+       "guide": "/trophies/sneakthief/"
+      },
+      {
+       "k": "t-retail",
+       "track": "trophy:retail-therapy",
+       "tag": "trophy",
+       "t": "**Retail Therapy:** rob 3 shops back-to-back with your partner without losing your wanted level. The three jewelry stores in the north of Vice City are close enough together. If it doesn't unlock after the third, rob a fourth.",
+       "guide": "/trophies/retail-therapy/"
       },
       {
        "m": 50,
        "n": "Gets you the [Dye Pack Jammer](/guides/equipment/#dye-pack-jammer)."
+      },
+      {
+       "k": "kenton-last",
+       "track": "kentonjob:last",
+       "tag": "side",
+       "t": "**Kenton's last job.** *Stop by Kenton's Shop* is on the map in Key Lento for Jason once three of his sets are done. It earns a hidden trophy and opens the seventh treasure set. [Tips for the job](/guides/side-contacts/#kenton-last)."
+      },
+      {
+       "k": "t-kenton",
+       "track": "trophy:this-was-no-boat-accident",
+       "tag": "trophy",
+       "t": "**Hidden trophy:** it unlocks when Kenton's last job is done.",
+       "guide": "/trophies/this-was-no-boat-accident/"
+      },
+      {
+       "m": 48,
+       "n": "Starts at the apartment door, with no marker or call. Nothing there after Credit Check? Leave the city for a job, then try the door again."
+      },
+      {
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
+      },
+      {
+       "m": 41
       },
       {
        "k": "banks-open",
@@ -1907,7 +1921,7 @@
      ]
     },
     {
-     "h": "Part C: missions 51 to 61",
+     "h": "Part C: missions 52 to 61",
      "items": [
       {
        "k": "randy-mamba",
@@ -2599,7 +2613,7 @@
        "k": "fr-kenton",
        "track": "pct:kenton-sets-completed",
        "tag": "collect",
-       "t": "**Kenton sets**, and his last mission for a hidden trophy. [Set tracker](/guides/side-contacts/#kenton-treasure).",
+       "t": "**Kenton sets**, plus [his last job](/guides/side-contacts/#kenton-last) if you left it. [Set tracker](/guides/side-contacts/#kenton-treasure).",
        "g": "5 of 7",
        "guide": "/guides/side-contacts/#kenton-treasure"
       },
