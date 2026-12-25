@@ -1275,6 +1275,11 @@
        "m": 37
       },
       {
+       "k": "1010-post",
+       "tag": "limited",
+       "t": "**The 1010 Snapmatic post.** Look for it as soon as Dealer's Choice is done: open Snapmatic, go to the middle tab and scroll to the post about a 1010 and Grotti collab. Open it and read the comments to start the 1010 Murals, then photograph all five before Sinfrontera National Bank: the post is gone once the heist build-up starts. [Where the murals are](/collectibles/1010-murals/)."
+      },
+      {
        "k": "get-wheels",
        "tag": "side",
        "t": "**Get Your Wheels.** Both cars were impounded after Chapter 2. Open the Scooter Bros app: a message there gets your car back and it is waiting for you. Or register another car at a Pay 'n' Spray. [Optional jobs](/guides/optional-jobs/#get-wheels)."
@@ -1749,11 +1754,6 @@
     {
      "h": "Around the city between missions",
      "items": [
-      {
-       "k": "1010-post",
-       "tag": "limited",
-       "t": "**The 1010 Snapmatic post.** Early in the chapter a post from the artist 1010 about a Grotti collab shows up on the phone. Open and read it to start the 1010 Murals, then photograph all five before Sinfrontera National Bank: the post is gone once the heist build-up starts. [Where the murals are](/collectibles/1010-murals/)."
-      },
       {
        "k": "laperle-mart",
        "tag": "collect",

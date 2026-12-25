@@ -6046,7 +6046,7 @@
       "unit": "murals",
       "reward": "Southside Storage garage with the 1010 Cheetah inside (keypad code 1010)",
       "how": [
-        "**It starts from a Snapmatic post, and it's missable.** In Chapter 3 a post from the artist 1010 about a collaboration with Grotti shows up on the phone. Open it and read it to start the activity. It only stays up from early to mid Chapter 3, and it's gone once the build-up to The Cartel Heist begins with [Sinfrontera National Bank](/walkthrough/sinfrontera-national-bank/).",
+        "**It starts from a Snapmatic post, and it's missable.** Look right after [Dealer's Choice](/walkthrough/dealers-choice/) in Chapter 3: open Snapmatic, switch to the **middle tab** and keep scrolling until you find the post from 1010 about a collaboration with Grotti. Open it and read the comments to start the activity. It's gone once the build-up to The Cartel Heist begins with [Sinfrontera National Bank](/walkthrough/sinfrontera-national-bank/).",
         "Photograph the murals while you are still in Chapter 3, before the bank job's build-up starts.",
         "There are **5 murals**: two in Downtown, one each in Rockridge, Crosstown and Ocean Beach. Find the spot where the whole artwork is in view and take a photo of it with the phone's camera.",
         "Three are seen from **rooftops**, so use the building's lift or land a helicopter on the roof.",
@@ -6091,7 +6091,7 @@
           "where": "On the sidewalk in northwest Ocean Beach. Photograph the mural painted on the public parking garage."
         }
       ],
-      "updated": "2026-11-24",
+      "updated": "2026-12-25",
       "sources": [
         {
           "label": "PowerPyx: GTA 6 All 1010 Mural Locations",
@@ -6112,6 +6112,11 @@
           "label": "Game Rant: GTA 6 secret supercar giveaway",
           "url": "https://gamerant.com/gta-6-1010-murals-locations-grotti-cheetah-free-garage/",
           "note": "Nov 27, search extract. Chapter 3 Snapmatic post 'New 1010 X Grotti Collab', only during a specific part of Chapter 3, missable. Agrees with GameSpot. Beebom (41% to 46-55%) and gta6.house ('gone after Chapter 4 starts') differ on the exact window, so the page uses GameSpot's cut-off. 'Like the post and read the comments' (visitor pointer, Tatchay) isn't in any source: the page says open and read it."
+        },
+        {
+          "label": "Vice + Rare Thief: 1010 post not showing up",
+          "url": "https://www.vice.com/en/article/gta-6-1010-snapmatic-post-not-showing-up/",
+          "note": "Read via search Dec 25, 2026 (mid-December). Both: check after Dealer's Choice; Rare Thief and others: middle (Discovery) tab, keep scrolling, NEW 1010xGROTTI COLLAB; reading the comments starts it. Hauk (Dec 25) did not find it after Ride or Die, before Sinfrontera."
         }
       ],
       "note": "Missable: the Snapmatic post that starts the murals is only up in the first half of Chapter 3. Look for it on the phone as soon as you reach Vice City.",
