@@ -1963,6 +1963,10 @@
        "c": "vehicle:winning-streak"
       },
       {
+       "m": 54,
+       "n": "Do it before the bank: Dre'Quan's next job only comes a couple of days later, and the heist needs it."
+      },
+      {
        "m": 52,
        "near": [
         "collectible-cards:futbol-8",
@@ -1988,9 +1992,6 @@
       },
       {
        "m": 53
-      },
-      {
-       "m": 54
       },
       {
        "k": "perfect-heist",
