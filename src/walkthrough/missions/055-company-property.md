@@ -6,7 +6,7 @@ giver: Brian
 difficulty: 2
 summary: Brian has a weapons shipment flying in for Raul's job. Help unload it at an airfield near Hamlet, then split up when the raid starts. Jason gets the pilot out by plane while Lucia guards the cargo on the road.
 description: "Company Property walkthrough for GTA 6: meet Brian at Skeeter's, load Pilot Pete's crates, escape the raid, take off, protect the cargo as Lucia and crash-land the plane. Every crate you keep counts in Hidden Charges."
-updated: 2026-12-18
+updated: 2026-12-25
 objectives:
   - Follow Brian
   - Drive to the airfield
@@ -29,6 +29,7 @@ faq:
   - q: "Where do you land the plane in Company Property?"
     a: "Not at an airport. The plane is too badly damaged, so set it down in the fields; the colourful field on the right of the river is the easiest spot."
 sources:
+  - { label: "Hauk's own play", note: "Dec 25, 2026. Airstrip by Boundary Road; the mission ends in Bayside, playing as Lucia." }
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-company-property-walkthrough/", note: "Mission walkthrough, Nov 18, 2026. Chapter 3, Vice-Dale County > Hamlet; Jason and Lucia, either can start; giver Brian; requires Security Expert. Objectives: Follow Brian, Drive to the airfield, Place the weapons crate in the truck, Pick up a weapons crate, Escape with Pete, Escape the area, Protect the cargo, Return to the planning room, Land the plane. Skeeter's bar south of Hamlet, airfield south of Hamlet; Pete hands crates, one more from the ground; Lucia and Brian leave, Jason with Pete vs IAA; garage door on the right of a hangar, assault rifle and health opposite; next room fight; out the back, south down the road, roof, trees, across the runway to another hangar; board automatically, left down the runway, pull up; Lucia with LMG unlimited ammo, reload when nothing right behind, losing boxes reduces explosives in Hidden Charges, all cargo = Professional bonus; switch back to Jason, crash-land in fields, colourful field right of the river." }
   - { label: "Output Lag", url: "https://outputlag.com/guides/gta-6-company-property-mission/", note: "Mission walkthrough, Nov 19-20, 2026. Agrees: Brian at the bar, his truck, airfield, Pete lands, crates into the truck, IAA hit squad, Jason goes with Pete, hangar fight, Jason takes off, Lucia shoots chasers from the truck, plane damaged, land in fields away from the airport, next Safe Word. Single-source story extras (Felipe handover, Raul's call, 15% cut and figures, Pete's past) left out." }
   - { label: "Dork: GTA 6 walkthrough", url: "https://readdork.com/gaming/gta-6-walkthrough", note: "Read Nov 20, 2026. Meet Brian, airfield near Hamlet, Pilot Pete's weapons shipment, federal agents raid; load crates, escape with Pete, defend the cargo with an unlimited-ammo LMG, return to the planning room, land the plane; each lost crate means fewer charges for Hidden Charges (Dork adds it shortens your time in The Cartel Heist: single source, left out)." }
@@ -43,7 +44,7 @@ Brian is waiting at Skeeter's, a bar just south of Hamlet. Talk to him, then fol
 
 ## Drive to the airfield
 
-Take Brian's truck south to the airfield and wait for the pilot, Pete, to bring his plane in.
+Take Brian's truck south to the airfield by Boundary Road and wait for the pilot, Pete, to bring his plane in.
 
 ## Load the truck
 
@@ -77,6 +78,6 @@ Once the chasers are gone, Lucia takes the wheel. Follow the route towards the p
 
 ## Crash-land the plane
 
-The plane is too badly damaged for a runway. Bring it down in the fields instead: the colourful field on the right of the river is the easiest place. The mission ends when you're down.
+The plane is too badly damaged for a runway. Bring it down in the fields instead: the colourful field on the right of the river is the easiest place. Once you're down, the mission ends back in Bayside as Lucia.
 
 See the [walkthrough list](/walkthrough/#chapter-3) for the rest of Chapter 3.
