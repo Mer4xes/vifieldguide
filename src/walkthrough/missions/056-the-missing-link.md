@@ -6,7 +6,7 @@ giver: Andrea
 difficulty: 2
 summary: Raul's crew needs a man called Monty to talk. Lucia goes with Andrea to the party where he holds court, gets him out of there with his people on her heels, and brings him somewhere quiet to answer questions.
 description: "The Missing Link walkthrough for GTA 6: meet Andrea, get through the cockfight crowd to Monty, play along with the photo shoot, cover Andrea on the way out, drive Monty away and get answers at the pool."
-updated: 2026-12-18
+updated: 2026-12-25
 missables:
   - "**Monty's gold pistol** (the unique [Monty's 1922](/guides/unique-weapons/#montys-1922)) lies on the floor of the photo room. Pick it up before you leave the warehouse with Andrea: once you're out, the room is shut for good."
   - "**Everything Monty knows.** Don't let him go under before the game says *Fully Interrogated*. The Perfect Heist in [The Cartel Heist](/walkthrough/the-cartel-heist/) needs all of it."
@@ -40,7 +40,7 @@ sources:
 
 Part of the build-up to **The Cartel Heist**. [Raul](/characters/raul-bautista/)'s crew needs something only a man called Monty can give them, and Andrea knows where to find him. [Lucia](/characters/lucia-caminos/) goes in with her.
 
-> **Note:** Story-order lists disagree on whether this or [Safe Word](/walkthrough/safe-word/) comes first. They're separate jobs, so play them in whichever order the game offers.
+> **Note:** This and [Safe Word](/walkthrough/safe-word/) are separate jobs that open around the same time, so play them in whichever order suits you.
 
 ## Meet Andrea
 

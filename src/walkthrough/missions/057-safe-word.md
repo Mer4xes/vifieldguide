@@ -8,7 +8,7 @@ giver: Nicole
 difficulty: 2
 summary: Nicole needs a safe like the bank's to practise on, and one sits in a mansion in Peacock Estates. Jason talks his way in during a film shoot at the pool, Lucia rips the safe out with a winch, and you drag it across town with the police behind you.
 description: "Safe Word (Steal the Practice Safe) walkthrough for GTA 6: get into Gil's mansion in Peacock Estates, find the safe remote, winch the safe out, escape with it swinging behind the truck and crack it at practice for Gil's Kalinga .50 and $1,500."
-updated: 2026-12-18
+updated: 2026-12-25
 missables:
   - "**Gil's Kalinga .50 and $1,500** are inside the practice safe. Finish all three stages before you quit out, or both are gone."
 objectives:
@@ -49,7 +49,7 @@ sources:
 
 Another piece of **The Cartel Heist**. Nicole can't open the bank's vault without practice, and the closest thing to it is the safe in Gil's mansion. In the game the mission shows up as **Steal the Practice Safe**, and either [Jason](/characters/jason-duval/) or [Lucia](/characters/lucia-caminos/) can start it.
 
-> **Note:** Story-order lists disagree on whether this or [The Missing Link](/walkthrough/the-missing-link/) comes first. They're separate jobs, so play them in whichever order the game offers.
+> **Note:** This and [The Missing Link](/walkthrough/the-missing-link/) are separate jobs that open around the same time, so play them in whichever order suits you.
 
 ## Drive to Peacock Estates
 
