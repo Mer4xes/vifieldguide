@@ -2072,6 +2072,11 @@
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
       },
       {
+       "k": "dodos-twin",
+       "tag": "side",
+       "t": "**Twin Flames (Dodos Rising).** With the chimp and the orca done, Tyler texts about shutting down the fracking site. He's in Watson Bay, on the way to Andrea for The Missing Link, so do it first. [How it goes](/guides/side-contacts/#dodos-twin)."
+      },
+      {
        "m": 56,
        "n": "Keep Monty out of the water until the game says *Fully Interrogated*, or the Perfect Heist is off."
       },
