@@ -2088,9 +2088,6 @@
        "t": "**Mall Rats (Billy).** Billy texts around Company Property. Go alone as Jason: it starts behind the Malibu in Ocean Beach, ends in La Perle and pays $12,000. [How it goes](/guides/side-contacts/#billy-mall-rats)."
       },
       {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
-      },
-      {
        "k": "bond-safe-word",
        "tag": "bond",
        "t": "**Safe Word:** pick **Don't Participate** when Jason is asked to go further in the shoot. Yes costs you with Lucia.",
@@ -2104,6 +2101,14 @@
        "k": "gil-kalinga",
        "tag": "limited",
        "t": "**Gil's Kalinga .50 and $1,500**, in Safe Word: finish all three stages of the practice safe before you quit out. Leave it unopened and both are gone. [Safe Word](/walkthrough/safe-word/#step-10)."
+      },
+      {
+       "k": "dodos-rise",
+       "tag": "side",
+       "t": "**Dodo, Rise! (Dodos Rising).** The text came right after Safe Word for us. It starts all the way over at Emerald Springs, east of Port Gellhorn, and it doesn't go away, so save it for your next trip to Kelly County. It ends the strand and pays $5,000. [How it goes](/guides/side-contacts/#dodos-rise)."
+      },
+      {
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
       },
       {
        "k": "bond-hidden-charges",
