@@ -10,7 +10,7 @@ difficulty: 1
 time: Long
 summary: Raul wants the hard drive from your storage locker. Take it to his houseboat, then go undercover at Ajax Gym with Jason to find out what a crew of bodybuilders is planning. No combat, but a long tail at night to finish.
 description: "Heavy Lifting (Bring Raul the Hard Drive) walkthrough for GTA 6: collect the drive in Crosstown, meet Raul on his houseboat, go undercover at Ajax Gym, search Raina's bag, trap Nate on the tanning bed, read his phone, then tail the bodybuilders to the Grand Majestic Aparthotel without getting too close."
-updated: 2026-11-20
+updated: 2026-12-26
 objectives:
   - Take the elevator to the stash
   - Go to the houseboat
@@ -101,4 +101,4 @@ They stop at the Grand Majestic Aparthotel. Go through the front entrance after 
 
 ## Up to the roof
 
-Walk over to the lifts. Jason calls the second one. Ride it to the top floor and follow the corridor out onto the roof to end the mission.
+Walk over to the lifts. Jason calls the second one. Ride it to the top floor and follow the corridor out onto the roof. The mission ends at Raul's in Stockyard, a short way from the Courtyard Bar and [It's A Date!](/guides/optional-jobs/#its-a-date)

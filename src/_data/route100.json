@@ -2331,7 +2331,16 @@
        "m": 65
       },
       {
+       "m": 67,
+       "n": "Raul calls straight after Lawyer Up, while Party Hard can take longer to come. It starts next door in Crosstown and ends in Stockyard."
+      },
+      {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
+      },
+      {
+       "k": "its-a-date",
+       "tag": "side",
+       "t": "**It's A Date!** Optional, and right where Heavy Lifting ends. Take Jason and Lucia together to the Courtyard Bar in Stockyard, buy a drink and walk back out. [Optional jobs](/guides/optional-jobs/#its-a-date)."
       },
       {
        "k": "billy-impaler",
@@ -2339,7 +2348,8 @@
        "t": "**The Impaler (Billy).** Billy calls a few in-game days after Mall Rats and Wyman texts: answer him to get the police impound in Ambrosia on the map. Do it soon, since Billy's last job only comes some days later. [How it goes](/guides/side-contacts/#billy-impaler)."
       },
       {
-       "m": 66
+       "m": 66,
+       "n": "Opens when Valentina gets in touch, which can be a while after Lawyer Up."
       },
       {
        "k": "pay-abe",
@@ -2350,14 +2360,6 @@
        "k": "bad-driver",
        "tag": "limited",
        "t": "**Bad Driver!** Optional, and only if you **didn't** get the Perfect Heist in Chapter 3. Andrea calls about Felipe after Party Hard; he's at a bar in Millport, Lummox County. Killing him pays $20,000; sparing him leads to Collect Felipe's Gift later, his Impaler by the chapel in Millport. Gone for good once Power Play starts. [Step by step](/guides/optional-jobs/#bad-driver)."
-      },
-      {
-       "m": 67
-      },
-      {
-       "k": "its-a-date",
-       "tag": "side",
-       "t": "**It's A Date!** Optional. Take Jason and Lucia together to the Courtyard Bar in Stockyard, buy a drink and walk back out. [Optional jobs](/guides/optional-jobs/#its-a-date)."
       },
       {
        "m": 68

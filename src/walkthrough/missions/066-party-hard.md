@@ -8,7 +8,7 @@ giver: Valentina
 difficulty: 2
 summary: Valentina puts Jason and Lucia on security for a client, Andrés, on his way to an office party Downtown. The party doesn't stay a party for long. You switch between the two of them through a fight across two floors, a quiet stealth section and a helicopter rooftop finish.
 description: "Party Hard (Work Personal Security) walkthrough for GTA 6: drive Andrés from VCIA, pick up his order in Little Cuba, fight through the Megamundo offices, sneak through the vent as Lucia with a silenced pistol, clear the party floor without hitting hostages, jump onto the helicopter and land it on the helipad."
-updated: 2026-11-22
+updated: 2026-12-26
 objectives:
   - Follow the car
   - Pick up Andrés' order
@@ -30,7 +30,7 @@ faq:
   - q: "How much is Abe's fee in GTA 6?"
     a: "**$75,000.** Right after Party Hard, Abe's law firm texts you for it. Pay it in the BuckMe app; the story doesn't continue until you do."
   - q: "How do you start Party Hard in GTA 6?"
-    a: "Finish **Lawyer Up**. Valentina gets in touch with a security job: meet her at **VCIA**, the airport."
+    a: "Finish **Lawyer Up**. Valentina gets in touch with a security job: meet her at **VCIA**, the airport. It can take a while, so if it isn't on the map yet, do [Heavy Lifting](/walkthrough/heavy-lifting/) or a side job first."
   - q: "How do you beat the stairwell fight as Lucia in Party Hard?"
     a: "Mash Square / X to fight him off, then again to kick his gun away. On the floor, hold R2 / RT and keep mashing Square / X, then press Triangle / Y when the prompt shows to hit him with the shoe."
   - q: "How do you clear the party floor without being spotted?"
