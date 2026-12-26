@@ -8,7 +8,7 @@ giver: Cisco
 difficulty: 1
 summary: Lucia goes back to Ajax Gym and ends up riding shotgun for Cisco, who wants his money back from a man in a camper van. A short stakeout, one car chase and a drive back to the gym. Pays $1,000.
 description: "Amateur Hour walkthrough for GTA 6: find Cisco on the Trauma Floor at Ajax Gym, change at the locker, drive his car to the pick-up spot, wait on the bench, chase down the Coochie Camper by shooting its tires and park Cisco's car back behind the gym."
-updated: 2026-11-22
+updated: 2026-12-27
 objectives:
   - Go to the trauma floor
   - Change outfit at the locker
@@ -32,6 +32,7 @@ faq:
   - q: "Who is Francisco in Amateur Hour?"
     a: "Francisco is Cisco, one of the two bodybuilders from Ajax Gym. The objectives use his full name; everyone in the mission calls him Cisco."
 sources:
+  - { label: "Hauk's own play", note: "Dec 27, 2026: available for Lucia after Adventures in Babysitting. Ends outside Ajax Gym." }
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-amateur-hour-walkthrough/", note: "Read Nov 22, 2026 (published Nov 20). Chapter 4, giver Francisco (Cisco), Lucia only, start Vice Beach > Washington Beach (Oldby Island), Ajax Gym; requires Blood Sweat and Gear; reward $1,000. 10 objectives as listed. Trauma Floor, Cisco deadlifting on the stage; Lucia texts the company; locker outfit; follow Cisco out the back door of the Trauma Floor to his car; short drive north to the pick-up spot (page names it 'Washington Island', which clashes with its own header, so no place name used); park; bench while Cisco hides; chase the camper, Cisco shoots, shooting the tires stops it fast; Judd gets out, Cisco gets his money; back of Ajax Gym, park in the same spot. Spoiler: Cisco wants help with a director who owes him; Lucia sees a way to win him over. Next in nav: Cash Injections (PowerPyx order differs from ours; several missions open at once)." }
 ---
 
@@ -71,4 +72,4 @@ Once the camper stops, the man inside, Judd, climbs out. Hang back and let Cisco
 
 ## Back to Ajax Gym
 
-Drive Cisco back to the **back of Ajax Gym**, where you picked the car up, and leave it in the **same parking spot**. That ends the mission and pays **$1,000**.
+Drive Cisco back to the **back of Ajax Gym**, where you picked the car up, and leave it in the **same parking spot**. That ends the mission outside the gym and pays **$1,000**.
