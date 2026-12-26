@@ -2286,7 +2286,7 @@
      ]
     },
     {
-     "h": "Part A: missions 62 to 72",
+     "h": "Part A: missions 62 to 73",
      "items": [
       {
        "m": 62
@@ -2391,6 +2391,10 @@
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
       },
       {
+       "m": 73,
+       "n": "Andrea calls Jason right after Making Gainz, so it's the first of the next few to open."
+      },
+      {
        "m": 70
       },
       {
@@ -2402,11 +2406,8 @@
      ]
     },
     {
-     "h": "Part B: missions 73 to 86",
+     "h": "Part B: missions 74 to 86",
      "items": [
-      {
-       "m": 73
-      },
       {
        "m": 74
       },
