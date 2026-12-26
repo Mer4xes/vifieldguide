@@ -8,7 +8,7 @@ giver: Andrés
 difficulty: 3
 summary: Jason spends a night at The Vault nightclub as Andrés's minder, fetching drinks and running errands until the night turns into a running gunfight. You fight out of the club, cover a car chase with an LMG, reach a rooftop helipad and finish shooting down helicopters from the air.
 description: "Adventures in Babysitting (Work Security for Andrés) walkthrough for GTA 6: escort Andrés into The Vault, get his drink and photo, make the drug run to the car in the alley, protect him when the club is attacked, cover the chase with an LMG, get him across the tracks and onto the helipad, then shoot down the chasing helicopters."
-updated: 2026-11-22
+updated: 2026-12-26
 objectives:
   - Drive to The Vault
   - Escort Andrés
@@ -39,7 +39,7 @@ choices:
       - { pick: "Decline", result: "Jason is dosed later in the mission anyway." }
 faq:
   - q: "How do you start Adventures in Babysitting in GTA 6?"
-    a: "It opens after **Making Gainz**. Jason gets a call asking him to come back; drive to **Andrés's house on Starfish Island** (Vice Beach) to start it."
+    a: "It opens after **Making Gainz**. Abe calls Jason to say Andrés will be in touch, and Andrés rings right after. Then drive to **Andrés's house on Starfish Island** (Vice Beach) to start it."
   - q: "What drink does Andrés want in Adventures in Babysitting?"
     a: "He asks for his drink **without lime**. Ordering it his way is optional; getting it wrong makes no difference."
   - q: "Where is Andrés in the bathroom?"
@@ -49,10 +49,11 @@ faq:
   - q: "Does accepting the drugs from Andrés change anything?"
     a: "No. Jason ends up dosed in the next part of the mission whether he said yes or no, and his vision stays warped until you're out of the club."
 sources:
+  - { label: "Hauk's own play", note: "Dec 26, 2026: after Watch It, Abe calls Jason to say Andrés will be in touch, and Andrés calls right after with the job on Starfish Island." }
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-adventures-in-babysitting-work-security-for-andres-walkthrough", note: "Read Nov 22, 2026 (published Nov 20). Chapter 4, giver Andrés, Jason only, start Vice Beach > Starfish Island (Andrés's home), requires Making Gainz; reward none listed. 20 objectives as listed. Follow Paulo round the back of the house; drive to The Vault; can interrupt a drunk at the entrance; first dance floor, bartender on the left, 'without lime', optional, wrong is fine; give drink at the stairs corner; take the phone photo; group of girls on the right, follow to the booth; confirm the order with the nearby bartender; sit in the open seat; talk to the other booth's security; accept/decline drugs, taking the drink is required; DJ booth, office, DJ booth, back to the table; bathroom far side, last stall; down the main stairs, bottom door, car at the end of the right-hand alley; back to Andrés at the bar in the southeast corner; dosed with molly either way, vision altered until you leave; pick up enemy weapons; watch for a vehicle at the bottom of the stairs, right-hand door; tackle, mash Square / X; car with other security, LMG, heavy damage out of the roof; follow Paulo up the escalator; interact to help Andrés across the train tracks; elevator, roof helipad, enemies; push him into the helicopter; rifle with unlimited ammo, tail rotors, Right on the d-pad to switch sides; rocket launcher, wait for the red square. Avoid hitting fleeing civilians (Criminal Profile). Spoiler: FAP try to kidnap Andrés; back at the house they find Rafa has been taken." }
 ---
 
-A night shift for [Jason](/characters/jason-duval/) as bodyguard to Andrés. It opens after [Making Gainz](/walkthrough/making-gainz/): Jason gets a call to come back, and the mission starts at Andrés's house on **Starfish Island**. The first half is errands around a nightclub; the second half is one long fight.
+A night shift for [Jason](/characters/jason-duval/) as bodyguard to Andrés. It opens after [Making Gainz](/walkthrough/making-gainz/): Abe calls to say Andrés will be in touch, Andrés rings straight after, and the mission starts at Andrés's house on **Starfish Island**. The first half is errands around a nightclub; the second half is one long fight.
 
 > **Note:** In this part of Chapter 4 several missions are open at the same time, for Jason and for Lucia. The order you get them in can be different from ours.
 

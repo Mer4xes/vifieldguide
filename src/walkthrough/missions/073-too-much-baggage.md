@@ -34,7 +34,7 @@ faq:
   - q: "How do you hook up both trailers to the baggage tug?"
     a: "Line the tug up straight with the first trailer and reverse slowly until it clicks on, then do the same with the second. If you come in at an angle, pull forward, straighten up and try again."
 sources:
-  - { label: "Hauk's own play", note: "Dec 26, 2026: Andrea calls Jason right after Making Gainz, before Watch It and Cash Injections." }
+  - { label: "Hauk's own play", note: "Dec 26, 2026: Andrea calls Jason right after Making Gainz, before Watch It and Cash Injections. Ends at the airport." }
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-too-much-baggage-scope-out-the-airport-walkthrough", note: "Read Nov 21, 2026. Chapter 4, Jason, start Vice-Dale County > VCIA, requires Making Gainz, no reward. Quest giver field says Andrea but its own text says Raul sends Jason, so no giver shown (self-contradiction). 13 objectives: Enter the parking lot (speak to guard, park); Go to the office; ride in Omar's truck, first-person scan, glasses highlight white boxes that turn green for Karim; Follow Omar; Get in the baggage tug; Attach the two trailers (reverse into them); Go to the plane (southeast, southern part of airport); Pick up the bag: hold R2/RT, release about halfway, release just before the zone; Go to the loading bay (excuse, south along the wall, last double doors on the left); Go to the security office (left wall to hallway, blue office door on the right); Enter the restroom (immediately right); Plant the device behind the toilet (bug for Karim to get into the security system); Return to Omar (automatic); Talk to Omar (hold L2/LT, say you want the job). Nav: previous Blood Sweat and Gear, next Watch It. Page calls it the 85th main mission; hub lists it after Blood Sweat and Gear and before Watch It." }
   - { label: "Output Lag", url: "https://outputlag.com/guides/gta-6-too-much-baggage-mission/", note: "Read Nov 21, 2026. Agrees: Jason, after Making Gainz, Raul sets it up as a trainee baggage handler job; gate guard; earpiece and camera glasses, Karim watches; Omar is the boss; tug with two carts, reverse in straight, pull forward and straighten if angled; drive to the plane and load bags; break, loading bay, device behind the toilet in the restroom by the security office; tell Omar you want the job. Only here (not used): Wi-Fi cloner / evil twin wording, stairs, snipers on the roof, armored trucks, Raul's debrief call. FAQ says Andrea gave the cloner, its steps don't." }
 ---
@@ -89,6 +89,6 @@ Leave the restroom and the game takes you back to Omar on its own.
 
 ## Tell Omar you want the job
 
-When Omar starts talking to you, hold **L2 / LT** to focus on him and tell him you want the job. That ends the shift and the mission.
+When Omar starts talking to you, hold **L2 / LT** to focus on him and tell him you want the job. That ends the shift and the mission, and you're left at the airport.
 
 > **Spoiler:** The shift is cover. Everything Jason looks at and plants today feeds the plan for **VCIA Takedown**, the airport heist.
