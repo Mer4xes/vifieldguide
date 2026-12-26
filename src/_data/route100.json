@@ -2105,10 +2105,15 @@
       {
        "k": "dodos-rise",
        "tag": "side",
-       "t": "**Dodo, Rise! (Dodos Rising).** The text came right after Safe Word for us. It starts at Emerald Springs, east of Port Gellhorn, and it's a good way to pass the time while you wait for Karim to call about Hidden Charges. It ends the strand and pays $5,000. [How it goes](/guides/side-contacts/#dodos-rise)."
+       "t": "**Dodo, Rise! (Dodos Rising).** The text came right after Safe Word for us. It starts at Emerald Springs, east of Port Gellhorn, and ends at the watchtower in Grassrivers. Do it while you wait for Karim: his text about Hidden Charges was there when we finished. It ends the strand and pays $5,000. [How it goes](/guides/side-contacts/#dodos-rise)."
       },
       {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
+      },
+      {
+       "k": "andy-puff",
+       "tag": "side",
+       "t": "**Puff Puff Pass (Cellerica).** Lucia only, in Belville. The last of Andy's jobs, open for us after Dodo, Rise!. It pays $10,000, Andy's $5,000 comes back, and it gives you a hidden trophy. [How it goes](/guides/side-contacts/#andy-puff)."
       },
       {
        "k": "bond-hidden-charges",
@@ -2118,7 +2123,7 @@
       },
       {
        "m": 59,
-       "n": "Opens when Karim **calls**, not straight after Safe Word. Plant all three charges: the Perfect Heist needs every one."
+       "n": "Opens when Karim **texts**, not straight after Safe Word. Plant all three charges: the Perfect Heist needs every one."
       },
       {
        "m": 60,

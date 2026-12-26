@@ -20,7 +20,7 @@ rewards:
   - { label: Next, value: "Bricked Up" }
 faq:
   - q: "Why isn't Hidden Charges showing up in GTA 6?"
-    a: "Karim has to call first. Finish Company Property, Cooties, The Missing Link and Safe Word, then let some time pass: do a side job or sleep. When **Prepping the Explosives** in the story list turns into **Meet at the Planning Room**, go to Stockyard as Jason or Lucia."
+    a: "Karim has to get in touch first, and his text can take a while. Finish Company Property, Cooties, The Missing Link and Safe Word, then let some time pass: do a side job or sleep. When **Prepping the Explosives** in the story list turns into **Meet at the Planning Room**, go to Stockyard as Jason or Lucia."
   - q: "How many charges do you get in Hidden Charges?"
     a: "Up to **three**, one per tower. You lose one for every crate that fell off the truck in [Company Property](/walkthrough/company-property/)."
   - q: "What do the cell towers do in The Cartel Heist?"
@@ -35,9 +35,9 @@ sources:
   - { label: "PowerPyx: The Cartel Heist", url: "https://www.powerpyx.com/gta-6-the-cartel-heist-walkthrough/", note: "All three towers destroyed = just under 11 minutes before police respond." }
 ---
 
-The last bit of preparation for **The Cartel Heist**. Karim's plan is to knock out the phone towers around the bank, so the city has something else to deal with and the bank can't call for help. Either [Jason](/characters/jason-duval/) or [Lucia](/characters/lucia-caminos/) can start it from the planning room in Stockyard, once [Company Property](/walkthrough/company-property/) and [Cooties](/walkthrough/cooties/) are done and Karim has called.
+The last bit of preparation for **The Cartel Heist**. Karim's plan is to knock out the phone towers around the bank, so the city has something else to deal with and the bank can't call for help. Either [Jason](/characters/jason-duval/) or [Lucia](/characters/lucia-caminos/) can start it from the planning room in Stockyard, once [Company Property](/walkthrough/company-property/) and [Cooties](/walkthrough/cooties/) are done and Karim has been in touch.
 
-> **Note:** Karim doesn't call straight after the last preparation job. Until he does, the story list says **Prepping the Explosives**; when it changes to **Meet at the Planning Room**, you can go.
+> **Note:** Karim doesn't get in touch straight after the last preparation job. Until he does, the story list says **Prepping the Explosives**; when it changes to **Meet at the Planning Room**, you can go.
 
 > **Spoiler:** Before you head out, Jason and Lucia tell Raul about Tomas and the hard drive. Raul promises to help with it once the bank is done.
 
