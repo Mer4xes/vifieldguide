@@ -2123,16 +2123,16 @@
        "n": "Opens when Karim **texts**, not straight after Safe Word. Plant all three charges: the Perfect Heist needs every one."
       },
       {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
-      },
-      {
        "m": 60,
        "n": "Boobie texts after Hidden Charges: meet him in the Bayside apartment. Take the red bag near the end of the table in the first room. Leave the room without it and its cash and bonus are gone."
       },
       {
        "k": "pete-torch",
        "tag": "side",
-       "t": "**Pilot Pete: Passing the Torch.** Jason only. Pete can call about his drops around now; if he hasn't, he will early in Chapter 4. It starts at the Sundown Private Airfield in Leonard County and pays $12,000. Take **Pete's KZ-59** from the back room before you fly: it's a one-time chance. [How it goes](/guides/side-contacts/#pete-torch)."
+       "t": "**Pilot Pete: Passing the Torch.** Jason only. Pete can call about his drops around now; if he hasn't, he will early in Chapter 4. It starts at the Sundown Private Airfield in Leonard County, ends at the airstrip south of Port Gellhorn and pays $12,000. Take **Pete's KZ-59** from the back room before you fly: it's a one-time chance. [How it goes](/guides/side-contacts/#pete-torch)."
+      },
+      {
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
       }
      ]
     },

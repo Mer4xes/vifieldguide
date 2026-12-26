@@ -85,7 +85,7 @@ A police helicopter is on you from the start, so this takes longer than usual. P
 
 ## Meet Boobie at the Jack of Hearts
 
-Drive to the Jack of Hearts, where Boobie is waiting in his car out front. Stay out of the police search area on the way. Swapping cars is fine.
+Drive to the Jack of Hearts, where Boobie is waiting in his car out front. Stay out of the police search area on the way. Swapping cars is fine. The mission ends in Bayside.
 
 > **Spoiler:** After this, Jason and Lucia agree it's time to get out of Boobie's apartment.
 
