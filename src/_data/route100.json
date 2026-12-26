@@ -2128,6 +2128,11 @@
       {
        "m": 60,
        "n": "Boobie texts after Hidden Charges: meet him in the Bayside apartment. Take the red bag near the end of the table in the first room. Leave the room without it and its cash and bonus are gone."
+      },
+      {
+       "k": "pete-torch",
+       "tag": "side",
+       "t": "**Pilot Pete: Passing the Torch.** Jason only. Pete can call about his drops around now; if he hasn't, he will early in Chapter 4. It starts at the Sundown Private Airfield in Leonard County and pays $12,000. Take **Pete's KZ-59** from the back room before you fly: it's a one-time chance. [How it goes](/guides/side-contacts/#pete-torch)."
       }
      ]
     },
@@ -2290,7 +2295,7 @@
       {
        "k": "pete",
        "tag": "side",
-       "t": "**Pilot Pete.** Jason only. He calls early in the chapter. Passing the Torch (take **Pete's KZ-59** from the hangar's back room before you fly, it's a one-time chance), Backseat Pilot, then three timed Pete's Deliveries; they count toward Strangers & Freaks. [Pete's jobs](/guides/side-contacts/#pete).",
+       "t": "**Pilot Pete.** Jason only. He calls late in Chapter 3 or early in this one. Passing the Torch (take **Pete's KZ-59** from the hangar's back room before you fly, it's a one-time chance), Backseat Pilot, then three timed Pete's Deliveries; they count toward Strangers & Freaks. [Pete's jobs](/guides/side-contacts/#pete).",
        "track": "sf:pete"
       },
       {
