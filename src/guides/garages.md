@@ -39,6 +39,8 @@ faq:
     a: "18 in garages once you own all 14 that everyone can get: one each in the eight you buy, Port Gellhorn Station, Southside Storage and Domestic Timbers, two each at Thompson Court and NE 15th Street, and three at Pegassi Residences. Jason's and Lucia's personal vehicles parked outside make it 20. The edition bonus garages add more on top."
 sources:
   - { label: "Garage data", url: "/guides/garages/", note: "See src/_data/garages.json for every source and what was taken from it. Read Nov 24 and Nov 26, 2026." }
+jump: true
+jumpLabels: {"compare": "Side by side", "buy": "Bought", "story": "From the story", "what-for": "What they're for"}
 ---
 
 <div class="chal-cats rob-cats">

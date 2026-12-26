@@ -106,6 +106,8 @@ sources:
   - label: "Our own pages"
     url: "/guides/cars/"
     note: "WAiNK scan (cars guide), BuckMe and ATMs (money guide, Buck Me), free switching after Coffee Break, focus mode L3+R3 (Gone Fishing), weapon locker (unique weapons guide)."
+jump: true
+jumpLabels: {"quick-tips": "More tips", "two-leads": "Jason and Lucia", "police": "Police", "map": "Map and index", "travel": "Getting around"}
 ---
 
 > **Note:** Buttons are for PS5. The Xbox button is in brackets where it's known; otherwise use the matching Xbox button.

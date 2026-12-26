@@ -43,6 +43,8 @@ sources:
   - { label: "Vice: How to lower your criminal profile", url: "https://www.vice.com/en/article/gta-6-how-to-lower-criminal-profile/", note: "Nov 27, 2026, read Dec 20. Icon colours, D-pad right, Jason & Lucia tab, replay illegal operations for Non-Lethal + Clean Getaway, Pet Snacks from a clerk, hold L2 and Praise to pet or feed strays, random encounters, sparing people, finishing off wounded enemies counts against you." }
   - { label: "All Things How: Criminal profile explained", url: "https://allthings.how/gta-6-criminal-profile-explained/", note: "Updated Dec 18, 2026, read Dec 20. The in-game help pages: what contributes to each level, threats don't count, self-defence, cops fire sooner at Psycho/Irredeemable, leads influence each other when together, first row in the menu." }
   - { label: "Rare Thief, howtovideogame, gitm.gg, timesaver.gg", url: "https://rarethief.com/gta-vi-criminal-profile-how-to-get-back-to-professional/", note: "Read Dec 20, 2026. Agree on levels, colours, permanent Irredeemable, quiet robberies as the way back, yellow badges (Clean Getaway, Non-Lethal, Undetected, Restrained, Low Casualties), wanted level not counting. Left out: GTABase's pre-launch names (Aggressive, Shattered), feeding Dolores, the cup in the bin (single source), both leads starting at Hardened (single source)." }
+jump: true
+jumpLabels: {"lower": "Back to Professional", "irredeemable": "Point of no return"}
 ---
 
 You can finish the story as a careful thief or as a menace, and the game remembers which. Every time you rob someone, get into a fight or lose the police, it looks at how you did it and nudges that character's **criminal profile** one way or the other.

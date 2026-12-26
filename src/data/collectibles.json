@@ -8478,17 +8478,18 @@
       "extra": true,
       "route": false,
       "seoTitle": "GTA 6 Meteorites: Locations, the Burg Safe Code and Who Buys Them",
-      "description": "Where to find meteorites in GTA 6: one in each of the five Burg underwater facilities, the 80085 safe, loose ones around the Keys, how the Locate Underwater Meteorite entry starts and who buys them.",
-      "desc": "Chunks of space rock you pick up and sell to Kenton. Every Burg underwater facility has one, and more lie around the Keys.",
+      "description": "Where to find meteorites in GTA 6: one in each of the five Burg underwater facilities, the 80085 safe, loose ones around the Keys and at the Sands of Time retirement home, what they sell for ($50), how the Locate Underwater Meteorite entry starts and who buys them.",
+      "desc": "Chunks of space rock you pick up and sell for $50 each. Every Burg underwater facility has one, more lie around the Keys, and a retirement home in Leonard County has a few of its own.",
       "unit": "meteorites",
-      "updated": "2026-12-05",
+      "updated": "2026-12-26",
       "note": "This list is still growing: there are more meteorites out on the islands and wrecks than the ones written up here.",
       "how": [
-        "A meteorite is a pick-up, like a doubloon: walk or swim up to it and take it. **Kenton buys them** at Island Dreams in Key Lento, the same place you sell his treasure.",
+        "A meteorite is a pick-up, like a doubloon: walk or swim up to it and take it. Each one sells for **$50**. **Kenton buys them** at Island Dreams in Key Lento, the same place you sell his treasure, and pawn shops take them too (under Collectible Items).",
         "**Burg and the meteorites go together.** Burg's five research stations on the sea floor each have a meteorite inside, and Burg Facility 1 has a second one in the water beneath it.",
         "A Burg facility sits under a **yellow platform** out in the water. Dive under the platform and swim up through the hatch beside the Do Not Enter sign. Some are deep, so put scuba gear on first.",
         "Reading the computer in the facility east of Key Lento (Burg Facility 5) puts **Locate Underwater Meteorite** in your Exploration log and gives you the code for the safe in Burg Facility 1: **80085**. Taking the meteorite from that safe finishes the entry.",
         "Each Burg facility is also an [underwater discovery](/collectibles/underwater-discoveries/), so you tick those off on the same dives.",
+        "More lie in the flooded caves of **Selkie Hole** under Emerald Springs (Kelly County) and around the **Sands of Time** retirement home in Vinewood Beach, where the story behind them gets strange. [The Sands of Time](/guides/mysteries/#sands-of-time).",
         "Meteorites aren't on the 100% checklist."
       ],
       "faq": [
@@ -8498,7 +8499,11 @@
         },
         {
           "q": "Who buys meteorites in GTA 6?",
-          "a": "Kenton, at Island Dreams in Key Lento. He takes them the same way he takes treasure from his dive sites."
+          "a": "Kenton, at Island Dreams in Key Lento, the same way he takes treasure from his dive sites. Pawn shops buy them too, under Collectible Items. Either way a meteorite is worth $50."
+        },
+        {
+          "q": "How much is a meteorite worth in GTA 6?",
+          "a": "$50 each, whether you sell it to Kenton or at a pawn shop. There are a lot of them, so a full bag adds up, but they are not a big earner."
         },
         {
           "q": "How do you start Locate Underwater Meteorite?",
@@ -8677,6 +8682,27 @@
           "county": "mariana-county",
           "area": "Mile Zero Air Station",
           "where": "Among the mangroves on the northern tip of the Mile Zero Air Station island, close to the shore."
+        },
+        {
+          "id": "sands-of-time-beach",
+          "name": "Sands of Time, the woman on the beach",
+          "county": "leonard-county",
+          "area": "Vinewood Beach",
+          "where": "On the beach by the Sands of Time retirement home, east of Waning Sands. A woman sunbathing under an umbrella holds it and offers to let you hold it. [What happens](/guides/mysteries/#sands-of-time)."
+        },
+        {
+          "id": "sands-of-time-office",
+          "name": "Sands of Time, the office desk",
+          "county": "leonard-county",
+          "area": "Vinewood Beach",
+          "where": "On a desk in the staff office downstairs in the Sands of Time retirement home. Staff may call the police if you hang around, so grab it and go."
+        },
+        {
+          "id": "sands-of-time-roof",
+          "name": "Sands of Time, on the roof",
+          "county": "leonard-county",
+          "area": "Vinewood Beach",
+          "where": "On the roof of the Sands of Time retirement home, by the big meteorite stuck in a vent. Climb the ladder on the side of one of the buildings."
         }
       ],
       "sources": [
@@ -8697,7 +8723,7 @@
         {
           "label": "The Big Lead: collectibles guide",
           "url": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
-          "note": "Single source, not used: about 30 more (yacht, helicopter and cargo ship wrecks, Belville garage, Selkie Hole x5, Sandbars, Leonida Bay, Zephyr, Featherstone, Saint Attaway, Hyde, Frampton, East Lummox, Sands of Time). It puts one next to the Abismo Key Carcass where Hauk found his next to the Goose Key Carcass; 'glow in the dark' is its claim only. Add rows when Hauk or a second source confirms. GTABase's map lists 6 (no text). No sale price anywhere."
+          "note": "Single source, not used: about 30 more (yacht, helicopter and cargo ship wrecks, Belville garage, Selkie Hole x5, Sandbars, Leonida Bay, Zephyr, Featherstone, Saint Attaway, Hyde, Frampton, East Lummox, Sands of Time). It puts one next to the Abismo Key Carcass where Hauk found his next to the Goose Key Carcass; 'glow in the dark' is its claim only. Add rows when Hauk or a second source confirms. GTABase's map lists 6 (no text). Sale price: $50 from GameSpot + games.gg (Dec 26)."
         },
         {
           "label": "Hauk's own play (Dec 4, third save)",
@@ -8708,6 +8734,11 @@
           "label": "Hauk's own play (Dec 5, third save)",
           "url": "",
           "note": "Primary source, with captures: one at each of the ten Keys wrecks he dived (yacht, fighter plane, sailing ship, freighter, fishing boat, old shipwreck, passenger jet, submarine, helicopter, plus the sailboat and fishing vessel already listed), one outside Burg Facility 5 to the southeast, and one by the Wetman Bay Carcass. Where-lines name the wreck only (his words: meteorite at that wreck); the Big Lead's yacht/helicopter/cargo-ship entries agree."
+        },
+        {
+          "label": "GameSpot + games.gg + Gfinity: meteorites and the Sands of Time",
+          "url": "https://www.gamespot.com/articles/gta-6-meteorites-immortality-secret/",
+          "note": "Read Dec 26, 2026. GameSpot (Dec 16, trusted): $50 each, Kenton or pawn shops; many on coasts and underwater; Selkie Hole caves; Burg habs 3 Mariana, 1 Leonard, 1 Kelly (agrees with ours); Sands of Time in Vinewood Beach: sunbathing woman hands hers over and ages, office computer notes (confiscation, gambling ring, 14 condolence messages), ladder to the roof, large meteorite in a vent; staff may call police. games.gg (Dec 17, https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-sands-of-time-meteorite-encounter-rooftop-location/): $50, pawn shops under Collectible Items, not in Progress / 100%; woman under an umbrella, take or decline she dies either way; fragment on the downstairs office desk; ladder, vent, loose fragment by the crater; pond. Gfinity (Dec 8, https://www.gfinityesports.com/article/gta-6-sands-of-time-meteorite-lady-location-mystery-explained): same woman and outcome, desk fragment, pond. Left out: the 'immortality' speculation, the pond chunks as a row (not clear they can be picked up), 'no wanted level for taking it' (games.gg only), the Burg first name (Zanda vs Xander). Selkie Hole now has two sources (GameSpot + The Big Lead) but no spots, so it is a how-line, not rows."
         }
       ]
     },

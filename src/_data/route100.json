@@ -2838,6 +2838,17 @@
        "t": "**The Lake Bonner killer, Waning Sands.** Once you have the Cut-Off Tool, go to Lake Bonner (south Waning Sands, Leonard County) after midnight, alone. Read the HOA note at all four bodies, the SCOOP container at the building site last, then take the side door of the house at the north-west end. Nothing counts toward 100%, but the Memorial Sanchez Standout waits there. [Step by step](/guides/mysteries/#karen)."
       },
       {
+       "k": "sands-of-time",
+       "tag": "side",
+       "track": "sands:computer",
+       "t": "**The Sands of Time, Vinewood Beach.** At the retirement home east of Waning Sands (Leonard County), take the meteorite from the woman sunbathing on the beach, grab the fragment on the downstairs office desk, read the staff computer and climb the ladder to the roof for a third. Nothing counts toward 100%; the meteorites sell for $50 each. [Step by step](/guides/mysteries/#sands-of-time).",
+       "near": [
+        "meteorites:sands-of-time-beach",
+        "meteorites:sands-of-time-office",
+        "meteorites:sands-of-time-roof"
+       ]
+      },
+      {
        "k": "lighthouse",
        "tag": "side",
        "track": "uw:find:cursed-knife",

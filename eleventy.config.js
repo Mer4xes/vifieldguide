@@ -98,6 +98,22 @@ export default function (eleventyConfig) {
   );
 
   eleventyConfig.addFilter("callouts", callouts);
+  // "On this page" chips for long guides (front matter jump: true). Reads the
+  // h2[id] headings of the rendered body; "more" (Related) is left out, and
+  // jumpLabels: { id: "Short label" } overrides a heading's text.
+  eleventyConfig.addFilter("h2jump", (html, labels) => {
+    const out = [];
+    const re = /<h2 id="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/g;
+    let m;
+    while ((m = re.exec(String(html || "")))) {
+      const id = m[1];
+      if (id === "more" || id === "faq") continue;
+      let t = (labels && labels[id]) || m[2].replace(/<[^>]+>/g, "").replace(/\s*\([^)]*\)\s*$/, "").replace(/^The\s+/, "").trim();
+      t = t.charAt(0).toUpperCase() + t.slice(1);
+      out.push({ id, t });
+    }
+    return out;
+  });
   // Hidden trophy and mission names (Hauk, Dec 18): the first letters stay readable so people can tell what it is,
   // the rest is blurred until revealed. Escapes its input; use with | safe.
   eleventyConfig.addFilter("peek", (str) => {

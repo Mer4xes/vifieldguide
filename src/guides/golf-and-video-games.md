@@ -76,6 +76,8 @@ games:
   - { id: street-trash-3, name: "Street Trash III", kind: "Top-down zombie shooter", on: "Home", where: "On the JoySystem by the TV at home; you play part of it in Feng Shui. Some arcade cabinets have it too." }
   - { id: time-jackers, name: "Time Jackers: Rewind", kind: "Twin-stick shooter", on: "Home", where: "On the JoySystem by the TV at home." }
   - { id: bang-for-your-buck, name: "Bang For Your Buck", kind: "Light-gun hunting game", on: "Arcade", where: "Only on arcade cabinets, not at home. One stands outside Bargain World in Port Gellhorn, Kelly County." }
+jump: true
+jumpLabels: {"overview": "Checklist and trophies", "controls": "Shot controls", "rewards": "Rewards", "challenges": "Challenges"}
 ---
 
 <div class="chal-cats rr-cats">

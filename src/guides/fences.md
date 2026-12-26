@@ -50,6 +50,8 @@ sources:
   - label: "Earlier entries"
     url: "/guides/activities-and-collectibles/#fences"
     note: "Moses, Dunk, Brian's lockup, Donnie's drop, Yasmani and the 100% totals come from the sources recorded on the mission pages, side contacts and the 100% checklist."
+jump: true
+jumpLabels: {"all": "All fences", "cars": "Stolen cars", "jewelry": "Jewelry and Marked Bills", "garage": "Garage storage", "totals": "100% and trophies"}
 ---
 
 > **Note:** This lists the fences in the missions we have written up so far, and grows with the [walkthrough](/walkthrough/).

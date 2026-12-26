@@ -42,6 +42,8 @@ sources:
   - label: "Our trophy data"
     url: "/trophies/top-fun/"
     note: "Top Fun, The Shootist, Earn Cash, Not Kudos (Confirmed)."
+jump: true
+jumpLabels: {"overview": "Checklist and trophies", "drones": "Drone races"}
 ---
 
 > **Note:** Gold medal targets and race challenge start points aren't listed yet.

@@ -54,6 +54,8 @@ faq:
     a: "Not as a set. The 100% checklist and the trophy list don't ask for weapon variants, though the Gutterball Moreland 850 is one of the three valuables for Let's Go Bowling."
 sources:
   - { label: "Unique weapon data", url: "/guides/unique-weapons/", note: "See src/_data/uniqueWeapons.json for every source and what was taken from it. Read Nov 25, 2026." }
+jump: true
+jumpLabels: {"how": "How they work"}
 ---
 {%- set uw = uniqueWeapons %}
 <div class="progress" data-progress="uw:" data-total="{{ uw.items.length }}">

@@ -57,6 +57,8 @@ sources:
   - label: "Our own pages"
     url: "/guides/challenges/#fitness"
     note: "Fitness challenges from challenges.json; Personal Best trophy (trophies.json, PowerPyx trophy guide); Making Gainz at Ajax Gym and the no-public-together rule until VCIA Takedown (mission 69, route); shooting ranges (racesRanges.json: each finished or quit challenge raises Focus, $5 Waiver Pass); fishing raises Focus (fishing guide); alien rescue (mysteries) and The Final Flush (side contacts) raise max stats for good."
+jump: true
+jumpLabels: {"tick-list": "Tick list", "partner": "Training together", "boosts": "Lasting boosts", "gyms": "Gyms", "cardio": "Cardio"}
 ---
 
 > **Note:** Strength and Cardio each go up to **Level 4**, the level the challenges ask for. The Fitness app shows the level you're on (3/4, say) and how far into it you are, and tells you when a stat has a workout window open or when it's done for now and needs rest.

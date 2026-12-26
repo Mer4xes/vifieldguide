@@ -71,6 +71,8 @@ sources:
   - label: "Our own pages"
     url: "/walkthrough/moses/"
     note: "Moses (Slim Jim, Scooter Bros, first registered car, one slot until a garage), Daily Driver (free garage, Vice City Real Estate), Welcome to Vice City (Pay 'n' Spray registers Standard Tracker cars), Steal the Zorrusso for Randy (Key Cloner), fences and money guides, challenges.json, trophies.json."
+jump: true
+jumpLabels: {"controls": "Driving controls", "personal": "Personal vehicles", "trackers": "Trackers", "impound": "Impound", "trophies": "Trophies"}
 ---
 
 > **Note:** The Scooter Bros app fees aren't listed.

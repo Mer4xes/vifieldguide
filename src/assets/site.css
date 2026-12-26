@@ -1877,3 +1877,6 @@ html.has-acct .tipbar-in{display:inline}
 /* 100% route: Jason and Lucia rows */
 .track .rt-bond,.route-legend .rt-bond{color:#ff8fc0}
 .pnr.route>.track .txt .miss{color:var(--gold);font-size:12px}
+
+/* Guides: "On this page" chips at the top of long guides (front matter jump: true) */
+.prose .page-jump{margin:0 0 26px}

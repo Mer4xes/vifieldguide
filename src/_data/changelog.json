@@ -10,6 +10,20 @@
   },
   "entries": [
     {
+      "date": "2026-12-26",
+      "kind": "guide",
+      "title": "The Sands of Time retirement home",
+      "text": "The mysteries guide has a new section on the retirement home in Vinewood Beach where meteorites fell on the roof: the woman on the beach, the staff computer and the rooftop, with a checklist. The meteorite list now says what they sell for.",
+      "url": "/guides/mysteries/#sands-of-time"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "site",
+      "title": "Jump to any section in long guides",
+      "text": "Long guides such as mysteries, secret missions, cars, fitness, money and fences now start with a row of section chips, so you can jump straight to the part you need.",
+      "url": "/guides/mysteries/"
+    },
+    {
       "date": "2026-12-25",
       "kind": "route",
       "title": "Jason and Lucia are on the route",

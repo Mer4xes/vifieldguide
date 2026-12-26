@@ -74,6 +74,9 @@ crumbParent:
 {%- if content | trim %}
 <section class="sec">
   <div class="wrap prose">
+{%- if jump %}{% set jl = content | h2jump(jumpLabels) %}{% if jl.length > 2 %}
+<nav class="strand-jump page-jump" aria-label="On this page"><span class="lab">On this page</span>{% for j in jl %}<a class="chip plain" href="#{{ j.id }}">{{ j.t }}</a>{% endfor %}{% if faq %}<a class="chip plain" href="#faq">FAQ</a>{% endif %}</nav>
+{%- endif %}{% endif %}
 {{ content | callouts | safe }}
   </div>
 </section>

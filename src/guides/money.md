@@ -76,6 +76,8 @@ sources:
   - label: "Earlier entries"
     url: "/walkthrough/buck-me/"
     note: "BuckMe, ATMs, Family Savings and losing pocket cash come from the sources on Buck Me, Recalibration and Checking Out."
+jump: true
+jumpLabels: {"keep-it": "Keep your money", "key-cloner": "Key cloner", "vaults": "Bank vaults"}
 ---
 
 > **Note:** Payouts are rough ranges, not promises.

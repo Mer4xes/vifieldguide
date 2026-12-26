@@ -44,6 +44,8 @@ sources:
   - label: "Our trophy data"
     url: "/trophies/maximum-withdrawal/"
     note: "Maximum Withdrawal, Sneakthief, A Long Road (Confirmed)."
+jump: true
+jumpLabels: {"overview": "What opens when", "smash": "Smash 'n' Grabs"}
 ---
 
 > **Note:** Exact spots aren't listed yet, but every one of these shows on the map once you've uncovered the area.
