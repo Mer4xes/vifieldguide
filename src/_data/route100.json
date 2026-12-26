@@ -2278,12 +2278,6 @@
        ]
       },
       {
-       "k": "pete",
-       "tag": "side",
-       "t": "**Pilot Pete.** Jason only. He calls late in Chapter 3 or early in this one. Passing the Torch (take **Pete's KZ-59** from the hangar's back room before you fly, it's a one-time chance), Backseat Pilot, then three timed Pete's Deliveries; they count toward Strangers & Freaks. [Pete's jobs](/guides/side-contacts/#pete).",
-       "track": "sf:pete"
-      },
-      {
        "k": "yasmani-banks",
        "tag": "side",
        "track": "yasmanijob:banks",
@@ -2335,9 +2329,6 @@
        "n": "Raul calls straight after Lawyer Up, while Party Hard can take longer to come. It starts next door in Crosstown and ends in Stockyard."
       },
       {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
-      },
-      {
        "k": "its-a-date",
        "tag": "side",
        "t": "**It's A Date!** Optional, and right where Heavy Lifting ends. Take Jason and Lucia together to the Courtyard Bar in Stockyard, buy a drink and walk back out. [Optional jobs](/guides/optional-jobs/#its-a-date)."
@@ -2352,9 +2343,17 @@
        "n": "Opens when Valentina gets in touch, which can be a while after Lawyer Up."
       },
       {
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
+      },
+      {
        "k": "pay-abe",
        "tag": "limited",
        "t": "**Have $75,000 ready for Pay Abe's Fee.** After Party Hard, Abe's law firm texts you for the fee. Pay it in the BuckMe app; the story doesn't move on until you do."
+      },
+      {
+       "k": "pete-backseat",
+       "tag": "side",
+       "t": "**Pilot Pete: Backseat Pilot.** Jason only. His text comes a while after Passing the Torch. Seven drops in two in-game hours for $20,000. [How it goes](/guides/side-contacts/#pete-backseat)."
       },
       {
        "k": "bad-driver",
@@ -2368,6 +2367,12 @@
        "k": "fr-billy",
        "tag": "side",
        "t": "**Hometown Heroes (Billy).** Billy texts a few in-game days after The Impaler. It starts at the Mud Club with both Jason and Lucia, pays $10,000 and ends his strand. [How it goes](/guides/side-contacts/#billy-heroes)."
+      },
+      {
+       "k": "pete",
+       "tag": "side",
+       "t": "**Pilot Pete: three Pete's Deliveries.** Jason only, and each one has to land by a set hour. They come a while after Backseat Pilot, pay $20,000 each and finish Pete's Strangers & Freaks strand. [How they go](/guides/side-contacts/#pete-deliveries).",
+       "track": "sf:pete"
       },
       {
        "k": "drequan-gift",

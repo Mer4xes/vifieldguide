@@ -25,7 +25,7 @@ objectives:
 rewards:
   - { label: Cash, value: "None" }
   - { label: Costs, value: "$75,000 for Pay Abe's Fee, straight after" }
-  - { label: Next, value: "Heavy Lifting" }
+  - { label: Next, value: "Photo/Shoot" }
 faq:
   - q: "How much is Abe's fee in GTA 6?"
     a: "**$75,000.** Right after Party Hard, Abe's law firm texts you for it. Pay it in the BuckMe app; the story doesn't continue until you do."
@@ -85,7 +85,7 @@ Back with Jason, keep fighting while you follow the floor round to the left. Gun
 
 ## Lucia: through the vent
 
-As Lucia, shoot the man in the lift. Climb the stairs to the hole in the wall, interact to get into the vent and crawl along until you drop down onto the party floor.
+As Lucia you don't need to shoot anyone here: the man in the lift dies in the fall. Climb the ladder in the shaft, interact to get into the vent and crawl along until you drop down onto the party floor.
 
 ## Clear the party floor
 
@@ -109,7 +109,7 @@ Run up to the roof as Jason and press X / A to leap onto the helicopter as it li
 
 ## Land on the helipad
 
-You're flying now. Head back to Megamundo and set the helicopter down on the rooftop helipad to finish.
+You're flying now. Head back to Megamundo and set the helicopter down on the rooftop helipad. The mission ends back at the Y Hotel.
 
 ## Afterwards: Pay Abe's Fee
 
