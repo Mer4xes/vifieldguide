@@ -2309,7 +2309,7 @@
       {
        "k": "free-call",
        "tag": "limited",
-       "t": "**This Is a Free Call From…** Lucia only and limited-time, not needed for 100%. Shayna can phone from late Chapter 3 on. Go straight to the prison in Hamlet when she does. [How it goes](/guides/optional-jobs/#free-call)."
+       "t": "**This Is a Free Call From…** Lucia only and limited-time, not needed for 100%. Shayna can phone from late Chapter 3 on. Go straight to the prison in Hamlet when she does, before any other mission: it's soon gone. [How it goes](/guides/optional-jobs/#free-call)."
       },
       {
        "k": "t-boxes",
@@ -2328,10 +2328,10 @@
        "n": "Afterwards the **Thompson Court Garage** in Ocean Beach is yours: two more spaces for [On the Spot](/trophies/on-the-spot/)."
       },
       {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
+       "m": 65
       },
       {
-       "m": 65
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
       },
       {
        "m": 66

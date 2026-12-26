@@ -40,7 +40,7 @@ Walk through to the back of the office and talk to Sandy, Abe's assistant.
 
 ## Go to Abe
 
-Head upstairs to Abe Gonzalez's office. The mission ends after the meeting.
+Head upstairs to Abe Gonzalez's office. The mission ends after the meeting, outside the office.
 
 > **Spoiler:** Abe will take on their legal trouble, but he wants a favour in return. With Jason out of the room, he tells Lucia her case would be far easier if she gave Jason up. She turns him down.
 

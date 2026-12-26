@@ -196,7 +196,7 @@ One car is enough to finish it, though you can get both back if you like. How re
 
 **Lucia · Hamlet · late Chapter 3 or early Chapter 4 · missable**
 
-Shayna, a friend from prison, is getting out and phones Lucia for a ride. The call can come any time after [South Leonida Real Estate](/walkthrough/south-leonida-real-estate/). Say yes and the job goes on Lucia's map as **Pick up Shayna**, with an hourglass: go at once, because when the time runs out it's gone.
+Shayna, a friend from prison, is getting out and phones Lucia for a ride. The call can come any time after [South Leonida Real Estate](/walkthrough/south-leonida-real-estate/). Say yes and the job goes on Lucia's map as **Pick up Shayna**, with an hourglass. Go at once, before you start any other mission: the wait is short, and when the time runs out it's gone.
 
 <ol class="cheat-steps">
 <li><b>Pick her up.</b> Drive to the prison in Hamlet and take Shayna to her boyfriend Raph's house in Southside.</li>
