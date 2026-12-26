@@ -2130,9 +2130,6 @@
        "k": "pete-torch",
        "tag": "side",
        "t": "**Pilot Pete: Passing the Torch.** Jason only. Pete can call about his drops around now; if he hasn't, he will early in Chapter 4. It starts at the Sundown Private Airfield in Leonard County, ends at the airstrip south of Port Gellhorn and pays $12,000. Take **Pete's KZ-59** from the back room before you fly: it's a one-time chance. [How it goes](/guides/side-contacts/#pete-torch)."
-      },
-      {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
       }
      ]
     },
@@ -2255,6 +2252,9 @@
       {
        "m": 61,
        "n": "For the Perfect Heist, listen for the chime when the vault cable hooks, then take all ten big stacks before anything else. If a part goes wrong, retry the checkpoint at once."
+      },
+      {
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
       }
      ]
     }
