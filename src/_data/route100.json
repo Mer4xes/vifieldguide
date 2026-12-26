@@ -2334,6 +2334,11 @@
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
       },
       {
+       "k": "billy-impaler",
+       "tag": "side",
+       "t": "**The Impaler (Billy).** Billy calls a few in-game days after Mall Rats and Wyman texts: answer him to get the police impound in Ambrosia on the map. Do it soon, since Billy's last job only comes some days later. [How it goes](/guides/side-contacts/#billy-impaler)."
+      },
+      {
        "m": 66
       },
       {
@@ -2356,6 +2361,11 @@
       },
       {
        "m": 68
+      },
+      {
+       "k": "fr-billy",
+       "tag": "side",
+       "t": "**Hometown Heroes (Billy).** Billy texts a few in-game days after The Impaler. It starts at the Mud Club with both Jason and Lucia, pays $10,000 and ends his strand. [How it goes](/guides/side-contacts/#billy-heroes)."
       },
       {
        "k": "drequan-gift",
@@ -3081,11 +3091,6 @@
     {
      "h": "F: strands and the rest",
      "items": [
-      {
-       "k": "fr-billy",
-       "tag": "side",
-       "t": "**Billy:** The Impaler, then Hometown Heroes (Jason and Lucia together), which ends the strand. [Billy's jobs](/guides/side-contacts/#billy)."
-      },
       {
        "k": "fr-strands",
        "tag": "side",
