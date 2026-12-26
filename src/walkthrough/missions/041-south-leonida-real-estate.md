@@ -20,7 +20,7 @@ rewards:
   - { label: Next, value: "Tyrone" }
 faq:
   - q: "Why isn't South Leonida Real Estate showing up in GTA 6?"
-    a: "Mia has to call first. It opens after Mami Knows Best, but her call can take many in-game days; ours came right after [Cooties](/walkthrough/cooties/). An earlier text about the house isn't the call. Then switch to Lucia: it's listed as **Meet Mia** and is hers alone."
+    a: "Mia has to call first. It opens after Mami Knows Best, but her call can take many in-game days, often until late in the chapter. Play other jobs or sleep to pass the time. An earlier text about the house isn't the call. Then switch to Lucia: it's listed as **Meet Mia** and is hers alone."
   - q: "When does Mia pay the $2,000?"
     a: "Many in-game days after the mission. Keep playing and it turns up."
   - q: "What if you lose the car in South Leonida Real Estate?"
@@ -35,7 +35,7 @@ sources:
   - { label: "PC Gamer: mission list", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", note: "Lucia has a run-in with M7. Nov 18, 2026." }
 ---
 
-Opens after [Mami Knows Best](/walkthrough/mami-knows-best/), once Mia **calls** Lucia. That can take many in-game days: for us the call came right after [Cooties](/walkthrough/cooties/). On the map it's called **Meet Mia**, and only Lucia can start it.
+Opens after [Mami Knows Best](/walkthrough/mami-knows-best/), once Mia **calls** Lucia. That can take many in-game days, so expect it late in the chapter, around [Cooties](/walkthrough/cooties/). On the map it's called **Meet Mia**, and only Lucia can start it.
 
 > **Tip:** Lucia starts the gunfight at the end with only a pistol. Come with full ammo, and buy body armor on the way if you're out.
 

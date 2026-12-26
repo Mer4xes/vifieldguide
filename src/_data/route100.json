@@ -2057,16 +2057,16 @@
       },
       {
        "m": 58,
-       "n": "Before the two heist jobs below: it's Lucia's too, and Mia's call comes right after."
+       "n": "It's Lucia's, like the next two, so take them in one go."
       },
       {
        "m": 41,
-       "n": "Listed as Meet Mia, Lucia only. It opens when Mia **calls**, which for us was right after Cooties; the text she sends earlier isn't it."
+       "n": "Listed as Meet Mia, Lucia only. It opens when Mia **calls**, many in-game days after Mami Knows Best; the text she sends earlier isn't it. Not there yet? Carry on and come back."
       },
       {
        "k": "dodos-twin",
        "tag": "side",
-       "t": "**Twin Flames (Dodos Rising).** With the chimp and the orca done, Tyler texts about shutting down the fracking site. He's in Watson Bay, on the way to Andrea for The Missing Link, and the job ends where it starts, so do it first. [How it goes](/guides/side-contacts/#dodos-twin)."
+       "t": "**Twin Flames (Dodos Rising).** With the chimp and the orca done, Tyler texts after a while about shutting down the fracking site. He's in Watson Bay, on the way to Andrea for The Missing Link, and the job ends where it starts, so do it first. [How it goes](/guides/side-contacts/#dodos-twin)."
       },
       {
        "m": 56,
@@ -2080,12 +2080,12 @@
       {
        "k": "andy-label",
        "tag": "side",
-       "t": "**Read the Label (Cellerica).** Lucia only. Cecilia's text came right after The Missing Link for us, and the van is in the north of Vice City, so do it before you switch to Jason. Listed as Retrieve the Cellerica Van. [How it goes](/guides/side-contacts/#andy-label)."
+       "t": "**Read the Label (Cellerica).** Lucia only. Cecilia texts Lucia a while after Peach!. The van is in the north of Vice City, so do it before you switch to Jason. Listed as Retrieve the Cellerica Van. [How it goes](/guides/side-contacts/#andy-label)."
       },
       {
        "k": "mall-rats",
        "tag": "side",
-       "t": "**Mall Rats (Billy).** Billy texts around Company Property. Go alone as Jason: it starts behind the Malibu in Ocean Beach, ends in La Perle and pays $12,000. [How it goes](/guides/side-contacts/#billy-mall-rats)."
+       "t": "**Mall Rats (Billy).** Billy texts well into the chapter. Go alone as Jason: it starts behind the Malibu in Ocean Beach, ends in La Perle and pays $12,000. [How it goes](/guides/side-contacts/#billy-mall-rats)."
       },
       {
        "k": "bond-safe-word",
@@ -2105,15 +2105,12 @@
       {
        "k": "dodos-rise",
        "tag": "side",
-       "t": "**Dodo, Rise! (Dodos Rising).** The text came right after Safe Word for us. It starts at Emerald Springs, east of Port Gellhorn, and ends at the watchtower in Grassrivers. Do it while you wait for Karim: his text about Hidden Charges was there when we finished. It ends the strand and pays $5,000. [How it goes](/guides/side-contacts/#dodos-rise)."
-      },
-      {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
+       "t": "**Dodo, Rise! (Dodos Rising).** The text comes a while after Twin Flames. It starts at Emerald Springs, east of Port Gellhorn, and ends at the watchtower in Grassrivers. It's a good way to pass the time while you wait for Karim to text about Hidden Charges. It ends the strand and pays $5,000. [How it goes](/guides/side-contacts/#dodos-rise)."
       },
       {
        "k": "andy-puff",
        "tag": "side",
-       "t": "**Puff Puff Pass (Cellerica).** Lucia only, in Belville. The last of Andy's jobs, open for us after Dodo, Rise!. It pays $10,000, Andy's $5,000 comes back, and it gives you a hidden trophy. [How it goes](/guides/side-contacts/#andy-puff)."
+       "t": "**Puff Puff Pass (Cellerica).** Lucia only, in Belville. The last of Andy's jobs; the message comes a while after Read the Label. It ends in Belville, pays $10,000, Andy's $5,000 comes back, and it gives you a hidden trophy. [How it goes](/guides/side-contacts/#andy-puff)."
       },
       {
        "k": "bond-hidden-charges",
@@ -2126,8 +2123,11 @@
        "n": "Opens when Karim **texts**, not straight after Safe Word. Plant all three charges: the Perfect Heist needs every one."
       },
       {
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
+      },
+      {
        "m": 60,
-       "n": "Take the red bag near the end of the table in the first room. Leave the room without it and its cash and bonus are gone."
+       "n": "Boobie texts after Hidden Charges: meet him in the Bayside apartment. Take the red bag near the end of the table in the first room. Leave the room without it and its cash and bonus are gone."
       }
      ]
     },

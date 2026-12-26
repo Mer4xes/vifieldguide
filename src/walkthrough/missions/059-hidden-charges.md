@@ -73,6 +73,6 @@ The lift is on the left inside. Up on the roof, go round the far side of the gre
 
 ## Get away
 
-Leave as soon as the last charge is in. If you don't have a parachute, take one from the box on the rooftop. Jump, glide clear, and stay out of the police search area. The mission ends once they stop looking for you.
+The last charge gets you **one star**. A parachute takes you clear of it: if you don't have a parachute, take one from the box on the rooftop. Jump, glide away, and stay out of the police search area. The mission ends once they stop looking for you.
 
 See the [walkthrough list](/walkthrough/#chapter-3) for the rest of Chapter 3.
