@@ -779,7 +779,7 @@
        "k": "t-boxes-start",
        "track": "trophy:little-boxes",
        "tag": "trophy",
-       "t": "**Little Boxes:** the garages are sold through the Vice City Real Estate app from here. There are 8 to buy; the cheapest is Mitchell Auto Center ($5,000), then Persistence Road in Belville ($9,500), just east of Port Gellhorn. [Every garage](/guides/garages/).",
+       "t": "**Little Boxes:** the garages are sold through the Vice City Real Estate app from here, 8 in all. Don't buy them yet: they're 20% cheaper from Chapter 4. If you need a space now, take Mitchell Auto Center ($5,000) or Persistence Road in Belville ($9,500). [Every garage](/guides/garages/).",
        "guide": "/guides/garages/"
       },
       {
@@ -2152,13 +2152,6 @@
        "n": "Ammu-Nation only sells three sidearms in Chapter 1, so only the five longarms can be done there. The sidearm half has to wait until more pistols are on sale."
       },
       {
-       "k": "t-boxes",
-       "track": "trophy:little-boxes",
-       "tag": "trophy",
-       "t": "**Little Boxes:** start buying the garage properties. [Prices and areas](/guides/garages/#compare).",
-       "guide": "/guides/garages/#compare"
-      },
-      {
        "k": "t-treat",
        "track": "trophy:treat-yo-self",
        "tag": "trophy",
@@ -2252,9 +2245,6 @@
       {
        "m": 61,
        "n": "For the Perfect Heist, listen for the chime when the vault cable hooks, then take all ten big stacks before anything else. If a part goes wrong, retry the checkpoint at once."
-      },
-      {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
       }
      ]
     }
@@ -2272,11 +2262,6 @@
        "k": "save-ch4",
        "tag": "save",
        "t": "**Manual save** at the start of the chapter."
-      },
-      {
-       "k": "free-call",
-       "tag": "limited",
-       "t": "**This Is a Free Call From…** Optional, Lucia only and limited-time. Take it straight away."
       },
       {
        "k": "eddie",
@@ -2322,6 +2307,18 @@
        "miss": true
       },
       {
+       "k": "free-call",
+       "tag": "limited",
+       "t": "**This Is a Free Call From…** Lucia only and limited-time, not needed for 100%. Shayna can phone from late Chapter 3 on. Go straight to the prison in Hamlet when she does. [How it goes](/guides/optional-jobs/#free-call)."
+      },
+      {
+       "k": "t-boxes",
+       "track": "trophy:little-boxes",
+       "tag": "trophy",
+       "t": "**Little Boxes:** BuckMe Premium is open now and takes 20% off garages, so buy them from here on: $128,000 for all eight. Keep $75,000 aside for Abe first. [Prices and areas](/guides/garages/#compare).",
+       "guide": "/guides/garages/#compare"
+      },
+      {
        "k": "savings-start",
        "tag": "note",
        "t": "**Start filling Family Savings.** The account can now hold **$2,000,000**, and the best ending needs all of it. Whatever you don't plan to spend can go in from here on; it can't be taken out again. [How to get there](/guides/money/#two-million)."
@@ -2329,6 +2326,9 @@
       {
        "m": 64,
        "n": "Afterwards the **Thompson Court Garage** in Ocean Beach is yours: two more spaces for [On the Spot](/trophies/on-the-spot/)."
+      },
+      {
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
       },
       {
        "m": 65

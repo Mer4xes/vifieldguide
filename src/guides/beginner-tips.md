@@ -156,7 +156,7 @@ Driving is usually fastest, but when you don't feel like it, there are three way
 | **Paradise Taxi** | Early in Chapter 1 | Call it from **Contacts** on your phone (up on the D-pad) and pick where to go. | Pocket cash |
 | **RydeMe** | Chapter 2 | Open the app on your phone. Ask for a ride home to your safehouse, or to anywhere else. | BuckMe |
 
-A taxi or RydeMe car drives the whole way in real time. To skip it, focus on the driver with **L2** (**LT**) and press **Triangle** (**Y**): that's **$100** on top of the fare. From Chapter 3, **BuckMe Premium** takes 20% off every RydeMe trip.
+A taxi or RydeMe car drives the whole way in real time. To skip it, focus on the driver with **L2** (**LT**) and press **Triangle** (**Y**): that's **$100** on top of the fare. From the start of Chapter 4, **BuckMe Premium** takes 20% off every RydeMe trip, 20% off [garages](/guides/garages/) and 10% off at Vice Vinyl.
 
 > **Watch out:** Paradise Taxi only takes the cash in your pocket. If you've banked it all, take some out at an ATM first.
 

@@ -26,6 +26,8 @@ faq:
     a: "Play on into Chapter 4. The trophy says **Complete Chapter 3**, but it pops once **Ocean Beach** and **Another Life** are done. You can't miss it."
   - q: "Is Another Life a flashback?"
     a: "Yes. You play as **Lucia**, and it's all short interactions with no fail state. Details are in the spoiler boxes on this page."
+  - q: "What does BuckMe Premium give you in GTA 6?"
+    a: "20% off RydeMe trips, 20% off garages in the Vice City Real Estate app and 10% off at Vice Vinyl, plus a $2,000,000 account limit. If you've been waiting to buy [garages](/guides/garages/), now is the time."
   - q: "What is Pool Day in GTA 6?"
     a: "A short scene straight after Another Life that isn't marked on the map. Jason fetches Lucia a cocktail at the Y Hotel pool, meets **Eddie Acosta** on the way back, and the walk on the beach ends with a call from Valentina that opens the next two missions."
   - q: "Should you accept Eddie Acosta's party invite?"

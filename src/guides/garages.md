@@ -8,7 +8,7 @@ summary: All 16 garages in one list. The eight you buy for Little Boxes, cheapes
 order: 4
 glow: violet
 spoilerFree: true
-updated: 2026-11-26
+updated: 2026-12-26
 facts:
   - { k: To buy, v: "8", status: Reported }
   - { k: Free, v: "6 + 2 bonus", status: Reported }
@@ -16,6 +16,7 @@ facts:
   - { k: Buy them in, v: "Vice City Real Estate", status: Reported }
 tldr:
   - "**Eight garages are for sale** in the **Vice City Real Estate** app, which Lucia gets soon after [Daily Driver](/walkthrough/daily-driver/) in Chapter 2. Prices run from $5,000 to about $40,000, and each holds one car. Buying all eight earns [Little Boxes](/trophies/little-boxes/)."
+  - "**Wait for Chapter 4 if you can.** BuckMe Premium opens at the start of it and takes **20% off** every garage, so all eight cost $128,000 instead of $160,000. Before that, only buy the one you need."
   - "**The story gives you four more:** Port Gellhorn Station after Daily Driver, Thompson Court after Company Cars, and NE 15th Street and Pegassi Residences after mission 91 in Chapter 5. They hold one, two, two and three cars."
   - "**Southside Storage** is the reward for photographing all five [1010 Murals](/collectibles/1010-murals/). The keypad code is **1010**, and the 1010 Cheetah is waiting inside."
   - "**Domestic Timbers** in Balsero is Randy's thank-you once his car jobs are done, with Raul's old Pegassi Tempesta parked inside. [Randy's jobs](/guides/side-contacts/#randy-jobs)."
@@ -26,7 +27,9 @@ faq:
   - q: "How do you buy a garage in GTA 6?"
     a: "Through the Vice City Real Estate app on the phone. It's installed shortly after the Chapter 2 mission Daily Driver, when Moses also gives Lucia a garage in Port Gellhorn for free. All eight garages for sale are listed in the app."
   - q: "How much do the garages cost in GTA 6?"
-    a: "Mitchell Auto Center $5,000, Persistence Road $9,500, 7th Avenue $12,000, Store n' Bolt $16,800, Wyatt Motors $21,600, Vela Rota Drive $24,000, Bonita Court $34,000 and Atlantic Court $40,000."
+    a: "Mitchell Auto Center $5,000, Persistence Road $9,500, 7th Avenue $12,000, Store n' Bolt $16,800, Wyatt Motors $21,600, Vela Rota Drive $24,000, Bonita Court $34,000 and Atlantic Court $40,000. With BuckMe Premium, from the start of Chapter 4, each is 20% cheaper."
+  - q: "When should you buy garages in GTA 6?"
+    a: "From Chapter 4 on. BuckMe Premium opens there and gives 20% off in the Vice City Real Estate app, which saves $32,000 on all eight."
   - q: "What is the cheapest garage in GTA 6?"
     a: "Mitchell Auto Center in the middle of Kelly County, east of Port Gellhorn, at $5,000. Persistence Road in western Belville is next at $9,500."
   - q: "How do you get the Little Boxes trophy in GTA 6?"
@@ -61,7 +64,7 @@ jumpLabels: {"compare": "Side by side", "buy": "Bought", "story": "From the stor
 </tbody>
 </table></div>
 
-> **Tip:** The cheap ones are spread out: Mitchell Auto Center, Store n' Bolt and Wyatt Motors are all in Kelly County, so you can start buying while the story is still there.
+> **Tip:** The cheap ones are spread out: Mitchell Auto Center, Store n' Bolt and Wyatt Motors are all in Kelly County, so take them in one trip. Buy from Chapter 4 on, when BuckMe Premium takes 20% off.
 
 <div class="finder">
 <div class="filters" data-filter-group="gar" role="group" aria-label="Filter garages">

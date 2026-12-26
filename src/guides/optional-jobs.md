@@ -192,6 +192,22 @@ One car is enough to finish it, though you can get both back if you like. How re
 
 <h2 id="chapter-4">Chapter 4 jobs, step by step</h2>
 
+<h3 id="free-call">This Is a Free Call From…</h3>
+
+**Lucia · Hamlet · late Chapter 3 or early Chapter 4 · missable**
+
+Shayna, a friend from prison, is getting out and phones Lucia for a ride. The call can come any time after [South Leonida Real Estate](/walkthrough/south-leonida-real-estate/). Say yes and the job goes on Lucia's map as **Pick up Shayna**, with an hourglass: go at once, because when the time runs out it's gone.
+
+<ol class="cheat-steps">
+<li><b>Pick her up.</b> Drive to the prison in Hamlet and take Shayna to her boyfriend Raph's house in Southside.</li>
+<li><b>Search the house.</b> Go in with her. While the two of them argue, take the valuables on the kitchen table and in the bedroom on the right: about $1,500.</li>
+<li><b>Talk Shayna down.</b> She pulls a gun on Raph. Calming her makes the scene longer and costs you nothing.</li>
+<li><b>Deal with the visitors.</b> Three gang members turn up. Talk them into leaving and you get about $1,200 in drugs; shoot all three and your half of the bag sells for about $5,000.</li>
+<li><b>Leave quickly.</b> The police are on their way, and the job ends once you're clear.</li>
+</ol>
+
+It isn't needed for 100% and has no trophy.
+
 <h3 id="its-a-date">It's A Date!</h3>
 
 **Jason and Lucia together · Stockyard, Vice City · after [Heavy Lifting](/walkthrough/heavy-lifting/)**

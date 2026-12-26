@@ -305,10 +305,10 @@
       "ch": "ch4",
       "track": "route:free-call",
       "name": "This Is a Free Call From…",
-      "when": "After Child's Play · Lucia · limited time",
-      "d": "Shayna's one-off call. Take it straight away.",
-      "u": "/guides/missables/#chapter-4",
-      "pay": "Timed",
+      "when": "Late Chapter 3 or early Chapter 4 · Lucia · limited time",
+      "d": "Drive Shayna from the prison to Southside. Take it straight away.",
+      "u": "#free-call",
+      "pay": "Up to $6,500",
       "tags": "missable timed"
     },
     {
