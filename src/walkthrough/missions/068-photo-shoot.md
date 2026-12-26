@@ -65,6 +65,6 @@ More of them arrive.
 
 > **Watch out:** Cars pull in from the right, and garage doors on the left of the alley can open with more gunmen behind them. Keep an eye on both sides.
 
-Once everyone is down, get to the car at the end of the alley to finish.
+Once everyone is down, get to the car at the end of the alley to finish. You're in Crosstown.
 
 > **Spoiler:** To make up for it, KD promises Dre'Quan a meeting with Royce Jones, another club promoter.

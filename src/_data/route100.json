@@ -2343,9 +2343,6 @@
        "n": "Opens when Valentina gets in touch, which can be a while after Lawyer Up."
       },
       {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
-      },
-      {
        "k": "pay-abe",
        "tag": "limited",
        "t": "**Have $75,000 ready for Pay Abe's Fee.** After Party Hard, Abe's law firm texts you for the fee. Pay it in the BuckMe app; the story doesn't move on until you do."
@@ -2389,6 +2386,9 @@
        "near": [
         "collectible-cards:wrath-11"
        ]
+      },
+      {
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
       },
       {
        "m": 70
