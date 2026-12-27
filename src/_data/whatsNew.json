@@ -10,6 +10,15 @@
     "cta": "Create a free account"
   },
   {
+    "date": "2026-12-27",
+    "tag": "New guide",
+    "title": "Easter eggs worth a detour",
+    "text": "Arthur Morgan's hat, the Mario and Luigi caps and a dog on a jet ski.",
+    "url": "/guides/easter-eggs/",
+    "img": "/assets/img/full/act-boats.webp",
+    "pos": "50% 50%"
+  },
+  {
     "date": "2026-12-20",
     "tag": "New guide",
     "title": "How to get the best ending",
@@ -61,24 +70,6 @@
     "text": "The ones your map never shows, with rewards and every step.",
     "url": "/guides/secret-missions/",
     "img": "/assets/img/full/vice-city-12.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-12-19",
-    "tag": "New",
-    "title": "More health, stamina and focus",
-    "text": "All 11 permanent boosts, in the order you can get them.",
-    "url": "/guides/stat-boosts/",
-    "img": "/assets/img/full/act-gym.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-12-18",
-    "tag": "New",
-    "title": "Which car is fastest? Full stat table",
-    "text": "Speed, acceleration, handling and more for 194 cars and bikes, sortable by class.",
-    "url": "/vehicles/stats/",
-    "img": "/assets/img/full/act-carmeet.webp",
     "pos": "50% 50%"
   }
 ]

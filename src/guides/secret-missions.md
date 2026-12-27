@@ -8,7 +8,7 @@ summary: Seven missions and puzzles that never show up on your map. Where to go,
 order: 4
 glow: pink
 spoilerFree: true
-updated: 2026-12-19
+updated: 2026-12-27
 image: /assets/img/full/vice-city-12.webp
 facts:
   - { k: Secret missions, v: "7", status: Reported }
@@ -213,6 +213,7 @@ Somebody is shooting people from the rooftops of Vice Beach, and something even 
 <a class="card link" href="/guides/mysteries/#aliens"><span class="pin">Chapter 2 on</span><h3>The alien secret</h3><p>An abandoned car at the roadside, a strange dream and a lab south of Hamlet. Raises health, stamina and focus for both leads.</p></a>
 <a class="card link" href="/guides/mysteries/#russo"><span class="pin">Chapter 3 on</span><h3>President Russo's bunkers</h3><p>Two hidden bunkers with every code, three unique guns, a tank and a permanent Focus boost.</p></a>
 <a class="card link" href="/guides/mysteries/#lighthouse"><span class="pin">Night</span><h3>The haunted lighthouse</h3><p>Two ghosts, a journal and the Cursed Knife, off the coast of Leonard County.</p></a>
+<a class="card link" href="/guides/easter-eggs/"><span class="pin">Five quick ones</span><h3>Easter eggs</h3><p>Arthur Morgan's hat, the Mario and Luigi caps, Cool Dog on his jet ski and the Silent Hill hotel.</p></a>
 <a class="card link" href="/guides/stat-boosts/"><span class="pin">All of them</span><h3>Permanent stat boosts</h3><p>Every secret, job and challenge that raises maximum health, stamina or focus for good.</p></a>
 </div>
 
