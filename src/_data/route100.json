@@ -2411,9 +2411,6 @@
        "near": [
         "collectible-cards:pounders-12"
        ]
-      },
-      {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
       }
      ]
     },
@@ -2432,6 +2429,9 @@
       {
        "m": 77,
        "n": "Goes on the map with Abe's call (*Rafa's Kidnapping* in the mission list) once Jason has nothing else open."
+      },
+      {
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
       },
       {
        "m": 78,
