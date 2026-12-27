@@ -2406,11 +2406,14 @@
        "m": 76
       },
       {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
+       "m": 71,
+       "n": "Nate texts Lucia a while after Amateur Hour. If he hasn't yet, do Fresh Evidence first.",
+       "near": [
+        "collectible-cards:pounders-12"
+       ]
       },
       {
-       "m": 71,
-       "n": "Opens when Nate gets in touch with Lucia, which can take a while after Amateur Hour."
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
       }
      ]
     },
