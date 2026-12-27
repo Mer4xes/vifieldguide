@@ -8,7 +8,7 @@ appears: [drequan-priest]
 difficulty: 2
 summary: Dre'Quan and Jason break into a guarded mansion on Starfish Island at night to get at something kept in its basement. Quiet on the way in, loud on the way out, and there's a tiger loose in the house.
 description: "Fresh Evidence walkthrough for GTA 6: get over the wall on Starfish Island, hide the guard, find the key card, get past the tiger with raw meat, open the hidden room in the basement and escape by boat."
-updated: 2026-11-21
+updated: 2026-12-27
 objectives:
   - Drive to Starfish Island with Dre'Quan
   - Get over the wall
@@ -26,10 +26,11 @@ faq:
   - q: "Where is the key card in Fresh Evidence?"
     a: "In the master bedroom upstairs. You need it to call the elevator down to the basement."
   - q: "How do you open the wall in the basement?"
-    a: "The hidden room is behind a mural. A shelf nearby holds several items; one of them fits the slot in the wall. Take one and try it, and if it's the wrong one, put it back and try the next."
+    a: "The hidden room is behind a mural. A shelf nearby holds several items, and all but one have their symbol on the wall. Take the one that's missing there, the **hand holding a mic**, and put it in the slot."
   - q: "How do you escape in Fresh Evidence?"
     a: "Not through the front, where the guards come in. Head for the dock at the back of the house, take the boat and stay on the water until the police lose you."
 sources:
+  - { label: "Hauk's own play", note: "Dec 27, 2026: the right item is the one whose symbol is not on the mural wall, the hand holding a mic. Ends in Ocean Beach. Done before Cash Injections, which had still not opened." }
   - { label: "Output Lag", url: "https://outputlag.com/guides/gta-6-fresh-evidence-mission/", note: "Read Nov 21, 2026. Chapter 4, Jason, giver Dre'Quan, Starfish Island at night. Over the wall, knock out a guard and hide him in a closet, key card in the master bedroom, balcony drop if the hallway is blocked, tiger near the elevator distracted with meat from the fridge, elevator to the basement, hidden room behind a mural, rock-paper-scissors with Dre'Quan, pick the right item for the slot, files copy while you watch footage, take a gun, fight up, escape by speedboat at the back, police helicopter. Next Child's Play. Single-source details left out: gate guard, borrowed car deadline, Dre'Quan boosting Jason, helicopter, unnamed sign-on bonus, tape drop scene." }
   - { label: "Sweat School", url: "https://sweatschool.app/gta-6/story/fresh-evidence/", note: "Read Nov 21, 2026. Same mission: Jason, Chapter 4, Dre'Quan, Starfish Island at night, over the wall, knock out a guard and carry him to a closet, key card by the bed, tiger loose, balcony drop, raw meat from the fridge, elevator, round basement room with a gold mural, rock-paper-scissors decides who opens it, pick the right item for the hole, Dre'Quan copies files, take guns from the wall, fight out, boat at the dock, lose the cops. Next Child's Play. Left out (single source or second-hand): start at Jack of Hearts and the Watch It + Adventures in Babysitting prerequisite, Snap Gun door, bottle lure, which mural item is right, $10,000 reward." }
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-fresh-evidence-walkthrough", note: "In search results Nov 21, 2026, but the fetch failed (client error), as on Nov 20. Try again on a later run for reward and start details." }
@@ -65,7 +66,7 @@ Downstairs, take the **raw meat** from the fridge and throw it away from where y
 
 > **Spoiler:** The basement looks like a dead end, but the room you're after is behind a large mural. Dre'Quan settles who opens it with a game of rock-paper-scissors.
 
-Look at the shelf of items near the mural: one of them fits the slot in the wall. Pick one up and try it. If nothing happens, put it back and try another until the wall opens.
+Compare the items on the shelf with the symbols on the wall. The one you need is the one **without a symbol on the wall**: the **hand holding a mic**. Put it in the slot and the wall opens.
 
 > **Spoiler:** Inside is a security room. While Dre'Quan copies what you came for, you can look through the videos on the screens.
 
@@ -75,4 +76,4 @@ Grab a gun in the room before you leave, because guards are coming down for you.
 
 ## Escape by boat
 
-Don't head for the front, that's where more guards arrive. Go for the dock at the back of the house, take the boat and keep going until the police lose you. The mission ends once you're clear.
+Don't head for the front, that's where more guards arrive. Go for the dock at the back of the house, take the boat and keep going until the police lose you. The mission ends in **Ocean Beach** once you're clear.

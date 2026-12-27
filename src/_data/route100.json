@@ -2286,7 +2286,7 @@
      ]
     },
     {
-     "h": "Part A: missions 62 to 73, and 75",
+     "h": "Part A: missions 62 to 73, 75 and 76",
      "items": [
       {
        "m": 62
@@ -2403,15 +2403,19 @@
        "m": 72
       },
       {
+       "m": 76
+      },
+      {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
       },
       {
-       "m": 71
+       "m": 71,
+       "n": "Opens when Nate gets in touch with Lucia, which can take a while after Amateur Hour."
       }
      ]
     },
     {
-     "h": "Part B: mission 74, then 76 to 86",
+     "h": "Part B: mission 74, then 77 to 86",
      "items": [
       {
        "m": 74
@@ -2421,9 +2425,6 @@
        "tag": "limited",
        "t": "**Dragon Gate Furia** (Standout vehicle, not needed for 100%): Chapter 4 only. Sleep at the Y Hotel and walk out through the lobby in the morning; one day a driver pulls up out front in it. It tends to turn up from around now. Scan it before the chapter ends. [Ultra-Luxe Standouts](/vehicles/standouts/ultra-luxe/).",
        "track": "sto:ultra-luxe:dragon-gate-furia"
-      },
-      {
-       "m": 76
       },
       {
        "m": 77,
