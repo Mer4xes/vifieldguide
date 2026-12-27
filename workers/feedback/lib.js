@@ -81,11 +81,12 @@ async function hex(s) {
 export async function counts(d, page) {
   const row = await d
     .prepare(
-      "SELECT COALESCE(SUM(vote = 1), 0) AS up, COALESCE(SUM(vote = 0), 0) AS down, (SELECT COUNT(*) FROM votes) AS total FROM votes WHERE page = ?"
+      "SELECT COALESCE(SUM(vote = 1), 0) AS up, COALESCE(SUM(vote = 0), 0) AS down, (SELECT MAX(id) FROM votes) AS total FROM votes WHERE page = ?"
     )
     .bind(page)
     .first();
   // `all` is every vote on the site, for the "N votes across the guide" line.
+  // MAX(id), not COUNT(*): votes are never deleted, and COUNT(*) reads the whole table on every call (D1 bills per row read).
   return { up: Number(row?.up || 0), down: Number(row?.down || 0), all: Number(row?.total || 0) };
 }
 
