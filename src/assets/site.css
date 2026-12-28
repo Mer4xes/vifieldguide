@@ -1880,3 +1880,18 @@ html.has-acct .tipbar-in{display:inline}
 
 /* Guides: "On this page" chips at the top of long guides (front matter jump: true) */
 .prose .page-jump{margin:0 0 26px}
+
+/* "While you're here": one colour per kind of collectible, so a meteorite doesn't read as another dive (reader note, Dec 27). */
+.rnear .track li[data-kind]{border-left:3px solid var(--k,var(--line))}
+.rnear .track li[data-kind] .rarea-kind{color:var(--k,var(--muted))}
+.rnear li[data-kind="collectible-cards"]{--k:#ff5fa2}
+.rnear li[data-kind="waink-locations"]{--k:#27e2d4}
+.rnear li[data-kind="cocaine-flamingos"]{--k:#ff8fc7}
+.rnear li[data-kind="meditation-spots"]{--k:#9be36b}
+.rnear li[data-kind="underwater-discoveries"]{--k:#4aa8ff}
+.rnear li[data-kind="meteorites"]{--k:#ff9a3c}
+.rnear li[data-kind="magazines-books-comics"]{--k:#ffd23f}
+.rnear li[data-kind="discovered-styles"]{--k:#b48cff}
+.rnear li[data-kind="unique-playlists"]{--k:#e0e0e0}
+.rnear li[data-kind="basketball-hoops"]{--k:#ff6b4a}
+.rnear li[data-kind="1010-murals"],.rnear li[data-kind="ahol-street-art"]{--k:#c8c8c8}

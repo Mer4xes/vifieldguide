@@ -96,6 +96,8 @@ export default function () {
       doneFrom: plan.reduce((m, c) => Math.max(m, chNum(c.when)), 0), updated: t.updated };
   }));
   // Extra spots for a title we already have ("alt"): their tick key -> the main row's key, shared on every page (site.js).
+  // Counter key -> type slug, so a collection counter never shows fewer than the rows ticked on its checklist (site.js).
+  collectibles.ctrCol = Object.fromEntries(collectibles.types.filter((t) => t.counter).map((t) => [t.counter, t.slug]));
   collectibles.same = Object.fromEntries(collectibles.types.flatMap((t) => t.items.filter((i) => i.alt).map((i) => [`col:${t.slug}:${i.id}`, `col:${t.slug}:${i.alt}`])));
   for (const t of collectibles.types) t.setLinks = Object.fromEntries((t.setPages || []).map((sp) => [sp.name, `/collectibles/${t.slug}/${sp.slug}/`]));
   // Set board on the type page (types[].setSizes): one card per set with its size, how many cards are mapped

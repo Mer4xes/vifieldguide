@@ -866,11 +866,24 @@ document.addEventListener("click", (e) => {
   try { counts = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { counts = {}; }
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(counts)); } catch (e) {} };
   const total = document.querySelector("[data-ctr-total]");
+  // A counter that belongs to a collectible checklist never shows fewer than the rows ticked there
+  // (or on the 100% route, which shares the ticks); extra spots ("alt" rows) count once (Dec 28).
+  const COL = window.VFG_CTRCOL || {}, SAME = window.VFG_SAME || {};
+  const ticked = (k) => {
+    const slug = COL[k];
+    if (!slug) return 0;
+    let st = {}, n = 0;
+    try { st = JSON.parse(localStorage.getItem("vfg.progress.v1") || "{}") || {}; } catch (e) {}
+    const pre = "col:" + slug + ":";
+    for (const x in st) if (st[x] && x.indexOf(pre) === 0 && !SAME[x]) n++;
+    return n;
+  };
+  const shown = (b) => Math.max(0, Math.min(+b.dataset.max || 0, Math.max(counts[b.dataset.count] | 0, ticked(b.dataset.count))));
   const paint = () => {
     let done = 0, max = 0;
     boxes.forEach((b) => {
       const k = b.dataset.count, m = +b.dataset.max || 0;
-      const v = Math.max(0, Math.min(m, counts[k] | 0));
+      const v = shown(b);
       done += v; max += m;
       b.querySelector("[data-val]").textContent = v;
       const inp = b.querySelector("input");
@@ -893,8 +906,8 @@ document.addEventListener("click", (e) => {
     save(); paint();
   };
   boxes.forEach((b) => {
-    b.querySelector("[data-inc]").addEventListener("click", () => set(b, (counts[b.dataset.count] | 0) + 1));
-    b.querySelector("[data-dec]").addEventListener("click", () => set(b, (counts[b.dataset.count] | 0) - 1));
+    b.querySelector("[data-inc]").addEventListener("click", () => set(b, shown(b) + 1));
+    b.querySelector("[data-dec]").addEventListener("click", () => set(b, shown(b) - 1));
     const inp = b.querySelector("input");
     inp.addEventListener("change", () => set(b, inp.value));
     inp.addEventListener("keydown", (e) => { if (e.key === "Enter") inp.blur(); });
@@ -909,7 +922,8 @@ document.addEventListener("click", (e) => {
     // Only clear the counters on this page (vfg.counts.v1 is shared between pages).
     boxes.forEach((b) => { delete counts[b.dataset.count]; }); save(); paint(); reset.classList.remove("armed"); reset.textContent = reset.dataset.label;
   });
-  window.addEventListener("storage", (e) => { if (e.key === KEY) { try { counts = JSON.parse(e.newValue || "{}") || {}; } catch (x) {} paint(); } });
+  window.addEventListener("storage", (e) => { if (e.key === KEY) { try { counts = JSON.parse(e.newValue || "{}") || {}; } catch (x) {} paint(); } if (e.key === "vfg.progress.v1") paint(); });
+  document.addEventListener("change", (e) => { if (e.target && e.target.matches && e.target.matches("[data-track]")) setTimeout(paint, 0); });
   paint();
 
   const show = (slug, focus) => {
