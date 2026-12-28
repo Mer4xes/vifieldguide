@@ -11,6 +11,13 @@
  "entries": [
   {
    "date": "2026-12-28",
+   "kind": "guide",
+   "title": "The demon ritual in Capri",
+   "text": "The mysteries guide has a new section on the pentagram in an abandoned warehouse by Tortoise Lake: how to start the ritual, what waits upstairs and how to finish the demon off, with a checklist that saves.",
+   "url": "/guides/mysteries/#capri-ritual"
+  },
+  {
+   "date": "2026-12-28",
    "kind": "site",
    "title": "Collection counters follow your ticks",
    "text": "The counters on the collectible pages and the tracker now never show fewer than the items you've ticked on a checklist or the 100% route. On the route, each kind of collectible under \"While you're here\" has its own colour.",

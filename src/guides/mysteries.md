@@ -2,13 +2,13 @@
 title: Mysteries and Secrets
 headline: Aliens, Secret Bunkers and Leonida's Other Mysteries
 kicker: Secrets
-seoTitle: "GTA 6 Secrets: Killer Karen, Sands of Time Meteorite, Four Horses Code 7304, Russo Bunker Codes, Aliens, Pet Cemetery, Haunted Lighthouse"
-description: "How to find the aliens in GTA 6: where and when the UFO abduction happens, how to trigger the alien dream, how to read your own keypad code, where the alien is held and the permanent health, stamina and focus reward. Plus the President Russo bunkers with every code (010317, 2975, 085355, 090607), the free tank and the brainwashing program, the four horses monument and the Lake Tallaloko door code (7304, Tallaloko Knife), the ghost cat and the Pet Cemetery in Grayson (Zombie Deer tattoo), Rita the fortune teller, the Lake Bonner serial killer (Killer Karen), the Sands of Time meteorite lady and the Memorial Sanchez, the haunted lighthouse and the Cursed Knife, the Skunk Ape, the missing tourists and Leonida's other secrets."
-summary: The alien secret from the roadside abduction to the rescue, step by step, with a checklist that saves. Then President Russo's hidden bunkers with every code, the four horses monument and the locked room at Lake Tallaloko, the ghost cat of Grayson and its Pet Cemetery, Rita the fortune teller, the Lake Bonner killer, the Sands of Time retirement home, the haunted lighthouse that hides the Cursed Knife, the Skunk Ape, the missing tourists and the other strange jobs worth hunting down.
+seoTitle: "GTA 6 Secrets: Capri Demon Ritual, Killer Karen, Sands of Time Meteorite, Four Horses Code 7304, Russo Bunker Codes, Aliens, Pet Cemetery, Haunted Lighthouse"
+description: "How to find the aliens in GTA 6: where and when the UFO abduction happens, how to trigger the alien dream, how to read your own keypad code, where the alien is held and the permanent health, stamina and focus reward. Plus the President Russo bunkers with every code (010317, 2975, 085355, 090607), the free tank and the brainwashing program, the four horses monument and the Lake Tallaloko door code (7304, Tallaloko Knife), the ghost cat and the Pet Cemetery in Grayson (Zombie Deer tattoo), Rita the fortune teller, the Lake Bonner serial killer (Killer Karen), the Sands of Time meteorite lady and the Memorial Sanchez, the satanic ritual in the Capri warehouse (how to kill the demon), the haunted lighthouse and the Cursed Knife, the Skunk Ape, the missing tourists and Leonida's other secrets."
+summary: The alien secret from the roadside abduction to the rescue, step by step, with a checklist that saves. Then President Russo's hidden bunkers with every code, the four horses monument and the locked room at Lake Tallaloko, the ghost cat of Grayson and its Pet Cemetery, Rita the fortune teller, the Lake Bonner killer, the Sands of Time retirement home, the demon ritual in Capri, the haunted lighthouse that hides the Cursed Knife, the Skunk Ape, the missing tourists and the other strange jobs worth hunting down.
 order: 4
 glow: violet
 spoilerFree: true
-updated: 2026-12-27
+updated: 2026-12-28
 image: /assets/img/full/grassrivers-08.webp
 facts:
   - { k: Parts, v: "3", status: Reported }
@@ -26,6 +26,7 @@ tldr:
   - "**Rita the fortune teller:** her house in Grayson has a PSYCHIC sign and no map marker. Go at night, alone, and don't fast travel to the door. A reading is $50, and after several visits her free reading is the last one. [How to find her](#rita)."
   - "**The Lake Bonner killer:** after midnight, alone, find four bodies and their HOA notes around Lake Bonner in Waning Sands (Leonard County; the last one needs the Cut-Off Tool), then go in by the side door of the house at the north-west end. The dirt bike in that garage is the **Memorial Sanchez** Standout. [Step by step](#karen)."
   - "**The Sands of Time:** a retirement home on Vinewood Beach (Leonard County) where meteorites fell on the roof. Take the rock from the woman on the beach, grab the fragment on the office desk, read the staff computer and climb to the roof for a third. [Step by step](#sands-of-time)."
+  - "**The Capri ritual:** in the abandoned warehouse on the north-west shore of Tortoise Lake, knock someone out outside, lay them on the pentagram, survive the visions upstairs and burn the demon with a molotov or the gas can, because bullets don't work. [Step by step](#capri-ritual)."
   - "**The haunted lighthouse:** at night, take a boat to St. Lucia Lighthouse on Little Hardin Island (Leonard County), watch the ghosts from the top around midnight, read the journal in the ruins, then dive in the fog east of the lighthouse for the [Cursed Knife](#lighthouse)."
 faq:
   - q: "How do you get abducted by aliens in GTA 6?"
@@ -86,6 +87,14 @@ faq:
     a: "In a small sunken boat east of St. Lucia Lighthouse on Little Hardin Island. It only shows up at night, once the fog has rolled in and your engine has died, so do the lighthouse steps first. A metal detector helps you find the wreck."
   - q: "Is the Skunk Ape real in GTA 6?"
     a: "It's a strand of night jobs for Kirk, a cryptid hunter in the Mariana County swamps. Look for his flyers around Hamlet in Chapter 1. The third job comes in Chapter 2, and the strand counts toward Strangers & Freaks."
+  - q: "Where is the satanic ritual in GTA 6?"
+    a: "In an abandoned warehouse on the north-west shore of Tortoise Lake in Capri, Mariana County, between the lake and the railway line. The pentagram is in a dark room at the back of the ground floor. There's no map marker, and it works as Jason or Lucia at any time of day."
+  - q: "How do you start the pentagram ritual in GTA 6?"
+    a: "Knock out someone outside the warehouse without killing them, carry them in and drop them on the body outline in the middle of the pentagram. The lights go out, your partner calls from upstairs, and the event begins."
+  - q: "How do you kill the demon in the Capri warehouse in GTA 6?"
+    a: "With fire. Guns do nothing to it. Throw a molotov at its feet, or pour fuel from the gas can on the ground floor where it's coming and light it. It's over once the demon burns."
+  - q: "What is the reward for the Capri ritual in GTA 6?"
+    a: "There isn't one: no money, item, trophy or 100% credit. It's a secret for the story and the scare."
 sources:
   - { label: "GamesRadar: How to get abducted and find aliens in GTA 6", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-alien-mission-abduction/", note: "Read Nov 25, 2026 (published Nov 25). Port Gellhorn, night; car with doors open and lights flashing; trail of clothes, Focus; return to the woman's car = abduction; same character sleeps for the dream (a day or two); egg room crouched; solar system, Earth shows the place; keypad code from the lines, random per player (author 3214); light panel, each button cycles the lights either side (author: green); left milk, right machine, middle kills; radio tower just above Shoeless Keys, ram the gate, door round the side, stairs, keypad, lift, tape on the table; full health before picking the alien up (poison gas), run to the lift; permanent health, stamina, focus; car impounded at the police station nearest home. Trusted source." }
   - { label: "Game Rant: abduction + alien rescue (two pages)", url: "https://gamerant.com/gta-6-aliens-mysterious-location-area-51-code/", note: "Hauk found the car around 7 PM (Dec 8), so the 2 AM time in the sources is not a requirement. Read Nov 25, 2026 (Nov 19). Also /gta-6-ufo-aliens-location-truth-is-out-there-trophy/. East Port Gellhorn, Kelly County, ~2 AM; trophy The Truth Is Out There; wake 3 days later, partner calls; white room, black door; egg room crouch, stay left; count the lines; panel 'blue' and 4-3-4-3-1 (not used: GamesRadar says green and random); south of Hamlet; ram gate; gas, run to the lift; health/stamina/focus; soldiers, UFO destroys them, thanks; no sci-fi weapons. Playnews' page is a translation of the same text (not counted)." }
@@ -103,9 +112,10 @@ sources:
   - { label: "President Russo: VGC, TheGamer, Windows Central, GTABase, GTA Boom, GamingBolt, MetaForge", url: "https://www.videogameschronicle.com/guide/gta-6-brainwashing-questline-walkthrough-how-to-get-a-permanent-focus-boost/", note: "Read Dec 18, 2026 (Nov 28 to Dec 13). All agree on codes and order. TheGamer + NoobFeed: around 9 AM, the man may be gone late in the afternoon. Chapter 3: GamingBolt, NoobFeed, GTABoss. Focus boost only for the lead who does it, tattoo for both: Windows Central + JokingJoystick. Russo must be killed, a wound doesn't count: Windows Central, MetaForge, GTABoss. Yesteryear cheat from the Ridgway: NoobFeed + our cheat list (discover the Ridgway). Left out, single source: (grenade and ammo in the bay, wrap-up file on José's couch, 'six stars you can't lose', what happens if Russo escapes), door side of the island (west, GamingBolt only), whether it can be repeated." }
   - { label: "GameSpot: How to solve the Four Horses Monument puzzle", url: "https://www.gamespot.com/articles/gta-6-four-horses-monument-leonidan-supremacy/", note: "Read Dec 21, 2026 (Dec 5, trusted). Monument north of Port Gellhorn on SR-73 toward Lummox; vibration; WAiNK sculpture; after midnight, thunder, lightning cracks the orb; green/gold/black/bronze horses, head and plinth symbols; Poppers SE Watson Bay, office laptop, Marcus Fielding email, cipher table, photograph (X/A); Zanda Burg poem in the fifth Burg facility; poem order gold, bronze, black, green; Blanco Memorial 7, Big Entrance 3, Tallaloko Amphitheater bell 0, green horse under the cone (shoot it) 4; 7304; guarded, swim across the lake; sixth of six cabins, upstairs keypad; knife on the floor, case worth $67,000 for Yasmani. Left out: the letter values per symbol (leonidadecoded's summary gives other letters), the @ReaLeonida Snapmatic as a second poem source, the card in the ground-floor living room (can't be matched to one of our rows for sure), Rita the fortune teller." }
   - { label: "Game Rant + Into Indie Games + gta6.house: Tallaloko door code", url: "https://gamerant.com/gta-6-four-horsemen-ritual-room-code-location/", note: "Read Dec 21, 2026. Game Rant (Nov 26): 7304, house west of the lake, read and photograph Zanda Burg's and Marcus Fielding's emails or the door stays locked, $67,200 lockbox, Yasmani, knife. Into Indie Games (Nov 27, https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-secret-ritual-room-tallaloko-knife-landmark-symbols-easter-egg/): Salton Memorial Island 7, Dalton Island Big Entrance 3, amphitheater 0, monument 4; Poppers Employees Only office; west side, upper floor keypad; candles, slide projector, knife on the ground, over $60,000, Yasmani; stealth near the cabin. gta6.house (Nov 30): Evergreen Cabin, west side; one horse wears a traffic cone; photo needed, reading isn't enough; both emails; summoning circle, projector, lockbox. Left out: 'after Chapter 2' (gta6.house and a summary page only), Game Rant's dive directions to the facility (they don't match our Burg numbering)." }
+  - { label: "Capri ritual: VGC + KeenGamer + gta6.house", url: "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon/", note: "Read Dec 28, 2026. VGC (Dec 2): abandoned warehouse in Capri, north-west bank of Tortoise Lake; pentagram, candles, altar, journal; approaching alone does nothing; knock out a vagrant by the wall outside, drop on pentagram; other character calls from upstairs, metal stairs, purple office; button prompts; demons downstairs; bullets useless; molotov or jerrycan on the table; no reward found. KeenGamer (Dec 1-2, https://www.keengamer.com/articles/guides/gta-6-capri-satanic-ritual-walkthrough/): northern Capri, NW edge of Tortoise Lake, between lake and railway, west of Top Fun Drones, open loading bay; no marker, Jason or Lucia; read notebook; knock out a construction worker; reposition if nothing happens; lights out, partner upstairs, purple-pink room, prompts; NPC is now a demon; molotovs (rear ground-floor corner, upstairs drawer) or red gas can on the ground floor, pour and ignite. gta6.house (https://gta6.house/library/locations/tortoise-lake): north side of the lake, day or night because it's indoors, knock out (don't kill). Left out: who exactly to knock out (vagrant vs worker), the visions per character, molotov spots (KeenGamer only), 'happens once' (gta6.house only), the journal's wording." }
   - { label: "Other mysteries", url: "/guides/side-contacts/", note: "Skunk Ape, missing tourists, The Final Flush and Freddie's bunker are summarised from side contacts (its sources are listed there)." }
 jump: true
-jumpLabels: {"aliens": "Aliens", "pet-cemetery": "Ghost cat", "rita": "Rita", "karen": "Killer Karen", "sands-of-time": "Sands of Time", "lighthouse": "Haunted lighthouse", "russo": "President Russo", "four-horses": "Four horses"}
+jumpLabels: {"aliens": "Aliens", "pet-cemetery": "Ghost cat", "rita": "Rita", "karen": "Killer Karen", "sands-of-time": "Sands of Time", "capri-ritual": "Capri ritual", "lighthouse": "Haunted lighthouse", "russo": "President Russo", "four-horses": "Four horses"}
 ---
 
 <h2 id="aliens">The alien secret</h2>
@@ -308,6 +318,40 @@ The Sands of Time is a retirement home on Vinewood Beach, east of Waning Sands i
 > **Tip:** Sell the three meteorites to Kenton at Island Dreams in Key Lento or at a pawn shop. They're worth $50 each. More lie in the Burg underwater facilities, around the Keys and in the Selkie Hole caves: [all meteorites](/collectibles/meteorites/).
 
 > **Note:** Billionaire Zanda Burg, whose email you need for [the four horses](#four-horses), is the man studying these rocks in his underwater research stations.
+
+<h2 id="capri-ritual">The demon ritual in the Capri warehouse</h2>
+
+An abandoned warehouse on the north-west shore of Tortoise Lake in Capri (Mariana County) hides a pentagram that only wakes up when you bring it someone. There's no map marker, it works for Jason or Lucia, and since it all happens indoors the time of day doesn't matter. It pays nothing and counts for nothing, but it's one of the strangest scenes in Leonida.
+
+<div class="progress" data-progress-in="#ritual-list">
+<div class="row"><span class="lab">Capri ritual</span><span class="pct"><span data-done>0</span> / 4 · <span data-pct>0%</span></span></div>
+<div class="bar"><i></i></div>
+</div>
+
+<div class="trophies chal-list lab-list" id="ritual-list">
+{%- for c in [
+  ["ritual-room","ritual:room","1. The room with the pentagram","Ground floor","Candles, an altar table and a notebook. Nothing happens yet.","Look"],
+  ["ritual-offering","ritual:offering","2. The offering","Outside the warehouse","Knock someone out, carry them in and lay them in the middle.","Start"],
+  ["ritual-upstairs","ritual:upstairs","3. The voice upstairs","Office up the metal stairs","Your partner calls for help. Get through the button prompts.","Story"],
+  ["ritual-burn","ritual:burn","4. Burn the demon","Back downstairs","Guns do nothing. Use fire.","End"]
+] %}
+<label class="tr" data-track-row for="myst-{{ c[0] }}"><input class="cb" type="checkbox" id="myst-{{ c[0] }}" data-track="{{ c[1] }}"><div class="body"><div class="name">{{ c[2] }}</div><div class="desc"><b>{{ c[3] }}.</b> {{ c[4] }}</div></div><div class="side"><span class="need">{{ c[5] }}</span></div></label>
+{%- endfor %}
+</div>
+
+<ol class="cheat-steps">
+<li><b>Bring fire.</b> A molotov or two in your weapon wheel makes the end much easier. If you have none, there's a gas can on the ground floor of the warehouse.</li>
+<li><b>Find the warehouse.</b> It's the run-down building on the north-west side of Tortoise Lake, between the water and the railway line, with an open loading bay. Inside, at the back, a dark room holds a pentagram drawn on the floor with a body outline in the middle, candles and a small altar table.</li>
+<li><b>Read the notebook.</b> It lies on the table next to the pentagram. Walking into the circle yourself does nothing.</li>
+<li><b>Fetch an offering.</b> Go back outside and knock out someone nearby with your fists. Don't kill them: the ritual needs them alive. Pick them up and carry them inside.</li>
+<li><b>Lay them in the circle.</b> Drop them on the body outline in the middle of the pentagram. If nothing happens, pick them up and put them down again, nearer the centre. When it works, the lights go out and the candles flare.</li>
+<li><b>Go upstairs.</b> You hear your partner calling for help from above. Climb the metal stairs to the office glowing purple and follow the button prompts when you're grabbed.</li>
+<li><b>Burn it.</b> Back downstairs, a demon is waiting. Bullets don't hurt it. Throw a molotov at its feet, or pour a trail of fuel from the gas can where it's coming and set it alight. Once it burns, the event is over.</li>
+</ol>
+
+> **Note:** There's no money, weapon, outfit or trophy for this one, and it isn't part of 100%. Do it for the scene.
+
+> **Tip:** This is a different ritual from [Circles of Hell](/guides/secret-missions/#circles-of-hell), the midnight metal show in Port Gellhorn, which does give a reward.
 
 <h2 id="lighthouse">The haunted lighthouse and the Cursed Knife</h2>
 
