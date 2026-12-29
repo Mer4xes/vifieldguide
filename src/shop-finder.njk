@@ -2,7 +2,7 @@
 layout: layouts/base.njk
 title: Shop finder
 seoTitle: "GTA 6 Shop Finder: Every Item and Price in Key Lento and Hamlet"
-description: "Search every item sold in Key Lento and Hamlet in GTA 6: how it looks on Jason, what it costs and which shop has it. Clothes, shoes, guns with stats, tattoos and haircuts."
+description: "Search every item sold in Key Lento and Hamlet in GTA 6: how it looks on Jason, what it costs and which shop has it. Clothes, shoes, guns with stats, tattoos, haircuts and headphones."
 permalink: /shops/
 updated: 2026-12-29
 ---
@@ -10,7 +10,7 @@ updated: 2026-12-29
   <div class="wrap">
     <p class="kicker">Shops</p>
     <h1>Shop finder</h1>
-    <p class="tagline">Search for what you want to buy and see how it looks, what it costs and which shop sells it. Ten shops in Key Lento and six in Hamlet, pictured item by item.</p>
+    <p class="tagline">Search for what you want to buy and see how it looks, what it costs and which shop sells it. Ten shops in Key Lento and seven in Hamlet, pictured item by item.</p>
     <div class="route-wip" role="note">
       <p class="route-wip-h">Work in progress: Key Lento and Hamlet for now</p>
       <p>More towns are added as our new playthrough reaches them, and Lucia's side of each menu comes when she can shop. For shop locations across the whole map, see <a href="/guides/shops/">Shop locations</a>.</p>
@@ -54,7 +54,7 @@ updated: 2026-12-29
 <script>
 {
 const A="/assets/shopfinder/";
-const CATS=[["all","All"],["clothes","Clothing"],["shoes","Footwear"],["guns","Guns and gear"],["style","Tattoos and hair"]];
+const CATS=[["all","All"],["clothes","Clothing"],["shoes","Footwear"],["guns","Guns and gear"],["style","Tattoos and hair"],["tech","Phone and audio"]];
 const TOWNS=[["kl","Key Lento"],["ham","Hamlet"]];
 // the last field is the town; Key Lento when it is left out
 const SHOPS=[
@@ -73,7 +73,8 @@ const SHOPS=[
  ["hamlet-thrift","Hamlet Thrift","Thrift store","Cheap tees, tanks, plaid and denim shirts, jackets, jeans, utility pants, shorts, sneakers, boots, caps, shades, bracelets and digital watches.","map-hamlet-thrift.webp","ham"],
  ["layin-ink","Layin' Ink","Tattoo studio","Black and gray work: fifteen signature tattoos found only here, plus the standard designs.","map-layin-ink.webp","ham"],
  ["saras","Sara's Unisex Salon","Beauty salon","The standard haircuts, beards and magazine styles. Part of the Ultimate Edition.","map-saras.webp","ham"],
- ["kurts","Kurt's Barber Shop","Barber","A basic barber with the standard haircuts, beards and magazine styles.","map-kurts.webp","ham"]];
+ ["kurts","Kurt's Barber Shop","Barber","A basic barber with the standard haircuts, beards and magazine styles.","map-kurts.webp","ham"],
+ ["zekes","Zekes Gadgets","Electronics store","Clef headphones and earbuds in six colors each, and phone cases in plain colors, camo, patterns and brands. Closed in the evening, so come in the daytime.","map-zekes.webp","ham"]];
 const TN=Object.fromEntries(SHOPS.map(s=>[s[0],TOWNS.find(t=>t[0]===(s[5]||"kl"))[1]]));
 const SN=Object.fromEntries(SHOPS.map(s=>[s[0],s[1]]));
 const $=s=>document.querySelector(s);
@@ -88,7 +89,7 @@ $("#hints").innerHTML="Popular: "+["Cap","Sunglasses","Hawaiian shirt","Shotgun"
 let IT=[],CNT={},limit=48,ready=false,now=[];const cur={};
 // pictures are packed in sheets: thumb-N.webp holds 5 x 10 crops, pic-N.webp 2 x 2 full pictures, in the order of the "i" numbers in items.json (i2 = a gun's second stats page)
 // REV: raise when a sheet is changed under the same name, or returning visitors keep the old one
-const REV={"thumb-13":3,"pic-155":3};
+const REV={"thumb-13":3,"pic-155":3,"thumb-16":2,"pic-198":2};
 const pic=(kind,i,c,r)=>{const n=c*r,j=i%n,f=`${kind}-${Math.floor(i/n)+1}`;return `background-image:url(${A}${f}.webp${REV[f]?"?v="+REV[f]:""});background-position:${(j%c)*100/(c-1)}% ${Math.floor(j/c)*100/(r-1)}%`};
 const money=p=>p==null?"":p===0?"Free":"$"+p.toLocaleString("en-US");
 const hay=(g,v)=>norm([g.n,g.k,g.t,v.l,v.d,CATS.find(c=>c[0]===g.c)[1],v.s.map(s=>SN[s]+" "+TN[s]).join(" ")].filter(Boolean).join(" "));
@@ -159,6 +160,6 @@ $("#lb").addEventListener("keydown",e=>{if(e.key==="ArrowLeft")lbStep(-1);if(e.k
 $("#shops").addEventListener("click",e=>{const b=e.target.closest("[data-see]");if(b)toShop(b.dataset.see)});
 const shopCards=()=>{$("#shops").innerHTML=TOWNS.map(t=>`<h3 class="sf-town">${t[1]}</h3><div class="cards three">`+SHOPS.filter(s=>(s[5]||"kl")===t[0]).map(s=>`<article class="card sf-shop" id="shop-${s[0]}"><span class="pin">${s[2]}</span><h4>${esc(s[1])}</h4><p>${esc(s[3])}</p>${s[4]?`<img src="${A}${s[4]}" alt="Map: ${esc(s[1])} in ${TN[s[0]]}" loading="lazy" decoding="async" width="1280" height="720" data-zoom="shop-maps" data-credit="${esc(s[1])} · Image: captured in-game">`:""}<button type="button" class="sf-more" data-see="${s[0]}">See ${CNT[s[0]]?CNT[s[0]]+" ":""}items</button></article>`).join("")+"</div>").join("")};
 shopCards();
-fetch(A+"items.json?v=4").then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>{IT=a;for(const g of a)for(const v of g.v)for(const s of v.s)CNT[s]=(CNT[s]||0)+1;ready=true;shopCards();const h=location.hash.match(/^#shop-([a-z-]+)$/);if(h&&SN[h[1]]){st.shop=h[1];$("#shop").value=h[1]}render()}).catch(()=>{$("#items").innerHTML=`<div class="sf-empty">The items could not be loaded. Reload the page to try again.</div>`});
+fetch(A+"items.json?v=5").then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>{IT=a;for(const g of a)for(const v of g.v)for(const s of v.s)CNT[s]=(CNT[s]||0)+1;ready=true;shopCards();const h=location.hash.match(/^#shop-([a-z-]+)$/);if(h&&SN[h[1]]){st.shop=h[1];$("#shop").value=h[1]}render()}).catch(()=>{$("#items").innerHTML=`<div class="sf-empty">The items could not be loaded. Reload the page to try again.</div>`});
 }
 </script>
