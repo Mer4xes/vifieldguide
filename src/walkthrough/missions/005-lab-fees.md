@@ -56,3 +56,5 @@ Grab what is inside, then phone Brian to tell him how the rent is being paid.
 ## Drop it at the lockup
 
 Brian sends you to his lockup further south. Open it with code **7700** and leave the goods inside. The lockup works as a fence from now on, somewhere you can sell drugs.
+
+{% mshots "lab-fees", "lockup|The door to the lockup, down the alley", "lockup-keypad|The lockup keypad" %}

@@ -5,7 +5,7 @@ protagonist: jason
 region: leonida-keys
 difficulty: 1
 summary: Jason's Ganado took a beating. Get it fixed at Coastal Auto Care while the first repair is on the house.
-updated: 2026-12-03
+updated: 2026-12-29
 time: Very short
 objectives:
   - Drive the '70 Ganado to Coastal Auto Care
@@ -25,9 +25,13 @@ One of the shortest missions in the game. It opens at the same time as **Lab Fee
 
 Take Jason's '70 Ganado to Coastal Auto Care, marked on the map.
 
+{% mshots "just-a-scratch", "map|Coastal Auto Care on the map", "shop|Coastal Auto Care" %}
+
 ## Fix the engine, then respray
 
 Drive into the workshop and choose the full engine repair first, then the respray. You need both before you can drive out, and neither costs anything.
+
+{% mshots "just-a-scratch", "engine|The engine repair in the menu", "respray|The free respray" %}
 
 > **Tip:** With the Ultimate Edition you can collect the edition's new version of the car here.
 
