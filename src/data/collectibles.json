@@ -4724,7 +4724,7 @@
           "name": "Georgie Macklerath (Gold)",
           "county": "kelly-county",
           "area": "Ambrosia",
-          "where": "On a garage wall, next to a calendar.",
+          "where": "On a garage wall, next to a calendar: the white garage of the Anti Sugar Residence at the south-west edge of Ambrosia (break in from the back).",
           "set": "Vice City Manatees",
           "n": 18
         },
@@ -5128,6 +5128,11 @@
         {
           "label": "Hauk, own play",
           "note": "Dec 20, 2026: in-game names with colours from his captures: Damarion Carter (Yellow), Franklin Turner (Silver) in Waning Sands, Nikkander Orlov (Purple) and (Yellow), Oskar Wolff (Teal), Flamer & Right Wing (White)."
+        },
+        {
+          "label": "games.gg + TechWiser: Candy Fish pages",
+          "url": "https://games.gg/grand-theft-auto-vi/guides/how-to-catch-candy-fish-in-gta-6/",
+          "note": "Read Dec 29, 2026. games.gg names the Georgie Macklerath (Gold) card in the Anti Sugar Residence garage, TechWiser a Vice City Manatees card there: matches manatees-18 (PowerPyx: garage wall next to a calendar, Ambrosia), so its where-line names the house."
         }
       ],
       "faq": [
@@ -5448,6 +5453,7 @@
           "name": "Anti Sugar Residence",
           "county": "kelly-county",
           "area": "Ambrosia",
+          "where": "A lone house on a building site at the south-west edge of Ambrosia, with a white garage beside it. The Candy Cane Lure for the Candy Fish is in that garage.",
           "set": "Curiosities",
           "n": 3
         },
@@ -5507,6 +5513,7 @@
           "name": "Mermaid Display",
           "county": "vice-dale-county",
           "area": "Catalan Key",
+          "where": "At the Vice City Oceanarium, round the back on the dock side: go through the service door into the storage building, where the mermaid stands in a tall, green-lit tank among the crates.",
           "set": "Curiosities",
           "n": 10
         },
@@ -6013,6 +6020,11 @@
           "label": "GameSpot: President Russo's Bunkers",
           "url": "https://www.gamespot.com/articles/gta-6-bunker-president-russo/",
           "note": "Read Dec 18, 2026 (Nov 25). Trusted. Landmark 7 = the IAA's Friends of Freedom monument in Downtown; landmark 8 = the unidentified building on the sandbar between Waning Sands and Little Hardin Island (Sharktooth Island; Push Square, TheGamer and Windows Central put the door on the north side)."
+        },
+        {
+          "label": "Dec 29 where-lines: GamesRadar + games.gg / TechWiser / Duuro / Magic Game World / EverGet",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secrets/",
+          "note": "Read Dec 29, 2026. Mermaid Display (curiosity 10): GamesRadar (secrets, Dec 26, trusted) says the Oceanarium building with the boat-trailer garage, mermaid behind green sheeting; Magic Game World (modified Dec 7) and EverGet (Nov 29) agree on the dock-side service door, storage room and a tall green-lit tank among crates. Anti Sugar Residence (curiosity 3): GamesRadar Christmas page (Dec 24, trusted) + games.gg, TechWiser, Duuro: lone house on a building site, south-west Ambrosia, white garage with the Candy Cane Lure."
         }
       ],
       "updated": "2026-12-13",

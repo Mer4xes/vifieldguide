@@ -11,6 +11,13 @@
  "entries": [
   {
    "date": "2026-12-29",
+   "kind": "guide",
+   "title": "Fishing: how to catch the Candy Fish",
+   "text": "The fishing guide has a new section on the Candy Fish, the one fish that needs a lure you can't buy: where to pick up the free Candy Cane Lure and where on Lake Leonida to use it. The guide also has jump links to each part now.",
+   "url": "/guides/fishing-and-hunting/#candy-fish"
+  },
+  {
+   "date": "2026-12-29",
    "kind": "tools",
    "title": "Shop finder: every item in Key Lento, with pictures",
    "text": "The shops project has its first town. The new shop finder lets you search every item sold in the nine shops of Key Lento and see how it looks, what it costs and which shop has it: clothes, shoes, guns with stats, tattoos, piercings, haircuts and beards. It is a work in progress: more towns follow as our new playthrough reaches them.",

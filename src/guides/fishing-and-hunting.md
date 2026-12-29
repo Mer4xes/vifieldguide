@@ -8,7 +8,9 @@ summary: "Rod, lures and controls, what happens to the fish you catch, how Bret'
 order: 6
 glow: cyan
 spoilerFree: true
-updated: 2026-12-11
+updated: 2026-12-29
+jump: true
+jumpLabels: {"animal-log": "Animal log", "tick-list": "Tick list"}
 facts:
   - { k: Animals in the log, v: "255", status: Reported }
   - { k: Fish species, v: "35", status: Reported }
@@ -25,6 +27,8 @@ faq:
     a: "No. In free roam every fish you land is thrown back, so there is no fish to keep, cook or sell. Fishing pays you in Focus, log entries, challenges and the Fisheye cheat instead. Hunting is the way to make money from animals."
   - q: "Where do you buy fishing lures in GTA 6?"
     a: "You start with a Small Saltwater Lure and a Small Freshwater Lure. Bigger lures are sold at Chuck's Tackle & Shot in Key Lento, the Ammu-Nation from the first chapter, and at other gun shops that stock fishing gear."
+  - q: "How do you catch the Candy Fish in GTA 6?"
+    a: "Pick up the Candy Cane Lure first: it lies on the workbench in the garage of the Anti Sugar Residence, a lone house on a building site at the south-west edge of Ambrosia (break in round the back; the lure is free). Then take a boat out to the open middle of Lake Leonida, drop anchor, switch to the Candy Cane Lure and wait for a strong bite. The Candy Fish only takes that lure."
   - q: "How many fish are there in GTA 6?"
     a: "35 species. They have their own page in the animal log (pause menu, Progress, Animals, Fishing), which also shows your biggest catch. The Pro Angler challenge asks for all of them."
   - q: "When does fishing unlock in GTA 6?"
@@ -79,6 +83,18 @@ sources:
   - label: "allthings.how: fishing and hunting, catch and release explained"
     url: "https://allthings.how/gta-6-how-fishing-and-hunting-work-catch-and-release-explained/"
     note: "Sep 4, 2026 (pre-launch, from Rockstar North interview). Fishing is catch and release, fish never go into your inventory; hunting is for money."
+  - label: "GamesRadar: All the GTA 6 Christmas easter eggs"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-christmas/"
+    note: "Published Dec 24, 2026, read Dec 29. Trusted. Candy Fish in Lake Leonida, needs a boat and the Candy Cane Lure; the lure is in the garage of the 'anti-sugar' house south-west of Ambrosia, which can also be WAiNK'd. Jolly Dubsta paintjob at One-Eyed Willie's not used (single source)."
+  - label: "games.gg: How to catch the Candy Fish"
+    url: "https://games.gg/grand-theft-auto-vi/guides/how-to-catch-candy-fish-in-gta-6/"
+    note: "Dec 19, 2026, read Dec 29. Anti Sugar Residence in south-west Ambrosia; white garage, break in from the rear; lure on the workbench, free; Georgie Macklerath Gold card in the garage; boat to the middle of Lake Leonida, anchor. The car's sale price is left out."
+  - label: "TechWiser: Candy Fish"
+    url: "https://techwiser.com/gta-6-candy-fish-tattoo/"
+    note: "Dec 25, 2026, read Dec 29. Agrees on the garage (house can't be entered), workbench, a Vice City Manatees card there, south half of Lake Leonida, anchor, only the Candy Cane Lure works. Its tattoo reward contradicts itself (unlock vs buy at Blood Sugar for $855): left out."
+  - label: "Duuro: Candy Fish"
+    url: "https://duuro.net/blog/gta-6-candy-fish"
+    note: "Dec 7, 2026, read Dec 29. Lone house with a picket fence on a building site, white garage, side door; lure free, not sold; open middle of Lake Leonida, anchor; only lure that works; says the tattoo isn't confirmed."
   - label: "ConsolePulse: GTA 6 hunting guide"
     url: "https://consolepulse.com/playstation/gta/guides/gta-6-hunting-guide"
     note: "Nov 20, 2026, read Nov 23. Jason only; Meet Bret near Mount Kalaga; Bret's business buys carcasses (limited amount at a time); use the weapon the animal info recommends and aim at the weak point, repeat body shots lower value; carry the carcass to your vehicle and stow it. Shop name Killtelligence Provisions and the buyer limit are single-source here (not used)."
@@ -148,7 +164,17 @@ In free roam every fish goes **back in the water**. You can't keep, cook or sell
 
 > **Tip:** Read the magazine **Off the Hook** (it lies in the tool shed under Jason's house) and five fishing spots go on your map: Great Barracuda, Mahi-Mahi, Yellowfin Tuna, Candy Fish and Atlantic Tarpon.
 
-Cal's fishing challenge, for **Baited My Tackle**, opens after [Feng Shui](/walkthrough/feng-shui/) in Chapter 1: a stoplight parrotfish over 2 lbs in Gambit Bay. The full how-to is on [side contacts](/guides/side-contacts/#cal).
+<h3 id="candy-fish">The Candy Fish and the Candy Cane Lure</h3>
+
+The **Candy Fish** is the one fish that needs a lure you can't buy. It only bites on the **Candy Cane Lure**:
+
+1. **Get the lure.** Drive to the **Anti Sugar Residence**, a lone house on a building site at the south-west edge of **Ambrosia** in Kelly County, with a white garage beside it. You can't go into the house, but you can break into the garage from the back. The lure lies on the workbench among old fishing gear. Pick it up and it's yours, free.
+2. **Go out on Lake Leonida.** Take a boat from a dock on the lake and head for the open water in the middle, well away from the shore.
+3. **Anchor and cast.** Drop anchor, switch the rod to the Candy Cane Lure and cast. Let the small nibbles go and hook the first strong bite.
+
+> **Tip:** While you're in that garage, the **Georgie Macklerath (Gold)** card from the Vice City Manatees set is on the wall next to a calendar, and the house itself is a WAiNK curiosity. See the [Kelly County checklist](/collectibles/area/kelly-county/).
+
+Cal's fishing challenge, for **Baited My Tackle**, opens after [Coming Home](/walkthrough/coming-home/) in Chapter 1: a stoplight parrotfish over 2 lbs in Gambit Bay. The full how-to is on [side contacts](/guides/side-contacts/#cal).
 
 <h2 id="hunting">Hunting</h2>
 
