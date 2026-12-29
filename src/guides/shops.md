@@ -27,7 +27,7 @@ facts:
   - { k: Pay 'n' Spray, v: "19", status: Reported }
   - { k: Car washes, v: "6", status: Reported }
 tldr:
-  - "**Want to see what a shop sells?** The [shop finder](/shops/) has every item in Key Lento's ten shops with a picture and a price; more towns are on the way."
+  - "**Want to see what a shop sells?** The [shop finder](/shops/) has every item in the shops of Key Lento and Hamlet with a picture and a price; more towns are on the way."
   - "**Shops appear on the map once you've uncovered that part of it.** Gun stores, mod shops, Pay 'n' Sprays and car washes each have their own icon."
   - "**Every gun store sells a weapon variant you can't get anywhere else.** The map icon tells you how big the store is; the *Expanded* ones carry the heavy weapons."
   - "**Each mod shop works on one kind of vehicle**, from lowriders to dirt bikes. Two of them are Ultimate Edition only."

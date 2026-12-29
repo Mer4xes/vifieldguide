@@ -88,8 +88,7 @@
     {
       "id": "snipers",
       "n": "Sniper rifles",
-      "lede": "Only the Expanded gun stores sell these.",
-      "expanded": true,
+      "lede": "The Laird 350 and SM-69 are sold at smaller gun stores too, such as Hamlet Traders. Go to an Expanded store for the other three.",
       "items": [
         "Fairview FF-SR",
         "Shrewsbury SM-69",
@@ -136,7 +135,7 @@
     },
     {
       "q": "Where do you buy sniper rifles and launchers in GTA 6?",
-      "a": "Only at the Expanded Ammu-Nation stores. They also carry the two machine guns. There are six of them; hover over a gun store's map icon to see its type, or check the [list of gun stores by county](/guides/shops/#ammu-nation)."
+      "a": "Launchers are only sold at the Expanded Ammu-Nation stores, which also carry the machine guns and all five sniper rifles. Smaller stores have some sniper rifles too: the Laird 350 at Chuck's in Key Lento, and the Laird 350 and SM-69 at Hamlet Traders. There are six Expanded stores; hover over a gun store's map icon to see its type, or check the [list of gun stores by county](/guides/shops/#ammu-nation)."
     },
     {
       "q": "Where do my weapons go in GTA 6?",

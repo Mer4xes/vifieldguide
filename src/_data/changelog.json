@@ -11,6 +11,13 @@
  "entries": [
   {
    "date": "2026-12-29",
+   "kind": "tools",
+   "title": "Shop finder: Hamlet added",
+   "text": "Six shops in Hamlet are in the shop finder: two gun stores, a thrift store, a tattoo studio, a salon and a barber. Guns now show almost every standard gun in the game with price, stats and what opens it, and searching for a town shows only its shops.",
+   "url": "/shops/"
+  },
+  {
+   "date": "2026-12-29",
    "kind": "guide",
    "title": "Fishing: how to catch the Candy Fish",
    "text": "The fishing guide has a new section on the Candy Fish, the one fish that needs a lure you can't buy: where to pick up the free Candy Cane Lure and where on Lake Leonida to use it. The guide also has jump links to each part now.",

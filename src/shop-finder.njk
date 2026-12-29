@@ -1,8 +1,8 @@
 ---
 layout: layouts/base.njk
 title: Shop finder
-seoTitle: "GTA 6 Shop Finder: Every Item, Price and Picture in the Key Lento Shops"
-description: "Search every item sold in Key Lento in GTA 6 and see how it looks on Jason, what it costs and which shop has it: clothes, shoes, guns with stats, tattoos, piercings, haircuts and beards from ten shops."
+seoTitle: "GTA 6 Shop Finder: Every Item and Price in Key Lento and Hamlet"
+description: "Search every item sold in Key Lento and Hamlet in GTA 6: how it looks on Jason, what it costs and which shop has it. Clothes, shoes, guns with stats, tattoos and haircuts."
 permalink: /shops/
 updated: 2026-12-29
 ---
@@ -10,10 +10,10 @@ updated: 2026-12-29
   <div class="wrap">
     <p class="kicker">Shops</p>
     <h1>Shop finder</h1>
-    <p class="tagline">Search for what you want to buy and see how it looks, what it costs and which shop sells it. Every item in the ten shops of Key Lento is here, pictured one by one.</p>
+    <p class="tagline">Search for what you want to buy and see how it looks, what it costs and which shop sells it. Ten shops in Key Lento and six in Hamlet, pictured item by item.</p>
     <div class="route-wip" role="note">
-      <p class="route-wip-h">Work in progress: Key Lento only for now</p>
-      <p>This is the first town. More shops are added as our new playthrough reaches them, and Lucia's side of each menu comes when she can shop. For shop locations across the whole map, see <a href="/guides/shops/">Shop locations</a>.</p>
+      <p class="route-wip-h">Work in progress: Key Lento and Hamlet for now</p>
+      <p>More towns are added as our new playthrough reaches them, and Lucia's side of each menu comes when she can shop. For shop locations across the whole map, see <a href="/guides/shops/">Shop locations</a>.</p>
     </div>
     <form class="sf-box" id="sform" role="search">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21" stroke-linecap="round"/></svg>
@@ -43,10 +43,10 @@ updated: 2026-12-29
 
 <section class="sec sf" id="key-lento-shops">
   <div class="wrap">
-    <h2 class="sec-h">The ten shops in Key Lento</h2>
+    <h2 class="sec-h">The shops, town by town</h2>
     <p class="lede">Tap a shop to see everything it sells.</p>
-    <div class="cards three" id="shops"></div>
-    <p class="note">Prices are what Jason pays in Chapter 1. Anything at $1,000 or more needs a bank account, which opens with Buck Me. Items marked “Jason starts with this” are his from the first day, so the shop shows him no price. Thrift stock at Nifty Threads can change between visits. Pictures: captured in-game.</p>
+    <div id="shops"></div>
+    <p class="note">Prices are what Jason pays in Chapter 1. Anything at $1,000 or more needs a bank account, which opens with Buck Me. Items marked “Jason starts with this” are his from the first day, so the shop shows him no price. The gun stores share the same ammo, explosives and equipment, the two tattoo studios the same standard designs, and the salons the same standard cuts and beards; where a price stands next to one shop only, that is the shop we priced it in. Thrift stock can change between visits. Pictures: captured in-game.</p>
   </div>
 </section>
 <dialog class="sf-lb" id="lb" aria-label="Item picture"><i id="lbi" role="img"></i><div><button type="button" id="lbp" aria-label="Previous picture">‹</button><button type="button" id="lbn" aria-label="Next picture">›</button><p id="lbt"></p><button type="button" id="lbx" aria-label="Close">✕</button></div></dialog>
@@ -55,6 +55,8 @@ updated: 2026-12-29
 {
 const A="/assets/shopfinder/";
 const CATS=[["all","All"],["clothes","Clothing"],["shoes","Footwear"],["guns","Guns and gear"],["style","Tattoos and hair"]];
+const TOWNS=[["kl","Key Lento"],["ham","Hamlet"]];
+// the last field is the town; Key Lento when it is left out
 const SHOPS=[
  ["kahuna","Key Lento Kahuna","Souvenir shop","Caps, sunglasses, tees, tank tops, long-sleeve tops, a sweatshirt, swim shorts and flip flops.","map-kahuna.webp"],
  ["billies","Billie's Gift Shop","Souvenir shop","Caps, panama hats, sunglasses, tees, tank tops, long-sleeve tops, a sweatshirt, swim shorts and flip flops.","map-billies.webp"],
@@ -65,7 +67,14 @@ const SHOPS=[
  ["chucks","Chuck's Tackle & Shot","Gun store","Pistols, shotguns, rifles, knives, ammo, body armor and a rack of fishing and hunting clothes. The Mahi Nipper .38 is sold only here.","map-chucks.webp"],
  ["mermaid","The Inked Mermaid","Tattoo studio","Tattoos for every body part, most as outline, shaded or colored, signature pieces found only here, and piercings."],
  ["barnacle","Barnacle Beauties","Hair salon","Nine haircuts, ten beard styles, and colour for both."],
- ["coastal","Coastal Auto Care","Mod shop","Beside the car upgrades: a rack of sunglasses, a tee and a tank top."]];
+ ["coastal","Coastal Auto Care","Mod shop","Beside the car upgrades: a rack of sunglasses, a tee and a tank top."],
+ ["big-shots","Big Shots","Gun store","An Expanded store with the widest choice around: submachine guns, sniper rifles, a machine gun and a grenade launcher, plus two outfits and neck gaiters. The Silver 1922 and the Sand Storm ES9 are sold only here.","map-big-shots.webp","ham"],
+ ["hamlet-traders","Hamlet Traders","Gun store","A Standard store at the north end of town: pistols, revolvers, submachine guns, shotguns, rifles and four knives.","map-hamlet-traders.webp","ham"],
+ ["hamlet-thrift","Hamlet Thrift","Thrift store","Cheap tees, tanks, plaid and denim shirts, jackets, jeans, utility pants, shorts, sneakers, boots, caps, shades, bracelets and digital watches.","map-hamlet-thrift.webp","ham"],
+ ["layin-ink","Layin' Ink","Tattoo studio","Black and gray work: fifteen signature tattoos found only here, plus the standard designs.","map-layin-ink.webp","ham"],
+ ["saras","Sara's Unisex Salon","Beauty salon","The standard haircuts and beards, and magazine styles once you've scanned them. Part of the Ultimate Edition.","map-saras.webp","ham"],
+ ["kurts","Kurt's Barber Shop","Barber","A basic barber with the standard haircuts and beards.","map-kurts.webp","ham"]];
+const TN=Object.fromEntries(SHOPS.map(s=>[s[0],TOWNS.find(t=>t[0]===(s[5]||"kl"))[1]]));
 const SN=Object.fromEntries(SHOPS.map(s=>[s[0],s[1]]));
 const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -79,10 +88,10 @@ $("#hints").innerHTML="Popular: "+["Cap","Sunglasses","Hawaiian shirt","Shotgun"
 let IT=[],CNT={},limit=48,ready=false,now=[];const cur={};
 // pictures are packed in sheets: thumb-N.webp holds 5 x 10 crops, pic-N.webp 2 x 2 full pictures, in the order of the "i" numbers in items.json (i2 = a gun's second stats page)
 // REV: raise when a sheet is changed under the same name, or returning visitors keep the old one
-const REV={"thumb-13":2,"pic-155":2};
+const REV={"thumb-13":3,"pic-155":3};
 const pic=(kind,i,c,r)=>{const n=c*r,j=i%n,f=`${kind}-${Math.floor(i/n)+1}`;return `background-image:url(${A}${f}.webp${REV[f]?"?v="+REV[f]:""});background-position:${(j%c)*100/(c-1)}% ${Math.floor(j/c)*100/(r-1)}%`};
 const money=p=>p==null?"":p===0?"Free":"$"+p.toLocaleString("en-US");
-const hay=(g,v)=>norm([g.n,g.k,g.t,v.l,v.d,CATS.find(c=>c[0]===g.c)[1],v.s.map(s=>SN[s]).join(" ")].filter(Boolean).join(" "));
+const hay=(g,v)=>norm([g.n,g.k,g.t,v.l,v.d,CATS.find(c=>c[0]===g.c)[1],v.s.map(s=>SN[s]+" "+TN[s]).join(" ")].filter(Boolean).join(" "));
 const pv=v=>(!st.shop||v.s.includes(st.shop))&&!(st.cash&&v.b);
 function pick(){
   const raw=norm(st.q.trim()),syn=SYN[raw];
@@ -118,7 +127,7 @@ function render(){
   now=L;if(!ready)return;
   const nv=L.reduce((a,x)=>a+x.vs.length,0);
   $("#count").textContent=`${L.length} items, ${nv} versions`;
-  $("#items").innerHTML=!L.length?`<div class="sf-empty">Nothing in Key Lento matches. Try another word or clear a filter.</div>`:`<div class="sf-items">${L.slice(0,limit).map(card).join("")}</div>${L.length>limit?`<button type="button" class="sf-more" id="more">Show ${Math.min(48,L.length-limit)} more</button>`:""}`;
+  $("#items").innerHTML=!L.length?`<div class="sf-empty">Nothing in these towns matches. Try another word or clear a filter.</div>`:`<div class="sf-items">${L.slice(0,limit).map(card).join("")}</div>${L.length>limit?`<button type="button" class="sf-more" id="more">Show ${Math.min(48,L.length-limit)} more</button>`:""}`;
 }
 const reset=()=>{limit=48;for(const k in cur)delete cur[k]};
 $("#q").addEventListener("input",e=>{st.q=e.target.value;reset();render()});
@@ -127,7 +136,7 @@ $("#clr").addEventListener("click",()=>{st.q="";$("#q").value="";reset();render(
 $("#hints").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;st.q=b.dataset.h;$("#q").value=st.q;reset();render()});
 $("#cats").addEventListener("click",e=>{const b=e.target.closest(".cat");if(!b)return;st.c=b.dataset.c;document.querySelectorAll(".cat").forEach(x=>x.setAttribute("aria-pressed",x===b));reset();save();render()});
 for(const k of ["shop","kind","sort"])$("#"+k).addEventListener("change",e=>{st[k]=e.target.value;reset();save();render()});
-$("#shop").innerHTML=`<option value="">All Key Lento shops</option>`+SHOPS.map(s=>`<option value="${s[0]}">${esc(s[1])}</option>`).join("");
+$("#shop").innerHTML=`<option value="">All shops</option>`+TOWNS.map(t=>`<optgroup label="${t[1]}">`+SHOPS.filter(s=>(s[5]||"kl")===t[0]).map(s=>`<option value="${s[0]}">${esc(s[1])}</option>`).join("")+"</optgroup>").join("");
 $("#sort").value=st.sort;$("#cash").checked=st.cash;
 $("#cash").addEventListener("change",e=>{st.cash=e.target.checked;reset();save();render()});
 const toShop=s=>{Object.assign(st,{shop:s,q:"",kind:"",c:"all"});$("#q").value="";$("#shop").value=s;document.querySelectorAll(".cat").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c==="all"));reset();render();$("#sform").scrollIntoView({block:"start"})};
@@ -148,8 +157,8 @@ $("#lbp").addEventListener("click",()=>lbStep(-1));$("#lbn").addEventListener("c
 $("#lb").addEventListener("click",e=>{if(e.target===$("#lb"))$("#lb").close()});
 $("#lb").addEventListener("keydown",e=>{if(e.key==="ArrowLeft")lbStep(-1);if(e.key==="ArrowRight")lbStep(1)});
 $("#shops").addEventListener("click",e=>{const b=e.target.closest("[data-see]");if(b)toShop(b.dataset.see)});
-const shopCards=()=>{$("#shops").innerHTML=SHOPS.map(s=>`<article class="card sf-shop" id="shop-${s[0]}"><span class="pin">${s[2]}</span><h3>${esc(s[1])}</h3><p>${esc(s[3])}</p>${s[4]?`<img src="${A}${s[4]}" alt="Map: ${esc(s[1])} in Key Lento" loading="lazy" decoding="async" width="1280" height="720" data-zoom="shop-maps" data-credit="${esc(s[1])} · Image: captured in-game">`:""}<button type="button" class="sf-more" data-see="${s[0]}">See ${CNT[s[0]]?CNT[s[0]]+" ":""}items</button></article>`).join("")};
+const shopCards=()=>{$("#shops").innerHTML=TOWNS.map(t=>`<h3 class="sf-town">${t[1]}</h3><div class="cards three">`+SHOPS.filter(s=>(s[5]||"kl")===t[0]).map(s=>`<article class="card sf-shop" id="shop-${s[0]}"><span class="pin">${s[2]}</span><h4>${esc(s[1])}</h4><p>${esc(s[3])}</p>${s[4]?`<img src="${A}${s[4]}" alt="Map: ${esc(s[1])} in ${TN[s[0]]}" loading="lazy" decoding="async" width="1280" height="720" data-zoom="shop-maps" data-credit="${esc(s[1])} · Image: captured in-game">`:""}<button type="button" class="sf-more" data-see="${s[0]}">See ${CNT[s[0]]?CNT[s[0]]+" ":""}items</button></article>`).join("")+"</div>").join("")};
 shopCards();
-fetch(A+"items.json?v=2").then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>{IT=a;for(const g of a)for(const v of g.v)for(const s of v.s)CNT[s]=(CNT[s]||0)+1;ready=true;shopCards();const h=location.hash.match(/^#shop-([a-z-]+)$/);if(h&&SN[h[1]]){st.shop=h[1];$("#shop").value=h[1]}render()}).catch(()=>{$("#items").innerHTML=`<div class="sf-empty">The items could not be loaded. Reload the page to try again.</div>`});
+fetch(A+"items.json?v=3").then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>{IT=a;for(const g of a)for(const v of g.v)for(const s of v.s)CNT[s]=(CNT[s]||0)+1;ready=true;shopCards();const h=location.hash.match(/^#shop-([a-z-]+)$/);if(h&&SN[h[1]]){st.shop=h[1];$("#shop").value=h[1]}render()}).catch(()=>{$("#items").innerHTML=`<div class="sf-empty">The items could not be loaded. Reload the page to try again.</div>`});
 }
 </script>
