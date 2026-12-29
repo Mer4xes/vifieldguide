@@ -148,7 +148,7 @@ $("#lbp").addEventListener("click",()=>lbStep(-1));$("#lbn").addEventListener("c
 $("#lb").addEventListener("click",e=>{if(e.target===$("#lb"))$("#lb").close()});
 $("#lb").addEventListener("keydown",e=>{if(e.key==="ArrowLeft")lbStep(-1);if(e.key==="ArrowRight")lbStep(1)});
 $("#shops").addEventListener("click",e=>{const b=e.target.closest("[data-see]");if(b)toShop(b.dataset.see)});
-const shopCards=()=>{$("#shops").innerHTML=SHOPS.map(s=>`<article class="card sf-shop" id="shop-${s[0]}"><span class="pin">${s[2]}</span><h3>${esc(s[1])}</h3><p>${esc(s[3])}</p>${s[4]?`<img src="${A}${s[4]}" alt="Map: ${esc(s[1])} in Key Lento" loading="lazy" decoding="async" width="1280" height="720">`:""}<button type="button" class="sf-more" data-see="${s[0]}">See ${CNT[s[0]]?CNT[s[0]]+" ":""}items</button></article>`).join("")};
+const shopCards=()=>{$("#shops").innerHTML=SHOPS.map(s=>`<article class="card sf-shop" id="shop-${s[0]}"><span class="pin">${s[2]}</span><h3>${esc(s[1])}</h3><p>${esc(s[3])}</p>${s[4]?`<img src="${A}${s[4]}" alt="Map: ${esc(s[1])} in Key Lento" loading="lazy" decoding="async" width="1280" height="720" data-zoom="shop-maps" data-credit="${esc(s[1])} · Image: captured in-game">`:""}<button type="button" class="sf-more" data-see="${s[0]}">See ${CNT[s[0]]?CNT[s[0]]+" ":""}items</button></article>`).join("")};
 shopCards();
 fetch(A+"items.json?v=2").then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>{IT=a;for(const g of a)for(const v of g.v)for(const s of v.s)CNT[s]=(CNT[s]||0)+1;ready=true;shopCards();const h=location.hash.match(/^#shop-([a-z-]+)$/);if(h&&SN[h[1]]){st.shop=h[1];$("#shop").value=h[1]}render()}).catch(()=>{$("#items").innerHTML=`<div class="sf-empty">The items could not be loaded. Reload the page to try again.</div>`});
 }

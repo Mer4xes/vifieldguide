@@ -1954,3 +1954,4 @@ html.has-acct .tipbar-in{display:inline}
 .shots.mshots figcaption{font-size:12px}
 @media (max-width:640px){.shots:has(> figure:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr))}}
 .shots.mshots.n2{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:640px){.lb .lb-cap{padding-left:64px;padding-right:64px;box-sizing:border-box}}

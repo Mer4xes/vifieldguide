@@ -130,7 +130,7 @@ export default function (eleventyConfig) {
   // Files: src/assets/img/shots/mission/<slug>-<id>.webp. Captions stay free of story details.
   eleventyConfig.addShortcode("mshots", (slug, ...list) => {
     const figs = list.map((x) => {
-      // "!id" = inside a spoiler block: its own lightbox set, and not shown on the 100% route.
+      // "!id" = inside a spoiler block: its own lightbox set.
       const spoiler = x.startsWith("!");
       const [id, cap] = x.replace(/^!/, "").split("|");
       const f = `src/assets/img/shots/mission/${slug}-${id}.webp`;

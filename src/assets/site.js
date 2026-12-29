@@ -636,12 +636,11 @@ document.addEventListener("click", (e) => {
     const b = e.target.closest(".rshot[data-shots]");
     if (!b) return;
     e.preventDefault(); e.stopPropagation();
-    const caps = b.dataset.caps ? b.dataset.caps.split("|") : [];
-    const els = b.dataset.shots.split("|").map((src, n) => {
+    const els = b.dataset.shots.split("|").map((src) => {
       const k = (src.match(/-(map|indoor|place|close)\.webp(?:\?|$)/) || [])[1];
       const im = document.createElement("img");
-      im.dataset.full = src; im.alt = b.dataset.name + (caps[n] ? ": " + caps[n] : k ? ": " + LBL[k].toLowerCase() : "");
-      im.dataset.credit = (caps[n] ? caps[n] + " · " : k ? LBL[k] + " · " : "") + "Image: captured in-game";
+      im.dataset.full = src; im.alt = b.dataset.name + (k ? ": " + LBL[k].toLowerCase() : "");
+      im.dataset.credit = (k ? LBL[k] + " · " : "") + "Image: captured in-game";
       return im;
     });
     window.vfgZoom(els, 0, b);
