@@ -11,6 +11,13 @@
  "entries": [
   {
    "date": "2026-12-29",
+   "kind": "guide",
+   "title": "The No Flushers and Andrew Node's Thrax",
+   "text": "The mysteries guide has a new section on the No Flusher tags in Vice Beach: how many to scan, the hideout code and how to get the Truffade Thrax out of Starfish Island. It has a checklist and a row on the 100% route.",
+   "url": "/guides/mysteries/#no-flushers"
+  },
+  {
+   "date": "2026-12-29",
    "kind": "tools",
    "title": "Shop finder: Hamlet added",
    "text": "Seven shops in Hamlet are in the shop finder: two gun stores, a thrift store, a tattoo studio, a salon, a barber and an electronics store. Guns now show almost every standard gun in the game with price, stats and what opens it, and searching for a town shows only its shops.",

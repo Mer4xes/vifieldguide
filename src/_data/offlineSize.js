@@ -7,4 +7,4 @@ const walk = (d) => (fs.existsSync(d) ? fs.readdirSync(d, { withFileTypes: true 
   return e.isDirectory() ? walk(f) : [f];
 }) : []);
 const img = walk("src/assets/img").reduce((n, f) => n + fs.statSync(f).size, 0);
-export default { pagesMb: 15, imgMb: Math.ceil(img / 1048576 / 5) * 5 };
+export default { pagesMb: 16, imgMb: Math.ceil(img / 1048576 / 5) * 5 };

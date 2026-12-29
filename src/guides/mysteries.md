@@ -2,13 +2,13 @@
 title: Mysteries and Secrets
 headline: Aliens, Secret Bunkers and Leonida's Other Mysteries
 kicker: Secrets
-seoTitle: "GTA 6 Secrets: Capri Demon Ritual, Killer Karen, Sands of Time Meteorite, Four Horses Code 7304, Russo Bunker Codes, Aliens, Pet Cemetery, Haunted Lighthouse"
-description: "How to find the aliens in GTA 6: where and when the UFO abduction happens, how to trigger the alien dream, how to read your own keypad code, where the alien is held and the permanent health, stamina and focus reward. Plus the President Russo bunkers with every code (010317, 2975, 085355, 090607), the free tank and the brainwashing program, the four horses monument and the Lake Tallaloko door code (7304, Tallaloko Knife), the ghost cat and the Pet Cemetery in Grayson (Zombie Deer tattoo), Rita the fortune teller, the Lake Bonner serial killer (Killer Karen), the Sands of Time meteorite lady and the Memorial Sanchez, the satanic ritual in the Capri warehouse (how to kill the demon), the haunted lighthouse and the Cursed Knife, the Skunk Ape, the missing tourists and Leonida's other secrets."
+seoTitle: "GTA 6 Secrets: No Flusher Code 8554013 and Andrew Node's Thrax, Capri Demon Ritual, Killer Karen, Sands of Time Meteorite, Four Horses Code 7304, Russo Bunker Codes, Aliens, Pet Cemetery, Haunted Lighthouse"
+description: "How to find the aliens in GTA 6: where and when the UFO abduction happens, how to trigger the alien dream, how to read your own keypad code, where the alien is held and the permanent health, stamina and focus reward. Plus the President Russo bunkers with every code (010317, 2975, 085355, 090607), the free tank and the brainwashing program, the four horses monument and the Lake Tallaloko door code (7304, Tallaloko Knife), the ghost cat and the Pet Cemetery in Grayson (Zombie Deer tattoo), Rita the fortune teller, the Lake Bonner serial killer (Killer Karen), the Sands of Time meteorite lady and the Memorial Sanchez, the satanic ritual in the Capri warehouse (how to kill the demon), the haunted lighthouse and the Cursed Knife, the No Flusher tags and hideout code (8554013) for Andrew Node's Thrax, the Skunk Ape, the missing tourists and Leonida's other secrets."
 summary: The alien secret from the roadside abduction to the rescue, step by step, with a checklist that saves. Then President Russo's hidden bunkers with every code, the four horses monument and the locked room at Lake Tallaloko, the ghost cat of Grayson and its Pet Cemetery, Rita the fortune teller, the Lake Bonner killer, the Sands of Time retirement home, the demon ritual in Capri, the haunted lighthouse that hides the Cursed Knife, the Skunk Ape, the missing tourists and the other strange jobs worth hunting down.
 order: 4
 glow: violet
 spoilerFree: true
-updated: 2026-12-28
+updated: 2026-12-29
 image: /assets/img/full/grassrivers-08.webp
 facts:
   - { k: Parts, v: "3", status: Reported }
@@ -27,8 +27,15 @@ tldr:
   - "**The Lake Bonner killer:** after midnight, alone, find four bodies and their HOA notes around Lake Bonner in Waning Sands (Leonard County; the last one needs the Cut-Off Tool), then go in by the side door of the house at the north-west end. The dirt bike in that garage is the **Memorial Sanchez** Standout. [Step by step](#karen)."
   - "**The Sands of Time:** a retirement home on Vinewood Beach (Leonard County) where meteorites fell on the roof. Take the rock from the woman on the beach, grab the fragment on the office desk, read the staff computer and climb to the roof for a third. [Step by step](#sands-of-time)."
   - "**The Capri ritual:** in the abandoned warehouse on the north-west shore of Tortoise Lake, knock someone out outside, lay them on the pentagram, survive the visions upstairs and burn the demon with a molotov or the gas can, because bullets don't work. [Step by step](#capri-ritual)."
+  - "**The No Flushers:** scan 10 of the 15 No Flusher tags on the sidewalks of Vice Beach, open their hideout in west Ocean Beach with **8554013**, then sneak into Andrew Node's mansion on Starfish Island and drive off in his **Truffade Thrax** ($70,000 to register)."
   - "**The haunted lighthouse:** at night, take a boat to St. Lucia Lighthouse on Little Hardin Island (Leonard County), watch the ghosts from the top around midnight, read the journal in the ruins, then dive in the fog east of the lighthouse for the [Cursed Knife](#lighthouse)."
 faq:
+  - q: "What is the No Flusher hideout code in GTA 6?"
+    a: "8554013. It's written on the back of the note next to the keypad at the No Flushers' garage in west Ocean Beach. The hideout only shows up on your map after you've scanned 10 No Flusher tags."
+  - q: "How do you get Andrew Node's Thrax in GTA 6?"
+    a: "Scan 10 of the 15 No Flusher tags in Vice Beach with WAiNK, open the No Flushers' hideout with 8554013, then go to Andrew Node's mansion on the south side of Starfish Island. Don't drive in through the gate: arrive by RydeMe or by boat, quietly deal with the guards and open the garage. The Thrax is unlocked and has no tracker. Registering it costs $70,000."
+  - q: "Do No Flusher tags count toward WAiNK in GTA 6?"
+    a: "Yes. They're one of the WAiNK Locations sets, so every tag you scan counts toward the 100 scans for 100% and the You WAiNKer! trophy."
   - q: "How do you get abducted by aliens in GTA 6?"
     a: "From Chapter 2, go to the dirt roads north-west of the Starlet Motel in Kelly County in the evening or at night, on your own (we found it around 7 PM). Find the car parked at the roadside with its doors open and lights flashing (if it isn't there, leave and come back another night), follow the trail of clothes into the woods to the blue light, talk to the woman and agree to fetch her car. On the way back to it you're taken. You wake up three in-game days later."
   - q: "What is the alien keypad code in GTA 6?"
@@ -96,6 +103,7 @@ faq:
   - q: "What is the reward for the Capri ritual in GTA 6?"
     a: "There isn't one: no money, item, trophy or 100% credit. It's a secret for the story and the scare."
 sources:
+  - { label: "No Flushers: GameSpot + GamesRadar + PC Gamer (all trusted)", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-no-flusher-tags/", note: "Read Dec 29, 2026. GamesRadar (Dec 18): first tag scan, Cal's group chat, 15 tags / 10 needed, extra can't be scanned, chat shut down, CANTCLONETHIS89, HQ west Ocean Beach, keypad note 8554013, boards + laptop, his messages after, Starfish Island gated, RydeMe + guards, garage shutters, body + computer, Thrax unlocked, no tracker, gate opens, Waxman Island Pay 'n' Spray $70,000, park outside home. GameSpot (Nov 19): 15 tags with streets, 10 needed, storage unit on the map, note back 8554013, laptop gives the address, gated, guards, RydeMe, $70,000. PC Gamer (Nov 26): 10 tags, chat goes dark, separate message, note right of the garage door, 8554013, boat to the jetty on the south side, white garage. Left out: the street (GameSpot Sabal Circle vs gta6.house Savile Circle), the tag list itself (numbering differs between sources), selling to Randy for 20k (PC Gamer only), GameSpot's 3612 (a Frampton Island bunker, not this)." }
   - { label: "GamesRadar: How to get abducted and find aliens in GTA 6", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-alien-mission-abduction/", note: "Read Nov 25, 2026 (published Nov 25). Port Gellhorn, night; car with doors open and lights flashing; trail of clothes, Focus; return to the woman's car = abduction; same character sleeps for the dream (a day or two); egg room crouched; solar system, Earth shows the place; keypad code from the lines, random per player (author 3214); light panel, each button cycles the lights either side (author: green); left milk, right machine, middle kills; radio tower just above Shoeless Keys, ram the gate, door round the side, stairs, keypad, lift, tape on the table; full health before picking the alien up (poison gas), run to the lift; permanent health, stamina, focus; car impounded at the police station nearest home. Trusted source." }
   - { label: "Game Rant: abduction + alien rescue (two pages)", url: "https://gamerant.com/gta-6-aliens-mysterious-location-area-51-code/", note: "Hauk found the car around 7 PM (Dec 8), so the 2 AM time in the sources is not a requirement. Read Nov 25, 2026 (Nov 19). Also /gta-6-ufo-aliens-location-truth-is-out-there-trophy/. East Port Gellhorn, Kelly County, ~2 AM; trophy The Truth Is Out There; wake 3 days later, partner calls; white room, black door; egg room crouch, stay left; count the lines; panel 'blue' and 4-3-4-3-1 (not used: GamesRadar says green and random); south of Hamlet; ram gate; gas, run to the lift; health/stamina/focus; soldiers, UFO destroys them, thanks; no sci-fi weapons. Playnews' page is a translation of the same text (not counted)." }
   - { label: "KeenGamer: Alien Dreams walkthrough", url: "https://www.keengamer.com/articles/guides/gta-6-alien-dreams-walkthrough-ufo-abduction/", note: "Read Nov 25, 2026 (Nov 23). Chapter 2+, alone, NW of the Starlet Motel after 2 AM; clothes to the blue beam; three days, partner calls; sleep at a safehouse as the same character; egg room crouch, left; Earth = fenced compound by a tall radio tower; four groups of bars, count left to right, code varies; three doors; south of Hamlet; gate; double doors; lift; audio recordings; gas; both characters get the boost; UFO, government personnel, thank-you; no ray gun or UFO." }
@@ -115,7 +123,7 @@ sources:
   - { label: "Capri ritual: VGC + KeenGamer + gta6.house", url: "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon/", note: "Read Dec 28, 2026. VGC (Dec 2): abandoned warehouse in Capri, north-west bank of Tortoise Lake; pentagram, candles, altar, journal; approaching alone does nothing; knock out a vagrant by the wall outside, drop on pentagram; other character calls from upstairs, metal stairs, purple office; button prompts; demons downstairs; bullets useless; molotov or jerrycan on the table; no reward found. KeenGamer (Dec 1-2, https://www.keengamer.com/articles/guides/gta-6-capri-satanic-ritual-walkthrough/): northern Capri, NW edge of Tortoise Lake, between lake and railway, west of Top Fun Drones, open loading bay; no marker, Jason or Lucia; read notebook; knock out a construction worker; reposition if nothing happens; lights out, partner upstairs, purple-pink room, prompts; NPC is now a demon; molotovs (rear ground-floor corner, upstairs drawer) or red gas can on the ground floor, pour and ignite. gta6.house (https://gta6.house/library/locations/tortoise-lake): north side of the lake, day or night because it's indoors, knock out (don't kill). Left out: who exactly to knock out (vagrant vs worker), the visions per character, molotov spots (KeenGamer only), 'happens once' (gta6.house only), the journal's wording." }
   - { label: "Other mysteries", url: "/guides/side-contacts/", note: "Skunk Ape, missing tourists, The Final Flush and Freddie's bunker are summarised from side contacts (its sources are listed there)." }
 jump: true
-jumpLabels: {"aliens": "Aliens", "pet-cemetery": "Ghost cat", "rita": "Rita", "karen": "Killer Karen", "sands-of-time": "Sands of Time", "capri-ritual": "Capri ritual", "lighthouse": "Haunted lighthouse", "russo": "President Russo", "four-horses": "Four horses"}
+jumpLabels: {"aliens": "Aliens", "pet-cemetery": "Ghost cat", "rita": "Rita", "karen": "Killer Karen", "sands-of-time": "Sands of Time", "capri-ritual": "Capri ritual", "lighthouse": "Haunted lighthouse", "russo": "President Russo", "four-horses": "Four horses", "no-flushers": "No Flushers"}
 ---
 
 <h2 id="aliens">The alien secret</h2>
@@ -554,6 +562,43 @@ That makes the code **7304**.
 </ol>
 
 > **Tip:** Lummox County has plenty more to pick up around the lake, cards and a luxury watch among them: check the [Lummox County checklist](/collectibles/area/lummox-county/).
+
+<h2 id="no-flushers">The No Flushers and Andrew Node's Thrax</h2>
+
+The No Flushers are sure that tech billionaire Andrew Node is harvesting DNA from the sewers to clone the people of Vice City. Besides their posters, which lead to [Dr. Merle's job](/guides/side-contacts/#merle), they leave little **blue toilet tags** with a cross through them among the utility markings on the sidewalks and roads of **Vice Beach**. Scan enough of them and the trail ends at Node's mansion, with one of the best cars in the game waiting in his garage. It works as Jason or Lucia, once you can get around Vice City in Chapter 3.
+
+<div class="progress" data-progress-in="#noflush-list">
+<div class="row"><span class="lab">No Flushers</span><span class="pct"><span data-done>0</span> / 4 · <span data-pct>0%</span></span></div>
+<div class="bar"><i></i></div>
+</div>
+
+<div class="trophies chal-list lab-list" id="noflush-list">
+{%- for c in [
+  ["noflush-chat","noflush:chat","1. The first tag","Vice Beach","Scan one with WAiNK and Cal adds you to the No Flusher group chat.","WAiNK"],
+  ["noflush-ten","noflush:ten","2. Ten tags","Ocean Beach and Washington Beach","Ten of the fifteen are enough. The chat shuts down after the tenth.","10 of 15"],
+  ["noflush-hideout","noflush:hideout","3. The hideout","West Ocean Beach","The note by the keypad has the code on its back: 8554013.","Code"],
+  ["noflush-thrax","sto:ultra-luxe:andrew-nodes-thrax","4. Andrew Node's Thrax","Starfish Island","Get past the guards, open the garage and drive it out.","$70,000 to register"]
+] %}
+<label class="tr" data-track-row for="myst-{{ c[0] }}"><input class="cb" type="checkbox" id="myst-{{ c[0] }}" data-track="{{ c[1] }}"><div class="body"><div class="name">{{ c[2] }}</div><div class="desc"><b>{{ c[3] }}.</b> {{ c[4] }}</div></div><div class="side"><span class="need">{{ c[5] }}</span></div></label>
+{%- endfor %}
+</div>
+
+<ol class="cheat-steps">
+<li><b>Scan a tag.</b> Look down: the tags are small blue or turquoise toilet drawings, crossed out, painted on the sidewalk or road. Scan one with WAiNK and Cal adds you to the No Flusher group chat, where the members talk under aliases. Several are along Shore Drive in Ocean Beach, for example across the road from The Buckingham and east of The Banana Hole's main bar (both on the <a href="/collectibles/waink-locations/">WAiNK list</a>).</li>
+<li><b>Scan ten.</b> There are 15 in Vice Beach, spread over Ocean Beach, Washington Beach and Oldby Island, and you need 10. Every one counts toward the 100 WAiNK scans for 100% as well. Progress › Collections › WAiNK Locations › No Flusher Tags shows how many you have, not which.</li>
+<li><b>Wait for the message.</b> After the tenth, the chat panics and shuts down. A little later the group's moderator, <b>CANTCLONETHIS89</b>, messages you to meet at his hideout, a garage in west Ocean Beach that now shows on your map.</li>
+<li><b>Open the hideout.</b> Read the note on the wall next to the keypad and turn it over: the code is <b>8554013</b>. It doesn't stay on screen, so remember it. Inside, the pinboards and the laptop point to Andrew Node's mansion on the south side of <b>Starfish Island</b>.</li>
+<li><b>Get onto Starfish Island quietly.</b> The island is gated, and driving in on the main road brings security down on you. Either set the island as your destination and take a <b>RydeMe</b>, or steal a boat from the piers west of the hideout and come in to the mansion's jetty from the water.</li>
+<li><b>Deal with the guards.</b> Take out the guard who comes to meet you and the ones by the gate quietly, then go up the driveway to the garage.</li>
+<li><b>Take the Thrax.</b> Open the garage shutter. The <b>Truffade Thrax</b> inside is unlocked and has no tracker, and the gate opens by itself as you drive out.</li>
+<li><b>Register it.</b> The nearest Pay 'n' Spray is on Waxman Island, just west of Starfish Island. Registering costs <b>$70,000</b>. Short of cash? Park it at home or in a garage until you have the money, so it doesn't disappear.</li>
+</ol>
+
+<details class="spoiler"><summary><span class="sp-tag">Spoiler</span><span class="sp-what">What you find in Node's garage</span><span class="sp-hint">Tap to reveal</span></summary><div class="sp-body"><p>On the way over, CANTCLONETHIS89 texts that he's heading to Starfish Island, then sends a panicked plea for help, then a message saying everything is fine. His body is in Node's garage. Step over it and use the computer: the files say Node really is cloning people from what they flush, and that CANTCLONETHIS89 was being watched.</p></div></details>
+
+> **Tip:** Have $70,000 put aside before you go. The Thrax is one of the [Ultra Luxe Standouts](/vehicles/standouts/ultra-luxe/), and ticking it here ticks it there too.
+
+> **Note:** The posters and the tags are two separate trails. The posters start [The Final Flush](/guides/side-contacts/#merle) with Dr. Merle; the tags lead to the Thrax.
 
 <h2 id="more">More of Leonida's mysteries</h2>
 
