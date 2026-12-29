@@ -6,7 +6,7 @@ giver: Cal (for Brian)
 unlocks: Police scanner app
 difficulty: 2
 summary: Cal has a job for Brian. Get a car out of the police impound in Hamlet without anyone noticing.
-updated: 2026-12-04
+updated: 2026-12-29
 objectives:
   - Ride with Cal to Hamlet
   - Get into the impound unseen
@@ -40,15 +40,21 @@ Get in Cal's truck and drive with him to the police impound in Hamlet.
 
 Find a way over the fence and into the lot without being spotted. Stay out of the guards' line of sight.
 
+{% mshots "unwanted-attention", "gate|The gate to the impound" %}
+
 > **Watch out:** Knocking a guard out gets noticed, and the police send a patrol. Sneaking past is cleaner.
 
 ## Find the Phoenix
 
 Use the photo on your phone to pick out the right car: a red Imponte Phoenix hooked to a tow truck at the back of the lot.
 
+{% mshots "unwanted-attention", "phoenix|The Phoenix on the tow truck" %}
+
 ## Unhook it
 
 Use the release switch on the rear left side of the tow truck, next to the hook. The Phoenix drops to the ground; climb in.
+
+{% mshots "unwanted-attention", "switch|The release switch by the hook" %}
 
 > **Tip:** You can also get in the tow truck and press R3 to lower the car, or drive off in the truck with the Phoenix still in tow.
 
@@ -62,8 +68,12 @@ Drive out through the gate. This is where the police are alerted. Lose them with
 
 ## Respray and deliver
 
-Take the Phoenix to the Pay 'n' Spray in Hamlet, then deliver it to Brian's garage and pick up the cash.
+Take the Phoenix to the Pay 'n' Spray in Hamlet, then deliver it to Brian's garage and pick up the cash. The Pay 'n' Spray is the building with **Used Auto Parts** painted on the front.
+
+{% mshots "unwanted-attention", "respray|The Pay 'n' Spray in Hamlet" %}
 
 ## Change your look
 
 The icons at the top right show what the police remember about you: clothes, hat, glasses and car. Hold L1/LB to open the item wheel and use R1/RB to take off the hat and glasses, then buy a new outfit at the gun store next door and put it on. It sells two: **Big Shots Workwear** for $59 and **Big Shots Tactical Gear** for $96. Either one works. When the icons turn from red to white, you are clear.
+
+{% mshots "unwanted-attention", "heat|What the police remember, in the item wheel", "workwear|Big Shots Workwear" %}
