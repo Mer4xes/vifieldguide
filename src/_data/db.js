@@ -79,6 +79,19 @@ export default function () {
   // The 100% route folds in each county's list without types marked "route": false
   // (big reward-only sets such as Ahol Street Art, which aren't part of 100%).
   collectibles.routeCounties = buildCounties(collectibles.types.filter((t) => t.route !== false));
+  // Within each area, the route's county lists follow the order the route itself picks things up in ("track" rows and
+  // "near" lists, top to bottom; Hauk, Dec 30: the same order as in his videos). Items the route doesn't place come last.
+  const route = JSON.parse(fs.readFileSync(new URL("./route100.json", import.meta.url), "utf8"));
+  const pickOrder = new Map();
+  for (const p of route.parts) for (const g of p.groups) for (const it of g.items) {
+    for (const k of [String(it.track || "").startsWith("col:") ? it.track.slice(4) : null, ...(it.near || [])]) {
+      if (k && !pickOrder.has(k)) pickOrder.set(k, pickOrder.size);
+    }
+  }
+  const pick = (i) => pickOrder.get(`${i.type}:${i.id}`) ?? Infinity;
+  for (const c of collectibles.routeCounties) for (const a of c.areas) {
+    a.items = a.items.map((i, n) => [i, n]).sort((x, y) => (pick(x[0]) === pick(y[0]) ? x[1] - y[1] : pick(x[0]) - pick(y[0]))).map(([i]) => i);
+  }
   // Type pages: items grouped by county, plus one last group for items with no county yet
   // (e.g. city hoops a source lists only as "Vice-Dale", which covers three of our counties).
   for (const t of collectibles.types) {

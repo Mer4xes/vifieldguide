@@ -80,16 +80,16 @@
        "track": "col:magazines-books-comics:orca"
       },
       {
-       "k": "read-hook",
-       "tag": "limited",
-       "t": "**Off the Hook:** in the tool shed under Jason's house. Missed it? It is also on the rack in the 247 store in Key Lento.",
-       "track": "col:magazines-books-comics:off-the-hook"
-      },
-      {
        "k": "read-body",
        "tag": "limited",
        "t": "**Body Copy:** on the back deck of the house, by the weights. Missed it? It is also on the rack in the 247 store in Hamlet.",
        "track": "col:magazines-books-comics:body-copy"
+      },
+      {
+       "k": "read-hook",
+       "tag": "limited",
+       "t": "**Off the Hook:** in the tool shed under Jason's house. Missed it? It is also on the rack in the 247 store in Key Lento.",
+       "track": "col:magazines-books-comics:off-the-hook"
       },
       {
        "c": "sports:basketball-streak",
@@ -97,9 +97,9 @@
        "near": [
         "basketball-hoops:kl-jason",
         "collectible-cards:panic-lopez",
+        "magazines-books-comics:passion-bc-kl",
         "basketball-hoops:kl-bend",
-        "collectible-cards:educated-woman",
-        "magazines-books-comics:passion-bc-kl"
+        "collectible-cards:educated-woman"
        ]
       },
       {
@@ -120,9 +120,9 @@
       {
        "m": 3,
        "near": [
-        "basketball-hoops:kl-dolphin",
-        "magazines-books-comics:swap-2",
         "basketball-hoops:kl-dolphin-book-swap",
+        "magazines-books-comics:swap-2",
+        "basketball-hoops:kl-dolphin",
         "collectible-cards:panic-3",
         "cocaine-flamingos:kl-house-corner",
         "basketball-hoops:kl-waterfront-court",
@@ -133,37 +133,36 @@
       {
        "m": 4,
        "near": [
-        "basketball-hoops:kl-red-lotus",
-        "waink-locations:sculpture-plaque"
-       ]
+        "basketball-hoops:kl-surfside-court",
+        "collectible-cards:penetrators-herbert-orange",
+        "cocaine-flamingos:kl-decorated-house",
+        "magazines-books-comics:dicked-down-kl",
+        "cocaine-flamingos:kl-rocks",
+        "waink-locations:curiosity-plunge",
+        "waink-locations:sculpture-whale",
+        "collectible-cards:ratface-27"
+       ],
+       "n": "Lab Fees starts at The Wonder Whale in the west of Key Lento, so take the west side on the way there, in the order below."
       },
       {
        "m": 5,
        "near": [
-        "waink-locations:sculpture-whale",
-        "collectible-cards:ratface-27",
-        "waink-locations:curiosity-plunge",
-        "cocaine-flamingos:kl-rocks",
-        "cocaine-flamingos:kl-decorated-house",
-        "magazines-books-comics:dicked-down-kl",
-        "basketball-hoops:kl-surfside-court",
-        "collectible-cards:penetrators-herbert-orange"
-       ]
-      },
-      {
-       "k": "read-rx",
-       "tag": "collect",
-       "t": "**RX Men:** on the magazine rack in the 247 store in Key Lento.",
-       "track": "col:magazines-books-comics:rx-men"
+        "basketball-hoops:kl-red-lotus",
+        "waink-locations:sculpture-plaque"
+       ],
+       "n": "Afterwards, finish the far west end of Key Lento."
       },
       {
        "k": "north-kl",
        "tag": "collect",
-       "t": "**On the way to Unwanted Attention: north Key Lento.** Unwanted Attention starts at the car park by the Triangler Sculpture, past the north end of town, so sweep the north of Key Lento first: the poster on the round building, the 247 gas station and the hoop by the last house on Ocean Sound Rd.",
+       "t": "**On the way to Unwanted Attention: north Key Lento and Corsair Key.** Unwanted Attention starts at the car park by the Triangler Sculpture, past the north end of town, so sweep the north of Key Lento first: the poster on the round building, the 247 gas station (Right Wing on the canopy, RX Men on the magazine rack inside) and the hoop by the last house on Ocean Sound Rd. Then the flamingo on Corsair Key, and scan the sculpture where the mission starts.",
        "near": [
         "discovered-styles:red-braided-top-knot",
         "collectible-cards:ed-rightwing-bronze",
-        "basketball-hoops:kl-north"
+        "magazines-books-comics:rx-men",
+        "basketball-hoops:kl-north",
+        "cocaine-flamingos:corsair-swamp",
+        "waink-locations:sculpture-7"
        ]
       },
       {
@@ -172,13 +171,11 @@
       {
        "m": 6,
        "near": [
-        "waink-locations:sculpture-7",
-        "cocaine-flamingos:corsair-swamp",
         "collectible-cards:ed-13",
         "collectible-cards:swingers-duke-king",
-        "collectible-cards:wrath-christian-yee",
         "magazines-books-comics:bombazo-hamlet",
         "magazines-books-comics:special-friends-hamlet",
+        "collectible-cards:wrath-christian-yee",
         "collectible-cards:corkers-6",
         "collectible-cards:penetrators-8",
         "cocaine-flamingos:hamlet-bmx-yard",
@@ -186,22 +183,23 @@
         "magazines-books-comics:law-litigation",
         "collectible-cards:delights-2",
         "cocaine-flamingos:hamlet-l-house",
+        "collectible-cards:narcos-10",
+        "collectible-cards:ed-32",
+        "discovered-styles:gothic-garnet",
         "basketball-hoops:hamlet-courtyard",
+        "cocaine-flamingos:hamlet-green-house",
+        "collectible-cards:ed-26",
+        "magazines-books-comics:peche-hamlet",
         "collectible-cards:wrestling-1",
         "discovered-styles:backyard-wrestling-belt",
         "discovered-styles:lucia-buzz-cut",
-        "collectible-cards:ed-26",
-        "magazines-books-comics:peche-hamlet",
-        "collectible-cards:rightwing-19",
         "collectible-cards:corkers-5",
-        "collectible-cards:ed-32",
-        "collectible-cards:narcos-10",
-        "discovered-styles:gothic-garnet",
-        "cocaine-flamingos:hamlet-green-house",
+        "collectible-cards:rightwing-19",
         "collectible-cards:wrestling-11-alt",
         "collectible-cards:ratface-3",
         "waink-locations:landmark-15"
-       ]
+       ],
+       "n": "The mission leaves you in Hamlet: take the town's collectibles from east to west, in the order below."
       },
       {
        "m": 7,
