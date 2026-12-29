@@ -5,7 +5,7 @@ protagonist: jason
 region: leonida-keys
 difficulty: 1
 summary: Jason needs something bigger than a pistol. Buy a long gun at Ammu-Nation, then deal with who is waiting outside.
-updated: 2026-12-03
+updated: 2026-12-29
 objectives:
   - Go to the Ammu-Nation near Jason's house
   - Buy a long gun
@@ -23,6 +23,8 @@ A short mission that introduces shops and your first proper weapon. Nothing in i
 
 Jason's car is parked at the house. Drive to the Ammu-Nation marked on the map, close to home.
 
+{% mshots "gear-up", "map|The Ammu-Nation on the map", "shop|Chuck's Tackle & Shot" %}
+
 ## Buy a long gun
 
 Talk to the clerk and pick a long gun from the counter. There are two to choose from:
@@ -31,6 +33,8 @@ Talk to the clerk and pick a long gun from the counter. There are two to choose 
 |---|---|
 | Fortune & Son Moreland 850 | $350 |
 | Hawk & Little Mediator | $450 |
+
+{% mshots "gear-up", "moreland|Moreland 850", "mediator|Mediator" %}
 
 The mission continues either way. Both count toward the 50 weapons for 100%, so the other one can wait until you have money to spare.
 

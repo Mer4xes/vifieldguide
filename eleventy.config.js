@@ -130,10 +130,12 @@ export default function (eleventyConfig) {
   // Files: src/assets/img/shots/mission/<slug>-<id>.webp. Captions stay free of story details.
   eleventyConfig.addShortcode("mshots", (slug, ...list) => {
     const figs = list.map((x) => {
-      const [id, cap] = x.split("|");
+      // "!id" = inside a spoiler block: its own lightbox set, and not shown on the 100% route.
+      const spoiler = x.startsWith("!");
+      const [id, cap] = x.replace(/^!/, "").split("|");
       const f = `src/assets/img/shots/mission/${slug}-${id}.webp`;
       if (!fs.existsSync(f)) throw new Error(`mshots: missing ${f}`);
-      return `<figure><img src="/assets/img/shots/mission/${slug}-${id}.webp" alt="${cap}" loading="lazy" decoding="async" width="1280" height="720" data-zoom="mission-${slug}" data-credit="${cap} · Image: captured in-game"><figcaption>${cap}</figcaption></figure>`;
+      return `<figure><img src="/assets/img/shots/mission/${slug}-${id}.webp" alt="${cap}" loading="lazy" decoding="async" width="1280" height="720" data-zoom="mission-${slug}${spoiler ? "-spoiler" : ""}" data-credit="${cap} · Image: captured in-game"><figcaption>${cap}</figcaption></figure>`;
     });
     return `<div class="shots mshots n${figs.length}">${figs.join("")}</div>`;
   });
