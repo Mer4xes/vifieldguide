@@ -126,6 +126,7 @@ jumpLabels: {"overview": "Checklist and trophies", "drones": "Drone races"}
 <div class="stunt-kind rr-sec" data-filter-parent>
 <h2 id="race-challenges">Race challenges</h2>
 <p class="stunt-how">Thirteen timed trials with bronze, silver and gold. Gold in any 10 covers the checklist. They're listed in the same order as <b>Progress › Activities › Race Challenges</b>, so you can spot the gaps, and the map's <b>Activities › Racing</b> filter shows which ones you've played and your medal.</p>
+{% mshots "hamlet-bmx", "map|Hamlet BMX Stunt Run on the map", "start|Where the Hamlet BMX Stunt Run starts" %}
 <div class="trophies chal-list gangop-list">
 {%- for c in racesRanges.raceChallenges %}
 <label class="tr" data-track-row for="rr-c-{{ c.id }}" data-tags="race" data-text="{{ (c.name + ' race challenge') | lower }}"><input class="cb" type="checkbox" id="rr-c-{{ c.id }}" data-track="rr:rc:{{ c.id }}"><div class="body"><div class="name">{{ loop.index }}. {{ c.name }}</div>{% if c.note %}<div class="desc">{{ c.note }}</div>{% endif %}</div><div class="side"><span class="need">Gold</span></div></label>

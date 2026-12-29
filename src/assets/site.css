@@ -1957,3 +1957,9 @@ html.has-acct .tipbar-in{display:inline}
 @media (max-width:640px){.lb .lb-cap{padding-left:64px;padding-right:64px;box-sizing:border-box}}
 .route li:has(> a.rshot) > label{padding-right:88px}
 a.rshot{text-decoration:none}
+/* Shooting range medals: name above gun, so the two don't overlap in narrow columns */
+@media(min-width:700px){
+.prose .rr-3 .tr,.prose .rr-4 .tr{flex-wrap:wrap;display:grid;grid-template-columns:auto minmax(0,1fr);row-gap:4px}
+.prose .rr-3 .tr .side,.prose .rr-4 .tr .side{grid-column:2;margin:0;text-align:left;justify-self:start;min-width:0}
+.prose .rr-3 .tr .need,.prose .rr-4 .tr .need{white-space:normal}
+}
