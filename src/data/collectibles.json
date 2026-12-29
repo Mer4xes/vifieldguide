@@ -9152,6 +9152,14 @@
           "alt": "peche"
         },
         {
+          "id": "peche-hamlet",
+          "name": "Pêche Magazine (Hamlet)",
+          "county": "vice-dale-county",
+          "area": "Hamlet",
+          "where": "In the Righto Cash & Carry, on the magazine rack to the right just inside the entrance.",
+          "alt": "peche"
+        },
+        {
           "id": "high-rollerz-retreat",
           "name": "High Rollerz (Tequesta Retreat)",
           "county": "vice-city",
@@ -9335,7 +9343,7 @@
         {
           "label": "Hauk's own play (Dec 4, third save)",
           "url": "",
-          "note": "Primary source. The party house on Dolphin Dr (Pêche, the Lionel Taber card) can't be entered during Chapter 1."
+          "note": "Primary source. Dec 29: Pêche read at Righto Cash & Carry in Hamlet (GTABase has the same spot). The party house on Dolphin Dr (Pêche, the Lionel Taber card) can't be entered during Chapter 1."
         },
         {
           "label": "Hauk's own play (Dec 5)",
@@ -9521,7 +9529,7 @@
           "county": "vice-dale-county",
           "area": "Hamlet",
           "who": "Lucia",
-          "where": "In the building right across the street from the Hamlet police station.",
+          "where": "In the Sequoia Theater, right across the street from the Hamlet police station.",
           "set": "Lucia's magazine styles"
         },
         {
@@ -9530,7 +9538,7 @@
           "county": "vice-dale-county",
           "area": "Hamlet",
           "who": "Lucia",
-          "where": "At the Backyard American Mania wrestling ring behind the green and white house east of Boone Speedway, on the coffee table. The tattoo magazine and the Chico Bonez card are right next to it.",
+          "where": "In the living room of the house right beside the Backyard American Mania wrestling ring, east of Boone Speedway: scan the magazine on the glass coffee table. The tattoo magazine and the Chico Bonez card are out by the ring.",
           "set": "Lucia's magazine styles"
         },
         {
