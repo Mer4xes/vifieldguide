@@ -32,7 +32,7 @@ The VI Field Guide is written and kept up to date by one person: me. There's no 
 
 The goal is a 100% route that is as efficient as it can be, and filling in the areas that are still thin: exact spots for more collectibles, more of my own screenshots, and clearer steps where players have told me they got stuck. You can follow the changes on [What's new](/whats-new/).
 
-**Something big about shops.** I'm also working on a bigger project about the shops in Leonida. The first part is live: the [shop finder](/shops/) has every item in Key Lento's nine shops with pictures and prices, and more towns follow.
+**Something big about shops.** I'm also working on a bigger project about the shops in Leonida. The first part is live: the [shop finder](/shops/) has every item in Key Lento's ten shops with pictures and prices, and more towns follow.
 
 ## How you can help
 
