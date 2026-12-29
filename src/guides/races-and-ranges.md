@@ -141,6 +141,9 @@ jumpLabels: {"overview": "Checklist and trophies", "drones": "Drone races"}
 <h3 class="chal-h" id="race-{{ v.id }}">{{ v.n }} <small>{{ v.where }} · {{ v.total }} races{% if v.kind %} · {{ v.kind }}{% endif %}</small></h3>
 {%- if v.unlock %}<p class="stunt-how"><b>Opens:</b> {{ v.unlock | md | safe }}</p>{% endif %}
 {%- if v.need %}<p class="stunt-how"><b>You need:</b> {{ v.need | md | safe }}</p>{% endif %}
+{%- if v.id == "boone" %}
+{% mshots "boone-speedway", "post|The @Boone_Speedway post in Snapmatic", "map|Boone Speedway in the map menu" %}
+{%- endif %}
 {%- for s in v.spots %}
 <div data-filter-parent>
 {%- if v.spots.length > 1 %}<p class="stunt-region">{{ s.n }}<span>{{ s.count }}</span></p>{% endif %}
