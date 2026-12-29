@@ -8,7 +8,7 @@ summary: All 24 gun stores, 67 clothing stores, 17 shoe stores, 18 salons, 11 ta
 order: 4
 glow: cyan
 spoilerFree: true
-updated: 2026-12-22
+updated: 2026-12-29
 facts:
   - { k: Ammu-Nation, v: "24", status: Reported }
   - { k: Clothing stores, v: "67", status: Reported }
@@ -27,6 +27,7 @@ facts:
   - { k: Pay 'n' Spray, v: "19", status: Reported }
   - { k: Car washes, v: "6", status: Reported }
 tldr:
+  - "**Want to see what a shop sells?** The [shop finder](/shops/) has every item in Key Lento's nine shops with a picture and a price; more towns are on the way."
   - "**Shops appear on the map once you've uncovered that part of it.** Gun stores, mod shops, Pay 'n' Sprays and car washes each have their own icon."
   - "**Every gun store sells a weapon variant you can't get anywhere else.** The map icon tells you how big the store is; the *Expanded* ones carry the heavy weapons."
   - "**Each mod shop works on one kind of vehicle**, from lowriders to dirt bikes. Two of them are Ultimate Edition only."

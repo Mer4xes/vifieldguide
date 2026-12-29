@@ -10,6 +10,15 @@
     "cta": "Read about the new run"
   },
   {
+    "date": "2026-12-29",
+    "tag": "New tool",
+    "title": "Shop finder: Key Lento, item by item",
+    "text": "Search every item in Key Lento's nine shops and see how it looks, what it costs and where it's sold. Work in progress.",
+    "url": "/shops/",
+    "img": "/assets/img/full/leonida-keys-01.webp",
+    "pos": "50% 50%"
+  },
+  {
     "date": "2026-12-18",
     "tag": "New",
     "title": "Free accounts: your ticks on every device",
@@ -70,15 +79,6 @@
     "text": "Every gold gun with its location, price and code, and the ten you can miss.",
     "url": "/guides/unique-weapons/",
     "img": "/assets/img/full/ue-weapon-variants-01.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-12-19",
-    "tag": "Secrets",
-    "title": "Seven secret missions",
-    "text": "The ones your map never shows, with rewards and every step.",
-    "url": "/guides/secret-missions/",
-    "img": "/assets/img/full/vice-city-12.webp",
     "pos": "50% 50%"
   }
 ]
