@@ -46,7 +46,7 @@ updated: 2026-12-29
     <h2 class="sec-h">The shops, town by town</h2>
     <p class="lede">Tap a shop to see everything it sells.</p>
     <div id="shops"></div>
-    <p class="note">Prices are what Jason pays in Chapter 1. Anything at $1,000 or more needs a bank account, which opens with Buck Me. Items marked “Jason starts with this” are his from the first day, so the shop shows him no price. The gun stores share the same ammo, explosives and equipment, the two tattoo studios the same standard designs, and the salons the same standard cuts and beards; where a price stands next to one shop only, that is the shop we priced it in. Thrift stock can change between visits. Pictures: captured in-game.</p>
+    <p class="note">Prices are what Jason pays in Chapter 1. Anything at $1,000 or more needs a bank account, which opens with Buck Me. Items marked “Jason starts with this” are his from the first day, so the shop shows him no price. The gun stores share the same ammo, explosives and equipment, the two tattoo studios the same standard designs, and the salons the same standard cuts, beards and magazine styles; where a price stands next to one shop only, that is the shop we priced it in. Thrift stock can change between visits. Pictures: captured in-game.</p>
   </div>
 </section>
 <dialog class="sf-lb" id="lb" aria-label="Item picture"><i id="lbi" role="img"></i><div><button type="button" id="lbp" aria-label="Previous picture">‹</button><button type="button" id="lbn" aria-label="Next picture">›</button><p id="lbt"></p><button type="button" id="lbx" aria-label="Close">✕</button></div></dialog>
@@ -66,14 +66,14 @@ const SHOPS=[
  ["flip-flop","Flip Flop House","Shoe store","Sneakers, slides, flip flops, sandals, canvas shoes, espadrilles and Ugglies, plus caps and sunglasses.","map-flip-flop.webp"],
  ["chucks","Chuck's Tackle & Shot","Gun store","Pistols, shotguns, rifles, knives, ammo, body armor and a rack of fishing and hunting clothes. The Mahi Nipper .38 is sold only here.","map-chucks.webp"],
  ["mermaid","The Inked Mermaid","Tattoo studio","Tattoos for every body part, most as outline, shaded or colored, signature pieces found only here, and piercings."],
- ["barnacle","Barnacle Beauties","Hair salon","Nine haircuts, ten beard styles, and colour for both."],
+ ["barnacle","Barnacle Beauties","Hair salon","Nine haircuts, ten beard styles, colour for both, and magazine styles once you've scanned them."],
  ["coastal","Coastal Auto Care","Mod shop","Beside the car upgrades: a rack of sunglasses, a tee and a tank top."],
  ["big-shots","Big Shots","Gun store","An Expanded store with the widest choice around: submachine guns, sniper rifles, a machine gun and a grenade launcher, plus two outfits and neck gaiters. The Silver 1922 and the Sand Storm ES9 are sold only here.","map-big-shots.webp","ham"],
  ["hamlet-traders","Hamlet Traders","Gun store","A Standard store at the north end of town: pistols, revolvers, submachine guns, shotguns, rifles and four knives.","map-hamlet-traders.webp","ham"],
  ["hamlet-thrift","Hamlet Thrift","Thrift store","Cheap tees, tanks, plaid and denim shirts, jackets, jeans, utility pants, shorts, sneakers, boots, caps, shades, bracelets and digital watches.","map-hamlet-thrift.webp","ham"],
  ["layin-ink","Layin' Ink","Tattoo studio","Black and gray work: fifteen signature tattoos found only here, plus the standard designs.","map-layin-ink.webp","ham"],
- ["saras","Sara's Unisex Salon","Beauty salon","The standard haircuts and beards, and magazine styles once you've scanned them. Part of the Ultimate Edition.","map-saras.webp","ham"],
- ["kurts","Kurt's Barber Shop","Barber","A basic barber with the standard haircuts and beards.","map-kurts.webp","ham"]];
+ ["saras","Sara's Unisex Salon","Beauty salon","The standard haircuts, beards and magazine styles. Part of the Ultimate Edition.","map-saras.webp","ham"],
+ ["kurts","Kurt's Barber Shop","Barber","A basic barber with the standard haircuts, beards and magazine styles.","map-kurts.webp","ham"]];
 const TN=Object.fromEntries(SHOPS.map(s=>[s[0],TOWNS.find(t=>t[0]===(s[5]||"kl"))[1]]));
 const SN=Object.fromEntries(SHOPS.map(s=>[s[0],s[1]]));
 const $=s=>document.querySelector(s);
@@ -159,6 +159,6 @@ $("#lb").addEventListener("keydown",e=>{if(e.key==="ArrowLeft")lbStep(-1);if(e.k
 $("#shops").addEventListener("click",e=>{const b=e.target.closest("[data-see]");if(b)toShop(b.dataset.see)});
 const shopCards=()=>{$("#shops").innerHTML=TOWNS.map(t=>`<h3 class="sf-town">${t[1]}</h3><div class="cards three">`+SHOPS.filter(s=>(s[5]||"kl")===t[0]).map(s=>`<article class="card sf-shop" id="shop-${s[0]}"><span class="pin">${s[2]}</span><h4>${esc(s[1])}</h4><p>${esc(s[3])}</p>${s[4]?`<img src="${A}${s[4]}" alt="Map: ${esc(s[1])} in ${TN[s[0]]}" loading="lazy" decoding="async" width="1280" height="720" data-zoom="shop-maps" data-credit="${esc(s[1])} · Image: captured in-game">`:""}<button type="button" class="sf-more" data-see="${s[0]}">See ${CNT[s[0]]?CNT[s[0]]+" ":""}items</button></article>`).join("")+"</div>").join("")};
 shopCards();
-fetch(A+"items.json?v=3").then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>{IT=a;for(const g of a)for(const v of g.v)for(const s of v.s)CNT[s]=(CNT[s]||0)+1;ready=true;shopCards();const h=location.hash.match(/^#shop-([a-z-]+)$/);if(h&&SN[h[1]]){st.shop=h[1];$("#shop").value=h[1]}render()}).catch(()=>{$("#items").innerHTML=`<div class="sf-empty">The items could not be loaded. Reload the page to try again.</div>`});
+fetch(A+"items.json?v=4").then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>{IT=a;for(const g of a)for(const v of g.v)for(const s of v.s)CNT[s]=(CNT[s]||0)+1;ready=true;shopCards();const h=location.hash.match(/^#shop-([a-z-]+)$/);if(h&&SN[h[1]]){st.shop=h[1];$("#shop").value=h[1]}render()}).catch(()=>{$("#items").innerHTML=`<div class="sf-empty">The items could not be loaded. Reload the page to try again.</div>`});
 }
 </script>
