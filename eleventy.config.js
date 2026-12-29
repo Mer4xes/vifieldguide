@@ -1,3 +1,4 @@
+import fs from "node:fs";
 import markdownIt from "markdown-it";
 import site from "./src/_data/site.js";
 
@@ -125,6 +126,17 @@ export default function (eleventyConfig) {
     return `<span class="pk">${esc(chars.slice(0, n).join(""))}</span><span class="pk-rest">${esc(chars.slice(n).join(""))}</span>`;
   });
   eleventyConfig.addFilter("steps", steps);
+  // Hauk's own captures inside a mission step: {% mshots "gone-fishing", "trailer|The trailer", "cash|The cash" %}
+  // Files: src/assets/img/shots/mission/<slug>-<id>.webp. Captions stay free of story details.
+  eleventyConfig.addShortcode("mshots", (slug, ...list) => {
+    const figs = list.map((x) => {
+      const [id, cap] = x.split("|");
+      const f = `src/assets/img/shots/mission/${slug}-${id}.webp`;
+      if (!fs.existsSync(f)) throw new Error(`mshots: missing ${f}`);
+      return `<figure><img src="/assets/img/shots/mission/${slug}-${id}.webp" alt="${cap}" loading="lazy" decoding="async" width="1280" height="720" data-zoom="mission-${slug}" data-credit="${cap} · Image: captured in-game"><figcaption>${cap}</figcaption></figure>`;
+    });
+    return `<div class="shots mshots n${figs.length}">${figs.join("")}</div>`;
+  });
   eleventyConfig.addFilter("stepCount", (html) => (String(html).match(/<h2[\s>]/g) || []).length);
   eleventyConfig.addFilter("md", (s) => md.renderInline(String(s ?? "")));
   // /guides/100-percent-route/: look up a mission by story number, and a challenge by "category:id".

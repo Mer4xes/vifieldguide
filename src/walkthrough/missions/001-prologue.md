@@ -6,7 +6,7 @@ giver: Starts the game
 unlocks: Gone Fishing
 difficulty: 1
 summary: The game opens with Lucia behind bars. A quiet prison morning turns into a flashback of the job that put her there.
-updated: 2026-11-18
+updated: 2026-12-29
 objectives:
   - Talk to your cellmates
   - Follow the guard to the counselor's office
@@ -25,6 +25,8 @@ You play Lucia only. The whole mission is a tutorial for talking, threatening an
 ## Talk to your cellmates
 
 You wake up in Lucia's cell at Hamlet Correctional. Hold L2/LT to focus on one of the other women and start a conversation. Talk to whoever you like; the scene moves on either way.
+
+{% mshots "prologue", "cell|The window in Lucia's cell" %}
 
 ## Follow the guard
 
@@ -45,6 +47,8 @@ On the way out a customer grabs Lucia. A button prompt appears on screen. Press 
 ## Get away
 
 The police arrive fast and a search area appears on the minimap. Keep moving away from the officers and out of sight until the scene changes. Getting caught here does not mean failure.
+
+{% mshots "prologue", "police-car|Driving off in a police car" %}
 
 ## Back to the coffee shop
 

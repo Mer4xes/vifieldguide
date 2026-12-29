@@ -31,16 +31,19 @@ export default function () {
   const tracker = JSON.parse(fs.readFileSync(new URL("./tracker.json", import.meta.url), "utf8"));
   const ctrs = {};
   for (const g of tracker.groups) for (const it of g.items) ctrs[`${g.id}:${it.id}`] = it;
-  // Hauk's own in-game shots: src/assets/img/shots/col/<type>/<id>-map|place|close.webp.
+  // Hauk's own in-game shots: src/assets/img/shots/col/<type>/<id>-map|indoor|place|close.webp.
   // An item gets `shots` (in that order) for the files that exist; nothing to edit in the data.
   const shotDir = new URL("../assets/img/shots/col/", import.meta.url);
-  const SHOTS = [["map", "Map"], ["place", "Where it is"], ["close", "Close-up"]];
+  const SHOTS = [["map", "Map"], ["indoor", "Indoor map"], ["place", "Where it is"], ["close", "Close-up"]];
+  // A picture replaced under the same file name gets a revision in shotRev.json, so saved copies are not reused.
+  const shotRev = JSON.parse(fs.readFileSync(new URL("./shotRev.json", import.meta.url), "utf8"));
+  const rev = (p) => (shotRev[p] ? `?v=${shotRev[p]}` : "");
   // Items with a pin on the interactive map get `pin` (their tick key), for "Show on the map" links.
   const mapPins = JSON.parse(fs.readFileSync(new URL("./mapPins.json", import.meta.url), "utf8")).pins || {};
   const withShots = (type, it0) => {
     const it = mapPins[`col:${type}:${it0.id}`] ? { ...it0, pin: `col:${type}:${it0.id}` } : it0;
     const shots = SHOTS.filter(([k]) => fs.existsSync(new URL(`${type}/${it.id}-${k}.webp`, shotDir)))
-      .map(([k, label]) => ({ k, label, src: `/assets/img/shots/col/${type}/${it.id}-${k}.webp` }));
+      .map(([k, label]) => ({ k, label, src: `/assets/img/shots/col/${type}/${it.id}-${k}.webp${rev(`col/${type}/${it.id}-${k}.webp`)}` }));
     return shots.length ? { ...it, shots } : it;
   };
   collectibles.types = collectibles.types.map((t) => ({

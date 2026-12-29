@@ -1945,3 +1945,11 @@ html.has-acct .tipbar-in{display:inline}
 .sf-lb i{display:block;width:100%;aspect-ratio:16/9;max-height:80vh;background:#000;background-size:200% 200%}
 .sf-lb div{display:flex;align-items:center;gap:10px;padding:10px 14px}.sf-lb p{flex:1;margin:0;font-size:14px}
 @media(max-width:700px){.sf-count{margin-left:0;width:100%}#cats{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}#cats .sf-chip{flex:none}}
+
+/* Own captures: four pictures when an item is indoors (map, indoor map, place, close-up), and pictures inside mission steps (Hauk, Dec 29) */
+.shots:has(> figure:nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr));max-width:750px}
+.shots.mshots{max-width:760px;margin:16px 0 4px}
+.shots.mshots.n1{grid-template-columns:minmax(0,1fr);max-width:560px}
+.shots.mshots.n4{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.shots.mshots figcaption{font-size:12px}
+@media (max-width:640px){.shots:has(> figure:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr))}}
