@@ -1,13 +1,22 @@
 [
   {
+    "date": "2026-12-29",
+    "tag": "News",
+    "title": "New capture gear and a faster new run",
+    "text": "Ko-fi tips and our own money bought an Elgato 4K S: 4K screenshots, video of the whole run, and a new run that moves much faster.",
+    "url": "/support/",
+    "img": "/assets/img/full/feat-phone.webp",
+    "pos": "50% 50%",
+    "cta": "Read about the new run"
+  },
+  {
     "date": "2026-12-18",
     "tag": "New",
     "title": "Free accounts: your ticks on every device",
     "text": "Log in and your checklists follow you from phone to tablet to PC. What you've already ticked comes along.",
     "url": "/account/",
     "img": "/assets/img/full/vice-city-05.webp",
-    "pos": "50% 50%",
-    "cta": "Create a free account"
+    "pos": "50% 50%"
   },
   {
     "date": "2026-12-27",

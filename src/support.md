@@ -8,7 +8,7 @@ description: "The VI Field Guide is a free GTA 6 guide written and updated by on
 summary: The VI Field Guide is written and kept up to date by one person. Every tip is received with real thanks, and so is every idea for making the guide better.
 permalink: /support/
 hideSupport: true
-updated: 2026-12-16
+updated: 2026-12-29
 ---
 
 Hi, and thanks for stopping by.
@@ -26,9 +26,13 @@ The VI Field Guide is written and kept up to date by one person: me. There's no 
 
 ## What I'm working on right now
 
-I'm doing a clean 100% playthrough on a fresh save. I log where every mission starts and ends, and when each activity and piece of side content opens up. Everything I find goes straight into the guide.
+**New capture gear.** With the donations that have come in on Ko-fi, plus some of my own money, I've bought an Elgato 4K S. Now the whole playthrough can be recorded on video, and screenshots come straight from the game in 4K, so the pictures in the guide get sharper and easier to read. Thank you to everyone who has chipped in: this one is yours.
+
+**A new, faster playthrough.** Because of the new setup I've started a fresh playthrough, and it will move much faster than the last one. I'm doing a clean 100% run on a new save. I log where every mission starts and ends, and when each activity and piece of side content opens up. Everything I find goes straight into the guide.
 
 The goal is a 100% route that is as efficient as it can be, and filling in the areas that are still thin: exact spots for more collectibles, more of my own screenshots, and clearer steps where players have told me they got stuck. You can follow the changes on [What's new](/whats-new/).
+
+**Something big about shops.** I'm also working on a bigger project about the shops in Leonida. I can't say much yet, but there will be more news soon.
 
 ## How you can help
 
