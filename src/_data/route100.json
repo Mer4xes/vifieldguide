@@ -262,24 +262,6 @@
      ]
     },
     {
-     "h": "In firefights along the way",
-     "items": [
-      {
-       "c": "combat:speed-kills"
-      },
-      {
-       "c": "combat:headshots"
-      },
-      {
-       "k": "t-gunslinger",
-       "track": "trophy:gunslinger",
-       "tag": "trophy",
-       "t": "**Gunslinger:** take down 5 enemies in one use of combat focus. Easiest at a [gang operation](/guides/gang-operations/) with a full Focus bar and an assault rifle, or a grenade launcher into a tight group.",
-       "guide": "/trophies/gunslinger/"
-      }
-     ]
-    },
-    {
      "h": "Part B: missions 11 to 19",
      "items": [
       {
@@ -361,23 +343,13 @@
        ]
       },
       {
-       "k": "ops-kingfishers",
-       "tag": "rob",
-       "t": "**The Kingfishers' three hideouts in Grassrivers.** You're in the swamps for the drugs anyway: Manatee Motel first, then Sunrise RV Park, and the boat to Fishing Shacks. They're well guarded, so buy armor and ammo in Hamlet first. That's the whole gang, with plenty of enemies for Speed Kills, Headshots and Gunslinger.",
-       "hits": [
-        "gangop:kingfishers:manatee-motel",
-        "gangop:kingfishers:sunrise-rv-park",
-        "gangop:kingfishers:fishing-shacks"
-       ]
-      },
-      {
        "k": "kirk-ape",
        "tag": "side",
        "t": "**Search for the Skunk Ape (Kirk).** His flyers turn up after Clean Up After Donnie: outside the Ammu-Nation from Gear Up and on the notice board by the café at Kenton's marina. Night only, $1,000. [Kirk's strand](/guides/side-contacts/#kirk)."
       },
       {
        "m": 14,
-       "n": "The book in Brian's office can be picked up before you board the seaplane with Lucia.",
+       "n": "Combat focus (aim, then L3 + R3) unlocks in this mission's shootout. The book in Brian's office can be picked up before you board the seaplane with Lucia.",
        "near": [
         "magazines-books-comics:cowboys-prayer-kl",
         "basketball-hoops:kl-sunset",
@@ -406,6 +378,29 @@
        "k": "kirk-effigies",
        "tag": "side",
        "t": "**Search for Tree Effigies (Kirk).** He texts after Down to Earth. Three effigies in the swamp, any time of day. [Kirk's strand](/guides/side-contacts/#kirk)."
+      },
+      {
+       "k": "ops-kingfishers",
+       "tag": "rob",
+       "t": "**The Kingfishers' three hideouts in Grassrivers.** Down to Earth has just given you combat focus, so now is the time, and the tree effigies bring you back to the same swamps: Manatee Motel first, then Sunrise RV Park, and the boat to Fishing Shacks. They're well guarded, so buy armor and ammo in Hamlet first. That's the whole gang, with plenty of enemies for the three rows below.",
+       "hits": [
+        "gangop:kingfishers:manatee-motel",
+        "gangop:kingfishers:sunrise-rv-park",
+        "gangop:kingfishers:fishing-shacks"
+       ]
+      },
+      {
+       "c": "combat:speed-kills"
+      },
+      {
+       "c": "combat:headshots"
+      },
+      {
+       "k": "t-gunslinger",
+       "track": "trophy:gunslinger",
+       "tag": "trophy",
+       "t": "**Gunslinger:** take down 5 enemies in one use of combat focus. Easiest at a [gang operation](/guides/gang-operations/) with a full Focus bar and an assault rifle, or a grenade launcher into a tight group.",
+       "guide": "/trophies/gunslinger/"
       },
       {
        "k": "mill-station",

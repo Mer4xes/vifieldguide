@@ -204,7 +204,7 @@ The game keeps track of how you behave as criminals, and the story takes it into
 
 <h3 id="focus">Focus</h3>
 
-**Focus** slows time for a moment while you aim, so you can line up a precise shot. It's what makes those leg and tyre shots practical in the middle of a fight, and it's the quickest way to stop a police car that's chasing you: shoot out its tyres.
+**Focus** slows time for a moment while you aim, so you can line up a precise shot. It's what makes those leg and tyre shots practical in the middle of a fight, and it's the quickest way to stop a police car that's chasing you: shoot out its tyres. This combat version unlocks in the shootout in [Down to Earth](/walkthrough/down-to-earth/), in Chapter 1. Until then, pressing L3 and R3 only highlights enemies and objects while you're not aiming.
 
 <h2 id="wasted">Wasted or busted</h2>
 
