@@ -141,12 +141,16 @@ Shirley has a plan for getting her neighbour Peggy out of the house more: take a
 Some time after you've left the first package at Donnie's trailer in Clean Up After Donnie, Cal calls about more of Donnie's packages sending out a signal: a load has gone missing in the swamps, and it's on Jason to bring it back. You can start it whenever you like. Four search zones appear on the map, strung out from south to north. Every package gives off a beep and a flashing yellow light, so slow down and listen once you're inside a circle. Try not to die, and don't lose the bag on the way back.
 
 <ol class="cheat-steps">
-<li><b>Recreation Area (the southern zone), 2 packages.</b> One is caught up in a tree by the beach, where three men are waiting. Deal with them, then shoot the package down. The other floats at the far end of the docks, in the south of the zone.</li>
+<li><b>Recreation Area (the southern zone), 2 packages.</b> One is caught up in a tree by the beach, where three men are waiting. Deal with them, then shoot the package down. The other is at the far end of the docks, in the south of the zone, on the small wooden pier with a rowing boat next to it.</li>
 <li><b>Burned Houses (second from the south), 3 packages.</b> The first is on the south shore, in front of the second burned-out house (come in from the east). The second is inside the lone burned house on the north shore. The third is at the south-west edge of the circle, in a blue paddling pool next to a water slide. Men also turn up here by boat and attack; where they come in there's a <a href="/collectibles/cocaine-flamingos/#grassrivers-burned-houses">Cocaine Flamingo</a>, so shoot it before you leave.</li>
 <li><b>Pelican Valley (third from the south), 2 packages.</b> Alligators are lying on them. Shoot or scare them off; both packages are on the ground where they were, close together.</li>
 <li><b>Thorpe Adventures (the northern zone).</b> The map promises two more, but someone got here first: there's an empty, torn-open package outside a shed. Kill the two men inside and take the <b>half brick of cocaine</b> they're holding.</li>
 <li><b>Drop it off at Donnie's trailer.</b> That ends the job. There's no fixed reward: what you bring back counts as goods for a <a href="/guides/fences/">fence</a>.</li>
 </ol>
+
+{% mshots "lost-drugs", "zone-1|Recreation Area on the map", "zone-2|Burned Houses on the map", "zone-3|Pelican Valley on the map", "zone-4|Thorpe Adventures on the map" %}
+
+{% mshots "lost-drugs", "dock|Recreation Area: the package on the pier", "south-house|Burned Houses: the south shore", "north-house|Burned Houses: the lone house on the north shore", "pool|Burned Houses: the paddling pool by the slide" %}
 
 <h3 id="clock-out">Clock Out</h3>
 
