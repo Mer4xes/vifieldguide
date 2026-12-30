@@ -339,14 +339,6 @@
        ]
       },
       {
-       "k": "ops-m7",
-       "tag": "rob",
-       "t": "**M7's junkyard, Hamlet.** A few streets north of the bar, so take it before you drive on to Grassrivers. Expect a lot of enemies: put on a body vest and bring a rifle. The gang's car counts as a valuable too, so drive it out. If it's too much for you now, it's still here in Chapter 3.",
-       "hits": [
-        "gangop:m7:m7-compound"
-       ]
-      },
-      {
        "k": "lost-drugs",
        "tag": "side",
        "t": "**Find the Lost Drugs.** Optional, Jason. Cal texts a while after you've dropped the first package at Donnie's trailer: four search zones in the Mariana County swamps, then drop the packages at Donnie's trailer. In the Burned Houses zone, shoot the Cocaine Flamingo where the boat crew turns up. The Grassrivers Visitor Center is on the way, with a card on the roof and one by the lockers. [Step by step](/guides/optional-jobs/#lost-drugs).",
@@ -2147,8 +2139,9 @@
       {
        "k": "rob-mariana",
        "tag": "rob",
-       "t": "**Robbery round 1: Mariana County, on the same trip as Kenton's last job.** Hamlet is on the way down, Key Lento is where Kenton is, and then it's west by way of Watson Bay to Capri and the weed farm near Tola Bay. The next mission often needs you to have been out of the city, so this trip takes care of that too.",
+       "t": "**Robbery round 1: Mariana County, on the same trip as Kenton's last job.** Hamlet is on the way down: clear M7's junkyard there now that Randy's wish list is open, because his **Bravado Gauntlet Hellfire** waits inside the same guarded yard, next to the gang's own car (drive that out too, it counts as a valuable). Body vest and a rifle, it's busy. Key Lento is where Kenton is, and then it's west by way of Watson Bay to Capri and the weed farm near Tola Bay. The next mission often needs you to have been out of the city, so this trip takes care of that too.",
        "hits": [
+        "gangop:m7:m7-compound",
         "rob:sng:hamlet-pawn",
         "rob:pay:quick-buck-hamlet",
         "rob:pay:payline-loans-247",
