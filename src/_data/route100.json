@@ -327,6 +327,22 @@
        "t": "**Investigate the Pilot.** A Snapmatic post from @McKittrick_Farms in Frogswater can put this optional marker on your map in Chapter 1 (\"come back during the day\"). It's Kyle's crop-duster farm in Kelly County, far from the Keys, so leave it for now. [Kyle's jobs](/guides/side-contacts/#kyle)."
       },
       {
+       "k": "pool-skeeters",
+       "tag": "collect",
+       "t": "**Pool at Skeeter's,** Hamlet, on your way out to the swamps. The regular opponent is one of [the seven](/guides/races-and-ranges/#pool), and there's a card on the front patio.",
+       "near": [
+        "collectible-cards:pounders-11"
+       ]
+      },
+      {
+       "k": "ops-m7",
+       "tag": "rob",
+       "t": "**M7's junkyard, Hamlet.** A few streets north of the bar, so take it before you drive on to Grassrivers. Expect a lot of enemies: put on a body vest and bring a rifle. The gang's car counts as a valuable too, so drive it out. If it's too much for you now, it's still here in Chapter 3.",
+       "hits": [
+        "gangop:m7:m7-compound"
+       ]
+      },
+      {
        "k": "lost-drugs",
        "tag": "side",
        "t": "**Find the Lost Drugs.** Optional, Jason. Cal texts a while after you've dropped the first package at Donnie's trailer: four search zones in the Mariana County swamps, then drop the packages at Donnie's trailer. In the Burned Houses zone, shoot the Cocaine Flamingo where the boat crew turns up. The Grassrivers Visitor Center is on the way, with a card on the roof and one by the lockers. [Step by step](/guides/optional-jobs/#lost-drugs).",
@@ -396,9 +412,10 @@
        "k": "mill-station",
        "tag": "side",
        "track": "boost:mill-station",
-       "t": "**Mill Station Radar Base, for the health boost.** A gang operation in Grassrivers, north of Watson Bay, so you clear it for the checklist at the same time. In the lab, next to the medical chair, is the **Experimental Drug**: it raises maximum health for good. Bring a body vest and plenty of ammo, or save it for later if it's too much for you now. [How to get in](/guides/stat-boosts/#mill-station).",
+       "t": "**Mill Station Radar Base, for the health boost.** A gang operation in Grassrivers, north of Watson Bay, so you clear it for the checklist at the same time. In the lab, next to the medical chair, is the **Experimental Drug**: it raises maximum health for good. Bring a body vest and plenty of ammo, or save it for later if it's too much for you now. Palmer Fishing Warehouse is out on the water off Watson Bay, just south-west of here, so take it by boat on the same trip. [How to get in](/guides/stat-boosts/#mill-station).",
        "hits": [
-        "gangop:other:mill-station-radar-base"
+        "gangop:other:mill-station-radar-base",
+        "gangop:polilla:palmer-fishing-warehouse"
        ]
       },
       {
@@ -718,10 +735,9 @@
       {
        "k": "black-moth-kamacho",
        "tag": "side",
-       "t": "**Black Moth Kamacho, Watson Bay: take it before Moses.** An off-road truck with a winch, good for Kelly County's back roads and for pulling ATMs. It's parked in the garage of a guarded house in Watson Bay: slip in through the fence by the water, stay out of sight to the garage and drive off. Drive it into Moses's garage for the mission and make it the car you register there, so you don't pay the $29,000 it costs to register later. The house is a gang operation, so take its other valuables on the same visit, and Palmer Fishing Warehouse is out on the water nearby.",
+       "t": "**Black Moth Kamacho, Watson Bay: take it before Moses.** An off-road truck with a winch, good for Kelly County's back roads and for pulling ATMs. It's parked in the garage of a guarded house in Watson Bay: slip in through the fence by the water, stay out of sight to the garage and drive off. Drive it into Moses's garage for the mission and make it the car you register there, so you don't pay the $29,000 it costs to register later. The house is a gang operation, so take its other valuables on the same visit.",
        "hits": [
-        "gangop:polilla:watson-bay-safehouse",
-        "gangop:polilla:palmer-fishing-warehouse"
+        "gangop:polilla:watson-bay-safehouse"
        ]
       },
       {
@@ -1335,21 +1351,13 @@
        ]
       },
       {
-       "k": "ops-laperle",
+       "k": "ops-crosstown",
        "tag": "rob",
-       "t": "**La Perle, Stockyard and Rockridge: San4San's hideouts and five pawn shops.** Same part of town as the loop above. San4San's five operations are all here, and it's a good start on the money you need this chapter.",
+       "t": "**Crosstown and Stockyard: two pawn shops and the recording studio.** All three are on the loop above, and it's a good start on the money you need this chapter. The rest of San4San's hideouts wait until you're back in La Perle for Tyrone.",
        "hits": [
         "rob:sng:vice-city-pawn",
         "rob:sng:down-town-pawn",
-        "rob:sng:pawn-stash",
-        "gangop:san4san:la-perle-trap-house",
-        "gangop:san4san:illegal-sneaker-trade",
-        "gangop:other:cigar-import-front",
-        "gangop:san4san:sound4sond-studio",
-        "gangop:san4san:janjaks-garage",
-        "gangop:san4san:parlor-apartments",
-        "rob:sng:dorado-pawn-shop",
-        "rob:sng:white-sands-jewelry-pawn"
+        "gangop:san4san:sound4sond-studio"
        ]
       },
       {
@@ -1510,14 +1518,12 @@
       {
        "k": "ops-southside",
        "tag": "rob",
-       "t": "**Southside and Salton.** Both PTT Youngin$ hideouts, a towing yard and three pawn shops.",
+       "t": "**Southside: both PTT Youngin$ hideouts and two pawn shops.** That's the whole gang, in the same part of town as the chimp job and the next mission.",
        "hits": [
         "gangop:ptt:southside-trap-house",
         "gangop:ptt:kamar-devon-community-center",
         "rob:sng:joyeria-empenos",
-        "rob:sng:ernestos-pawn",
-        "gangop:other:slator-towing-inc",
-        "rob:sng:pawn-city"
+        "rob:sng:ernestos-pawn"
        ]
       },
       {
@@ -1647,6 +1653,30 @@
        "near": [
         "collectible-cards:nine-19",
         "cocaine-flamingos:balsero-bridge-walkway"
+       ]
+      },
+      {
+       "k": "ops-laperle",
+       "tag": "rob",
+       "t": "**La Perle and Rockridge: the rest of San4San's hideouts and three pawn shops.** The last mission ends in La Perle, and Tyrone has just opened as a [fence](/guides/fences/), so you can sell him the narcotics you find on the way. Work through La Perle first; JanJak's Garage is on the edge towards Rockridge, where the last three are.",
+       "hits": [
+        "gangop:san4san:la-perle-trap-house",
+        "gangop:san4san:illegal-sneaker-trade",
+        "gangop:other:cigar-import-front",
+        "rob:sng:pawn-stash",
+        "gangop:san4san:janjaks-garage",
+        "gangop:san4san:parlor-apartments",
+        "rob:sng:dorado-pawn-shop",
+        "rob:sng:white-sands-jewelry-pawn"
+       ]
+      },
+      {
+       "k": "ops-salton",
+       "tag": "rob",
+       "t": "**Salton: a towing yard and a pawn shop.** The next mission sends Lucia to Salton, so take these two on the way.",
+       "hits": [
+        "gangop:other:slator-towing-inc",
+        "rob:sng:pawn-city"
        ]
       },
       {
@@ -2090,6 +2120,11 @@
        "n": "Gets you the [Dye Pack Jammer](/guides/equipment/#dye-pack-jammer)."
       },
       {
+       "k": "banks-open",
+       "tag": "collect",
+       "t": "**Bank jobs and payday loans are open**, and marked bills can be fenced. The first round goes with Kenton's last job in Mariana County, then come Yasmani's tips and three rounds through the city, with the jewelry stores that are left. Hit two or three places, lose the police, fence the lot, and repeat. [Every bank and payday loan](/guides/robberies/#banks). [Fences](/guides/fences/)."
+      },
+      {
        "k": "kenton-last",
        "track": "kentonjob:last",
        "tag": "side",
@@ -2103,13 +2138,25 @@
        "guide": "/trophies/this-was-no-boat-accident/"
       },
       {
-       "m": 48,
-       "n": "Starts at the apartment door, with no marker or call. Nothing there after Credit Check? Leave the city for a job, then try the door again."
+       "k": "rob-mariana",
+       "tag": "rob",
+       "t": "**Robbery round 1: Mariana County, on the same trip as Kenton's last job.** Hamlet is on the way down, Key Lento is where Kenton is, and then it's west by way of Watson Bay to Capri and the weed farm near Tola Bay. The next mission often needs you to have been out of the city, so this trip takes care of that too.",
+       "hits": [
+        "rob:sng:hamlet-pawn",
+        "rob:pay:quick-buck-hamlet",
+        "rob:pay:payline-loans-247",
+        "rob:bank:b01",
+        "rob:sng:the-sirens-chest",
+        "rob:sng:timeless-peculiars",
+        "rob:bank:b02",
+        "rob:sng:victoria-lee-jeweler",
+        "rob:bank:b03",
+        "gangop:other:industrial-weed-grow"
+       ]
       },
       {
-       "k": "banks-open",
-       "tag": "collect",
-       "t": "**Bank jobs and payday loans are open**, and marked bills can be fenced. Yasmani's tips come first, then four rounds by area below, with the jewelry stores that are left. Hit two or three places, lose the police, fence the lot, and repeat. [Every bank and payday loan](/guides/robberies/#banks). [Fences](/guides/fences/)."
+       "m": 48,
+       "n": "Starts at the apartment door, with no marker or call. Nothing there after Credit Check? Leave the city for a job, then try the door again."
       },
       {
        "k": "yasmani-atm",
@@ -2123,12 +2170,6 @@
        "t": "**Yasmani's payday loan tip** ($1,000): two payday loans marked for that day, about $12,000 a safe. Sell him the marked bills. [Yasmani's later tips](/guides/side-contacts/#yasmani-jobs)."
       },
       {
-       "k": "yasmani-gold",
-       "tag": "side",
-       "track": "yasmanijob:gold",
-       "t": "**Steal the Gold Blammer** for Yasmani: a necklace in one of four Rockridge shops, $15,000. Start with Vice City Gun & Pawn. Do it before the Chapter 4 bank vault mission, or the strand can skip it."
-      },
-      {
        "k": "lucia-payday",
        "tag": "side",
        "t": "**Rob the Little Cuba payday loan again as Lucia**, on her own, and leave on foot, not in a car. A hidden trophy depends on it.",
@@ -2140,9 +2181,15 @@
        ]
       },
       {
+       "k": "yasmani-gold",
+       "tag": "side",
+       "track": "yasmanijob:gold",
+       "t": "**Steal the Gold Blammer** for Yasmani: a necklace in one of four Rockridge shops, $15,000. Start with Vice City Gun & Pawn. The round below goes through Rockridge too, so do them together. Do it before the Chapter 4 bank vault mission, or the strand can skip it."
+      },
+      {
        "k": "rob-west",
        "tag": "rob",
-       "t": "**Robbery round 1: Southside up to La Perle.** Three payday loans, a small bank and the two cheap jewelry stores in Balsero.",
+       "t": "**Robbery round 2: Southside up to La Perle.** Three payday loans, a small bank and the two cheap jewelry stores in Balsero.",
        "hits": [
         "rob:pay:payday-loans-store-southside",
         "rob:sng:crown-jewels",
@@ -2155,7 +2202,7 @@
       {
        "k": "rob-downtown",
        "tag": "rob",
-       "t": "**Robbery round 2: Peacock Bay, Tequesta, Downtown and Bayside.** The two banks in Peacock Bay are close together, and Bayside is one of the best small banks.",
+       "t": "**Robbery round 3: Peacock Bay, Tequesta, Downtown and Bayside.** The two banks in Peacock Bay are close together, and Bayside is one of the best small banks.",
        "hits": [
         "rob:bank:b04",
         "rob:bank:b05",
@@ -2170,7 +2217,7 @@
       {
        "k": "rob-beach",
        "tag": "rob",
-       "t": "**Robbery round 3: Vice Beach, south to north.** Four small banks and four jewelry stores.",
+       "t": "**Robbery round 4: Vice Beach, south to north.** Four small banks and four jewelry stores.",
        "hits": [
         "rob:bank:b10",
         "rob:bank:b11",
@@ -2180,24 +2227,6 @@
         "rob:sng:legendary-custom-jewelry",
         "rob:sng:marshals",
         "rob:bank:b09"
-       ]
-      },
-      {
-       "k": "rob-mariana",
-       "tag": "rob",
-       "t": "**Robbery round 4: back through Mariana County.** Pairs well with Kenton's last job in Key Lento. Start in Hamlet with M7's junkyard, go down to Key Lento, then west by way of Watson Bay to Capri and the weed farm near Tola Bay.",
-       "hits": [
-        "rob:sng:hamlet-pawn",
-        "rob:pay:quick-buck-hamlet",
-        "rob:pay:payline-loans-247",
-        "gangop:m7:m7-compound",
-        "rob:bank:b01",
-        "rob:sng:the-sirens-chest",
-        "rob:sng:timeless-peculiars",
-        "rob:bank:b02",
-        "rob:sng:victoria-lee-jeweler",
-        "rob:bank:b03",
-        "gangop:other:industrial-weed-grow"
        ]
       },
       {
@@ -3250,9 +3279,6 @@
        "tag": "collect",
        "t": "**Pool opponents.** The Rusty Anchor (Key Lento), Skeeter's (Hamlet), Zotico's (Balsero), The Thirsty Wolf (Belville), Jacob's Tavern (Milport), Delights Cabaret (Port Gellhorn) and Kowaachobee Cafe & Bar (Buckskin Swamp). [Tick list](/guides/races-and-ranges/#pool).",
        "g": "5 of 7",
-       "near": [
-        "collectible-cards:pounders-11"
-       ],
        "guide": "/guides/races-and-ranges/#pool"
       },
       {
