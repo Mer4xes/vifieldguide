@@ -29,13 +29,13 @@ faq:
   - q: "How do you find random events in GTA 6?"
     a: "They have no marker on the map. Listen for shouting, gunshots and sirens, then use Focus (L3 + R3) to see where it comes from. Many of them have several possible spots, so if nobody is there, drive away and try again later."
   - q: "How do you get the Hunter's Laird 350 in GTA 6?"
-    a: "Find the two hunters who have had an accident, on the dirt roads and in the woods outside the towns. Offer to help, drive them to the hospital in their own pickup, and the rifle is yours at the end."
+    a: "Find the two hunters who have had an accident, on the dirt roads and in the woods outside the towns. Offer to help, fetch their pickup, drive them to the hospital, and the rifle is yours at the end."
 sources:
   - { label: "Game Rant: Hunter's Laird 350", url: "https://gamerant.com/gta-6-hunters-laird-350-sniper-rifle-location/", note: "Read Dec 30, 2026. Todd and Paul, Manifest Canyon cabin, help or decline, outcomes, rifle left at the hospital, killing Paul hurts the profile." }
   - { label: "Game Rant: Sahara driver, Alan's red truck", url: "https://gamerant.com/gta-6-sahara-delivery-driver-random-encounter-package-location/", note: "Search extracts, Dec 30, 2026. Chapter 3, three packages, positive profile; Janet, La Medusa, Dolphin Dr." }
   - { label: "MetaForge: all random encounters", url: "https://metaforge.app/gta-6/gta-6-random-encounters-carjacker-dumpster-lawyer", note: "Read Dec 30, 2026 (updated the same day). 59 encounters; the hunters have 11 spots, 6 AM to 6 PM (one source, left out)." }
-  - { label: "GTA-Top and GTAScoop", url: "https://gta-top.com/en/gta-6/random-events", note: "Read Dec 30, 2026. Both give the same rule for how events come back, and both say they don't count for 100%. Left out because sources disagree or only one gives it: merman (reward and place), the +3% Focus from the hunters (GTA-Top calls it likely), Gary the alligator, the crashed drug plane (random event or fixed wreck), the tow truck Tempesta (place), Tootsie the cow, the burned man lawsuit (sums)." }
-  - { label: "Hauk's own play", url: "", note: "Dec 15 and 30, 2026: the Sahara deliveries block other missions until they're done; met the hunters near Hamlet in Chapter 1." }
+  - { label: "GTA-Top and GTAScoop", url: "https://gta-top.com/en/gta-6/random-events", note: "Read Dec 30, 2026. Both give the same rule for how events come back, and both say they don't count for 100%. Left out because sources disagree or only one gives it: merman (reward and place), Gary the alligator, the crashed drug plane (random event or fixed wreck), the tow truck Tempesta (place), Tootsie the cow, the burned man lawsuit (sums)." }
+  - { label: "Hauk's own play", url: "", note: "Dec 15 and 30, 2026: the Sahara deliveries block other missions until they're done; filmed the hunters off Cicada Ave south of Hamlet in Chapter 1 (help chosen: Todd shoots Paul on the way, rifle and +3% Focus at the hospital)." }
 jump: true
 jumpLabels: {"keys": "The Keys", "country": "Country roads", "any": "Anywhere"}
 ---
