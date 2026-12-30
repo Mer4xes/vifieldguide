@@ -11,6 +11,13 @@
  "entries": [
   {
    "date": "2026-12-30",
+   "kind": "guide",
+   "title": "Random events: stop or drive on?",
+   "text": "A new guide to the events you run into along the way: what you see, which choice we'd make and what you get for it. It has a tick list by area, how the choices end is hidden behind spoilers, and it grows as we meet more of them.",
+   "url": "/guides/random-events/"
+  },
+  {
+   "date": "2026-12-30",
    "kind": "tools",
    "title": "Videos from our own playthrough",
    "text": "The first 21 videos from the new run are in the guide, in 4K: the first six missions, the collectible runs through Key Lento, Corsair Key and Hamlet, two challenges and a gold medal race. They play on the mission and collectible pages, and collectibles that are filmed have a link that starts the video at the right moment.",

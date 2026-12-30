@@ -10,6 +10,15 @@
     "cta": "Watch the videos"
   },
   {
+    "date": "2026-12-30",
+    "tag": "New guide",
+    "title": "Random events: stop or drive on?",
+    "text": "The people who shout at you from the roadside: which choice to make and what you get.",
+    "url": "/guides/random-events/",
+    "img": "/assets/img/full/act-airboat.webp",
+    "pos": "50% 50%"
+  },
+  {
     "date": "2026-12-29",
     "tag": "News",
     "title": "New capture gear and a faster new run",

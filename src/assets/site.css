@@ -1992,3 +1992,13 @@ a.rshot{text-decoration:none}
 .rnear-v a{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;line-height:1.3;color:#fff;text-decoration:none;background:var(--surface)}
 .rnear-v a:hover,.rnear-v a:focus-visible{border-color:var(--pink)}
 .rnear-v i{font-family:var(--mono);font-size:11px;font-style:normal;color:var(--cyan)}
+
+/* Random events (Dec 30) */
+.rev-item{scroll-margin-top:110px}
+.rev-item>.spoiler{margin:-2px 0 12px}
+.rev-call{margin-top:8px;font-size:14.5px;color:#ddd3e6}
+.rev-call p{display:inline;margin:0}
+.rev-v{display:inline-block;margin-right:4px;padding:1px 8px;border:1px solid currentColor;border-radius:999px;font-family:"Space Mono",monospace;font-size:11px;color:var(--cyan)}
+.rev-v.rev-care{color:var(--gold)}
+.rev-v.rev-miss{color:var(--pink)}
+@media(max-width:520px){.chal-list.lab-list.revents .tr{grid-template-columns:22px minmax(0,1fr)}.chal-list.lab-list.revents .side{grid-column:2;justify-content:flex-start}.rev-item>.spoiler .sp-hint{display:none}}

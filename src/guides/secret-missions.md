@@ -214,6 +214,7 @@ Somebody is shooting people from the rooftops of Vice Beach, and something even 
 <a class="card link" href="/guides/mysteries/#russo"><span class="pin">Chapter 3 on</span><h3>President Russo's bunkers</h3><p>Two hidden bunkers with every code, three unique guns, a tank and a permanent Focus boost.</p></a>
 <a class="card link" href="/guides/mysteries/#lighthouse"><span class="pin">Night</span><h3>The haunted lighthouse</h3><p>Two ghosts, a journal and the Cursed Knife, off the coast of Leonard County.</p></a>
 <a class="card link" href="/guides/easter-eggs/"><span class="pin">Five quick ones</span><h3>Easter eggs</h3><p>Arthur Morgan's hat, the Mario and Luigi caps, Cool Dog on his jet ski and the Silent Hill hotel.</p></a>
+<a class="card link" href="/guides/random-events/"><span class="pin">Stop or drive on?</span><h3>Random events</h3><p>The people who shout at you from the roadside, and which choice to make.</p></a>
 <a class="card link" href="/guides/stat-boosts/"><span class="pin">All of them</span><h3>Permanent stat boosts</h3><p>Every secret, job and challenge that raises maximum health, stamina or focus for good.</p></a>
 </div>
 

@@ -197,7 +197,8 @@
         "collectible-cards:rightwing-19",
         "collectible-cards:wrestling-11-alt",
         "collectible-cards:ratface-3",
-        "waink-locations:landmark-15"
+        "waink-locations:landmark-15",
+        "collectible-cards:hooker-9"
        ],
        "n": "The mission leaves you in Hamlet: take the town's collectibles from east to west, in the order below."
       },
@@ -371,6 +372,8 @@
        "tag": "side",
        "t": "**Find the Lost Drugs.** Optional, Jason. Cal texts a while after you've dropped the first package at Donnie's trailer: four search zones in the Mariana County swamps, then drop the packages at Donnie's trailer. In the Burned Houses zone, shoot the Cocaine Flamingo where the boat crew turns up. The Grassrivers Visitor Center is on the way, with a card on the roof and one by the lockers. [Step by step](/guides/optional-jobs/#lost-drugs).",
        "near": [
+        "cocaine-flamingos:gullet-box",
+        "cocaine-flamingos:gullet-water",
         "waink-locations:curiosity-32",
         "cocaine-flamingos:grassrivers-burned-houses",
         "collectible-cards:pounders-19",
