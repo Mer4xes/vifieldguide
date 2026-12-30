@@ -31,6 +31,8 @@ faq:
     a: "Take any plane to one of the 40 spots in Vice City or Vice Beach and fly between the two towers with the plane rolled on its side, one wingtip pointing at the sky and the other at the ground."
   - q: "Can you get 100% without under the bridge stunts?"
     a: "No. Stunt jumps, knife flights and base jumps add up to 195 (130 + 40 + 25), so even with all of them you still need 55 under the bridge stunts for Cunning Stunts and 105 for the 300 on the 100% checklist."
+  - q: "Do under the bridge stunts count in a boat?"
+    a: "No. They only count in a plane or a helicopter, in the air, without touching the bridge or the water. The small Lapwing Mallard is the easiest plane for it."
   - q: "Where are the under the bridge stunts in GTA 6?"
     a: "All five counties have them: 35 in Mariana County, 67 in Vice-Dale County (which takes in Vice City), 32 in Leonard County, 51 in Kelly County and 17 in Lummox County. Each one has its own name, the same as on the map under Stunt Spots, and all 202 are in the checklist on this page."
   - q: "How many stunt jumps are in each region?"

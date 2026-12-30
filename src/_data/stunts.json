@@ -899,7 +899,7 @@
    "id": "bridge",
    "n": "Under the bridge",
    "total": 202,
-   "how": "Fly under the bridge, overpass or other structure the spot is named after.",
+   "how": "Fly a plane or helicopter under the bridge, overpass or other structure the spot is named after. You have to be in the air the whole way: don't touch the bridge or the water. Going under in a boat, or taxiing a seaplane, doesn't count.",
    "groups": [
     {
      "id": "mariana-county",
