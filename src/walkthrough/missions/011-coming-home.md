@@ -7,7 +7,7 @@ giver: Lucia
 unlocks: "Lucia moves in at Jason's house, Cal's fishing challenge"
 difficulty: 1
 summary: Lucia gets out of prison. Get the house and a few gifts ready, pick her up and take her out for a night at the Rusty Anchor.
-updated: 2026-12-05
+updated: 2026-12-30
 objectives:
   - "Optional: run the errands and fix up Jason's house"
   - Wait for Lucia's call
@@ -27,6 +27,8 @@ choices:
 sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "Beebom", url: "https://beebom.com/gta-6-coming-home-mission/", note: "Mission guide. Nov 18, 2026." }
+  - { label: "Hauk's own play", url: "", note: "Dec 30, 2026: own captures of the errands (shop names from the map and HUD); Get The Chop and the car did not show because both were done earlier in the chapter." }
+  - { label: "Errand details", url: "https://space4games.com/en/games-en/gta-6-coming-home-10-tasks-lucia-relationship/", note: "Read Dec 30, 2026, with TechWiser, vicecitytimes, gta.guide and leonidaplayers agreeing: $475, roses $25, three groceries, any haircut, clothes in own car's trunk." }
   - { label: "Hauk's own play", url: "", note: "Dec 2, 2026, new save: Lucia's clothes errand has an hourglass (time-limited); Andy was there at night." }
   - { label: "Hauk's own play", url: "", note: "Dec 4-5, 2026, third save: errand spots (groceries and flowers near The Wonder Whale, necklace and haircut near the Key Lento Pay 'n' Spray, Andy's shop past the 247 in north Key Lento); Lucia's call only comes the next day, so the errand day is free; opening the car door for Lucia gives a little extra; optional things to do at the Rusty Anchor (dialogue only); the next morning Lucia is at work before you get control; afterwards Donnie calls (Clean Up After Donnie) and Cal's fishing challenge is on the map; Kenton texted before Coming Home to come by his shop (the check-in, no new dive sites yet)." }
 ---
@@ -35,15 +37,21 @@ Lucia's release date comes in by phone after **Feng Shui**. There is no fail sta
 
 ## Get ready before she's out
 
-You have free time before Lucia calls. There are five optional errands: buy groceries, buy flowers, buy Lucia a necklace, get a haircut ("The Chop") and pick up clothes for her. They sit in three spots around Key Lento:
+You have free time before Lucia calls. There are up to five optional errands in Key Lento, listed on the map under **Story › Optional**. Each one is marked with a heart, because Lucia will appreciate it.
 
-- **Groceries and flowers:** near The Wonder Whale on the Sunbelt Hwy.
-- **Necklace and haircut:** near the Pay 'n' Spray in Key Lento.
-- **Lucia's clothes:** at Andy's shop, past the 247 gas station in the north of Key Lento.
+- **Buy Lucia a Necklace:** The Siren's Chest in the south of town, $475.
+- **Get The Chop:** Barnacle Beauties, right next to it. Any haircut will do.
+- **Buy Flowers:** the flower stand off the Sunbelt Hwy. Roses are $25, and they're delivered to the house.
+- **Pick Up Groceries:** Key Lento Mini-Mart, just north of the flowers. Take three things with a pink marker; you pay as you pick them up. Then drive home and put them away, or it doesn't count.
+- **Get Lucia's Clothes:** Andy works at the Manatee's Rest bar, by the water in the north of town. Ask at the bar, then take the bag and leave it in the trunk of Jason's own car.
+
+{% mshots "lucia-errands", "necklace-map|The Siren's Chest", "necklace|At the counter in The Siren's Chest", "flowers-map|The flower stand", "flowers|Buy the flowers from the clerk", "groceries-map|Key Lento Mini-Mart", "groceries|Pink markers show what to take", "clothes-map|Manatee's Rest", "clothes|Andy with Lucia's clothes" %}
+
+> **Note:** Already had a haircut, or done up Jason's car in [Just a Scratch](/walkthrough/just-a-scratch/)? Then those don't show up on the list, and you don't have to do them again.
 
 You can also [fix up Jason's house](/guides/optional-jobs/#house-repairs), which Lucia notices when she gets there. The repairs are open from the start of Chapter 1 and cost nothing, but they take most of a day, so do them early.
 
-> **Note:** Get Lucia's Clothes shows an hourglass on the map. That marks a time-limited errand, not a closed shop: Andy is at work at night too.
+> **Note:** Get Lucia's Clothes shows an hourglass on the map. That marks a time-limited errand: collect them before you pick her up. **Pick Up Lucia** gets one too once she has called, so don't start a long trip then.
 
 > **Tip:** Lucia's call doesn't come until the next day, so the errand day is yours. Run the errands, then pick up collectibles or do side jobs before you sleep.
 
