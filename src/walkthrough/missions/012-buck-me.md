@@ -7,7 +7,7 @@ giver: Lucia
 unlocks: BuckMe app (bank account)
 difficulty: 1
 summary: Jason tries to open a bank account in Key Lento and ends up with a banking app instead. This is where your money becomes safe to keep.
-updated: 2026-12-25
+updated: 2026-12-30
 objectives:
   - Go to the Fleeca bank in Key Lento
   - Ask about an account, then see the manager
@@ -30,13 +30,17 @@ Lucia calls not long after **Coming Home**. It is a short mission, but it gives 
 
 Drive to the Fleeca bank in Key Lento and talk to the teller. She sends you on to the manager.
 
+{% mshots "buck-me", "map|The start: Set Up Bank Account", "bank|Fleeca, on the main road", "counter|Ask the teller about an account" %}
+
 ## See the manager
 
 Follow the manager into his office, where Lucia joins Jason. A normal account is off the table after the credit check, so the manager points them to BuckMe instead.
 
 ## Set up BuckMe
 
-The app opens on Jason's phone with a $100 welcome bonus in the checking balance. Follow the prompt and move that $100 into Family Savings to finish.
+Back home, the app opens on Jason's phone with a $100 welcome bonus in the checking balance. Follow the prompt and move that $100 into Family Savings. Then stay on the couch with Lucia for a moment.
+
+{% mshots "buck-me", "app|Pick the checking account, then Family Savings", "sofa|The couch moment with Lucia" %}
 
 > **Watch out:** Money in Family Savings can't be taken out again. In return it is protected: you never lose it. Only put in what you won't need to spend.
 

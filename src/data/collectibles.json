@@ -3184,7 +3184,7 @@
           "name": "Dartanyon Pearson",
           "county": "mariana-county",
           "area": "Key Lento",
-          "where": "Inside a house in the north of Key Lento, on the shelf over the fireplace. It counts as a break-in.",
+          "where": "In a white waterfront house on Sunset Dr in the north of Key Lento, upstairs on the shelf under the TV. The Trigger Happy magazine is on the dining table in the same house. It counts as a break-in.",
           "set": "Liberty City Wrath",
           "n": 3
         },
@@ -9024,7 +9024,7 @@
           "name": "Trigger Happy",
           "county": "mariana-county",
           "area": "Key Lento",
-          "where": "In a beach house on Sunset Dr: take the stairs up and look on the corner of the dining table."
+          "where": "In a beach house on Sunset Dr: take the stairs up and look on the corner of the dining table. The Dartanyon Pearson card is in the same house."
         },
         {
           "id": "1159",
