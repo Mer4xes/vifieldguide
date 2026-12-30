@@ -59,6 +59,10 @@ const items = [
     parts: p(["0:00", "Mandy's house"], ["1:44", "The plunger in the bathroom"], ["2:04", "The kitchen sink"], ["2:29", "The pipe under the sink"], ["4:06", "Leaving"]) },
   { id: "kS0V_3hW9pI", job: "shirley-rum", t: "Get Shirley's Rum", len: "3:12", poster: "mission/shirleys-rum-house.webp",
     parts: p(["0:00", "Talk to Shirley"], ["1:15", "Three Sheets Liquor"], ["2:24", "Back to Shirley"]) },
+  { id: "8UTG97zYo2g", county: "mariana-county", t: "Key Lento, part 6: Georgia and The Rusty Anchor", len: "4:47", poster: "mission/rusty-anchor-pool.webp",
+    parts: p(["0:00", "Georgia (Purple)", C + "nine-georgia"], ["0:39", "Aimie (Pink)", C + "nine-aimie"], ["1:41", "Bang For Your Buck"], ["2:13", "Pool opponent"], ["3:24", "Lupin Juarez", C + "futbol-juarez"], ["4:06", "Square Goatee", D + "square-goatee"], ["4:26", "Flamingo by the hydrant", F + "kl-hydrant"]) },
+  { id: "swvbMO-c07Y", mission: "hey-arnold", t: "Hey Arnold!", len: "12:41", poster: "mission/hey-arnold-hotel.webp",
+    parts: p(["0:00", "Where to start"], ["2:22", "One Stop Liquor"], ["3:44", "The search area"], ["4:03", "Meeting Arnold"], ["5:33", "The chase"], ["6:28", "Two stunt jumps"], ["8:23", "On foot to the pier"], ["9:58", "At the pool"], ["12:29", "Next morning"]) },
 ].map((v) => ({ ...v, date, poster: S + v.poster }));
 
 export default items;
