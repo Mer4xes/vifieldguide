@@ -592,11 +592,15 @@
 
 // Click-to-load YouTube: nothing is requested from YouTube until the visitor presses play.
 document.addEventListener("click", (e) => {
-  const btn = e.target.closest(".yt-play");
-  if (!btn) return;
-  const box = btn.closest(".yt");
+  const part = e.target.closest("[data-yt-at]");
+  const box = part ? part.closest(".vid").querySelector(".yt") : (e.target.closest(".yt-play") || document.createElement("i")).closest(".yt");
+  if (!box) return;
+  const btn = box.querySelector(".yt-play");
+  const old = box.querySelector("iframe");
+  if (old) old.remove();
   const f = document.createElement("iframe");
-  f.src = "https://www.youtube-nocookie.com/embed/" + box.dataset.yt + "?autoplay=1&rel=0";
+  f.src = "https://www.youtube-nocookie.com/embed/" + box.dataset.yt + "?autoplay=1&rel=0" + (part ? "&start=" + part.dataset.ytAt : "");
+  if (part) box.scrollIntoView({ block: "nearest", behavior: "smooth" });
   f.title = btn.getAttribute("aria-label").replace(" (loads YouTube)", "");
   f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
   f.allowFullscreen = true;

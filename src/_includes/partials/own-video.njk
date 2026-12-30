@@ -1,0 +1,14 @@
+{#- One of our own videos (`v` from ownVideos.js, set by the caller): click-to-load player, title and parts that start the video at that point. -#}
+<article class="vid own-vid">
+  {%- set poster = v.poster %}
+  {% include "partials/yt.njk" %}
+  <div class="vid-body">
+    <p class="pin">Video · {{ v.len }}</p>
+    <h3>{{ v.t }}</h3>
+    {%- if v.parts.length %}
+    <details{% if vOpen %} open{% endif %}><summary>Jump to a part</summary>
+      <ul class="yt-parts">{% for q in v.parts %}<li><button type="button" data-yt-at="{{ q.sec }}"><span>{{ q.at }}</span> {{ q.label }}</button></li>{% endfor %}</ul>
+    </details>
+    {%- endif %}
+  </div>
+</article>

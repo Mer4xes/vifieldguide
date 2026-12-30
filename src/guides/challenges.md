@@ -85,12 +85,18 @@ sources:
 <h3 class="chal-h" id="{{ c.id }}" data-tags="{{ c.id }} head">{{ c.n }}</h3>
 {%- for i in c.items %}
 {%- set timed = ("day" in i.req) or ("within" in i.req) or ("in a row" in i.req) %}
-<label class="tr" data-track-row for="c-{{ c.id }}-{{ i.id }}" data-tags="{{ c.id }}{% if timed %} timed{% endif %}" data-text="{{ (i.name + ' ' + i.req + ' ' + c.n + ' ' + (i.how or '')) | lower }}"><input class="cb" type="checkbox" id="c-{{ c.id }}-{{ i.id }}" data-track="chal:{{ c.id }}:{{ i.id }}"><div class="body"><div class="name">{{ i.name }}</div><div class="desc">{{ i.req }}{% if i.u %} <a class="more" href="{{ i.u }}">Help →</a>{% endif %}{% if i.how %}<span class="chal-how"><b>How:</b> {{ i.how }}</span>{% endif %}</div></div><div class="side"><span class="pin">{{ c.n }}</span></div></label>
+<label class="tr" data-track-row for="c-{{ c.id }}-{{ i.id }}" data-tags="{{ c.id }}{% if timed %} timed{% endif %}" data-text="{{ (i.name + ' ' + i.req + ' ' + c.n + ' ' + (i.how or '')) | lower }}"><input class="cb" type="checkbox" id="c-{{ c.id }}-{{ i.id }}" data-track="chal:{{ c.id }}:{{ i.id }}"><div class="body"><div class="name">{{ i.name }}</div><div class="desc">{{ i.req }}{% if i.u %} <a class="more" href="{{ i.u }}">Help →</a>{% endif %}{% set cv = ownVideos | where("chal", c.id + ":" + i.id) | first %}{% if cv %} <a class="more" href="#videos">▶ Video</a>{% endif %}{% if i.how %}<span class="chal-how"><b>How:</b> {{ i.how }}</span>{% endif %}</div></div><div class="side"><span class="pin">{{ c.n }}</span></div></label>
 {%- endfor %}
 {%- endfor %}
 </div>
 <p class="nomatch" data-nomatch="chal" hidden>No challenges match that filter.</p>
 <button class="reset" type="button" data-reset="chal:">Reset tracker</button>
+
+<h2 id="videos">Videos</h2>
+
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.chal %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
 
 <h2 id="tips">How to get through them</h2>
 

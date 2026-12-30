@@ -239,6 +239,23 @@ export default function (eleventyConfig) {
     }));
     return JSON.stringify({ "@context": "https://schema.org", "@type": "ItemList", itemListElement: items }).replace(/</g, "\\u003c");
   });
+  // VideoObject data for our own videos (ownVideos.js): one object on a mission page, a list on the area pages.
+  eleventyConfig.addFilter("ownVideoLd", (videos, name) => {
+    const base = "https://vifieldguide.com";
+    const list = (videos || []).map((v) => {
+      const [m, s] = v.len.split(":").map(Number);
+      return {
+        "@type": "VideoObject", name: `GTA 6: ${v.t}`,
+        description: name ? `Video walkthrough of ${name} in GTA 6.` : `GTA 6 collectibles on video: ${v.parts.map((p) => p.label).join(", ")}.`,
+        thumbnailUrl: [base + v.poster], uploadDate: v.date, duration: `PT${m}M${s}S`,
+        embedUrl: "https://www.youtube.com/embed/" + v.id,
+        publisher: { "@type": "Organization", name: "The VI Field Guide", url: base },
+      };
+    });
+    const out = list.length === 1 ? { "@context": "https://schema.org", ...list[0] }
+      : { "@context": "https://schema.org", "@type": "ItemList", itemListElement: list.map((item, i) => ({ "@type": "ListItem", position: i + 1, item })) };
+    return JSON.stringify(out).replace(/</g, "\\u003c");
+  });
   eleventyConfig.addFilter("usd", (n) => "$" + Number(n || 0).toLocaleString("en-US"));
   // Places pages: how many shops of these types are in one county group (Dec 16)
   eleventyConfig.addFilter("shopCount", (shops, ids, county) =>

@@ -1,21 +1,35 @@
 ---
 layout: layouts/base.njk
 title: Videos
-seoTitle: "GTA 6 Trailers and Videos: Every Official Rockstar Video"
-description: "Every official GTA 6 trailer and video from Rockstar Games in one place: Trailer 1, Trailer 2, An Extended Look and the Launch Trailer."
-updated: 2026-11-17
+seoTitle: "GTA 6 Videos: Walkthroughs, Collectible Runs and Every Trailer"
+description: "GTA 6 video walkthroughs and collectible runs in 4K from our own playthrough, plus every official Rockstar trailer: Trailer 1, Trailer 2, An Extended Look and the Launch Trailer."
+updated: 2026-12-30
 ---
 <header class="mast" style="--glow:var(--violet)">
   <div class="wrap">
     <p class="kicker">Watch</p>
-    <h1>Trailers and videos</h1>
-    <p class="tagline">Every official GTA 6 video from Rockstar Games, newest first. Videos play from Rockstar's YouTube channel and only load when you press play.</p>
-    <div class="chips"><span class="chip ok dot">Official Rockstar videos</span><span class="chip plain">Spoiler-free</span></div>
+    <h1>Videos</h1>
+    <p class="tagline">Our own walkthroughs and collectible runs, and every official GTA 6 video from Rockstar Games. Videos play from YouTube and only load when you press play.</p>
+    <div class="chips"><a class="chip plain" href="#playthrough">Our playthrough</a><a class="chip plain" href="#trailers">Rockstar's trailers</a></div>
   </div>
 </header>
 
-<section class="sec">
+<section class="sec" id="playthrough">
   <div class="wrap">
+    <p class="kicker">From our own save</p>
+    <h2 class="sec-h">Our playthrough in 4K</h2>
+    <p class="lede">Filmed as the new 100% run goes along, in the order we play it. Each mission video shows that mission from start to finish. New ones are added as the run goes on.</p>
+    <div class="vids own-vids">
+      {%- for v in ownVideos %}{% include "partials/own-video.njk" %}{% endfor %}
+    </div>
+    <p class="fig-credit">Videos: captured in-game by The VI Field Guide. Game footage © Rockstar Games</p>
+  </div>
+</section>
+
+<section class="sec" id="trailers">
+  <div class="wrap">
+    <p class="kicker">Official</p>
+    <h2 class="sec-h">Rockstar's trailers and videos</h2>
     <div class="vids">
       {%- for v in videos %}
       <article class="vid{% if loop.first %} vid-main{% endif %}">
@@ -23,7 +37,7 @@ updated: 2026-11-17
         {% include "partials/yt.njk" %}
         <div class="vid-body">
           <p class="pin">{{ v.date | niceDate }} · {{ v.length }}</p>
-          <h2>{{ v.title }}</h2>
+          <h3>{{ v.title }}</h3>
           <p>{{ v.text }}</p>
         </div>
       </article>

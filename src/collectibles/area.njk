@@ -37,6 +37,15 @@
     <div class="tip warn"><span class="lab">Watch out</span><div class="tip-body"><p>{{ missables.length }} item{{ "s" if missables.length != 1 }} here can be missed for good. Each one says when it disappears. Tap <b>Missable</b> below to see just those, and get them first.</p></div></div>
     {%- endif %}
 
+    {%- set areaVids = ownVideos | where("county", c.slug) %}
+    {%- if areaVids.length %}
+    <div class="vid-strip-h" id="videos"><h2 class="sec-h sm">Watch the runs</h2><p>{{ areaVids.length }} videos, in the order to take them. Items with a video also have their own <b>▶ Video</b> link below, which starts at the right moment.</p></div>
+    <div class="vid-strip">
+      {%- for v in areaVids %}{% include "partials/own-video.njk" %}{% endfor %}
+    </div>
+    <script type="application/ld+json">{{ areaVids | ownVideoLd | safe }}</script>
+    {%- endif %}
+
     <div class="filters" data-filter-group="area" role="group" aria-label="Filter by set">
       <button type="button" class="fchip is-on" data-filter="*" aria-pressed="true">All</button>
       <button type="button" class="fchip" data-filter="todo" aria-pressed="false">Not found</button>

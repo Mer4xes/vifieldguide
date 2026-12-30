@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import ownVideos from "./ownVideos.js";
 
 /* Loads the databases in src/data/*.json.
    A file marked "sample": true holds fictional demo content: it is shown while
@@ -40,8 +41,11 @@ export default function () {
   const rev = (p) => (shotRev[p] ? `?v=${shotRev[p]}` : "");
   // Items with a pin on the interactive map get `pin` (their tick key), for "Show on the map" links.
   const mapPins = JSON.parse(fs.readFileSync(new URL("./mapPins.json", import.meta.url), "utf8")).pins || {};
+  // Items shown in one of Hauk's own videos get `video` (id + start time), for the "Video" link on their row.
+  const inVideo = Object.fromEntries(ownVideos.flatMap((v) => v.parts.flatMap((p) => p.keys.map((k) => [k, { id: v.id, at: p.at, sec: p.sec }]))));
   const withShots = (type, it0) => {
-    const it = mapPins[`col:${type}:${it0.id}`] ? { ...it0, pin: `col:${type}:${it0.id}` } : it0;
+    const it1 = mapPins[`col:${type}:${it0.id}`] ? { ...it0, pin: `col:${type}:${it0.id}` } : it0;
+    const it = inVideo[`${type}:${it0.id}`] ? { ...it1, video: inVideo[`${type}:${it0.id}`] } : it1;
     const shots = SHOTS.filter(([k]) => fs.existsSync(new URL(`${type}/${it.id}-${k}.webp`, shotDir)))
       .map(([k, label]) => ({ k, label, src: `/assets/img/shots/col/${type}/${it.id}-${k}.webp${rev(`col/${type}/${it.id}-${k}.webp`)}` }));
     return shots.length ? { ...it, shots } : it;

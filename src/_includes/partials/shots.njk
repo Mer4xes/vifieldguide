@@ -6,6 +6,9 @@
   {%- endfor %}
 </div>
 {%- endif %}
+{%- if i.video %}
+<a class="more vidlink" href="https://www.youtube.com/watch?v={{ i.video.id }}&amp;t={{ i.video.sec }}s" rel="noopener" target="_blank" aria-label="Watch {{ i.name }} on YouTube, from {{ i.video.at }}">▶ Video ({{ i.video.at }})</a>
+{%- endif %}
 {%- if mapBase and site.mapLive and i.pin %}
 <a class="more onmap" href="/map/#pin={{ i.pin }}">Show on the map →</a>
 {%- endif %}

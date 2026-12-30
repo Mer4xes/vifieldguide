@@ -97,6 +97,19 @@ crumbParent:
 </section>
 {%- endif %}
 
+{%- set ownVid = ownVideos | where("mission", slug) | first %}
+{%- if ownVid %}
+<section class="sec sec-tight" id="video">
+  <div class="wrap">
+    <p class="kicker">Watch it</p>
+    <h2 class="sec-h sm">Video walkthrough</h2>
+    {%- set v = ownVid %}{% set vOpen = true %}
+    {% include "partials/own-video.njk" %}
+  </div>
+</section>
+<script type="application/ld+json">{{ [ownVid] | ownVideoLd(title) | safe }}</script>
+{%- endif %}
+
 {%- if objectives and objectives.length %}
 <section class="sec" id="objectives">
   <div class="wrap">

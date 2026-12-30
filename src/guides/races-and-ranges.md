@@ -126,6 +126,10 @@ jumpLabels: {"overview": "Checklist and trophies", "drones": "Drone races"}
 <div class="stunt-kind rr-sec" data-filter-parent>
 <h2 id="race-challenges">Race challenges</h2>
 <p class="stunt-how">Thirteen timed trials with bronze, silver and gold. Gold in any 10 covers the checklist. They're listed in the same order as <b>Progress › Activities › Race Challenges</b>, so you can spot the gaps, and the map's <b>Activities › Racing</b> filter shows which ones you've played and your medal.</p>
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.race %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
+
 {% mshots "hamlet-bmx", "map|Hamlet BMX Stunt Run on the map", "start|Where the Hamlet BMX Stunt Run starts" %}
 <div class="trophies chal-list gangop-list">
 {%- for c in racesRanges.raceChallenges %}

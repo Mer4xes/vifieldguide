@@ -11,6 +11,13 @@
  "entries": [
   {
    "date": "2026-12-30",
+   "kind": "tools",
+   "title": "Videos from our own playthrough",
+   "text": "The first 21 videos from the new run are in the guide, in 4K: the first six missions, the collectible runs through Key Lento, Corsair Key and Hamlet, two challenges and a gold medal race. They play on the mission and collectible pages, and collectibles that are filmed have a link that starts the video at the right moment.",
+   "url": "/videos/"
+  },
+  {
+   "date": "2026-12-30",
    "kind": "route",
    "title": "Key Lento and Hamlet in pick-up order",
    "text": "The collectibles in Key Lento, on Corsair Key and in Hamlet are now listed in the order you reach them when you drive through once, from Jason's house to the far side of Hamlet. The county lists on the route follow the same order.",
