@@ -8,7 +8,7 @@ summary: "What Strength, Cardio and Focus do and the quickest way to raise each,
 order: 6
 glow: lime
 spoilerFree: true
-updated: 2026-12-19
+updated: 2026-12-30
 image: /assets/img/full/act-gym.webp
 facts:
   - { k: Stats, v: "3", status: Reported }
@@ -94,9 +94,11 @@ Walk up to a machine or a set of weights and follow the prompt. A few rules appl
 
 <h2 id="home">Training at home</h2>
 
-Jason's house has **weights** outside, behind the house, from the first chapter, free to use whenever you like. That covers Strength.
+Jason's house has **weights** on the deck behind the house from the first chapter, free to use whenever you like. That covers Strength.
 
 For **Cardio**, there's a **punching bag** stored in the shed under the house. Pick it up and Jason hangs it beneath the house; after that, a round of boxing on it is a Cardio workout, and the quickest one you have before the gyms open. The rest of the time, go for a run, a bike ride or a swim.
+
+{% mshots "home-training", "bag|The punching bag under the house (Cardio)", "weights|The weights on the deck behind the house (Strength)", "app|The Fitness app after a full session", "fridge|A protein shake from the fridge at home" %}
 
 <h2 id="cardio">Cardio out in the world</h2>
 

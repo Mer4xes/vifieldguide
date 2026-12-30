@@ -64,6 +64,12 @@ Random events have no marker. You hear them before you see them: a shot, a screa
 
 > **Note:** Some ticks are shared with other lists, such as [unique weapons](/guides/unique-weapons/) and [discovered styles](/collectibles/discovered-styles/), when the event gives you something that is already there.
 
+<h2 id="videos">On video</h2>
+
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.event %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
+
 <h2 id="more">Related</h2>
 
 <div class="cards two">

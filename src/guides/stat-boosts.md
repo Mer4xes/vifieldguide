@@ -87,6 +87,10 @@ Jason's neighbour Shirley in Key Lento has run out of rum. Stop outside her pink
 
 {% mshots "shirleys-rum", "house|Shirley's house at dusk", "map|Get Shirley's Rum in the map menu", "counter|The bottle on the counter at Three Sheets Liquor" %}
 
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "shirley-rum" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
+
 > **Missable:** The job is only there in Chapter 1 and closes when you start [Tourist Trap](/walkthrough/tourist-trap/).
 
 > **Tip:** There's a [gang operation](/guides/gang-operations/#exotic-animals-front) in the yard behind Three Sheets Liquor. Take it while you're there if you have a gun with you.

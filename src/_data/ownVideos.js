@@ -2,6 +2,7 @@
 //   id = YouTube id, t = short title, len, poster = one of our own captures, date = upload date
 //   mission = mission slug (embed on that page + "Video" on the 100% route), chal = "<category>:<challenge>" (challenges page
 //   + route), race = race challenge id (races guide), county = area page the video belongs to
+//   job = route row key (`k`) of a side job (stat boosts or its own guide), event = random event id (random events guide)
 //   parts = [seconds, label, then the item keys ("<type>:<id>") when the part shows our collectibles]
 // Collectible rows get a "Video" link that starts at the right second (db.js -> i.video -> partials/shots.njk).
 const S = "/assets/img/shots/";
@@ -50,6 +51,14 @@ const items = [
     parts: p(["0:00", "Beck R. Heffer (Silver)", C + "narcos-10"], ["1:27", "Ratface (Silver)", C + "ed-32"], ["2:38", "Gothic Garnet", D + "gothic-garnet"], ["4:18", "Hamlet courtyard hoop", H + "hamlet-courtyard"], ["5:20", "Flamingo, green house", F + "hamlet-green-house"]) },
   { id: "yJlyhj21fpE", county: "vice-dale-county", t: "Hamlet, part 5: Globe Oil, the wrestling ring and the west", len: "7:44", poster: "col/collectible-cards/wrestling-1-place.webp",
     parts: p(["0:00", "No Flushers poster, Globe Oil"], ["0:58", "Funny Bones (Pink)", C + "ed-26"], ["1:56", "The No Flushers text"], ["2:49", "Pêche Magazine", M + "peche-hamlet"], ["3:15", "Chico Bonez", C + "wrestling-1"], ["4:11", "Backyard Wrestler Belt & Luchadora", D + "backyard-wrestling-belt"], ["4:47", "Ear Web Buzz Cut", D + "lucia-buzz-cut"], ["5:30", "Xavier Gomez", C + "corkers-5"], ["6:37", "President Quinn (Red)", C + "rightwing-19"]) },
+  { id: "kvpoGMV1ArM", county: "mariana-county", chal: "survival:zoologist", t: "Marshland Animal Park, two cards on the way and Boris", len: "7:22", poster: "col/waink-locations/landmark-15-place.webp",
+    parts: p(["0:00", "J.D. Wild", C + "wrestling-11-alt"], ["0:31", "Marshland Animal Park: every animal (Zoologist)"], ["4:16", "Ratface (Blue)", C + "ratface-3"], ["5:03", "Pelican Valley Observation Tower", W + "landmark-15"], ["5:41", "Boris (Gold)", C + "hooker-9"]) },
+  { id: "LorVISyvF-0", event: "hunters", t: "Random event: the hunting accident", len: "4:22", poster: "mission/random-hunters-pickup.webp",
+    parts: p(["0:00", "Shouting by Cicada Ave"], ["0:56", "Fetch the hunters' pickup"], ["1:58", "Drive to the hospital"], ["4:02", "The reward"]) },
+  { id: "ATdt-FEHAdQ", mission: "pipework", t: "Pipework", len: "4:45", poster: "mission/pipework-house.webp",
+    parts: p(["0:00", "Mandy's house"], ["1:44", "The plunger in the bathroom"], ["2:04", "The kitchen sink"], ["2:29", "The pipe under the sink"], ["4:06", "Leaving"]) },
+  { id: "kS0V_3hW9pI", job: "shirley-rum", t: "Get Shirley's Rum", len: "3:12", poster: "mission/shirleys-rum-house.webp",
+    parts: p(["0:00", "Talk to Shirley"], ["1:15", "Three Sheets Liquor"], ["2:24", "Back to Shirley"]) },
 ].map((v) => ({ ...v, date, poster: S + v.poster }));
 
 export default items;
