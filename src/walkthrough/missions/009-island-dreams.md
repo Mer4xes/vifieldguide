@@ -7,7 +7,7 @@ giver: Kenton
 unlocks: Feng Shui
 difficulty: 1
 summary: Kenton needs a hand taking a bachelor party diving. Bring the metal detector.
-updated: 2026-12-05
+updated: 2026-12-30
 objectives:
   - Take the boat to the dive spot
   - Suit up and dive
@@ -24,11 +24,15 @@ sources:
   - { label: "Hauk's own play", url: "", note: "Dec 4, 2026, third save: the dive is at Nuestra Señora del Ocio (first underwater discovery); 9 of its 10 doubloons are picked up in the mission, the last one afterwards; the mission ends back at Kenton's dock; this time Kenton called shortly after the mission, not the next day." }
 ---
 
-Your first dive. Kenton runs the Island Dreams shop by the beach; talk to him there to start.
+Your first dive. Kenton runs **Island Dreams Boat Charters**, the yellow hut on the pier on the east side of Key Lento. On the map the job is called Work for Kenton; talk to him there to start.
+
+{% mshots "island-dreams", "map|The start: Work for Kenton", "shop|Kenton's hut on the pier" %}
 
 ## Head out
 
 Drive the boat with the three guests to the dive spot. The wreck is **Nuestra Señora del Ocio**, which also counts as your first [underwater discovery](/collectibles/underwater-discoveries/).
+
+{% mshots "island-dreams", "spot|The dive spot, east of Key Lento" %}
 
 ## Suit up and dive
 
@@ -37,6 +41,8 @@ Put on the yellow scuba gear at the back of the boat and go in. Hold R1/RB to di
 ## Lead them to the wreck
 
 Guide the group through the trench on the seabed to the shipwreck.
+
+{% mshots "island-dreams", "wreck|The wreck on the seabed" %}
 
 ## Find the treasure
 
