@@ -63,7 +63,7 @@ jumpLabels: {"all": "All fences", "cars": "Stolen cars", "jewelry": "Jewelry and
 | Fence | Buys | Where | Opens after |
 |---|---|---|---|
 | **Brian's lockup** | Narcotics | Leonida Keys | [Lab Fees](/walkthrough/lab-fees/), Chapter 1 |
-| **Donnie's drop** | Narcotics | Behind Donnie's trailer, Key Lento | [Clean Up After Donnie](/walkthrough/clean-up-after-donnie/), Chapter 1; gone after [Swamped](/walkthrough/swamped/) |
+| **Donnie's drop** | Narcotics; jewelry and marked bills at very low prices | Behind Donnie's trailer, Key Lento | [Clean Up After Donnie](/walkthrough/clean-up-after-donnie/), Chapter 1; gone after [Swamped](/walkthrough/swamped/) |
 | **Moses** | Cars without a tracker | Port Gellhorn | [Moses](/walkthrough/moses/), Chapter 2 |
 | **Dunk** | Stolen goods, drugs | His trailer, Port Gellhorn | [Slam Dunk](/walkthrough/slam-dunk/), Chapter 2 |
 | **Tyrone** | Stolen goods, drugs | Vice City | [Here, Kitty Kitty](/walkthrough/here-kitty-kitty/), Chapter 3 |
