@@ -21,13 +21,17 @@ sources:
   - { label: "Hauk's own play", url: "", note: "Dec 30, 2026: with Cal in the house after Island Dreams the mission starts as you go through the door, so the wall can't be repaired first." }
 ---
 
-A text after **Island Dreams** marks Jason's house, where Cal is waiting. Go inside to start. It is a relaxed one with no way to fail.
+A text after **Island Dreams** marks Jason's house, where Cal is waiting. Go inside to start. On the map it's called Meet Cal. It is a relaxed one with no way to fail.
 
-> **Tip:** Fix up the house first. The four repairs around Jason's house are open from your first free roam after Gone Fishing and cost nothing, but all four together take most of an in-game day. Once Cal is waiting inside, this mission starts as soon as you walk in, so to have the bedroom wall done in time, fix it before you finish Island Dreams. It only changes what Cal says about it: you can still do every repair after this mission, as long as you finish before Coming Home.
+{% mshots "feng-shui", "map|The start: Meet Cal at Jason's house" %}
+
+> **Tip:** Fix up the house first. The four repairs around Jason's house are open from your first free roam after Gone Fishing and cost nothing, but all four together take most of an in-game day. Once Cal is waiting inside, this mission starts as soon as you walk in, so to have the bedroom wall done in time, fix it before you finish Island Dreams. It only changes what Cal says about it: you can still do every repair after this mission, as long as you finish before Coming Home. [All four repairs, step by step](/guides/optional-jobs/#house-repairs).
 
 ## Beer and the couch
 
 Take a beer from the fridge and sit down on the couch with Cal.
+
+{% mshots "feng-shui", "couch|On the couch with Cal" %}
 
 ## Rearrange the room
 
@@ -35,13 +39,19 @@ Move the TV, coffee table, couch and chair with Cal.
 
 > **Tip:** When it comes to the coffee table, accept the first spot. Asking to move it again just puts it back where it was.
 
+{% mshots "feng-shui", "table|Square means it's fine, X moves it again" %}
+
 ## Tenebrae Lux
 
 A black-and-white first-person game. You can't win it: head for the door on the right and climb the slope until Jason gets bored and it ends. To play it properly later, go back to the console in free roam: [Tenebrae Lux walkthrough](/guides/tenebrae-lux/).
 
+{% mshots "feng-shui", "tenebrae|The Tenebrae Lux menu" %}
+
 ## Street Trash III
 
 A top-down shooter on a timer. You can't win this one either. Play until the timer runs out, or die straight away to skip it.
+
+{% mshots "feng-shui", "street-trash|Street Trash III, with the timer running" %}
 
 > **Spoiler:** The next morning the prison calls about Lucia's release, which leads straight into **Coming Home**.
 

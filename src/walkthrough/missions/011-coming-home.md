@@ -41,7 +41,7 @@ You have free time before Lucia calls. There are five optional errands: buy groc
 - **Necklace and haircut:** near the Pay 'n' Spray in Key Lento.
 - **Lucia's clothes:** at Andy's shop, past the 247 gas station in the north of Key Lento.
 
-You can also fix up Jason's house, which Lucia notices when she gets there. The repairs are open from the start of Chapter 1 and cost nothing, but they take most of a day, so do them early.
+You can also [fix up Jason's house](/guides/optional-jobs/#house-repairs), which Lucia notices when she gets there. The repairs are open from the start of Chapter 1 and cost nothing, but they take most of a day, so do them early.
 
 > **Note:** Get Lucia's Clothes shows an hourglass on the map. That marks a time-limited errand, not a closed shop: Andy is at work at night too.
 

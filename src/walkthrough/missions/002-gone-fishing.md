@@ -77,7 +77,7 @@ Drive Cal back to his place, then drive to Jason's house in Key Lento, which is 
 
 {% mshots "gone-fishing", "stash|The hidden stash under the bedroom floor" %}
 
-> **Tip:** The four repairs around the house are open now. They're free but take most of a day; doing them early means the house is fixed before Feng Shui and Coming Home.
+> **Tip:** The four repairs around the house are open now. They're free but take most of a day; doing them early means the house is fixed before Feng Shui and Coming Home. [Step by step](/guides/optional-jobs/#house-repairs).
 
 > **Tip:** Five books lie around the house. Read them while you're home: the house is gone after Chapter 1, and although each title has a copy somewhere else, these are the easy ones. The [100% route](/guides/100-percent-route/) lists where each one lies.
 

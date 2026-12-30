@@ -11,6 +11,13 @@
  "entries": [
   {
    "date": "2026-12-30",
+   "kind": "guide",
+   "title": "Jason's house repairs, step by step",
+   "text": "The optional jobs guide now walks through the four repairs at Jason's house in Chapter 1, with where each one is, the buttons and a photo. They're free and only there until Coming Home.",
+   "url": "/guides/optional-jobs/#house-repairs"
+  },
+  {
+   "date": "2026-12-30",
    "kind": "site",
    "title": "Characters: who gives you work",
    "text": "The characters page now lists everyone who hands Jason and Lucia a story mission in Chapters 1 to 4, in the order you meet them, with the chapters they work in and links to their side jobs. It has quick answers to common questions about the two leads too.",

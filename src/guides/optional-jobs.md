@@ -94,6 +94,24 @@ Between the story missions, Leonida keeps throwing small jobs at you: errands fo
 
 <h2 id="chapter-1">Chapter 1 jobs, step by step</h2>
 
+<h3 id="house-repairs">Fix up Jason's house</h3>
+
+**Jason · Key Lento · from [Gone Fishing](/walkthrough/gone-fishing/) until [Coming Home](/walkthrough/coming-home/)**
+
+Brian lets Jason live in the house, and the upkeep is on him. Everything you need lies there already, so it costs nothing. Open the map and pick the house to see the list. Each job moves the clock on, and all of them take you from the morning into the night. Each one you finish does something for the relationship with Lucia, and they're gone once she's home.
+
+<ol class="cheat-steps">
+<li><b>Roof.</b> Take the ladder at the side of the house. Lay the shingles and nail them down with <b>R2 / RT</b>.</li>
+<li><b>Bedroom wall.</b> Go in through the main door and to the bedroom, where one wall is only a frame. Hold <b>R2 / RT</b> to screw the panel in place.</li>
+<li><b>Paint the wall.</b> Pick a color at the bucket: Tropical Green, Stormy Blue or Pastel Peach. It's only for looks. Load the roller with the left stick, then roll. If painting isn't on the list yet, it is after <a href="/walkthrough/feng-shui/">Feng Shui</a>.</li>
+<li><b>Steps.</b> The outside stairs by the basketball hoop. Hold <b>L2 + R2 / LT + RT</b> to pull out the broken step, then nail in a new one.</li>
+<li><b>Railing.</b> On the back deck, next to the weights. Pick up the planks and nail them on.</li>
+</ol>
+
+{% mshots "house-repairs", "roof|The roof", "wall|The bedroom wall", "paint|Painting it Tropical Green", "steps|The steps by the hoop", "railing|The railing on the back deck", "done|All done: House repairs complete" %}
+
+> **Tip:** Want to hear Cal's other line about the wall? Fix it before you finish [Island Dreams](/walkthrough/island-dreams/). After that he's waiting in the house, and Feng Shui starts when you walk in.
+
 <h3 id="lost-drugs">Find the Lost Drugs</h3>
 
 **Jason · Mariana County · after [Clean Up After Donnie](/walkthrough/clean-up-after-donnie/)**

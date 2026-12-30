@@ -159,6 +159,8 @@ Three of the 80 [challenges](/guides/challenges/#sports) are about mini golf, an
 
 Four games are playable inside GTA 6. Three are on the **JoySystem** console at home: walk up to the TV and use the controller next to it. [Feng Shui](/walkthrough/feng-shui/) in Chapter 1 has you play two of them already. The console can't be used during **Chapter 2**, so play the home games in Chapter 1 or from Chapter 3 on. The fourth game, Bang For Your Buck, is only on arcade cabinets. The nearest one is in [The Rusty Anchor](/guides/races-and-ranges/#pool) in Key Lento.
 
+{% mshots "video-games", "tenebrae|Tenebrae Lux", "street-trash|Street Trash III: Dezombifier", "time-jackers|Time Jackers: Rewind" %}
+
 {% mshots "rusty-anchor", "map|The Rusty Anchor on the map", "buck|The Bang For Your Buck cabinet in The Rusty Anchor" %}
 
 <div class="trophies chal-list">
