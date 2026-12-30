@@ -8,7 +8,7 @@ summary: "Every golf and mini golf course with prices and par, how a round works
 order: 5
 glow: lime
 spoilerFree: true
-updated: 2026-12-20
+updated: 2026-12-30
 image: /assets/img/full/act-minigolf.webp
 facts:
   - { k: Mini golf courses, v: "3", status: Reported }
@@ -35,12 +35,13 @@ faq:
   - q: "Does golf raise Focus in GTA 6?"
     a: "Yes. Each hole you finish at par or better raises Focus for good. Dino Golf Challenge is free, so it's the cheapest place to train."
   - q: "Where can you play video games in GTA 6?"
-    a: "Tenebrae Lux, Street Trash III and Time Jackers: Rewind are on the JoySystem console at home: use the controller by the TV. Bang For Your Buck is only on arcade cabinets, for example outside Bargain World in Port Gellhorn."
+    a: "Tenebrae Lux, Street Trash III and Time Jackers: Rewind are on the JoySystem console at home: use the controller by the TV. Bang For Your Buck is only on arcade cabinets, for example in The Rusty Anchor in Key Lento, which you can play from Chapter 1."
   - q: "Why can't I use the console in Chapter 2?"
     a: "The home console isn't playable during Chapter 2. Play the three games in Chapter 1 or from Chapter 3 on, or find an arcade cabinet."
   - q: "What do you need for Stick Fiddler and the video game checklist?"
     a: "Stick Fiddler is for beating every level of any one of the four games. The 100% checklist only wants each of the four started once; you can quit straight away."
 sources:
+  - { label: "Hauk's own play", url: "", note: "Dec 30, 2026: Bang For Your Buck cabinet in The Rusty Anchor, played on day 4 of Chapter 1." }
   - label: "PowerPyx: All Golf Course Locations"
     url: "https://www.powerpyx.com/gta-6-all-golf-course-locations/"
     note: "Published Nov 18, modified Nov 23, 2026, read Dec 12. Trusted. Five courses with County > Area: King Gator (Vice-Dale > Buckskin Swamp), Frontier (Leonard > Waning Sands), Dino Golf Challenge (Kelly > Frogswater), Leaf Links Golf Challenge (Vice Beach > Leaf Links), Mount Hailes Golf Challenge (Leonard > Waning Sands); 2 of 3 mini golf for 100%; Progress > Activities > Sports."
@@ -75,7 +76,7 @@ games:
   - { id: tenebrae-lux, name: "Tenebrae Lux", kind: "Puzzle game", on: "Home", where: "On the JoySystem by the TV at home. You play part of it in Feng Shui." }
   - { id: street-trash-3, name: "Street Trash III", kind: "Top-down zombie shooter", on: "Home", where: "On the JoySystem by the TV at home; you play part of it in Feng Shui. Some arcade cabinets have it too." }
   - { id: time-jackers, name: "Time Jackers: Rewind", kind: "Twin-stick shooter", on: "Home", where: "On the JoySystem by the TV at home." }
-  - { id: bang-for-your-buck, name: "Bang For Your Buck", kind: "Light-gun hunting game", on: "Arcade", where: "Only on arcade cabinets, not at home. One stands outside Bargain World in Port Gellhorn, Kelly County." }
+  - { id: bang-for-your-buck, name: "Bang For Your Buck", kind: "Light-gun hunting game", on: "Arcade", where: "Only on arcade cabinets, not at home. One stands in The Rusty Anchor in Key Lento, so you can tick it off in Chapter 1. Another is outside Bargain World in Port Gellhorn, Kelly County." }
 jump: true
 jumpLabels: {"overview": "Checklist and trophies", "controls": "Shot controls", "rewards": "Rewards", "challenges": "Challenges"}
 ---
@@ -156,7 +157,9 @@ Three of the 80 [challenges](/guides/challenges/#sports) are about mini golf, an
 
 <h2 id="video-games">Video games</h2>
 
-Four games are playable inside GTA 6. Three are on the **JoySystem** console at home: walk up to the TV and use the controller next to it. [Feng Shui](/walkthrough/feng-shui/) in Chapter 1 has you play two of them already. The console can't be used during **Chapter 2**, so play the home games in Chapter 1 or from Chapter 3 on. The fourth game, Bang For Your Buck, is only on arcade cabinets.
+Four games are playable inside GTA 6. Three are on the **JoySystem** console at home: walk up to the TV and use the controller next to it. [Feng Shui](/walkthrough/feng-shui/) in Chapter 1 has you play two of them already. The console can't be used during **Chapter 2**, so play the home games in Chapter 1 or from Chapter 3 on. The fourth game, Bang For Your Buck, is only on arcade cabinets. The nearest one is in [The Rusty Anchor](/guides/races-and-ranges/#pool) in Key Lento.
+
+{% mshots "rusty-anchor", "map|The Rusty Anchor on the map", "buck|The Bang For Your Buck cabinet in The Rusty Anchor" %}
 
 <div class="trophies chal-list">
 {%- for g in games %}
