@@ -170,6 +170,22 @@ export default function (eleventyConfig) {
     if (!i) throw new Error(`route100 near: no collectible ${key}`);
     return { ...i, type: t.slug, typeName: t.name };
   }));
+  // "Rob while you're here" on the 100% route (Hauk, Dec 30): `hits` holds the tick keys of the gang operations and robberies pages.
+  eleventyConfig.addFilter("routeHits", (keys, gangOps, robberies) => (keys || []).map((key) => {
+    const [kind, a, b] = String(key).split(":");
+    if (kind === "gangop") {
+      const g = gangOps.groups.find((x) => x.id === a);
+      const i = g && g.items.find((x) => x.id === b);
+      if (!i) throw new Error(`route100 hits: no gang operation ${key}`);
+      const loot = [...(i.weapons || []).map((w) => w.name), ...(i.cars || []).map((c) => c.n), ...(i.watches || [])];
+      return { key, name: i.name, kind: "Gang operation", sub: g.id === "other" ? "" : g.n, area: i.area, where: i.where || "", code: i.code || "", loot, url: `/guides/gang-operations/#${i.id}` };
+    }
+    const list = { sng: robberies.smash, bank: robberies.banks, pay: robberies.payday }[a] || [];
+    const i = kind === "rob" && list.find((x) => x.id === b);
+    if (!i) throw new Error(`route100 hits: no robbery ${key}`);
+    const label = a === "sng" ? (i.kind === "pawn" ? "Pawn shop" : "Jewelry store") : a === "pay" ? "Payday loan" : i.kind === "large" ? "Bank vault" : "Small bank";
+    return { key, name: i.name, kind: label, sub: "", area: i.area || "", where: i.note || "", code: "", loot: [], pay: i.pay, url: "/guides/robberies/#" + { sng: "smash", bank: i.kind === "large" ? "vaults" : "banks", pay: "payday" }[a] };
+  }));
   // Our own collectible runs that show at least one item in a "While you're here" list, in playing order (Hauk, Dec 30).
   eleventyConfig.addFilter("nearVideos", (videos, near) => (videos || []).filter((v) => v.parts.some((p) => p.keys.some((k) => (near || []).includes(k)))));
   // Card picker for random yellow boxes: one entry per card name ("Harley (Key Lento)" and "X, second copy" fold into

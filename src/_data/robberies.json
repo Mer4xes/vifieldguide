@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-12-30",
  "sources": [
   {
    "label": "PowerPyx: GTA 6 All Smash 'n' Grabs Locations",
@@ -20,6 +20,11 @@
    "label": "PowerPyx: Yasmani's Jewelry Jobs",
    "url": "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
    "note": "Re-read Nov 23, 2026 via ?p=369794. Safe codes 1680 / 6815 / 0104, Snap Gun after the first item, Casa de Empeno has no back door. Same facts as on side contacts."
+  },
+  {
+   "label": "Areas for stores, Gibson Brothers, Druthers, Payline and Cash Flow",
+   "url": "https://www.theclick.gg/gta-6-smash-and-grab-locations/",
+   "note": "Read Dec 30, 2026. Smash 'n' Grab areas: theclick and gta6communitywiki (area names it takes from IGN) agree on all but Down Town Pawn (Crosstown on both, theclick adds Rockridge) and the county-only rows, which gta6heists.com/map names the same as theclick (Capri, Watson Bay, Belville, Waning Sands, Ambrosia). Gibson Brothers = Capri and Druthers = Belville: gta6ops, openleonida, gta6heists (retrobroker alone says Waning Sands for Druthers). Cash Flow = Port Gellhorn: KeenGamer + gta6heists. Payline Loans 247 = Hamlet: gta6heists + the GTABase map. Safe codes left out: the lists disagree (Blanc & Giroux 1632 vs 3996, Roval 7256 vs 0294)."
   }
  ],
  "smash": [
@@ -28,6 +33,7 @@
    "n": 1,
    "name": "The Siren's Chest",
    "kind": "jewelry",
+   "area": "Key Lento",
    "group": "Mariana County",
    "pay": "$1k–$10k"
   },
@@ -36,6 +42,7 @@
    "n": 2,
    "name": "Timeless Peculiars",
    "kind": "pawn",
+   "area": "Watson Bay",
    "group": "Mariana County",
    "pay": "$4.5k–$12k"
   },
@@ -44,6 +51,7 @@
    "n": 3,
    "name": "Victoria Lee Jeweler",
    "kind": "jewelry",
+   "area": "Capri",
    "group": "Mariana County",
    "pay": "$9k–$20k"
   },
@@ -52,6 +60,7 @@
    "n": 4,
    "name": "Hamlet Pawn",
    "kind": "pawn",
+   "area": "Hamlet",
    "group": "Vice City and Vice-Dale",
    "pay": "$4.5k–$12k"
   },
@@ -60,6 +69,7 @@
    "n": 5,
    "name": "Joyeria Empenos",
    "kind": "pawn",
+   "area": "Southside",
    "group": "Vice City and Vice-Dale",
    "pay": "$4.5k–$12k"
   },
@@ -68,6 +78,7 @@
    "n": 6,
    "name": "Ernesto's Pawn",
    "kind": "pawn",
+   "area": "Southside",
    "group": "Vice City and Vice-Dale",
    "pay": "$4.5k–$12k"
   },
@@ -76,6 +87,7 @@
    "n": 7,
    "name": "Donovan Banks & Co.",
    "kind": "jewelry",
+   "area": "Peacock Bay",
    "group": "Vice City and Vice-Dale",
    "pay": "$14k–$25k",
    "note": "One of Yasmani's three jobs. Safe code 0104; the Snap Gun opens the back door."
@@ -85,6 +97,7 @@
    "n": 8,
    "name": "Plush",
    "kind": "jewelry",
+   "area": "Tequesta",
    "group": "Vice City and Vice-Dale",
    "pay": "$9k–$20k"
   },
@@ -93,6 +106,7 @@
    "n": 9,
    "name": "Pawn City",
    "kind": "pawn",
+   "area": "Salton",
    "group": "Vice City and Vice-Dale",
    "pay": "$1k–$10k"
   },
@@ -101,6 +115,7 @@
    "n": 10,
    "name": "Icegem Diamonds & Watches",
    "kind": "jewelry",
+   "area": "Downtown",
    "group": "Vice City and Vice-Dale",
    "pay": "$14k–$25k"
   },
@@ -109,6 +124,7 @@
    "n": 11,
    "name": "Richardson Jewelry & Diamonds",
    "kind": "jewelry",
+   "area": "Downtown",
    "group": "Vice City and Vice-Dale",
    "pay": "$4.5k–$12k",
    "note": "One of Yasmani's three jobs. Safe code 6815; the Snap Gun opens the back door."
@@ -118,6 +134,7 @@
    "n": 12,
    "name": "All That Glitters",
    "kind": "jewelry",
+   "area": "Downtown",
    "group": "Vice City and Vice-Dale",
    "pay": "$9k–$20k"
   },
@@ -126,6 +143,7 @@
    "n": 13,
    "name": "Peacock",
    "kind": "jewelry",
+   "area": "Downtown",
    "group": "Vice City and Vice-Dale",
    "pay": "$9k–$20k"
   },
@@ -134,6 +152,7 @@
    "n": 14,
    "name": "Fast Cash",
    "kind": "pawn",
+   "area": "Little Cuba",
    "group": "Vice City and Vice-Dale",
    "pay": "$1k–$10k"
   },
@@ -142,6 +161,7 @@
    "n": 15,
    "name": "The Jewelry Place",
    "kind": "jewelry",
+   "area": "Balsero",
    "group": "Vice City and Vice-Dale",
    "pay": "$1k–$10k"
   },
@@ -150,6 +170,7 @@
    "n": 16,
    "name": "Crown Jewels",
    "kind": "jewelry",
+   "area": "Balsero",
    "group": "Vice City and Vice-Dale",
    "pay": "$1k–$10k"
   },
@@ -158,6 +179,7 @@
    "n": 17,
    "name": "Dorado Pawn Shop",
    "kind": "pawn",
+   "area": "Rockridge",
    "group": "Vice City and Vice-Dale",
    "pay": "$4.5k–$12k"
   },
@@ -166,6 +188,7 @@
    "n": 18,
    "name": "White Sands Jewelry Pawn",
    "kind": "pawn",
+   "area": "Rockridge",
    "group": "Vice City and Vice-Dale",
    "pay": "$4.5k–$12k"
   },
@@ -174,6 +197,7 @@
    "n": 19,
    "name": "Down Town Pawn",
    "kind": "pawn",
+   "area": "Crosstown",
    "group": "Vice City and Vice-Dale",
    "pay": "$1k–$10k"
   },
@@ -182,6 +206,7 @@
    "n": 20,
    "name": "Vice City Pawn",
    "kind": "pawn",
+   "area": "Crosstown",
    "group": "Vice City and Vice-Dale",
    "pay": "$4.5k–$12k"
   },
@@ -190,6 +215,7 @@
    "n": 21,
    "name": "Pawn Stash",
    "kind": "pawn",
+   "area": "La Perle",
    "group": "Vice City and Vice-Dale",
    "pay": "$4.5k–$12k"
   },
@@ -198,6 +224,7 @@
    "n": 22,
    "name": "Blanc & Giroux",
    "kind": "jewelry",
+   "area": "Decor District",
    "group": "Vice City and Vice-Dale",
    "pay": "$14k–$25k"
   },
@@ -206,6 +233,7 @@
    "n": 23,
    "name": "Roval Jewelry",
    "kind": "jewelry",
+   "area": "Decor District",
    "group": "Vice City and Vice-Dale",
    "pay": "$14k–$25k"
   },
@@ -214,6 +242,7 @@
    "n": 24,
    "name": "Covgari",
    "kind": "jewelry",
+   "area": "Decor District",
    "group": "Vice City and Vice-Dale",
    "pay": "$14k–$25k"
   },
@@ -222,6 +251,7 @@
    "n": 25,
    "name": "Akoya Jewelers",
    "kind": "jewelry",
+   "area": "Ocean Beach",
    "group": "Vice City and Vice-Dale",
    "pay": "$14k–$25k"
   },
@@ -230,6 +260,7 @@
    "n": 26,
    "name": "Marshal's",
    "kind": "jewelry",
+   "area": "Washington Beach",
    "group": "Vice City and Vice-Dale",
    "pay": "$9k–$20k"
   },
@@ -238,6 +269,7 @@
    "n": 27,
    "name": "Casa De Empeno",
    "kind": "pawn",
+   "area": "Ocean Beach",
    "group": "Vice City and Vice-Dale",
    "pay": "$4.5k–$12k",
    "note": "Yasmani's first job. Safe code 1680, in the small back office. Hand the chain in to get the Snap Gun."
@@ -247,6 +279,7 @@
    "n": 28,
    "name": "Rococo Rich",
    "kind": "jewelry",
+   "area": "Ocean Beach",
    "group": "Vice City and Vice-Dale",
    "pay": "$14k–$25k"
   },
@@ -255,6 +288,7 @@
    "n": 29,
    "name": "Legendary Custom Jewelry",
    "kind": "jewelry",
+   "area": "Ocean Beach",
    "group": "Vice City and Vice-Dale",
    "pay": "$14k–$25k"
   },
@@ -263,6 +297,7 @@
    "n": 30,
    "name": "Brilliant Cuts",
    "kind": "jewelry",
+   "area": "Belville",
    "group": "Leonard County",
    "pay": "$9k–$20k"
   },
@@ -271,6 +306,7 @@
    "n": 31,
    "name": "Skala",
    "kind": "jewelry",
+   "area": "Waning Sands",
    "group": "Leonard County",
    "pay": "$14k–$25k"
   },
@@ -279,6 +315,7 @@
    "n": 32,
    "name": "Kowalski",
    "kind": "jewelry",
+   "area": "Waning Sands",
    "group": "Leonard County",
    "pay": "$14k–$25k"
   },
@@ -287,6 +324,7 @@
    "n": 33,
    "name": "Buck's Jewelry & Pawn",
    "kind": "pawn",
+   "area": "Port Gellhorn",
    "group": "Kelly County",
    "pay": "$1k–$10k"
   },
@@ -295,6 +333,7 @@
    "n": 34,
    "name": "Avery Pawn",
    "kind": "pawn",
+   "area": "Port Gellhorn",
    "group": "Kelly County",
    "pay": "$1k–$10k",
    "note": "Open from Chapter 2, so you can hit it while you live in Port Gellhorn."
@@ -304,6 +343,7 @@
    "n": 35,
    "name": "Florence & Co.",
    "kind": "pawn",
+   "area": "Ambrosia",
    "group": "Kelly County",
    "pay": "$4.5k–$12k"
   }
@@ -333,7 +373,8 @@
    "name": "Gibson Brothers Bank",
    "kind": "small",
    "pay": "$10k–$30k",
-   "group": "Mariana County"
+   "group": "Mariana County",
+   "area": "Capri"
   },
   {
    "id": "b04",
@@ -422,7 +463,8 @@
    "name": "Druthers State Bank",
    "kind": "small",
    "pay": "$15k–$45k",
-   "group": "Leonard County"
+   "group": "Leonard County",
+   "area": "Belville"
   },
   {
    "id": "b14",
@@ -520,7 +562,8 @@
    "n": 2,
    "name": "Payline Loans 247",
    "group": "Vice City and Vice-Dale",
-   "pay": "$5k–$15k"
+   "pay": "$5k–$15k",
+   "area": "Hamlet"
   },
   {
    "id": "payday-loans-store-southside",
@@ -560,7 +603,8 @@
    "n": 7,
    "name": "Cash Flow",
    "group": "Kelly County",
-   "pay": "$2k–$10k"
+   "pay": "$2k–$10k",
+   "area": "Port Gellhorn"
   }
  ]
 }

@@ -72,9 +72,9 @@ This is the whole game as one list. Missions are in story order, and around them
 <p class="route-legend-h">How to read the route</p>
 <ul>
 <li>Go <b>top to bottom</b>. Each part is one stretch of the story; the chips under the bar show how much of each part you have ticked. <b>Next up</b> jumps to the first unticked row.</li>
-<li>Every row has a tag on the right: <span class="rt rt-mission">Mission</span> story mission, <span class="rt rt-limited">Limited</span> can be lost at a cut-off the row names, <span class="rt">Side job</span> optional job, <span class="rt rt-challenge">Challenge</span> a checklist challenge, <span class="rt">Collect</span> a county's collectibles, <span class="rt rt-trophy">Trophy</span> a trophy to aim for, <span class="rt">Save</span> make a manual save here, <span class="rt">Heads-up</span> a note worth reading at that point, <span class="rt rt-bond">Together</span> a moment or scene for Jason and Lucia's <a href="/guides/relationship/">relationship</a>. It isn't part of the 100%, but the level helps decide the ending.</li>
+<li>Every row has a tag on the right: <span class="rt rt-mission">Mission</span> story mission, <span class="rt rt-limited">Limited</span> can be lost at a cut-off the row names, <span class="rt">Side job</span> optional job, <span class="rt rt-rob">Robbery</span> gang operations, stores and banks to rob, <span class="rt rt-challenge">Challenge</span> a checklist challenge, <span class="rt">Collect</span> a county's collectibles, <span class="rt rt-trophy">Trophy</span> a trophy to aim for, <span class="rt">Save</span> make a manual save here, <span class="rt">Heads-up</span> a note worth reading at that point, <span class="rt rt-bond">Together</span> a moment or scene for Jason and Lucia's <a href="/guides/relationship/">relationship</a>. It isn't part of the 100%, but the level helps decide the ending.</li>
 <li><b>Only the Limited rows are urgent.</b> Everything else can wait until free roam after the credits if you would rather play the story first. <b>Later: move to free roam</b> under a row puts it at the top of Free roam for you (in this browser), and <b>Back to</b> returns it.</li>
-<li>Open a <b>county row</b> to see its collectibles; "While you're here" lists the ones near where a job starts or ends. Ticks are shared with the collectible pages. Under a mission or a Limited row, <b>Later: move this list to free roam</b> sends just the "While you're here" list there, so you can stay on the story and pick them up later.</li>
+<li>Open a <b>county row</b> to see its collectibles; "While you're here" lists the ones near where a job starts or ends, and "Rob while you're here" the gang operations, stores and banks to take on the same trip. Ticks are shared with the collectible pages. Under a mission or a Limited row, <b>Later: move this list to free roam</b> sends just the "While you're here" list there, so you can stay on the story and pick them up later.</li>
 <li>New features and bigger changes to the route are listed under <a href="/whats-new/#route">What's new</a>.</li>
 </ul>
 </div>
@@ -141,19 +141,30 @@ This is the whole game as one list. Missions are in story order, and around them
 <li data-track-row><label><input class="cb" type="checkbox" data-track="chal:{{ c.catId }}:{{ c.id }}"><span class="txt"><b>{{ c.name }}:</b> {{ c.req }}{% if it.n %}<small>{{ it.n | md | safe }}</small>{% endif %}</span><span class="goal rt rt-challenge">Challenge</span></label>{% if c.how %}<details class="rtip"><summary>How to do it</summary><p>{{ c.how | md | safe }}{% if c.u %} <a href="{{ c.u }}">More →</a>{% endif %}</p></details>{% endif %}{% if cvid %}<a class="rshot" href="https://www.youtube.com/watch?v={{ cvid }}" rel="noopener" target="_blank" aria-label="Watch {{ c.name }} on YouTube" title="Video">▶<span>Video</span></a>{% endif %}{% if rs %}<button type="button" class="rshot" data-shots="{% for sh in rs %}{{ sh.src }}{% if not loop.last %}|{% endif %}{% endfor %}" data-name="{{ rn }}" aria-label="Show photos of {{ rn }}" title="Photos">📷<span>{{ rs.length }}</span></button>{% endif %}</li>
 {%- else %}
 {%- set kvid = routeVideos[it.k] %}{%- set rs = routeShots[it.k] %}{%- if not rs and it.track and it.track.startsWith("col:") %}{%- set rs = (db.collectibles | routeNear([it.track.replace("col:", "")]))[0].shots %}{%- endif %}{%- set rn = (it.t.split("**")[1] or "this stop") | replace(".", "") | replace(":", "") %}
-<li data-track-row><label><input class="cb" type="checkbox" data-track="{{ it.track or ('route:' + it.k) }}"><span class="txt">{{ it.t | md | safe }}{% if it.miss %} <span class="miss">Missable</span>{% endif %}{% if it.g %} <span class="need">{{ it.g }}</span>{% endif %}</span><span class="goal rt rt-{{ it.tag }}">{{ {"side":"Side job","limited":"Limited","collect":"Collect","trophy":"Trophy","save":"Save","note":"Heads-up","bond":"Together"}[it.tag] }}</span></label>{% if it.guide %}<a class="rguide" href="{{ it.guide }}">{% if it.track and it.track.startsWith("trophy:") %}Trophy guide{% else %}Full list and locations{% endif %} →</a>{% endif %}{% if kvid %}<a class="rshot" href="https://www.youtube.com/watch?v={{ kvid }}" rel="noopener" target="_blank" aria-label="Watch {{ rn }} on YouTube" title="Video">▶<span>Video</span></a>{% endif %}{% if rs %}<button type="button" class="rshot" data-shots="{% for sh in rs %}{{ sh.src }}{% if not loop.last %}|{% endif %}{% endfor %}" data-name="{{ rn }}" aria-label="Show photos of {{ rn }}" title="Photos">📷<span>{{ rs.length }}</span></button>{% endif %}</li>
+<li data-track-row><label><input class="cb" type="checkbox" data-track="{{ it.track or ('route:' + it.k) }}"><span class="txt">{{ it.t | md | safe }}{% if it.miss %} <span class="miss">Missable</span>{% endif %}{% if it.g %} <span class="need">{{ it.g }}</span>{% endif %}</span><span class="goal rt rt-{{ it.tag }}">{{ {"side":"Side job","limited":"Limited","collect":"Collect","trophy":"Trophy","save":"Save","note":"Heads-up","bond":"Together","rob":"Robbery"}[it.tag] }}</span></label>{% if it.guide %}<a class="rguide" href="{{ it.guide }}">{% if it.track and it.track.startsWith("trophy:") %}Trophy guide{% else %}Full list and locations{% endif %} →</a>{% endif %}{% if kvid %}<a class="rshot" href="https://www.youtube.com/watch?v={{ kvid }}" rel="noopener" target="_blank" aria-label="Watch {{ rn }} on YouTube" title="Video">▶<span>Video</span></a>{% endif %}{% if rs %}<button type="button" class="rshot" data-shots="{% for sh in rs %}{{ sh.src }}{% if not loop.last %}|{% endif %}{% endfor %}" data-name="{{ rn }}" aria-label="Show photos of {{ rn }}" title="Photos">📷<span>{{ rs.length }}</span></button>{% endif %}</li>
 {%- endif %}
-{%- if it.near %}
+{%- if it.near or it.hits %}
 {%- set nvids = ownVideos | nearVideos(it.near) %}
-<li class="rnear"><p class="rnear-h">While you're here</p>
+<li class="rnear">
+{%- if it.hits %}
+<p class="rnear-h">Rob while you're here</p>
+<ul class="track rhits">
+{%- for h in it.hits | routeHits(gangOps, robberies) %}
+<li data-track-row data-kind="robbery"><label><input class="cb" type="checkbox" data-track="{{ h.key }}" aria-label="Mark {{ h.name }} done"><span class="txt"><b>{{ h.name }}</b> <span class="rarea-kind">{{ h.kind }}{% if h.sub %} · {{ h.sub }}{% endif %}{% if h.area %} · {{ h.area }}{% endif %}</span><small>{% if h.where %}{{ h.where | md | safe }} {% endif %}{% if h.code %}Safe code <b>{{ h.code }}</b>. {% endif %}{% if h.loot.length %}Take: {{ h.loot | join(", ") }}. {% endif %}{% if h.pay %}Pays {{ h.pay }}. {% endif %}</small></span></label></li>
+{%- endfor %}
+</ul>
+{%- endif %}
+{%- if it.near %}<p class="rnear-h">While you're here</p>{% endif %}
 {%- if nvids.length %}
 <p class="rnear-v">{% for v in nvids %}<a href="https://www.youtube.com/watch?v={{ v.id }}" rel="noopener" target="_blank" aria-label="Watch {{ v.t }} on YouTube">▶ <span>{{ v.t }}</span> <i>{{ v.len }}</i></a>{% endfor %}</p>
 {%- endif %}
+{%- if it.near %}
 <ul class="track">
 {%- for i in db.collectibles | routeNear(it.near) %}
 <li data-track-row data-kind="{{ i.type }}"{% if i.box %} data-box="{{ i.id }}"{% endif %}{% if i.missable %} data-miss{% endif %}><label><input class="cb" type="checkbox" data-track="col:{{ i.type }}:{{ i.id }}" data-route-dup aria-label="Mark {{ i.name }} found"><span class="txt"><b>{{ i.name }}</b> <span class="rarea-kind">{{ i.typeName }}{% if i.set and i.set != i.typeName %} · {{ i.set }}{% endif %} · {{ i.area }}</span>{% if i.box %} <span class="boxtag">Random box</span>{% endif %}<small>{{ i.where | md | safe }}</small></span></label>{% if i.shots %}<button type="button" class="rshot" data-shots="{% for sh in i.shots %}{{ sh.src }}{% if not loop.last %}|{% endif %}{% endfor %}" data-name="{{ i.name }}" aria-label="Show photos of {{ i.name }}" title="Photos">📷<span>{{ i.shots.length }}</span></button>{% endif %}</li>
 {%- endfor %}
-</ul></li>
+</ul>
+{%- endif %}</li>
 {%- endif %}
 {%- endfor %}
 </ul>

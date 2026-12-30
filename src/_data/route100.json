@@ -314,6 +314,14 @@
        "n": "Ends at Donnie's trailer. On the way there Brian texts you to meet him at the marina: that's Down to Earth, so the rest can wait."
       },
       {
+       "k": "ops-exotic",
+       "tag": "rob",
+       "t": "**Your first gang operation: Exotic Animals Front.** All 39 gang operations count for the 100%, and one from each gang earns Pest Control, so we take them as we pass. An operation only counts once every key valuable is gone. Go in quietly where you can: it keeps your [criminal profile](/guides/criminal-profile/) clean for the ending. The cash you make is lost with Chapter 1, but the operation stays ticked. [How operations work](/guides/gang-operations/#how).",
+       "hits": [
+        "gangop:other:exotic-animals-front"
+       ]
+      },
+      {
        "k": "investigate-pilot",
        "tag": "note",
        "t": "**Investigate the Pilot.** A Snapmatic post from @McKittrick_Farms in Frogswater can put this optional marker on your map in Chapter 1 (\"come back during the day\"). It's Kyle's crop-duster farm in Kelly County, far from the Keys, so leave it for now. [Kyle's jobs](/guides/side-contacts/#kyle)."
@@ -338,6 +346,16 @@
         "waink-locations:sculpture-4",
         "collectible-cards:ed-9",
         "collectible-cards:swingers-christian-delgado"
+       ]
+      },
+      {
+       "k": "ops-kingfishers",
+       "tag": "rob",
+       "t": "**The Kingfishers' three hideouts in Grassrivers.** You're in the swamps for the drugs anyway: Manatee Motel first, then Sunrise RV Park, and the boat to Fishing Shacks. They're well guarded, so buy armor and ammo in Hamlet first. That's the whole gang, with plenty of enemies for Speed Kills, Headshots and Gunslinger.",
+       "hits": [
+        "gangop:kingfishers:manatee-motel",
+        "gangop:kingfishers:sunrise-rv-park",
+        "gangop:kingfishers:fishing-shacks"
        ]
       },
       {
@@ -378,7 +396,10 @@
        "k": "mill-station",
        "tag": "side",
        "track": "boost:mill-station",
-       "t": "**Mill Station Radar Base, for the health boost.** A gang operation in Grassrivers, north of Watson Bay, so you clear it for the checklist at the same time. In the lab, next to the medical chair, is the **Experimental Drug**: it raises maximum health for good. Bring a body vest and plenty of ammo, or save it for later if it's too much for you now. [How to get in](/guides/stat-boosts/#mill-station)."
+       "t": "**Mill Station Radar Base, for the health boost.** A gang operation in Grassrivers, north of Watson Bay, so you clear it for the checklist at the same time. In the lab, next to the medical chair, is the **Experimental Drug**: it raises maximum health for good. Bring a body vest and plenty of ammo, or save it for later if it's too much for you now. [How to get in](/guides/stat-boosts/#mill-station).",
+       "hits": [
+        "gangop:other:mill-station-radar-base"
+       ]
       },
       {
        "m": 15,
@@ -681,6 +702,15 @@
        "t": "**Sticky bombs in Port Gellhorn.** They're in the building just southwest of Delights Cabaret; the photos show the spot. They count for the [weapons list](/weapons/), and Kingpin Bowling and A Classic Blitz Play need them later."
       },
       {
+       "k": "ops-pg-south",
+       "tag": "rob",
+       "t": "**Port Gellhorn's hideouts, around Delights Cabaret.** June Warehouse is just west of the club, and the hair salon with the Backroom Weed Front is on the east side of town. A car on an operation's list counts as a valuable too, so drive it out.",
+       "hits": [
+        "gangop:kolts:june-warehouse",
+        "gangop:other:backroom-weed-front"
+       ]
+      },
+      {
        "k": "merle-poster",
        "tag": "side",
        "t": "**No Flushers poster in Port Gellhorn: scan it now.** One hangs on the notice board on the wall of the church by the old drive-in. Scan it with WAiNK and reply TRUTH: that opens Dr. Merle's job, Meet at Frank's Waffles, which you can do whenever you're next in Vice City. It ends with a permanent rise in max stamina and counts toward Strangers & Freaks. [Dr. Merle](/guides/side-contacts/#merle)."
@@ -688,7 +718,11 @@
       {
        "k": "black-moth-kamacho",
        "tag": "side",
-       "t": "**Black Moth Kamacho, Watson Bay: take it before Moses.** An off-road truck with a winch, good for Kelly County's back roads and for pulling ATMs. It's parked in the garage of a guarded house in Watson Bay: slip in through the fence by the water, stay out of sight to the garage and drive off. Drive it into Moses's garage for the mission and make it the car you register there, so you don't pay the $29,000 it costs to register later."
+       "t": "**Black Moth Kamacho, Watson Bay: take it before Moses.** An off-road truck with a winch, good for Kelly County's back roads and for pulling ATMs. It's parked in the garage of a guarded house in Watson Bay: slip in through the fence by the water, stay out of sight to the garage and drive off. Drive it into Moses's garage for the mission and make it the car you register there, so you don't pay the $29,000 it costs to register later. The house is a gang operation, so take its other valuables on the same visit, and Palmer Fishing Warehouse is out on the water nearby.",
+       "hits": [
+        "gangop:polilla:watson-bay-safehouse",
+        "gangop:polilla:palmer-fishing-warehouse"
+       ]
       },
       {
        "m": 27,
@@ -718,6 +752,16 @@
        "k": "tourist-murray",
        "tag": "side",
        "t": "**Missing tourists: Patrick Murray.** The abandoned trailer park by the water tower in north Port Gellhorn: in the one trailer you can enter, under the loose floorboards. You're up there for the Crawler anyway. [The case](/guides/side-contacts/#alvan)."
+      },
+      {
+       "k": "ops-pg-north",
+       "tag": "rob",
+       "t": "**Port Gellhorn's hideouts, in the north.** Start with Brooks Boatworks: a wall map upstairs shows the codes for the gang's other safes. Then Stash House, and La Cascara Motel in the west.",
+       "hits": [
+        "gangop:kolts:brooks-boatworks",
+        "gangop:kolts:stash-house",
+        "gangop:kolts:la-cascara-motel"
+       ]
       },
       {
        "k": "tourist-miller",
@@ -799,12 +843,24 @@
       {
        "k": "avery-pawn",
        "tag": "side",
-       "t": "**Hit Avery Pawn.** Pawn shops count as Smash 'N' Grabs from here; it's one of the three in Kelly County. [All 35](/guides/robberies/#smash)."
+       "t": "**Hit Avery Pawn, then Buck's.** Pawn shops count as Smash 'N' Grabs from here on: empty the display cases and the safe in the back. Buck's Jewelry & Pawn is in the south of town. [All 35](/guides/robberies/#smash).",
+       "hits": [
+        "rob:sng:avery-pawn",
+        "rob:sng:bucks-jewelry-pawn"
+       ]
+      },
+      {
+       "k": "stick-ups-go",
+       "tag": "note",
+       "t": "**Hold up stores as you go from here.** The checklist wants 50 of the 91 stick ups: convenience stores, liquor stores and fast food places. Take one or two in every town you pass through and you won't have a pile of them left in free roam. With your partner along they count for Stick Ups below, and you keep the money now."
       },
       {
        "k": "kingpin",
        "tag": "side",
-       "t": "**Hit Kingpin Bowling.** Bring sticky bombs and take all three valuables: the watch in the southeast office, the shotgun on a table in the northeast corner, and the safe in the northeast hallway office. A hidden trophy depends on it."
+       "t": "**Hit Kingpin Bowling.** Bring sticky bombs and take all three valuables: the watch in the southeast office, the shotgun on a table in the northeast corner, and the safe in the northeast hallway office. A hidden trophy depends on it.",
+       "hits": [
+        "gangop:kolts:kingpin-bowling"
+       ]
       },
       {
        "k": "impound",
@@ -864,18 +920,24 @@
         "waink-locations:landmark-skyride",
         "waink-locations:landmark-tucker",
         "waink-locations:curiosity-34"
+       ],
+       "hits": [
+        "gangop:other:gas-station-meth-front"
        ]
       },
       {
        "k": "kyle-3",
        "tag": "side",
        "t": "**Buddy?** Kyle's last job can already be open after Twist Wrist. Go to McKittrick Farm in Frogswater and look for him; the police have closed off the area. Only one of the two endings pays. His strand counts toward Strangers & Freaks. [Kyle's jobs](/guides/side-contacts/#kyle).",
-       "track": "sf:kyle"
+       "track": "sf:kyle",
+       "hits": [
+        "gangop:other:walker-farm"
+       ]
       },
       {
        "k": "ambrosia-loop",
        "tag": "collect",
-       "t": "**Ambrosia, west to east.** Kyle's last job leaves you at McKittrick Farm, so start with the red farmhouse west of town and work east through Ambrosia: the stores here are stick ups, Florence & Co. is a pawn shop to rob, and Ambrosia Raceway Park has the Oval and Figure 8 races plus a race challenge (bring a fast car for that one). Finish with the Top Fun drones southeast of town. Room 115 at the Big Day Motel can be locked; come back for Quinton Allen later if it is.",
+       "t": "**Ambrosia, west to east.** Kyle's last job leaves you at McKittrick Farm, so start with the red farmhouse west of town and work east through Ambrosia: the stores here are stick ups, Florence & Co. is a pawn shop to rob, and Ambrosia Raceway Park has the Oval and Figure 8 races plus a race challenge (bring a fast car for that one). Finish with the Top Fun drones southeast of town. Room 115 at the Big Day Motel can be locked; come back for Quinton Allen later if it is. The Final Chapter bikers have two hideouts in town; Moses's Nightblade is at one of them.",
        "near": [
         "collectible-cards:hooker-22",
         "cocaine-flamingos:ambrosia-green-townhouse",
@@ -914,6 +976,11 @@
         "cocaine-flamingos:ambrosia-flag-market",
         "cocaine-flamingos:ambrosia-bridge-slab",
         "collectible-cards:panic-23"
+       ],
+       "hits": [
+        "rob:sng:florence-co",
+        "gangop:final-chapter:irons-building-supply",
+        "gangop:final-chapter:hog-stars-garage"
        ]
       },
       {
@@ -980,13 +1047,19 @@
         "collectible-cards:panic-11",
         "collectible-cards:ed-11",
         "collectible-cards:ratface-20"
+       ],
+       "hits": [
+        "gangop:m7:weed-grow"
        ]
       },
       {
        "k": "hyde-island",
        "tag": "side",
        "track": "uw:side:island-poacher-ff-50",
-       "t": "**Hyde Island.** Land on the island off the far north of Lummox County, alone, and you wake up as the prey. Beat the hunter for $15,000 and the unique **Island Poacher FF-50**, which you have to take from his body before you go to the boathouse. You lose nothing much by failing, so it can wait until you're stronger. [Step by step](/guides/secret-missions/#hyde-island)."
+       "t": "**Hyde Island.** Land on the island off the far north of Lummox County, alone, and you wake up as the prey. Beat the hunter for $15,000 and the unique **Island Poacher FF-50**, which you have to take from his body before you go to the boathouse. You lose nothing much by failing, so it can wait until you're stronger. [Step by step](/guides/secret-missions/#hyde-island). Carter Mining Boathouse is on the coast north of Bonanza, so take it on the way up.",
+       "hits": [
+        "gangop:other:carter-mining-boathouse"
+       ]
       },
       {
        "c": "vehicle:wheelie",
@@ -1262,6 +1335,24 @@
        ]
       },
       {
+       "k": "ops-laperle",
+       "tag": "rob",
+       "t": "**La Perle, Stockyard and Rockridge: San4San's hideouts and five pawn shops.** Same part of town as the loop above. San4San's five operations are all here, and it's a good start on the money you need this chapter.",
+       "hits": [
+        "rob:sng:vice-city-pawn",
+        "rob:sng:down-town-pawn",
+        "rob:sng:pawn-stash",
+        "gangop:san4san:la-perle-trap-house",
+        "gangop:san4san:illegal-sneaker-trade",
+        "gangop:other:cigar-import-front",
+        "gangop:san4san:sound4sond-studio",
+        "gangop:san4san:janjaks-garage",
+        "gangop:san4san:parlor-apartments",
+        "rob:sng:dorado-pawn-shop",
+        "rob:sng:white-sands-jewelry-pawn"
+       ]
+      },
+      {
        "m": 37
       },
       {
@@ -1312,6 +1403,16 @@
         "collectible-cards:panic-17",
         "discovered-styles:80s-pop-shimmer",
         "discovered-styles:watch-submerge-green"
+       ]
+      },
+      {
+       "k": "ops-littlecuba",
+       "tag": "rob",
+       "t": "**Little Cuba, while Yago keeps you here.** Two of the Guardia Brothers' three operations and a pawn shop.",
+       "hits": [
+        "gangop:guardia:casa-guardia",
+        "gangop:guardia:saber-shipping-yard",
+        "rob:sng:fast-cash"
        ]
       },
       {
@@ -1404,6 +1505,19 @@
        "near": [
         "collectible-cards:corkers-12",
         "discovered-styles:green-red-shards-buzz-cut"
+       ]
+      },
+      {
+       "k": "ops-southside",
+       "tag": "rob",
+       "t": "**Southside and Salton.** Both PTT Youngin$ hideouts, a towing yard and three pawn shops.",
+       "hits": [
+        "gangop:ptt:southside-trap-house",
+        "gangop:ptt:kamar-devon-community-center",
+        "rob:sng:joyeria-empenos",
+        "rob:sng:ernestos-pawn",
+        "gangop:other:slator-towing-inc",
+        "rob:sng:pawn-city"
        ]
       },
       {
@@ -1514,6 +1628,10 @@
         "collectible-cards:manatees-6",
         "collectible-cards:hooker-16",
         "collectible-cards:corkers-8"
+       ],
+       "hits": [
+        "gangop:final-chapter:biker-hideout",
+        "gangop:final-chapter:farm-fix-meth-lab"
        ]
       },
       {
@@ -1583,7 +1701,11 @@
       {
        "k": "pool-zotico",
        "tag": "collect",
-       "t": "**Pool at Zotico's,** Balsero, while you are at Randy's dealership."
+       "t": "**Pool at Zotico's,** Balsero, while you are at Randy's dealership.",
+       "hits": [
+        "gangop:guardia:saber-shipping-facility",
+        "gangop:other:leonida-carrier-warehouse"
+       ]
       },
       {
        "m": 47
@@ -1640,6 +1762,16 @@
        "tag": "side",
        "track": "noflush:ten",
        "t": "**No Flusher tags, Vice Beach.** While you're around Ocean Beach, scan the little crossed-out blue toilets on the sidewalks with WAiNK: 10 of the 15 open the No Flushers' hideout in west Ocean Beach (code **8554013**), which leads to Andrew Node's Truffade Thrax on Starfish Island. Every tag also counts toward the 100 WAiNK scans. Have $70,000 ready to register the car. [Step by step](/guides/mysteries/#no-flushers)."
+      },
+      {
+       "k": "ops-islands",
+       "tag": "rob",
+       "t": "**Ocean Beach Lab and the islands.** The lab is where you are now. After it, take Chatfield Storage on Waxman Island and the Vespucci Mansion on Vespucci Island.",
+       "hits": [
+        "gangop:other:ocean-beach-lab",
+        "gangop:other:chatfield-storage-logistics",
+        "gangop:other:vespucci-mansion"
+       ]
       },
       {
        "k": "hnr-ocean-beach",
@@ -1914,12 +2046,19 @@
        "t": "**Yasmani, first store: Casa de Empeno.** His jewelry jobs are not open straight after Boobie Time (only his fence is); start when he sends the first one. Hand the piece in straight away to get the [Snap Gun](/guides/equipment/#snap-gun). [Yasmani's jobs](/guides/side-contacts/#yasmani).",
        "near": [
         "collectible-cards:flamingos-18"
+       ],
+       "hits": [
+        "rob:sng:casa-de-empeno"
        ]
       },
       {
        "k": "yasmani-2",
        "tag": "side",
-       "t": "**Yasmani, the other two stores**, through the back door with the Snap Gun."
+       "t": "**Yasmani, the other two stores**, through the back door with the Snap Gun.",
+       "hits": [
+        "rob:sng:richardson-jewelry-diamonds",
+        "rob:sng:donovan-banks-co"
+       ]
       },
       {
        "k": "t-sneakthief",
@@ -1933,7 +2072,12 @@
        "track": "trophy:retail-therapy",
        "tag": "trophy",
        "t": "**Retail Therapy:** rob 3 shops back-to-back with your partner without losing your wanted level. The three jewelry stores in the north of Vice City are close enough together. If it doesn't unlock after the third, rob a fourth.",
-       "guide": "/trophies/retail-therapy/"
+       "guide": "/trophies/retail-therapy/",
+       "hits": [
+        "rob:sng:blanc-giroux",
+        "rob:sng:roval-jewelry",
+        "rob:sng:covgari"
+       ]
       },
       {
        "k": "bond-credit-check",
@@ -1965,7 +2109,7 @@
       {
        "k": "banks-open",
        "tag": "collect",
-       "t": "**Bank jobs and payday loans are open**, and marked bills can be fenced. [Every bank and payday loan](/guides/robberies/#banks). [Fences](/guides/fences/)."
+       "t": "**Bank jobs and payday loans are open**, and marked bills can be fenced. Yasmani's tips come first, then four rounds by area below, with the jewelry stores that are left. Hit two or three places, lose the police, fence the lot, and repeat. [Every bank and payday loan](/guides/robberies/#banks). [Fences](/guides/fences/)."
       },
       {
        "k": "yasmani-atm",
@@ -1990,6 +2134,70 @@
        "t": "**Rob the Little Cuba payday loan again as Lucia**, on her own, and leave on foot, not in a car. A hidden trophy depends on it.",
        "near": [
         "collectible-cards:panic-17"
+       ],
+       "hits": [
+        "rob:pay:payday-loans-store-little-cuba"
+       ]
+      },
+      {
+       "k": "rob-west",
+       "tag": "rob",
+       "t": "**Robbery round 1: Southside up to La Perle.** Three payday loans, a small bank and the two cheap jewelry stores in Balsero.",
+       "hits": [
+        "rob:pay:payday-loans-store-southside",
+        "rob:sng:crown-jewels",
+        "rob:sng:the-jewelry-place",
+        "rob:pay:payday-loans-store-rockridge",
+        "rob:bank:b07",
+        "rob:pay:quick-buck-la-perle"
+       ]
+      },
+      {
+       "k": "rob-downtown",
+       "tag": "rob",
+       "t": "**Robbery round 2: Peacock Bay, Tequesta, Downtown and Bayside.** The two banks in Peacock Bay are close together, and Bayside is one of the best small banks.",
+       "hits": [
+        "rob:bank:b04",
+        "rob:bank:b05",
+        "rob:sng:plush",
+        "rob:sng:icegem-diamonds-watches",
+        "rob:sng:all-that-glitters",
+        "rob:sng:peacock",
+        "rob:bank:b06",
+        "rob:bank:b08"
+       ]
+      },
+      {
+       "k": "rob-beach",
+       "tag": "rob",
+       "t": "**Robbery round 3: Vice Beach, south to north.** Four small banks and four jewelry stores.",
+       "hits": [
+        "rob:bank:b10",
+        "rob:bank:b11",
+        "rob:bank:b12",
+        "rob:sng:akoya-jewelers",
+        "rob:sng:rococo-rich",
+        "rob:sng:legendary-custom-jewelry",
+        "rob:sng:marshals",
+        "rob:bank:b09"
+       ]
+      },
+      {
+       "k": "rob-mariana",
+       "tag": "rob",
+       "t": "**Robbery round 4: back through Mariana County.** Pairs well with Kenton's last job in Key Lento. Start in Hamlet with M7's junkyard, go down to Key Lento, then west by way of Watson Bay to Capri and the weed farm near Tola Bay.",
+       "hits": [
+        "rob:sng:hamlet-pawn",
+        "rob:pay:quick-buck-hamlet",
+        "rob:pay:payline-loans-247",
+        "gangop:m7:m7-compound",
+        "rob:bank:b01",
+        "rob:sng:the-sirens-chest",
+        "rob:sng:timeless-peculiars",
+        "rob:bank:b02",
+        "rob:sng:victoria-lee-jeweler",
+        "rob:bank:b03",
+        "gangop:other:industrial-weed-grow"
        ]
       },
       {
@@ -2023,9 +2231,13 @@
        "k": "dunk-motel",
        "tag": "side",
        "track": "dunk:starlet-motel",
-       "t": "**Dunk's last tip.** A text from Dunk sends you back to the Starlet Motel: knock out the guard at Room 8, deal with the two inside and take the four packages of crystal (kitchen counter and bathroom), then sell them to him. [Dunk's tips](/guides/side-contacts/#dunk).",
+       "t": "**Dunk's last tip.** A text from Dunk sends you back to the Starlet Motel: knock out the guard at Room 8, deal with the two inside and take the four packages of crystal (kitchen counter and bathroom), then sell them to him. [Dunk's tips](/guides/side-contacts/#dunk). You're back in Kelly County, so take its payday loan here and the bank in Ambrosia as well.",
        "near": [
         "discovered-styles:lilac-brown-90s-beachy-waves"
+       ],
+       "hits": [
+        "rob:pay:cash-flow",
+        "rob:bank:b14"
        ]
       },
       {
@@ -2138,6 +2350,17 @@
        "k": "andy-puff",
        "tag": "side",
        "t": "**Puff Puff Pass (Cellerica).** Lucia only, in Belville. The last of Andy's jobs; the message comes a while after Read the Label. It ends in Belville, pays $10,000, Andy's $5,000 comes back, and it gives you a hidden trophy. [How it goes](/guides/side-contacts/#andy-puff)."
+      },
+      {
+       "k": "rob-leonard",
+       "tag": "rob",
+       "t": "**Leonard County's robberies.** Andy's last job is in Belville: rob the bank and the jewelry store in town, then the two jewelry stores in the mall in Waning Sands.",
+       "hits": [
+        "rob:bank:b13",
+        "rob:sng:brilliant-cuts",
+        "rob:sng:skala",
+        "rob:sng:kowalski"
+       ]
       },
       {
        "k": "bond-hidden-charges",
@@ -2514,7 +2737,17 @@
        "track": "trophy:maximum-withdrawal",
        "tag": "trophy",
        "t": "**Maximum Withdrawal:** rob 5 vaults. The checklist wants all 8.",
-       "guide": "/trophies/maximum-withdrawal/"
+       "guide": "/trophies/maximum-withdrawal/",
+       "hits": [
+        "rob:bank:b15",
+        "rob:bank:b16",
+        "rob:bank:b17",
+        "rob:bank:b18",
+        "rob:bank:b19",
+        "rob:bank:b20",
+        "rob:bank:b21",
+        "rob:bank:b22"
+       ]
       },
       {
        "m": 85
@@ -2630,7 +2863,7 @@
        "k": "fr-banks",
        "track": "pct:bank-jobs-fully-completed",
        "tag": "collect",
-       "t": "**Bank jobs:** cash drawer and safe at all 14 small banks, plus the 8 large ones. [Tick list](/guides/robberies/#banks).",
+       "t": "**Bank jobs you have left:** cash drawer and safe at all 14 small banks, plus the 8 large ones. They're spread over Chapters 3 and 4 above. [Tick list](/guides/robberies/#banks).",
        "g": "22 of 22",
        "guide": "/guides/robberies/#banks"
       },
@@ -2646,7 +2879,7 @@
        "k": "fr-payday",
        "track": "pct:payday-loan-jobs-fully-completed",
        "tag": "collect",
-       "t": "**Payday loans:** counter and back-room safe. [Tick list](/guides/robberies/#payday).",
+       "t": "**Payday loans:** counter and back-room safe. [Tick list](/guides/robberies/#payday). Most are on the way in the chapters above.",
        "g": "7 of 7",
        "guide": "/guides/robberies/#payday"
       },
@@ -2654,7 +2887,7 @@
        "k": "fr-smash",
        "track": "pct:smash-n-grabs-fully-completed",
        "tag": "collect",
-       "t": "**Smash 'N' Grabs:** display cases and the back-room safe; one of the 35 can be skipped. [Tick list](/guides/robberies/#smash).",
+       "t": "**Smash 'N' Grabs:** display cases and the back-room safe; one of the 35 can be skipped. [Tick list](/guides/robberies/#smash). Most are on the way in the chapters above.",
        "g": "34 of 35",
        "guide": "/guides/robberies/#smash"
       },
@@ -2662,7 +2895,7 @@
        "k": "fr-stick",
        "track": "pct:stick-ups-fully-completed",
        "tag": "collect",
-       "t": "**Stick ups.**",
+       "t": "**Stick ups** you still need. Any store counts, and there are 91.",
        "g": "50 of 91",
        "guide": "/guides/activities-and-collectibles/#robberies"
       },
@@ -2689,7 +2922,7 @@
        "k": "fr-gang",
        "track": "pct:gang-operations-cleared",
        "tag": "collect",
-       "t": "**Gang operations.** One from each of the nine gangs earns Pest Control. [All 39 with areas, valuables and safe codes](/guides/gang-operations/).",
+       "t": "**Gang operations you have left.** They're spread over the chapters above. One from each of the nine gangs earns Pest Control. [All 39 with areas, valuables and safe codes](/guides/gang-operations/).",
        "g": "39 of 39",
        "guide": "/guides/gang-operations/"
       },

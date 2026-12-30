@@ -2011,3 +2011,8 @@ a.rshot{text-decoration:none}
 
 /* 100% route: a group heading that is linked to (e.g. #sea-block) stops clear of the sticky bars */
 .route-h[id]{scroll-margin-top:150px}
+
+/* 100% route: robberies on the way (Hauk, Dec 30) */
+.track .rt-rob,.route-legend .rt-rob{color:#7be08a}
+.rnear li[data-kind="robbery"]{--k:#7be08a}
+.rhits + .rnear-h{margin-top:14px}

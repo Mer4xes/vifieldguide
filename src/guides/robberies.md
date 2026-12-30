@@ -98,7 +98,7 @@ All three lists feed [A Long Road](/trophies/a-long-road/), the 100% trophy. Cre
 <p class="stunt-region">{{ g }}<span>{{ items | length }}</span></p>
 <div class="trophies chal-list gangop-list rob-list">
 {%- for s in items %}
-<label class="tr" data-track-row for="rob-s-{{ s.id }}" data-tags="{{ s.kind }}" data-text="{{ (s.name + ' ' + g + ' ' + s.kind + (' pawn shop' if s.kind == 'pawn' else ' jewelry store')) | lower }}"><input class="cb" type="checkbox" id="rob-s-{{ s.id }}" data-track="rob:sng:{{ s.id }}"><div class="body"><div class="name">{{ s.n }}. {{ s.name }}</div><div class="desc">{{ "Pawn shop" if s.kind == "pawn" else "Jewelry store" }}.{% if s.note %} {{ s.note }}{% endif %}</div></div><div class="side"><span class="need">{{ s.pay }}</span></div></label>
+<label class="tr" data-track-row for="rob-s-{{ s.id }}" data-tags="{{ s.kind }}" data-text="{{ (s.name + ' ' + (s.area or '') + ' ' + g + ' ' + s.kind + (' pawn shop' if s.kind == 'pawn' else ' jewelry store')) | lower }}"><input class="cb" type="checkbox" id="rob-s-{{ s.id }}" data-track="rob:sng:{{ s.id }}"><div class="body"><div class="name">{{ s.n }}. {{ s.name }}</div><div class="desc">{{ "Pawn shop" if s.kind == "pawn" else "Jewelry store" }}{% if s.area %} in {{ s.area }}{% endif %}.{% if s.note %} {{ s.note }}{% endif %}</div></div><div class="side"><span class="need">{{ s.pay }}</span></div></label>
 {%- endfor %}
 </div>
 </div>
@@ -114,7 +114,7 @@ All three lists feed [A Long Road](/trophies/a-long-road/), the 100% trophy. Cre
 <p class="stunt-region">Small banks · {{ g }}<span>{{ items | length }}</span></p>
 <div class="trophies chal-list gangop-list rob-list">
 {%- for b in items %}
-<label class="tr" data-track-row for="rob-b-{{ b.id }}" data-tags="bank" data-text="{{ (b.name + ' ' + g + ' small bank') | lower }}"><input class="cb" type="checkbox" id="rob-b-{{ b.id }}" data-track="rob:bank:{{ b.id }}"><div class="body"><div class="name">{{ b.n }}. {{ b.name }}</div><div class="desc">Cash drawer and safe.</div></div><div class="side"><span class="need">{{ b.pay }}</span></div></label>
+<label class="tr" data-track-row for="rob-b-{{ b.id }}" data-tags="bank" data-text="{{ (b.name + ' ' + g + ' small bank') | lower }}"><input class="cb" type="checkbox" id="rob-b-{{ b.id }}" data-track="rob:bank:{{ b.id }}"><div class="body"><div class="name">{{ b.n }}. {{ b.name }}</div><div class="desc">Cash drawer and safe.{% if b.area and b.area not in b.name %} In {{ b.area }}.{% endif %}</div></div><div class="side"><span class="need">{{ b.pay }}</span></div></label>
 {%- endfor %}
 </div>
 </div>
@@ -153,7 +153,7 @@ All three lists feed [A Long Road](/trophies/a-long-road/), the 100% trophy. Cre
 <p class="stunt-region">{{ g }}<span>{{ items | length }}</span></p>
 <div class="trophies chal-list gangop-list rob-list">
 {%- for p in items %}
-<label class="tr" data-track-row for="rob-p-{{ p.id }}" data-tags="payday" data-text="{{ (p.name + ' ' + g + ' payday loan') | lower }}"><input class="cb" type="checkbox" id="rob-p-{{ p.id }}" data-track="rob:pay:{{ p.id }}"><div class="body"><div class="name">{{ p.n }}. {{ p.name }}</div>{% if p.note %}<div class="desc">{{ p.note }}</div>{% endif %}</div><div class="side"><span class="need">{{ p.pay }}</span></div></label>
+<label class="tr" data-track-row for="rob-p-{{ p.id }}" data-tags="payday" data-text="{{ (p.name + ' ' + g + ' payday loan') | lower }}"><input class="cb" type="checkbox" id="rob-p-{{ p.id }}" data-track="rob:pay:{{ p.id }}"><div class="body"><div class="name">{{ p.n }}. {{ p.name }}</div>{% if p.note or p.area %}<div class="desc">{% if p.area and p.area not in p.name %}In {{ p.area }}. {% endif %}{{ p.note }}</div>{% endif %}</div><div class="side"><span class="need">{{ p.pay }}</span></div></label>
 {%- endfor %}
 </div>
 </div>
