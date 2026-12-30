@@ -83,7 +83,7 @@ Training [Strength, Cardio and Focus](/guides/fitness/) gets you a long way, but
 
 <h2 id="shirleys-rum">Shirley's Rum (Focus)</h2>
 
-Jason's neighbour Shirley in Key Lento has run out of rum. Stop outside her pink house and talk to her. You don't even have to leave the car. Then go to **Three Sheets Liquor** in town, where the clerk has a bottle of Salty Squid ready on the counter. It goes on Shirley's tab, so it costs you nothing. Bring it back to her. It takes five minutes and raises Jason's Focus.
+Jason's neighbour Shirley in Key Lento has run out of rum. Stop outside her pink house and talk to her. You don't even have to leave the car. Then go to **Three Sheets Liquor** in town, where the clerk has a bottle of Salty Squid ready on the counter. It goes on Shirley's tab, so it costs you nothing. Bring it back to her. It takes five minutes and raises Jason's Focus by 3%.
 
 {% mshots "shirleys-rum", "house|Shirley's house at dusk", "map|Get Shirley's Rum in the map menu", "counter|The bottle on the counter at Three Sheets Liquor" %}
 
