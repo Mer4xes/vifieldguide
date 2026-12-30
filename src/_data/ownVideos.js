@@ -1,5 +1,6 @@
 // Hauk's own videos (YouTube channel "The VI Field Guide", Dec 30). One entry per video, in playing order.
 //   id = YouTube id, t = short title, len, poster = one of our own captures, date = upload date
+//   An id that starts with "@" is a video that is not uploaded yet: it is left out until the id is filled in.
 //   mission = mission slug (embed on that page + "Video" on the 100% route), chal = "<category>:<challenge>" (challenges page
 //   + route), race = race challenge id (races guide), county = area page the video belongs to
 //   job = route row key (`k`) of a side job (stat boosts or its own guide), event = random event id (random events guide)
@@ -63,6 +64,32 @@ const items = [
     parts: p(["0:00", "Georgia (Purple)", C + "nine-georgia"], ["0:39", "Aimie (Pink)", C + "nine-aimie"], ["1:41", "Bang For Your Buck"], ["2:13", "Pool opponent"], ["3:24", "Lupin Juarez", C + "futbol-juarez"], ["4:06", "Square Goatee", D + "square-goatee"], ["4:26", "Flamingo by the hydrant", F + "kl-hydrant"]) },
   { id: "swvbMO-c07Y", mission: "hey-arnold", t: "Hey Arnold!", len: "12:41", poster: "mission/hey-arnold-hotel.webp",
     parts: p(["0:00", "Where to start"], ["2:22", "One Stop Liquor"], ["3:44", "The search area"], ["4:03", "Meeting Arnold"], ["5:33", "The chase"], ["6:28", "Two stunt jumps"], ["8:23", "On foot to the pier"], ["9:58", "At the pool"], ["12:29", "Next morning"]) },
-].map((v) => ({ ...v, date, poster: S + v.poster }));
+  { id: "@09-island-dreams", mission: "island-dreams", t: "Island Dreams", len: "15:36", poster: "mission/island-dreams-wreck.webp",
+    parts: p(["0:00", "Where to start"], ["1:28", "Head out by boat"], ["4:33", "Suit up and dive"], ["5:25", "Lead them to the wreck"], ["7:48", "Find three treasures"], ["10:24", "Free the diver"], ["11:16", "Back to the boat"], ["12:30", "Meeting at sea"], ["15:10", "Back at the dock"]) },
+  { id: "@10-feng-shui", mission: "feng-shui", t: "Feng Shui", len: "17:55", poster: "mission/feng-shui-couch.webp",
+    parts: p(["0:00", "Where to start"], ["0:12", "Beer with Cal"], ["1:38", "Rearrange the living room"], ["4:46", "Sit down and play"], ["5:30", "Tenebrae Lux"], ["9:00", "Street Trash III: Dezombifier"], ["14:30", "Evening with Cal"], ["16:55", "The next morning"]) },
+  { id: "@11-coming-home", mission: "coming-home", t: "Coming Home", len: "39:49", poster: "mission/coming-home-anchor.webp",
+    parts: p(["0:00", "Drive to the prison"], ["1:10", "The phone call"], ["4:12", "Pick up Lucia"], ["5:36", "Drive to Key Lento"], ["7:44", "The Rusty Anchor"], ["10:44", "Out on the deck"], ["13:20", "Back inside, talk to everyone"], ["20:00", "Drinks at the bar"], ["22:02", "Dance with Lucia"], ["25:40", "More people to talk to"], ["29:26", "Mattia"], ["32:00", "Pool"], ["34:48", "Trouble with the Aviators"], ["35:36", "The fight"], ["36:36", "Run"], ["37:18", "The beach and home"]) },
+  { id: "@12-buck-me", mission: "buck-me", t: "Buck Me", len: "7:10", poster: "mission/buck-me-bank.webp",
+    parts: p(["0:00", "The Fleeca bank"], ["0:33", "See the manager"], ["1:12", "No credit"], ["3:26", "Back home"], ["4:36", "Set up BuckMe"], ["5:48", "On the couch with Lucia"]) },
+  { id: "@13-clean-up-after-donnie", mission: "clean-up-after-donnie", t: "Clean Up After Donnie", len: "8:28", poster: "mission/clean-up-after-donnie-shack.webp",
+    parts: p(["0:00", "Where to start"], ["1:02", "Take the boat"], ["1:39", "Clear the shack"], ["2:42", "Grab the package"], ["3:24", "Kingfishers on an airboat"], ["3:58", "Drive to Key Lento"], ["7:12", "Walk to Donnie's trailer"], ["8:02", "Drop it off"]) },
+  { id: "@side-house-repairs", job: "house-repairs", t: "Fix up Jason's house: all four repairs", len: "3:31", poster: "mission/house-repairs-done.webp",
+    parts: p(["0:00", "The roof"], ["0:39", "The bedroom wall"], ["1:19", "Paint the bedroom"], ["2:06", "The steps"], ["2:50", "The railing"]) },
+  { id: "@side-lucia-errands", job: "ch1-errands", t: "All of Lucia's errands before Coming Home", len: "7:54", poster: "mission/lucia-errands-flowers.webp",
+    parts: p(["0:00", "What to do"], ["0:11", "Necklace"], ["1:38", "Flowers"], ["2:45", "Groceries"], ["4:29", "Put the groceries away"], ["5:12", "Lucia's clothes"]) },
+  { id: "@side-steal-the-scooter", job: "shirley-scooter", t: "Steal the Scooter", len: "3:52", poster: "mission/steal-the-scooter-scooter.webp",
+    parts: p(["0:00", "Talk to Shirley"], ["1:21", "Walk to the neighbour"], ["1:39", "Take the scooter"], ["1:55", "Drive back"], ["3:05", "Park it inside"]) },
+  { id: "@samle-key-lento-7", county: "mariana-county", t: "Key Lento, part 7: the Badger tower and Sunset Dr", len: "4:54", poster: "col/waink-locations/curiosity-christmas-place.webp",
+    parts: p(["0:00", "Thelma", W + "landmark-badger", C + "delights-thelma"], ["1:00", "Sunset Blush", D + "sunset-blush"], ["1:42", "Flamingo", F + "kl-garden-fence"], ["2:30", "Christmas House", W + "curiosity-christmas"], ["2:54", "Dartanyon Pearson", C + "wrath-pearson"], ["3:37", "Trigger Happy", M + "trigger-happy"], ["4:05", "Death of Swallow (Blue)", C + "ratface-swallow-blue"]) },
+  { id: "@random-skunk-ape", event: "skunk-ape", t: "The Skunk Ape in broad daylight", len: "0:40", poster: "mission/skunk-ape-sighting.webp",
+    parts: [] },
+  { id: "@random-broken-down-car", event: "broken-down-car", t: "The broken-down car", len: "0:45", poster: "mission/broken-down-car.webp",
+    parts: [] },
+  { id: "@gjeng-exotic-animals-front", job: "ops-exotic", t: "Exotic Animals Front and the second stash", len: "2:51", poster: "mission/exotic-animals-way.webp",
+    parts: p(["0:00", "Where it is"], ["0:32", "The way in"], ["1:10", "Take out the gang"], ["2:04", "The safe"], ["2:36", "The second stash"]) },
+  { id: "@challenge-well-armed", chal: "shopping:well-armed", t: "Well Armed: which guns to buy", len: "1:37", poster: "mission/well-armed-counter.webp",
+    parts: [] },
+].filter((v) => v.id[0] !== "@").map((v) => ({ ...v, date, poster: S + v.poster }));
 
 export default items;

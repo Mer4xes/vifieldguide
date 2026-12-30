@@ -112,6 +112,28 @@ Brian lets Jason live in the house, and the upkeep is on him. Everything you nee
 
 > **Tip:** Want to hear Cal's other line about the wall? Fix it before you finish [Island Dreams](/walkthrough/island-dreams/). After that he's waiting in the house, and Feng Shui starts when you walk in.
 
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "house-repairs" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
+
+<h3 id="steal-the-scooter">Steal the Scooter</h3>
+
+**Jason · Key Lento · later in Chapter 1, after [Get Shirley's Rum](/guides/stat-boosts/#shirleys-rum) · Chapter 1 only**
+
+Shirley has a plan for getting her neighbour Peggy out of the house more: take away her mobility scooter. The marker is on the map under **Exploration**, and it's gone once Tourist Trap starts.
+
+<ol class="cheat-steps">
+<li><b>Talk to Shirley</b> outside her pink house. She only tells you if you ask what's going on, and then the scooter is marked on the map.</li>
+<li><b>Take the scooter.</b> It stands under the stairs of the blue house by the water, a short walk up the road. Peggy sees you, but shouting is all she does.</li>
+<li><b>Drive it back to Shirley.</b> Go in under the carport and straight through the open door into the house. That's where it wants to be parked.</li>
+</ol>
+
+{% mshots "steal-the-scooter", "map|Steal the Scooter on the map", "scooter|The scooter under the stairs of the blue house", "park|Park it inside Shirley's house" %}
+
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "shirley-scooter" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
+
 <h3 id="lost-drugs">Find the Lost Drugs</h3>
 
 **Jason · Mariana County · after [Clean Up After Donnie](/walkthrough/clean-up-after-donnie/)**

@@ -107,6 +107,10 @@ On the map the place shows up as *Strange Noises* before you've been inside. It'
 
 {% mshots "exotic-animals", "map|Exotic Animals Front on the map, behind Three Sheets Liquor", "vent|The vent on the wall by the generator", "cash|The cash behind the vent" %}
 
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "ops-exotic" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
+
 <h2 id="rewards">Trophy, cheat and 100%</h2>
 
 | What | Needs |

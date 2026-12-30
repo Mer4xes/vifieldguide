@@ -48,6 +48,10 @@ You have free time before Lucia calls. There are up to five optional errands in 
 
 {% mshots "lucia-errands", "necklace-map|The Siren's Chest", "necklace|At the counter in The Siren's Chest", "flowers-map|The flower stand", "flowers|Buy the flowers from the clerk", "groceries-map|Key Lento Mini-Mart", "groceries|Pink markers show what to take", "clothes-map|Manatee's Rest", "clothes|Andy with Lucia's clothes" %}
 
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "ch1-errands" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
+
 > **Note:** Already had a haircut, or done up Jason's car in [Just a Scratch](/walkthrough/just-a-scratch/)? Then those don't show up on the list, and you don't have to do them again.
 
 You can also [fix up Jason's house](/guides/optional-jobs/#house-repairs), which Lucia notices when she gets there. The repairs are open from the start of Chapter 1 and cost nothing, but they take most of a day, so do them early.
