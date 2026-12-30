@@ -57,6 +57,8 @@ You can also [fix up Jason's house](/guides/optional-jobs/#house-repairs), which
 
 > **Tip:** Do all five errands before the pickup and the relationship starts at three of four hearts. You can check it in the Jason and Lucia menu. [How the levels work](/guides/relationship/).
 
+{% mshots "coming-home", "hearts|Crazy in Love, 3 of 4, the morning after" %}
+
 > **Watch out:** Buy the necklace. It comes back later, in Chapter 2.
 
 ## Wait for the call
@@ -65,7 +67,9 @@ A marker shows up at the prison early, but driving there does nothing until Luci
 
 ## Pick her up
 
-Drive to Hamlet Correctional and talk to the guard at reception. Bring the clothes in the car if you got them.
+Drive to Hamlet Correctional and talk to the guard behind the window at the entrance. Bring the clothes in the car if you got them.
+
+{% mshots "coming-home", "prison|Hamlet Correctional", "window|Talk to the guard at the visitor window" %}
 
 > **Tip:** Open the car door for Lucia when you get back to the car. It earns a little extra with her.
 
@@ -73,11 +77,15 @@ Drive to Hamlet Correctional and talk to the guard at reception. Bring the cloth
 
 Head to the Rusty Anchor bar in Key Lento and find Cal inside. Buy two beers at the bar (it is $6) and take them out to Lucia. If you brought her clothes, she changes before she comes out.
 
+{% mshots "coming-home", "anchor|The Rusty Anchor", "bar|Cal at the bar" %}
+
 > **Tip:** There's more to do in the bar if you look around: help Cal swipe through a dating app, do a line with Donnie, dance with the woman with the iguana, take shots, and talk to Andy, Brian and the others. It's all optional and only adds dialogue; none of it changes the story.
 
 ## Dance with Lucia
 
-Accept the dance prompt and push the left stick forward to keep dancing until the next scene starts.
+Accept the dance prompt and push the left stick forward to keep dancing until the next scene starts. Square (X on Xbox) adds a little flair.
+
+{% mshots "coming-home", "dance|Dance with Lucia" %}
 
 > **Spoiler:** Kat, Lucia's friend from prison, is there with Mattia, and she is pregnant.
 

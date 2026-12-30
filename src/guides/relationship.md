@@ -63,6 +63,8 @@ Jason and Lucia's relationship is a level of its own in the menu, and it moves w
 
 You find it in the pause menu under **Jason & Lucia**, by the heart at the bottom. If you want to see every change as it happens, turn on relationship notifications under *Settings › UI*.
 
+{% mshots "coming-home", "hearts|The level sits by the heart at the bottom" %}
+
 > **Note:** The level has the same name as a trophy. [Hot Together](/trophies/hot-together/) the trophy is for losing four stars as a pair, and you don't need the level for it.
 
 <h2 id="fastest">The fastest way to Hot Together</h2>
