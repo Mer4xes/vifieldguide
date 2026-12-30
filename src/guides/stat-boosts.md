@@ -8,7 +8,7 @@ summary: Eleven secrets, jobs and challenges raise one of your three stats for g
 order: 4
 glow: cyan
 spoilerFree: true
-updated: 2026-12-19
+updated: 2026-12-30
 image: /assets/img/full/act-gym.webp
 facts:
   - { k: Permanent boosts, v: "11", status: Reported }
@@ -83,7 +83,9 @@ Training [Strength, Cardio and Focus](/guides/fitness/) gets you a long way, but
 
 <h2 id="shirleys-rum">Shirley's Rum (Focus)</h2>
 
-Jason's neighbour Shirley in Key Lento has run out of rum. Talk to her at her pink house, buy a bottle at **Three Sheets Liquor** in town and bring it back. It takes five minutes and raises Jason's Focus.
+Jason's neighbour Shirley in Key Lento has run out of rum. Stop outside her pink house and talk to her. You don't even have to leave the car. Then go to **Three Sheets Liquor** in town, where the clerk has a bottle of Salty Squid ready on the counter. It goes on Shirley's tab, so it costs you nothing. Bring it back to her. It takes five minutes and raises Jason's Focus.
+
+{% mshots "shirleys-rum", "house|Shirley's house at dusk", "map|Get Shirley's Rum in the map menu", "counter|The bottle on the counter at Three Sheets Liquor" %}
 
 > **Missable:** The job is only there in Chapter 1 and closes when you start [Tourist Trap](/walkthrough/tourist-trap/).
 
