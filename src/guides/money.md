@@ -94,6 +94,8 @@ The first rule matters more than any method: **cash in your pocket is not safe.*
 - **Chapter 5:** Abe's office asks again, this time for **$150,000** through BuckMe. The [second-to-last mission](/walkthrough/protective-custody/#before-you-start) doesn't open until it's paid. [Mission 91](/walkthrough/operation-savage-glory/) pays **$50,000** towards it.
 - **Before the ending:** money you hold outside Family Savings is lost once the ending starts at Abe's office, and Family Savings is still there after the story. Move everything you want to keep into Family Savings before you confirm [Protective Custody](/walkthrough/protective-custody/#before-you-start). The story ends whatever the amount, but the [best ending](/guides/endings/) needs **$2,000,000** in there.
 
+{% mshots "family-savings", "goal|The $5,000 goal in Family Savings, all you can use in Chapter 1" %}
+
 <h3 id="two-million">$2,000,000 for the best ending</h3>
 
 Family Savings holds **$2,000,000** at most, and the [best ending](/guides/endings/) needs all of it. Abe's fee of **$150,000** comes out of checking, so plan for **$2,150,000** in total before you go in for the last two missions.
