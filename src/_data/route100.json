@@ -316,10 +316,14 @@
       {
        "k": "ops-exotic",
        "tag": "rob",
-       "t": "**Your first gang operation: Exotic Animals Front.** All 39 gang operations count for the 100%, and one from each gang earns Pest Control, so we take them as we pass. An operation only counts once every key valuable is gone. Go in quietly where you can: it keeps your [criminal profile](/guides/criminal-profile/) clean for the ending. The cash you make is lost with Chapter 1, but the operation stays ticked. [How operations work](/guides/gang-operations/#how).",
+       "t": "**Your first gang operation: Exotic Animals Front.** All 39 gang operations count for the 100%, and one from each gang earns Pest Control, so we take them as we pass. An operation only counts once every key valuable is gone. Go in quietly where you can: it keeps your [criminal profile](/guides/criminal-profile/) clean for the ending. The cash you make is lost with Chapter 1, but the operation stays ticked. Talk to the parrot before you leave: it gives away [a second stash](/guides/gang-operations/#exotic). [How operations work](/guides/gang-operations/#how).",
        "hits": [
         "gangop:other:exotic-animals-front"
        ]
+      },
+      {
+       "c": "combat:melee-combat",
+       "n": "Fits right into Exotic Animals Front: we got it there."
       },
       {
        "k": "investigate-pilot",
@@ -538,9 +542,6 @@
         "waink-locations:landmark-10",
         "collectible-cards:hooker-beverly-gold"
        ]
-      },
-      {
-       "c": "combat:melee-combat"
       },
       {
        "c": "combat:explosive-combat"

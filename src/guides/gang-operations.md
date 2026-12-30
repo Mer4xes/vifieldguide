@@ -8,7 +8,7 @@ summary: All 39 illegal operations sorted by gang, with the area, safe codes and
 order: 4
 glow: pink
 spoilerFree: true
-updated: 2026-12-19
+updated: 2026-12-30
 facts:
   - { k: Operations, v: "39", status: Reported }
   - { k: Groups, v: "8 gangs + other criminals", status: Reported }
@@ -98,6 +98,14 @@ sources:
 </div>
 
 > **Note:** Ultimate Edition owners get one more PTT Youngin$ operation, the **Illegal Goods Store**. It's a bonus: it isn't on the 100% checklist and isn't counted here. More on what the edition adds on the [editions page](/guides/launch-guide/#editions).
+
+<h2 id="exotic">Exotic Animals Front: the parrot's secret stash</h2>
+
+The safe is what clears this one, but there's more money on the way out. Talk to the **parrot** inside and it blurts out a secret stash. It does that even if you've already emptied the safe. The stash is outside: by the yellow **generator** against the wall there's a small vent low down. Open it and take the cash.
+
+On the map the place shows up as *Strange Noises* before you've been inside. It's also a good spot for the [Melee Combat](/guides/challenges/) challenge: take down five in a row with your fists or a bat.
+
+{% mshots "exotic-animals", "map|Exotic Animals Front on the map, behind Three Sheets Liquor", "vent|The vent on the wall by the generator", "cash|The cash behind the vent" %}
 
 <h2 id="rewards">Trophy, cheat and 100%</h2>
 
