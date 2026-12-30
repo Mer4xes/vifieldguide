@@ -11,6 +11,20 @@
  "entries": [
   {
    "date": "2026-12-30",
+   "kind": "site",
+   "title": "Characters: who gives you work",
+   "text": "The characters page now lists everyone who hands Jason and Lucia a story mission in Chapters 1 to 4, in the order you meet them, with the chapters they work in and links to their side jobs. It has quick answers to common questions about the two leads too.",
+   "url": "/characters/#givers"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "guide",
+   "title": "Easter eggs: the Immortal Man",
+   "text": "A sixth easter egg: look down through a scope from the top of the Badger radio tower in Key Lento and a stranger below may decide to come for you. Nothing stops him, so the guide tells you how to get away.",
+   "url": "/guides/easter-eggs/#immortal-man"
+  },
+  {
+   "date": "2026-12-30",
    "kind": "guide",
    "title": "Random events: stop or drive on?",
    "text": "A new guide to the events you run into along the way: what you see, which choice we'd make and what you get for it. It has a tick list by area, how the choices end is hidden behind spoilers, and it grows as we meet more of them.",

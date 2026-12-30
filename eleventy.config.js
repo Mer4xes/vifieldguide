@@ -274,6 +274,29 @@ export default function (eleventyConfig) {
     m.data.giver === c.name || m.data.giver === c.short ||
     (Array.isArray(m.data.appears) && m.data.appears.includes(c.slug)) ||
     (c.lead && (m.data.protagonist === c.lead || m.data.protagonist === "both"))));
+  // Who hands out the story missions in Chapters 1-4 (Chapter 5 stays out: spoilers).
+  // Built from each mission's `giver`; the leads themselves and "Starts the game" are skipped.
+  eleventyConfig.addFilter("missionGivers", (missions, cast) => {
+    const skip = new Set(["", "Jason", "Lucia", "Jason and Lucia", "Starts the game"]);
+    const by = new Map();
+    for (const m of missions || []) {
+      const ch = parseInt(String(m.data.chapter || "").replace(/\D+/g, ""), 10);
+      if (!ch || ch > 4) continue;
+      let g = String(m.data.giver || "").replace(/\s*\(.*?\)\s*/g, "").trim();
+      g = g.replace(/^(Jason|Lucia) and /, "");
+      if (skip.has(g)) continue;
+      if (!by.has(g)) by.set(g, { name: g, count: 0, chapters: [], first: m.data.order || 999 });
+      const e = by.get(g);
+      e.count++;
+      if (!e.chapters.includes(ch)) e.chapters.push(ch);
+      e.first = Math.min(e.first, m.data.order || 999);
+    }
+    const out = [...by.values()].map((e) => {
+      const c = (cast || []).find((x) => x.short === e.name || x.name === e.name);
+      return { ...e, chapters: e.chapters.sort((x, y) => x - y), slug: c ? c.slug : null, full: c ? c.name : e.name };
+    });
+    return out.sort((x, y) => x.chapters[0] - y.chapters[0] || x.first - y.first);
+  });
   // Cast member whose short or full name matches a mission giver ("Cal", "Brian").
   eleventyConfig.addFilter("castByName", (cast, name) =>
     (cast || []).find((c) => c.short === name || c.name === name) || null);

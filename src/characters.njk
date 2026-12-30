@@ -1,9 +1,9 @@
 ---
 layout: layouts/base.njk
 title: Characters
-seoTitle: "GTA 6 Characters: Jason, Lucia and the Main Cast"
-description: "The main GTA 6 characters: playable leads Jason Duval and Lucia Caminos and the people around them, with the missions each one appears in. Spoiler-free."
-updated: 2026-12-17
+seoTitle: "GTA 6 Characters: Jason, Lucia, the Main Cast and Who Gives You Missions"
+description: "The main GTA 6 characters: playable leads Jason Duval and Lucia Caminos, the people around them, and who hands out the story missions in Chapters 1 to 4, with the chapters each one works in. Spoiler-free."
+updated: 2026-12-30
 ---
 <header class="mast" style="--glow:var(--pink)">
   <div class="wrap">
@@ -14,6 +14,7 @@ updated: 2026-12-17
   </div>
 </header>
 
+{%- set sideAnchors = {"Cal": "cal", "Billy": "billy", "Moses": "moses", "Kenton": "kenton", "Randy": "randy", "Tyrone": "tyrone", "Dunk": "dunk"} %}
 <section class="sec">
   <div class="wrap">
     <div class="cards two">
@@ -28,7 +29,30 @@ updated: 2026-12-17
       {%- endif %}{% endfor %}
     </div>
     <p class="fig-credit">Screenshots: Rockstar Games</p>
-    <h2 class="sec-h sm" style="margin-top:40px">Official artwork</h2>
+  </div>
+</section>
+
+{%- set givers = collections.missions | missionGivers(cast) %}
+<section class="sec sec-tight" id="givers">
+  <div class="wrap">
+    <p class="kicker">Who's who in the story</p>
+    <h2 class="sec-h sm">Who gives you work</h2>
+    <p class="lede">Everyone who hands Jason and Lucia a story mission in Chapters 1 to 4, in the order you meet them. Chapter 5 stays off this list. The people with side jobs, from fences to strangers, are on the <a href="/guides/side-contacts/#contacts">side contacts page</a>.</p>
+    <div class="tablewrap"><table class="eq-table giver-table">
+      <thead><tr><th>Who</th><th>Story missions</th><th>Chapters</th></tr></thead>
+      <tbody>
+      {%- for g in givers %}
+      <tr><td>{% if g.slug %}<a href="/characters/{{ g.slug }}/"><b>{{ g.full }}</b></a>{% else %}<b>{{ g.name }}</b>{% endif %}{% if sideAnchors[g.name] %}<small class="giver-side"><a href="/guides/side-contacts/#{{ sideAnchors[g.name] }}">Side jobs too →</a></small>{% endif %}</td><td>{{ g.count }}</td><td class="giver-ch">{% for n in g.chapters %}<a class="chip plain" href="/walkthrough/chapter-{{ n }}/">Ch {{ n }}</a>{% endfor %}</td></tr>
+      {%- endfor %}
+      </tbody>
+    </table></div>
+    <p class="lede" style="margin-top:14px">Missions Jason and Lucia start on their own aren't counted. Open a chapter for its missions in order, or a profile for every mission that person is in.</p>
+  </div>
+</section>
+
+<section class="sec sec-tight">
+  <div class="wrap">
+    <h2 class="sec-h sm">Official artwork</h2>
     <p class="lede">Rockstar's illustrated key art for the cast. Tap to see it full size.</p>
     <div class="gallery big">
       {%- for a in [["jl-01","Jason and Lucia"],["jl-beach","Jason and Lucia at the beach"],["jl-rooftop","Jason and Lucia on a rooftop"],["jl-lock-and-load","Jason and Lucia, Lock and Load"],["jl-robbery","Jason and Lucia, Robbery"],["jl-02","Jason and Lucia on the dock"],["jl-motel","Jason and Lucia at the motel"],["cal-hampton","Cal Hampton"],["boobie-ike","Boobie Ike"],["drequan-priest","Dre'Quan Priest"],["real-dimez","Real Dimez"],["raul-bautista","Raul Bautista"],["brian-heder","Brian Heder"]] %}
@@ -39,3 +63,23 @@ updated: 2026-12-17
     <p class="lede" style="margin-top:22px">Anything about what happens to these characters stays behind a spoiler block. The <a href="/guides/side-contacts/">side contacts guide</a> covers the people who hand out side jobs.</p>
   </div>
 </section>
+
+{%- set top = givers | sort(true, false, "count") | first %}
+{%- set faq = [
+  { q: "Who do you play as in GTA 6?", a: "Two leads: Jason Duval, an ex-Army man working for drug runners in the Leonida Keys, and Lucia Caminos, just out of prison and set on a better life. On most missions the other one is at your side." },
+  { q: "Can you switch between Jason and Lucia?", a: "Yes. Once Coffee Break is done you can switch between them whenever you're in free roam, and play either one alone or both together. More in the [beginner tips](/guides/beginner-tips/#two-leads)." },
+  { q: "Who gives the most missions in GTA 6?", a: top.full + " hands out the most story missions in Chapters 1 to 4: " + top.count + " of them. The table above lists everyone who gives you story work, with the chapters they're in." },
+  { q: "Where can I find the side job contacts in GTA 6?", a: "On the [side contacts page](/guides/side-contacts/#contacts): every contact with side jobs, where you meet them and whether their jobs count toward Strangers & Freaks." }
+] %}
+<section class="sec" id="faq">
+  <div class="wrap">
+    <p class="kicker">FAQ</p>
+    <h2 class="sec-h sm">Quick answers</h2>
+    <div class="faq">
+      {%- for q in faq %}
+      <details{% if loop.first %} open{% endif %}><summary>{{ q.q }}</summary><div>{{ q.a | md | safe }}</div></details>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+<script type="application/ld+json">{{ faq | faqld | safe }}</script>
