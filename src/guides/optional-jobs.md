@@ -145,12 +145,14 @@ Some time after you've left the first package at Donnie's trailer in Clean Up Af
 <li><b>Burned Houses (second from the south), 3 packages.</b> The first is on the south shore, in front of the second burned-out house (come in from the east). The second is inside the lone burned house on the north shore. The third is at the south-west edge of the circle, in a blue paddling pool next to a water slide. Men also turn up here by boat and attack; where they come in there's a <a href="/collectibles/cocaine-flamingos/#grassrivers-burned-houses">Cocaine Flamingo</a>, so shoot it before you leave.</li>
 <li><b>Pelican Valley (third from the south), 2 packages.</b> Alligators are lying on them. Shoot or scare them off; both packages are on the ground where they were, close together.</li>
 <li><b>Thorpe Adventures (the northern zone).</b> The map promises two more, but someone got here first: there's an empty, torn-open package outside a shed. Kill the two men inside and take the <b>half brick of cocaine</b> they're holding.</li>
-<li><b>Drop it off at Donnie's trailer.</b> That ends the job. There's no fixed reward: what you bring back counts as goods for a <a href="/guides/fences/">fence</a>.</li>
+<li><b>Drop it off at Donnie's trailer.</b> Sell the bag in the wooden chest behind the trailer, and the job ends. There's no fixed reward: you're paid for what you bring, about $4,400 with every package, the half brick and three Cocaine Flamingos from the same trip. <a href="/guides/fences/">More fences</a>.</li>
 </ol>
 
 {% mshots "lost-drugs", "zone-1|Recreation Area on the map", "zone-2|Burned Houses on the map", "zone-3|Pelican Valley on the map", "zone-4|Thorpe Adventures on the map" %}
 
 {% mshots "lost-drugs", "dock|Recreation Area: the package on the pier", "south-house|Burned Houses: the south shore", "north-house|Burned Houses: the lone house on the north shore", "pool|Burned Houses: the paddling pool by the slide" %}
+
+{% mshots "lost-drugs", "pelican-1|Pelican Valley: the package on the rocks", "pelican-2|Pelican Valley: the package in the mud", "thorpe-outside|Thorpe Adventures: the torn-open package outside", "thorpe-inside|Thorpe Adventures: the half brick on the counter", "chest|The chest behind Donnie's trailer" %}
 
 <h3 id="clock-out">Clock Out</h3>
 
