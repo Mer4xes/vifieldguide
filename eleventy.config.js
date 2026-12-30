@@ -170,6 +170,8 @@ export default function (eleventyConfig) {
     if (!i) throw new Error(`route100 near: no collectible ${key}`);
     return { ...i, type: t.slug, typeName: t.name };
   }));
+  // Our own collectible runs that show at least one item in a "While you're here" list, in playing order (Hauk, Dec 30).
+  eleventyConfig.addFilter("nearVideos", (videos, near) => (videos || []).filter((v) => v.parts.some((p) => p.keys.some((k) => (near || []).includes(k)))));
   // Card picker for random yellow boxes: one entry per card name ("Harley (Key Lento)" and "X, second copy" fold into
   // their card), ticking a loose copy first, so a player who got another card from a box can mark the right one.
   eleventyConfig.addFilter("cardPicker", (items) => {

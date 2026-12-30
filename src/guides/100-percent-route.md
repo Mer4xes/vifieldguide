@@ -144,7 +144,11 @@ This is the whole game as one list. Missions are in story order, and around them
 <li data-track-row><label><input class="cb" type="checkbox" data-track="{{ it.track or ('route:' + it.k) }}"><span class="txt">{{ it.t | md | safe }}{% if it.miss %} <span class="miss">Missable</span>{% endif %}{% if it.g %} <span class="need">{{ it.g }}</span>{% endif %}</span><span class="goal rt rt-{{ it.tag }}">{{ {"side":"Side job","limited":"Limited","collect":"Collect","trophy":"Trophy","save":"Save","note":"Heads-up","bond":"Together"}[it.tag] }}</span></label>{% if it.guide %}<a class="rguide" href="{{ it.guide }}">{% if it.track and it.track.startsWith("trophy:") %}Trophy guide{% else %}Full list and locations{% endif %} →</a>{% endif %}{% if rs %}<button type="button" class="rshot" data-shots="{% for sh in rs %}{{ sh.src }}{% if not loop.last %}|{% endif %}{% endfor %}" data-name="{{ rn }}" aria-label="Show photos of {{ rn }}" title="Photos">📷<span>{{ rs.length }}</span></button>{% endif %}</li>
 {%- endif %}
 {%- if it.near %}
+{%- set nvids = ownVideos | nearVideos(it.near) %}
 <li class="rnear"><p class="rnear-h">While you're here</p>
+{%- if nvids.length %}
+<p class="rnear-v">{% for v in nvids %}<a href="https://www.youtube.com/watch?v={{ v.id }}" rel="noopener" target="_blank" aria-label="Watch {{ v.t }} on YouTube">▶ <span>{{ v.t }}</span> <i>{{ v.len }}</i></a>{% endfor %}</p>
+{%- endif %}
 <ul class="track">
 {%- for i in db.collectibles | routeNear(it.near) %}
 <li data-track-row data-kind="{{ i.type }}"{% if i.box %} data-box="{{ i.id }}"{% endif %}{% if i.missable %} data-miss{% endif %}><label><input class="cb" type="checkbox" data-track="col:{{ i.type }}:{{ i.id }}" data-route-dup aria-label="Mark {{ i.name }} found"><span class="txt"><b>{{ i.name }}</b> <span class="rarea-kind">{{ i.typeName }}{% if i.set and i.set != i.typeName %} · {{ i.set }}{% endif %} · {{ i.area }}</span>{% if i.box %} <span class="boxtag">Random box</span>{% endif %}<small>{{ i.where | md | safe }}</small></span></label>{% if i.shots %}<button type="button" class="rshot" data-shots="{% for sh in i.shots %}{{ sh.src }}{% if not loop.last %}|{% endif %}{% endfor %}" data-name="{{ i.name }}" aria-label="Show photos of {{ i.name }}" title="Photos">📷<span>{{ i.shots.length }}</span></button>{% endif %}</li>
