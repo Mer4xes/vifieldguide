@@ -25,7 +25,7 @@ sources:
   - { label: "PowerPyx", url: "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/", note: "Mission walkthrough. Nov 18, 2026." }
   - { label: "nettoge (Japanese)", url: "https://nettoge.com/gta6-mission-hey-arnold/", note: "Mission notes from launch-day streams. Nov 18, 2026." }
   - { label: "Hauk's own play", url: "", note: "Dec 4, 2026, third save: shooting at Arnold's car during the chase killed him and the car crashed into the water (it happened to be by a stunt jump; Hauk: it can happen anywhere). The mission ends with Jason back home, waking up the next morning." }
-  - { label: "Hauk's own play", url: "", note: "Dec 30, 2026: own captures. Start at the Crastenburg Hotel (map text), Cal at One Stop Liquor, Spare prompt on X." }
+  - { label: "Hauk's own play", url: "", note: "Dec 30, 2026: own captures. Start at the Crastenburg Hotel (map text), Cal at One Stop Liquor, Spare prompt on X; both jumps on the broken bridge registered during the chase (names from the map pins)." }
   - { label: "Choice outcome", url: "", note: "Dec 10, 2026: two visitor comments (Nov 29, Dec 9) say a spared Arnold sends $10,000 in Chapter 4, as KeenGamer, noobfeed and thephrasemaker do. PowerPyx says nothing changes. Hauk (Dec 10): go with the many sources that agree, so the $10,000 is on the page." }
 ---
 
@@ -47,7 +47,7 @@ Drive south to the search area marked in pink. As you get closer, the area shrin
 
 Arnold runs, and gunmen on motorcycles open fire. Hold L1/LB to aim from the car and R1/RB to shoot. Press L3 and R3 together to slow time, which makes the bikers much easier to hit.
 
-> **Tip:** The chase takes you over ramps on the bridges. Those count as stunt jumps, and completed ones stay marked on the map.
+> **Tip:** The chase goes over the broken old bridge into Key Lento, and its two gaps are [stunt jumps](/guides/stunts/): **Key Lento Bridge West** and **Key Lento Bridge East**. Both register on their own as you follow Arnold, so you don't have to come back for them.
 
 > **Watch out:** Aim at the bikers, not Arnold's car. Shots that hit his car can kill him and send the car off the road, wherever you are in the chase, and then there is no choice to make at the end.
 
