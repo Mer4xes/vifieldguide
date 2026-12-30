@@ -55,4 +55,4 @@ A top-down shooter on a timer. You can't win this one either. Play until the tim
 
 > **Spoiler:** The next morning the prison calls about Lucia's release, which leads straight into **Coming Home**.
 
-> **Note:** Cal's fishing dare in Gambit Bay, the one that earns **Baited My Tackle**, shows up later, after **Coming Home**. See [Cal's fishing challenge](/guides/side-contacts/#cal).
+> **Note:** Cal's fishing dare in Gambit Bay, the one that earns **Baited My Tackle**, comes later, as a text around the time Lucia is ready to be picked up for **Coming Home**. See [Cal's fishing challenge](/guides/side-contacts/#cal).

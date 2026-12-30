@@ -44,7 +44,7 @@ tldr:
   - "The fences on this page are also how you turn stolen goods into money. See [fences](/guides/fences/)."
 faq:
   - q: "How do you get Baited My Tackle in GTA 6?"
-    a: "In Chapter 1, after Coming Home, Cal's fishing challenge in Gambit Bay is on the map. Take a boat to the spot, drop anchor and fish with the Small Saltwater Lure until you land a stoplight parrotfish over 2 lbs, then take a photo of the catch and send it to Cal. The trophy unlocks when you win."
+    a: "In Chapter 1 Cal texts you around the time Lucia is ready to be picked up for Coming Home, and his fishing challenge in Gambit Bay goes on the map. Take a boat to the spot, drop anchor and fish with the Small Saltwater Lure until you land a stoplight parrotfish over 2 lbs, then take a photo of the catch and send it to Cal. The trophy unlocks when you win."
   - q: "How do you increase max stamina in GTA 6?"
     a: "Finish The Final Flush, Dr. Merle's side job. Scan a No Flushers poster in a public bathroom with WAiNK, reply TRUTH to the text, then meet him at Frank's Waffles in Tequesta. When the job ends your maximum stamina goes up for good. It's open in any chapter and counts toward Strangers & Freaks."
   - q: "How do you unlock hurricanes in GTA 6?"
@@ -390,7 +390,9 @@ These **don't count**, even where they have a trophy of their own: Cal, Shirley,
 
 > **Note:** Cal also has a one-off night out in Chapter 1, [Ring the Bell!](/guides/optional-jobs/#ring-the-bell). It comes as a text on the way to [Swamped](/walkthrough/swamped/) and is gone once you meet Brian, so it sits with the optional missions.
 
-Cal is Jason's fishing buddy from Key Lento. It opens after [Feng Shui](/walkthrough/feng-shui/) in Chapter 1 and is on the map once [Coming Home](/walkthrough/coming-home/) is done: Cal dares Jason to land a bigger fish than his at a spot out in **Gambit Bay**, Mariana County. It's for **Jason**, and beating Cal the first time earns **Baited My Tackle** and a boost to Focus. It doesn't stop there: after [Day Release](/walkthrough/day-release/) Cal sends Jason to buy a new lure, and the second round is out in the **Leonida Straits**.
+Cal is Jason's fishing buddy from Key Lento. It opens after [Feng Shui](/walkthrough/feng-shui/) in Chapter 1 with a text from Cal around the time Lucia is ready to be picked up for [Coming Home](/walkthrough/coming-home/): Cal dares Jason to land a bigger fish than his at a spot out in **Gambit Bay**, Mariana County. It's for **Jason**, and beating Cal the first time earns **Baited My Tackle** and a boost to Focus. It doesn't stop there: after [Day Release](/walkthrough/day-release/) Cal sends Jason to buy a new lure, and the second round is out in the **Leonida Straits**.
+
+{% mshots "cal-bigger-fish", "map|Cal's spot in Gambit Bay, northwest of Key Lento" %}
 
 <ol class="strand">
 <li><div class="strand-h">Catch a Bigger Fish <span class="chip plain">Chapter 1 on</span> <span class="flag">Jason</span></div><span class="strand-pay">Focus boost + trophy</span><p>You need a boat. If Jason's own isn't at the house, take one: the docks by the Rusty Anchor usually have a couple of fishing boats tied up. Head to the marked spot, open the vehicle menu and drop the <b>anchor</b> so you stay put. Take the rod out of your weapon wheel (bottom-right slot), keep the basic <b>Small Saltwater Lure</b> on and cast. Cal wants a <b>stoplight parrotfish over 2 lbs</b>: anything smaller doesn't count, so keep casting until one bites. When you land one big enough, take a photo of the catch (X / A) and send it to Cal to win.</p></li>

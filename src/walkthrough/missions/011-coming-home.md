@@ -31,6 +31,7 @@ sources:
   - { label: "Errand details", url: "https://space4games.com/en/games-en/gta-6-coming-home-10-tasks-lucia-relationship/", note: "Read Dec 30, 2026, with TechWiser, vicecitytimes, gta.guide and leonidaplayers agreeing: $475, roses $25, three groceries, any haircut, clothes in own car's trunk." }
   - { label: "Hauk's own play", url: "", note: "Dec 2, 2026, new save: Lucia's clothes errand has an hourglass (time-limited); Andy was there at night." }
   - { label: "Hauk's own play", url: "", note: "Dec 4-5, 2026, third save: errand spots (groceries and flowers near The Wonder Whale, necklace and haircut near the Key Lento Pay 'n' Spray, Andy's shop past the 247 in north Key Lento); Lucia's call only comes the next day, so the errand day is free; opening the car door for Lucia gives a little extra; optional things to do at the Rusty Anchor (dialogue only); the next morning Lucia is at work before you get control; afterwards Donnie calls (Clean Up After Donnie) and Cal's fishing challenge is on the map; Kenton texted before Coming Home to come by his shop (the check-in, no new dive sites yet)." }
+  - { label: "Hauk's own play", url: "", note: "Dec 30, 2026: Cal's fishing text and the Catch a Bigger Fish marker came while Pick Up Lucia was still open; relationship 3/4 the morning after with every errand done." }
 ---
 
 Lucia's release date comes in by phone after **Feng Shui**. There is no fail state for most of this one, but what you do before the pickup decides how the relationship between Jason and Lucia starts.
@@ -69,7 +70,7 @@ A marker shows up at the prison early, but driving there does nothing until Luci
 
 Drive to Hamlet Correctional and talk to the guard behind the window at the entrance. Bring the clothes in the car if you got them.
 
-{% mshots "coming-home", "prison|Hamlet Correctional", "window|Talk to the guard at the visitor window" %}
+{% mshots "coming-home", "map|The prison, north in Hamlet", "prison|Hamlet Correctional", "window|Talk to the guard at the visitor window" %}
 
 > **Tip:** Open the car door for Lucia when you get back to the car. It earns a little extra with her.
 
@@ -97,4 +98,4 @@ Mattia challenges Jason to a game of pool. A few shots in, a group of Aviators s
 
 The police show up. Run with Lucia toward the beach to get away. The night ends back at Jason's house, where Lucia now lives.
 
-The next morning Lucia has already left for work when you get control back. Donnie calls with a problem, which starts **Clean Up After Donnie**, and Cal's fishing challenge is now on the map. Kenton may also text you to come by his shop; that's the next step in his story, not new dive sites yet.
+The next morning Lucia has already left for work when you get control back. Donnie calls with a problem, which starts **Clean Up After Donnie**, and Cal's fishing challenge is on the map if you haven't done it yet (his text can come before you pick Lucia up). Kenton may also text you to come by his shop; that's the next step in his story, not new dive sites yet.
