@@ -402,7 +402,10 @@
       {
        "k": "cal-fishing",
        "tag": "collect",
-       "t": "**Cal's fishing challenge.** Cal texts you around the time Lucia is ready to be picked up, and it stays on the map: his spot is north of Key Lento in the Shoeless Keys, a long boat ride from home, so we took it after Down to Earth. Land a stoplight parrotfish over 2 lbs for Baited My Tackle and a Focus boost. [Cal's challenge](/guides/side-contacts/#cal)."
+       "t": "**Cal's fishing challenge.** Cal texts you around the time Lucia is ready to be picked up, and it stays on the map: his spot is north of Key Lento in the Shoeless Keys, a long boat ride from home, so we took it after Down to Earth. Land a stoplight parrotfish over 2 lbs for Baited My Tackle and a Focus boost. [Cal's challenge](/guides/side-contacts/#cal).",
+       "near": [
+        "waink-locations:curiosity-20"
+       ]
       },
       {
        "c": "survival:angler"
@@ -426,12 +429,14 @@
        "m": 15,
        "near": [
         "cocaine-flamingos:abismo-bridge-shore",
+        "collectible-cards:hearts-monalisa-gold",
         "waink-locations:curiosity-23",
         "meteorites:abismo-key-carcass",
         "waink-locations:landmark-9",
         "collectible-cards:ed-femi-bronze",
         "collectible-cards:flamingos-8",
         "discovered-styles:pop-star",
+        "waink-locations:curiosity-4",
         "collectible-cards:immigrantasma-abismo",
         "magazines-books-comics:orca-southwind",
         "magazines-books-comics:remote-strike-southwind",
@@ -446,7 +451,8 @@
         "collectible-cards:hearts-pricilla-pace",
         "discovered-styles:freedom-raft",
         "cocaine-flamingos:permit-keys-beach-party",
-        "waink-locations:curiosity-30"
+        "waink-locations:curiosity-30",
+        "collectible-cards:nine-jesenia"
        ],
        "n": "Drive there over Abismo Key and Maroon Key: their collectibles are first in the list below."
       },
