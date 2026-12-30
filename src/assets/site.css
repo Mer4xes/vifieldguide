@@ -2008,3 +2008,6 @@ a.rshot{text-decoration:none}
 .giver-table .giver-side{display:block;margin-top:2px;font-size:12.5px}
 .giver-table .giver-ch{white-space:normal}
 .giver-table .giver-ch .chip{margin:2px 6px 2px 0;text-decoration:none}
+
+/* 100% route: a group heading that is linked to (e.g. #sea-block) stops clear of the sticky bars */
+.route-h[id]{scroll-margin-top:150px}

@@ -11,6 +11,13 @@
  "entries": [
   {
    "date": "2026-12-30",
+   "kind": "route",
+   "title": "The sea gets its own block on the 100% route",
+   "text": "Diving takes time, so the route no longer spreads it over Chapter 1. Only Kenton's first treasure dives and his check-in stay there, after Clear Skies; the other wrecks and underwater discoveries are now two sea days in Chapter 3. Your ticks are unchanged.",
+   "url": "/guides/100-percent-route/#sea-block"
+  },
+  {
+   "date": "2026-12-30",
    "kind": "guide",
    "title": "Jason's house repairs, step by step",
    "text": "The optional jobs guide now walks through the four repairs at Jason's house in Chapter 1, with where each one is, the buttons and a photo. They're free and only there until Coming Home.",

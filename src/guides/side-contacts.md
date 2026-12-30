@@ -688,7 +688,7 @@ The first wreck, **Nuestra Señora Del Ocio**, is part of Island Dreams: pick up
 
 > **Note:** Kenton doesn't open all seven at once. The first ones appear soon after Island Dreams, sometimes not until the next in-game day. Clear them and he calls you to **check in with him** at his shop. That leads to three more sites, which show up shortly after the visit. Consider holding on to the treasure until he's back later in the story: cash beyond what Family Savings carries over is lost at the end of Chapter 1. The seventh opens after his job in Chapter 3.
 
-> **Tip:** All seven are in Mariana County, so dive whatever is open in Chapter 1 while Key Lento is home. Kenton leaves the map when the chapter ends; when he's back later, carry on where you stopped.
+> **Tip:** Short on time in Chapter 1? Clear the first sites and do the check-in before **Tourist Trap**, since Kenton leaves the map when the chapter ends and his last job builds on both. The other sets can wait until he's back in Chapter 3, where the [100% route](/guides/100-percent-route/#sea-block) takes them together with the other wrecks.
 
 <h3 id="kenton-jobs">Kenton's jobs</h3>
 

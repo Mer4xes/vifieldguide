@@ -105,7 +105,7 @@ This is the whole game as one list. Missions are in story order, and around them
 {{ p.lede }}
 
 {% for g in p.groups %}
-{%- if g.h %}<p class="route-h">{{ g.h }}</p>{% endif %}
+{%- if g.h %}<p class="route-h"{% if g.id %} id="{{ g.id }}"{% endif %}>{{ g.h }}</p>{% endif %}
 <div class="pnr route">
 <ul class="track">
 {%- for it in g.items %}
