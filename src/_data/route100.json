@@ -480,9 +480,6 @@
        "at": 14
       },
       {
-       "c": "survival:angler"
-      },
-      {
        "k": "kirk-effigies",
        "tag": "side",
        "t": "**Search for Tree Effigies (Kirk).** He texts soon after the first job, the same night for us. There are more than three effigies in the swamp, but any three finish the job, at any time of day. [Kirk's strand](/guides/side-contacts/#kirk)."
@@ -609,6 +606,10 @@
        "k": "cal-fishing-2",
        "tag": "side",
        "t": "**Cal's second fishing round.** After Day Release, buy the lure Cal asks for (Buy Fishing Lure), then catch an Atlantic spadefish heavier than 2.7 kg (about 6 lbs) at his spot in the Leonida Straits, and send Cal a photo of it. [Cal's challenge](/guides/side-contacts/#cal)."
+      },
+      {
+       "c": "survival:angler",
+       "n": "Do it on the same trip, now that you own more than the two starter lures. We tried it earlier with the small freshwater lure at one spot and got the same fish for ten minutes."
       },
       {
        "k": "kirk",
