@@ -102,7 +102,7 @@ const items = [
     parts: p(["0:00", "Meet Kirk"], ["2:42", "Into the swamp"], ["4:06", "The nest"], ["5:00", "Search the area"], ["7:47", "The marks on the tree"], ["8:47", "The chase"], ["9:12", "What Kirk finds"], ["9:43", "Run"], ["10:20", "Back at the truck"]) },
   { id: "@samle-key-lento-8", date: "2026-12-31", county: "mariana-county", t: "Key Lento, part 8: Top Knot, Jude Flores and Sunset Dr", len: "2:51", poster: "col/collectible-cards/flamingos-2-place.webp",
     parts: p(["0:00", "Red Braided Cornrows Top Knot", D + "red-braided-top-knot"], ["0:55", "Jude Flores (White)", C + "flamingos-2"], ["1:27", "Sunset Dr hoop", H + "kl-sunset"], ["2:11", "The Cowboy's Prayer is to Die Young", M + "cowboys-prayer-kl"]) },
-  { id: "@14-down-to-earth", date: "2026-12-31", mission: "down-to-earth", t: "Down to Earth", len: "24:09", poster: "mission/down-to-earth-seaplane.webp",
+  { id: "zY1VBrsefHU", date: "2026-12-31", mission: "down-to-earth", t: "Down to Earth", len: "24:09", poster: "mission/down-to-earth-seaplane.webp",
     parts: p(["0:00", "Where to start"], ["1:06", "Wash the boat"], ["4:06", "The book in Brian's office"], ["5:00", "Take the seaplane"], ["8:10", "The pickup"], ["9:30", "The shootout"], ["10:30", "Make the drops"], ["13:30", "Fly home"], ["14:20", "Hide the package"], ["14:58", "The visitor"], ["18:18", "The next morning"], ["21:04", "Meditate with Lucia"]) },
   { id: "@cal-fishing", date: "2026-12-31", county: "mariana-county", job: "cal-fishing", t: "Cal's fishing challenge and the piano", len: "2:16", poster: "mission/cal-bigger-fish-catch.webp",
     parts: p(["0:00", "Cal's spot"], ["0:28", "Fish for the parrotfish"], ["1:29", "The catch"], ["1:57", "Desert Island Piano", W + "curiosity-20"]) },
