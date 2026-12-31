@@ -464,17 +464,16 @@
        ]
       },
       {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
-       "at": 14
-      },
-      {
        "k": "ops-kingfishers",
        "tag": "rob",
-       "t": "**The Kingfishers' two open hideouts in Grassrivers.** Down to Earth has just given you combat focus, so now is the time. Stock up before you set out: body armor, snacks for your health and ammo for a rifle and a handgun. Take the boat to Fishing Shacks first, do the tree effigies below, then finish at Manatee Motel on the east side of the same swamp. There are plenty of enemies for Speed Kills, Headshots and Gunslinger. Sunrise RV Park, the gang's third hideout, stays shut until Chapter 2, so it comes later on the route.",
+       "t": "**Fishing Shacks, the Kingfishers' island in Wetman Bay.** Down to Earth has just given you combat focus, so now is the time. Stock up before you set out, because there's a second hideout at the end of this trip: body armor, snacks for your health and ammo for a rifle and a handgun. Go by boat straight from Cal's spot. [How to clear it](/guides/gang-operations/#shacks).",
        "hits": [
-        "gangop:kingfishers:fishing-shacks",
-        "gangop:kingfishers:manatee-motel"
+        "gangop:kingfishers:fishing-shacks"
        ]
+      },
+      {
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
+       "at": 14
       },
       {
        "c": "survival:angler"
@@ -483,6 +482,14 @@
        "k": "kirk-effigies",
        "tag": "side",
        "t": "**Search for Tree Effigies (Kirk).** He texts soon after the first job, the same night for us. There are more than three effigies in the swamp, but any three finish the job, at any time of day. [Kirk's strand](/guides/side-contacts/#kirk)."
+      },
+      {
+       "k": "ops-manatee",
+       "tag": "rob",
+       "t": "**Manatee Motel, on the east side of the same swamp.** The Kingfishers' second hideout, with plenty of enemies for the three rows below. Sunrise RV Park, their third, stays shut until Chapter 2, so it comes later on the route.",
+       "hits": [
+        "gangop:kingfishers:manatee-motel"
+       ]
       },
       {
        "c": "combat:speed-kills"

@@ -111,6 +111,12 @@ On the map the place shows up as *Strange Noises* before you've been inside. It'
 {%- for v in ownVideos %}{% if v.job == "ops-exotic" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
 </div>
 
+<h2 id="shacks">Fishing Shacks: the island in Wetman Bay</h2>
+
+Before you've been there, the map only shows a **Robbery Opportunity** that Donnie mentioned. There's no road, so take a boat, and stock up on body armor and ammo first. Shoot the two guards by the water before you land, then clear the shacks. The one valuable that counts is the **Kingfishers W-22**, in an open gun case on the kitchen counter in the main shack. Pick it up and the operation is cleared.
+
+{% mshots "fishing-shacks", "map|The Kingfishers' island in Wetman Bay", "w22|The Kingfishers W-22 in its case in the kitchen" %}
+
 <h2 id="rewards">Trophy, cheat and 100%</h2>
 
 | What | Needs |
