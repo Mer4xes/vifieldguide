@@ -481,26 +481,16 @@
        "t": "**Search for Tree Effigies (Kirk).** He texts soon after the first job, the same night for us. There are more than three effigies in the swamp, but any three finish the job, at any time of day. Stay in the boat from Fishing Shacks and take the three on our map. [Kirk's strand](/guides/side-contacts/#kirk)."
       },
       {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
-       "at": 14
-      },
-      {
        "k": "ops-manatee",
        "tag": "rob",
-       "t": "**Manatee Motel, on the east side of the same swamp.** The Kingfishers' second hideout, with plenty of enemies for the two rows below. Sunrise RV Park, their third, stays shut until Chapter 2, so it comes later on the route.",
+       "t": "**Manatee Motel, on the east side of the same swamp.** The Kingfishers' second hideout; the boat takes you almost to the door. [What to take](/guides/gang-operations/#motel). Sunrise RV Park, their third, stays shut until Chapter 2, so it comes later on the route.",
        "hits": [
         "gangop:kingfishers:manatee-motel"
        ]
       },
       {
-       "c": "combat:headshots"
-      },
-      {
-       "k": "t-gunslinger",
-       "track": "trophy:gunslinger",
-       "tag": "trophy",
-       "t": "**Gunslinger:** take down 5 enemies in one use of combat focus. Easiest at a [gang operation](/guides/gang-operations/) with a full Focus bar and an assault rifle, or a grenade launcher into a tight group.",
-       "guide": "/trophies/gunslinger/"
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
+       "at": 14
       },
       {
        "k": "mill-station",
@@ -510,7 +500,21 @@
        "hits": [
         "gangop:other:mill-station-radar-base",
         "gangop:polilla:palmer-fishing-warehouse"
+       ],
+       "near": [
+        "discovered-styles:watch-octane-elite"
        ]
+      },
+      {
+       "c": "combat:headshots",
+       "n": "Both hideouts in the row above have groups of guards indoors."
+      },
+      {
+       "k": "t-gunslinger",
+       "track": "trophy:gunslinger",
+       "tag": "trophy",
+       "t": "**Gunslinger:** take down 5 enemies in one use of combat focus. Easiest at a [gang operation](/guides/gang-operations/) with a full Focus bar and an assault rifle, or a grenade launcher into a tight group.",
+       "guide": "/trophies/gunslinger/"
       },
       {
        "m": 15,

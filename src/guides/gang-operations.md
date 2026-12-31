@@ -117,6 +117,12 @@ Before you've been there, the map only shows a **Robbery Opportunity** that Donn
 
 {% mshots "fishing-shacks", "map|The Kingfishers' island in Wetman Bay", "w22|The Kingfishers W-22 in its case in the kitchen" %}
 
+<h2 id="motel">Manatee Motel: the tiger and the sniper rifle</h2>
+
+The motel is by the road on the edge of Grassrivers, and there's a waterway almost up to the door if you come by boat. You may run into a **loose tiger** here early on. That's a one-time encounter and doesn't clear the place: once it's over, the motel is an ordinary hideout with guards. What you need is the **Kingfishers Laird 350**, a sniper rifle in an open gun case on the counter in the room with the sink. We never got the chance for [Headshots](/guides/challenges/) here, so don't count on it for that.
+
+{% mshots "manatee-motel", "map|Manatee Motel on the map, with the waterway to the northwest", "laird|The Kingfishers Laird 350 in its case" %}
+
 <h2 id="rewards">Trophy, cheat and 100%</h2>
 
 | What | Needs |
