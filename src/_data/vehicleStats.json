@@ -1674,27 +1674,22 @@
   "muscle|’55 Vapid Stanier": "vvc-vapid-stanier-01",
   "super|’95 Grotti Cheetah": "ue-grotti-cheetah-01"
  },
- "shown": {
-  "coupes|’82 Imponte Ruiner": "Shown: the Turbo Ruiner Standout",
-  "coupes|’32 Vapid Hustler": "Shown: the Driveshaft Hustler Standout"
- },
- "alias": {
-  "coupes|’32 Vapid Hustler": "sto/driveshaft-hustler.webp"
- },
+ "shown": {},
+ "alias": {},
  "covers": {
-  "coupes": "uebermacht-apoc",
-  "muscle": "77-imponte-phoenix",
+  "coupes": "maibatsu-penumbra",
+  "muscle": "70-vapid-ganado",
   "off-road": "67-vapid-dominator-buggy",
   "pickups": "vapid-sandking-xt",
-  "sedans": "obey-tailgater-s",
-  "sports": "pfister-comet-s2",
+  "sedans": "dinka-chavos-xs",
+  "sports": "grotti-carbonizzare",
   "super": "95-grotti-cheetah",
-  "suvs": "uebermacht-rebla-gts",
-  "vans": "83-willard-moocher",
-  "bikes": "maibatsu-manchez",
-  "watercraft": "nagasaki-tao",
-  "aircraft": "mammoth-dodo",
-  "trucks": "cartright-hauler",
-  "industrial": "b3000-excavator"
+  "suvs": "gallivanter-baller",
+  "vans": "78-osprey-journey",
+  "bikes": "del-perro-scorcher",
+  "trucks": "97-interstate-benson",
+  "industrial": "b3000-excavator",
+  "emergency": "declasse-ambulance",
+  "transport": "whiffler-dashound"
  }
 }
