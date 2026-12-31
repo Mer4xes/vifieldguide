@@ -464,6 +464,12 @@
        ]
       },
       {
+       "k": "x-merman",
+       "tag": "extra",
+       "t": "**The merman and his camera.** On one of the small islands near the piano we met a man in a fish tail, filming himself on the beach. We helped him out with the water. [Random events](/guides/random-events/).",
+       "track": "revent:merman"
+      },
+      {
        "k": "ops-kingfishers",
        "tag": "rob",
        "t": "**Fishing Shacks, the Kingfishers' island in Wetman Bay.** Down to Earth has just given you combat focus, so now is the time. Stock up before you set out, because there's a second hideout at the end of this trip: body armor, snacks for your health and ammo for a rifle and a handgun. Go by boat straight from Cal's spot. [How to clear it](/guides/gang-operations/#shacks).",
@@ -474,6 +480,12 @@
       {
        "c": "combat:speed-kills",
        "n": "Comes by itself in an early shootout, so you may already have it. If not, Fishing Shacks has enough enemies."
+      },
+      {
+       "k": "x-boat",
+       "tag": "extra",
+       "t": "**The exploding drug boat.** Between Fishing Shacks and the tree effigies a smuggler's boat blew up. [What to do](/guides/random-events/).",
+       "track": "revent:exploding-boat"
       },
       {
        "k": "kirk-effigies",
@@ -504,17 +516,6 @@
       {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
        "at": 14
-      },
-      {
-       "c": "combat:headshots",
-       "n": "Both hideouts in the row above have groups of guards indoors."
-      },
-      {
-       "k": "t-gunslinger",
-       "track": "trophy:gunslinger",
-       "tag": "trophy",
-       "t": "**Gunslinger:** take down 5 enemies in one use of combat focus. Easiest at a [gang operation](/guides/gang-operations/) with a full Focus bar and an assault rifle, or a grenade launcher into a tight group.",
-       "guide": "/trophies/gunslinger/"
       },
       {
        "m": 15,
@@ -597,6 +598,17 @@
        "tag": "bond",
        "t": "**Swamped, back home:** tell Lucia about Brian's retirement when the prompt comes up. It's timed. Keep quiet and she finds out in Recalibration, and the relationship drops.",
        "miss": true
+      },
+      {
+       "c": "combat:headshots",
+       "n": "The shootout in Clear Skies and the camp in Swamped are the next good chances: go in with a full Focus bar. We tried at Manatee Motel, Palmer and Mill Station first and never got four in one go."
+      },
+      {
+       "k": "t-gunslinger",
+       "track": "trophy:gunslinger",
+       "tag": "trophy",
+       "t": "**Gunslinger:** take down 5 enemies in one use of combat focus. Easiest at a [gang operation](/guides/gang-operations/) with a full Focus bar and an assault rifle, or a grenade launcher into a tight group.",
+       "guide": "/trophies/gunslinger/"
       },
       {
        "m": 17
