@@ -472,6 +472,10 @@
        ]
       },
       {
+       "c": "combat:speed-kills",
+       "n": "Comes by itself in an early shootout, so you may already have it. If not, Fishing Shacks has enough enemies."
+      },
+      {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
        "at": 14
       },
@@ -486,13 +490,10 @@
       {
        "k": "ops-manatee",
        "tag": "rob",
-       "t": "**Manatee Motel, on the east side of the same swamp.** The Kingfishers' second hideout, with plenty of enemies for the three rows below. Sunrise RV Park, their third, stays shut until Chapter 2, so it comes later on the route.",
+       "t": "**Manatee Motel, on the east side of the same swamp.** The Kingfishers' second hideout, with plenty of enemies for the two rows below. Sunrise RV Park, their third, stays shut until Chapter 2, so it comes later on the route.",
        "hits": [
         "gangop:kingfishers:manatee-motel"
        ]
-      },
-      {
-       "c": "combat:speed-kills"
       },
       {
        "c": "combat:headshots"
