@@ -1173,7 +1173,7 @@ document.addEventListener("click", (e) => {
   const rows = {};
   const seen = {};
   groups.forEach((g) => [...g.querySelectorAll(":scope > ul > li[data-track-row]")].forEach((li) => {
-    if (li.querySelector(".rt-mission, .rt-limited, .rt-save, .rt-bond")) return;
+    if (li.querySelector(".rt-mission, .rt-limited, .rt-save, .rt-bond, .rt-extra")) return;
     const input = li.querySelector(":scope > label > input[data-track]");
     if (!input) return;
     // The same tick key can sit on several rows (a trophy started in one chapter and finished later):
@@ -1280,7 +1280,7 @@ document.addEventListener("click", (e) => {
   const groups = [...document.querySelectorAll(".pnr.route")];
   const isDone = (b) => b.checked || !!b.closest(".is-boxed");
   const sweep = () => groups.forEach((g) => {
-    const rows = [...g.querySelectorAll(":scope > ul > li")];
+    const rows = [...g.querySelectorAll(":scope > ul > li:not(.rextra)")];
     const cleared = rows.length > 0 && rows.every((li) => {
       const boxes = [...li.querySelectorAll("input[data-track]")];
       return boxes.length > 0 && boxes.every(isDone);
@@ -1307,6 +1307,20 @@ document.addEventListener("click", (e) => {
   hide.addEventListener("click", () => {
     on = !on; setHide(on);
     try { localStorage.setItem(K, on ? "1" : "0"); } catch (e) {}
+  });
+  // "Hide extras" takes away the rows from our own run that the 100% doesn't need (tag "extra"). A display preference.
+  const ex = bar.querySelector("[data-route-extras]");
+  const setEx = (v) => {
+    document.body.classList.toggle("route-hide-extras", v);
+    ex.setAttribute("aria-pressed", v ? "true" : "false");
+    ex.classList.toggle("is-on", v);
+  };
+  let exOff = false;
+  try { exOff = localStorage.getItem("vfg.extras.v1") === "0"; } catch (e) {}
+  setEx(exOff);
+  ex.addEventListener("click", () => {
+    exOff = !exOff; setEx(exOff);
+    try { localStorage.setItem("vfg.extras.v1", exOff ? "0" : "1"); } catch (e) {}
   });
   bar.querySelector("[data-route-next]").addEventListener("click", () => {
     const box = ids.flatMap((id) => parts[id] || []).find((b) => !b.checked && !b.closest(".is-boxed"));

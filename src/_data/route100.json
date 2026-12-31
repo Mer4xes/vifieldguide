@@ -92,6 +92,16 @@
        "track": "col:magazines-books-comics:off-the-hook"
       },
       {
+       "k": "x-dolores",
+       "tag": "extra",
+       "t": "**Feed Dolores,** the snake in Jason's house. It gives a temporary Focus boost, and you can do it again and again in Chapter 1, so it's handy before a fight."
+      },
+      {
+       "k": "x-train",
+       "tag": "extra",
+       "t": "**Train at home in the morning.** There's a bench and machines right outside the house. A session after waking up gave us full Strength by the third day. [Training at home](/guides/fitness/#home)."
+      },
+      {
        "c": "sports:basketball-streak",
        "n": "Do it the day you move into Jason's house: the hoop at the bottom of his stairs is right there, so stand still and keep shooting. Save first.",
        "near": [
@@ -131,6 +141,16 @@
        ]
       },
       {
+       "k": "x-canoes",
+       "tag": "extra",
+       "t": "**The safe in the Canoes and Kayaks rental,** on the east side of Key Lento. There was $1,140 in ours. [How safes work](/guides/beginner-tips/#safes)."
+      },
+      {
+       "k": "x-standouts",
+       "tag": "extra",
+       "t": "**Two Standout cars** on the east side of Key Lento, to scan or drive: the [Turbo Ruiner](/vehicles/standouts/hot-rods/) and the [Driveshaft Hustler](/vehicles/standouts/driveshaft-famous/). They aren't always there."
+      },
+      {
        "m": 4,
        "near": [
         "basketball-hoops:kl-surfside-court",
@@ -145,12 +165,37 @@
        "n": "Lab Fees starts at The Wonder Whale in the west of Key Lento, so take the west side on the way there, in the order below."
       },
       {
+       "k": "x-whale",
+       "tag": "extra",
+       "t": "**A first outfit at [The Wonder Whale](/shops/#shop-wonder-whale), $56.** We bought the Key Lento Sunset T-Shirt in Dark Blue ($44) and the Beaded Bracelet Set in Onyx & Walnut ($12), and wore them with the shorts Jason already owns."
+      },
+      {
+       "k": "x-woodland",
+       "tag": "extra",
+       "t": "**One more Standout car,** the [Flower Child Woodland](/vehicles/standouts/fine-art/): a green car with a rainbow and a peace sign, by the psychic's place. Often missing."
+      },
+      {
        "m": 5,
        "near": [
         "basketball-hoops:kl-red-lotus",
         "waink-locations:sculpture-plaque"
        ],
        "n": "Afterwards, finish the far west end of Key Lento."
+      },
+      {
+       "k": "x-moonstone",
+       "tag": "extra",
+       "t": "**The safe in the back of the Moonstone Cafe.** We took it during Lab Fees, while the rent round had us there anyway."
+      },
+      {
+       "k": "x-haircut",
+       "tag": "extra",
+       "t": "**A haircut at [Barnacle Beauties](/shops/#shop-barnacle), $60.** We went for the Crew Cut ($38) and Heavy Stubble ($22)."
+      },
+      {
+       "k": "x-nifty",
+       "tag": "extra",
+       "t": "**The tourist look from [Nifty Threads](/shops/#shop-nifty), $50.** Hawaiian Shirt in Teal Tropical Leaf Print ($22), Cheap Crew Neck T-Shirt in Stained Ivory ($8) and Weathered Canvas High Tops in Black & White ($20)."
       },
       {
        "k": "north-kl",
@@ -203,6 +248,17 @@
        "n": "The mission leaves you in Hamlet: take the town's collectibles from east to west, in the order below."
       },
       {
+       "k": "x-thrift",
+       "tag": "extra",
+       "t": "**A new outfit from [Hamlet Thrift](/shops/#shop-hamlet-thrift), $60.** Worn Twin Pocket Shirt in Gray & Blue Plaid ($23), Stained T-Shirt in light gray ($11) and Pre-Owned Straight Jeans in Faded Sand Wash ($26). This is what Jason wears in most of our Chapter 1 videos."
+      },
+      {
+       "k": "x-hunters",
+       "tag": "extra",
+       "t": "**The hunting accident,** a [random event](/guides/random-events/). We ran into it just south of Hamlet. Help the two hunters and drive them to the hospital: you get the Hunter's Laird 350 and 3% Focus.",
+       "track": "uw:side:hunters-laird-350"
+      },
+      {
        "m": 7,
        "near": [
         "collectible-cards:nine-aimie",
@@ -227,6 +283,12 @@
       {
        "m": 8,
        "n": "Aim at the bikers, not Arnold's car: hitting the car can kill him. Spare him at the end: he sends $10,000 in Chapter 4. The two gaps in the broken bridge count as [stunt jumps](/guides/stunts/) by themselves: tick Key Lento Bridge West and East."
+      },
+      {
+       "k": "x-yard-sale",
+       "tag": "extra",
+       "t": "**Ms. Sharleen's yard sale,** just up the road from Jason's house. It was on the morning after Hey Arnold! Pet Gary the alligator for some Focus; she also has [three pieces of clothing](/shops/#shop-yard-sale) you won't see in the shops here, $21 for all of them.",
+       "track": "revent:yard-sale"
       },
       {
        "m": 9,
@@ -254,6 +316,11 @@
        "t": "**Fix up Jason's house.** [The four repairs](/guides/optional-jobs/#house-repairs) are open from your first free roam and cost nothing, but all four take most of an in-game day. We did them the day after Feng Shui, before the errands: Cal has a line about the bedroom wall, and Lucia notices the house in Coming Home. While you're under the house, hang the punching bag from the shed: it's your [Cardio workout](/guides/fitness/#home) until the gyms open."
       },
       {
+       "k": "x-paint",
+       "tag": "extra",
+       "t": "**Paint the wall while you're at it.** It's only for looks. We picked Tropical Green over Stormy Blue and Pastel Peach. [How it works](/guides/optional-jobs/#house-repairs)."
+      },
+      {
        "k": "ch1-errands",
        "tag": "side",
        "t": "**[Optional errands](/walkthrough/coming-home/#step-1) before Coming Home:** Buy Lucia a Necklace (The Siren's Chest, $475) and Get The Chop (Barnacle Beauties next door) in the south of Key Lento, Buy Flowers and Pick Up Groceries (Key Lento Mini-Mart) near The Wonder Whale, and Get Lucia's Clothes from Andy at the Manatee's Rest bar in the north. The haircut only shows up if you haven't had one yet. Take the clothes in Jason's own car, and do them all before you pick Lucia up."
@@ -271,6 +338,12 @@
      "items": [
       {
        "m": 11
+      },
+      {
+       "k": "x-sighting",
+       "tag": "extra",
+       "t": "**A Skunk Ape sighting.** One crossed the dirt road ahead of us near Hamlet on the way into Clean Up After Donnie, in broad daylight. It's a [random event](/guides/random-events/), so yours may turn up somewhere else.",
+       "track": "revent:skunk-ape"
       },
       {
        "m": 13,
@@ -296,6 +369,12 @@
        "miss": true
       },
       {
+       "k": "x-broken-car",
+       "tag": "extra",
+       "t": "**The broken-down car,** a [random event](/guides/random-events/) by the main road in Key Lento at night. There's a bag in the trunk; ours held narcotics worth $1,600.",
+       "track": "revent:broken-down-car"
+      },
+      {
        "k": "ops-exotic",
        "tag": "rob",
        "t": "**Your first gang operation: Exotic Animals Front.** All 39 gang operations count for the 100%, and one from each gang earns Pest Control, so we take them as we pass. An operation only counts once every key valuable is gone. Go in quietly where you can: it keeps your [criminal profile](/guides/criminal-profile/) clean for the ending. The cash you make is lost with Chapter 1, but the operation stays ticked. Talk to the parrot before you leave: it gives away [a second stash](/guides/gang-operations/#exotic). [How operations work](/guides/gang-operations/#how).",
@@ -310,6 +389,11 @@
       {
        "c": "shopping:well-armed",
        "n": "Wait until Buck Me: any gun at $1,000 or more needs the bank account. Chapter 1 pays well, and cash you carry is lost in mission 20. Spend it on guns and gun upgrades at the five gun stores in Mariana County; a cheap finish on five longarms already covers that half of Stylishly Armed. [Gun stores](/guides/shops/#ammu-nation)."
+      },
+      {
+       "k": "x-guns",
+       "tag": "extra",
+       "t": "**The guns we bought:** Klose K17 ($975), Duke 1922 ($1,050), Mahi Nipper .38 ($1,160, only at [Chuck's](/shops/#shop-chucks)), Duke 556 ($1,450), Fortune & Son Laird 350 ($950) and Gorse 425 ($850). For the fights ahead we'd carry the Duke 556, the Moreland 850 shotgun from Gear Up and the Duke 1922."
       },
       {
        "k": "investigate-pilot",
@@ -345,6 +429,11 @@
         "cocaine-flamingos:gullet-box",
         "cocaine-flamingos:gullet-water"
        ]
+      },
+      {
+       "k": "x-terrace",
+       "tag": "extra",
+       "t": "**Sunset with Lucia.** We came home from the swamps and found her on the terrace. Walk up to her, hold L2 and pick the heart: they stand there for a moment, and it's good for the [relationship](/guides/relationship/)."
       },
       {
        "k": "kirk-ape",

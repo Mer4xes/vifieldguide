@@ -11,6 +11,13 @@
  "entries": [
   {
    "date": "2026-12-31",
+   "kind": "route",
+   "title": "Optional extras from our own run",
+   "text": "The 100% route now also shows what we do on the side in our own playthrough: outfits with prices, haircuts, safes, guns and random events. They are marked Optional, they do not count toward the 100%, and Hide extras takes them away. A new button also shows how far our run has got.",
+   "url": "/guides/100-percent-route/"
+  },
+  {
+   "date": "2026-12-31",
    "kind": "guide",
    "title": "Edition extras: when and where",
    "text": "Every Ultimate Edition and Vintage Vice City Pack item now says which chapter it turns up in and where to find it, with a tick to mark it collected. Two of them only work in Chapter 1, and the 100% route now warns you before that chapter ends.",

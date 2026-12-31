@@ -2104,3 +2104,8 @@ a.rshot{text-decoration:none}
 .route-bar .route-here{border-color:rgba(255,178,77,.6);color:var(--gold);text-decoration:none}
 #revised-end{scroll-margin-top:calc(var(--nav-h) + 110px)}
 @media (max-width:560px){.route-acts{gap:6px}.route-acts .fchip{padding-left:9px;padding-right:9px;font-size:10.5px;letter-spacing:0;white-space:nowrap}}
+/* 100% route: optional extras from our own run (Hauk, Dec 31) */
+.track .rt-extra,.route-legend .rt-extra{color:#9fb4ff}
+.track li.rextra{border-style:dashed;border-color:rgba(159,180,255,.35);background:transparent}
+.route-hide-extras .rextra{display:none}
+.route-acts{overflow-x:auto;scrollbar-width:none}.route-acts::-webkit-scrollbar{display:none}.route-acts>*{flex:none}
