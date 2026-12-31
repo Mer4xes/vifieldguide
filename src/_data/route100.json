@@ -514,6 +514,18 @@
        ]
       },
       {
+       "c": "shopping:vehicle-modder",
+       "n": "A good use for Chapter 1 cash. We did it at Coastal Auto Care in Key Lento with Jason's Ganado: hood catches ($275), small spoiler ($185), overriders front and rear ($190 each) and window tint ($135), about $975 in all. It pops when you drive out. [Mod shops](/guides/shops/#mod-shops)."
+      },
+      {
+       "c": "shopping:well-groomed",
+       "n": "We did it in one visit to Barnacle Beauties in Key Lento, switching between the Red Braided Cornrows Top Knot ($175, once you've scanned the poster) and the long standard cuts ($55 to $66) until we had spent about $1,130. [All salons by county](/guides/shops/#salons)."
+      },
+      {
+       "c": "shopping:grocery-shopper",
+       "n": "We did it at Three Sheets Liquor in Key Lento: 13 Pindayho six-packs from the fridge, $260. Any [convenience store](/guides/shops/#convenience-stores) or [liquor store](/guides/shops/#liquor-stores) counts."
+      },
+      {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
        "at": 14
       },
@@ -662,10 +674,6 @@
       },
       {
        "c": "fitness:foot-travel"
-      },
-      {
-       "c": "shopping:vehicle-modder",
-       "n": "Another good use for Chapter 1 cash: five mods at one of the two mod shops in Mariana County: Coastal Auto Care for retro cars, Capri Classic for muscle cars. Bring a car that fits the shop. Bank what's left before mission 20. [Mod shops](/guides/shops/#mod-shops)."
       },
       {
        "m": 19
@@ -2071,10 +2079,6 @@
        "c": "vehicle:throttled"
       },
       {
-       "c": "shopping:grocery-shopper",
-       "n": "Any [convenience store](/guides/shops/#convenience-stores) or [liquor store](/guides/shops/#liquor-stores) counts: there are 72 convenience stores, so one is always close."
-      },
-      {
        "k": "russo",
        "tag": "side",
        "track": "russo:rumba",
@@ -2535,10 +2539,6 @@
      "items": [
       {
        "c": "shopping:custom-ride"
-      },
-      {
-       "c": "shopping:well-groomed",
-       "n": "[All 18 hair and beauty salons by county](/guides/shops/#salons)."
       },
       {
        "c": "shopping:well-dressed",
