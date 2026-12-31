@@ -1677,7 +1677,7 @@
  "shown": {},
  "alias": {},
  "covers": {
-  "coupes": "maibatsu-penumbra",
+  "coupes": "fathom-fr36",
   "muscle": "70-vapid-ganado",
   "off-road": "67-vapid-dominator-buggy",
   "pickups": "vapid-sandking-xt",
@@ -1685,11 +1685,13 @@
   "sports": "grotti-carbonizzare",
   "super": "95-grotti-cheetah",
   "suvs": "gallivanter-baller",
-  "vans": "78-osprey-journey",
+  "vans": "83-willard-moocher",
   "bikes": "del-perro-scorcher",
-  "trucks": "97-interstate-benson",
+  "trucks": "mtl-packer",
   "industrial": "b3000-excavator",
   "emergency": "declasse-ambulance",
-  "transport": "whiffler-dashound"
+  "transport": "whiffler-dashound",
+  "watercraft": "rugger-rhode",
+  "utility": "80-interstate-yankee"
  }
 }
