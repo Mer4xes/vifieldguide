@@ -489,21 +489,21 @@
        ]
       },
       {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
-       "at": 14
-      },
-      {
        "k": "mill-station",
        "tag": "side",
        "track": "boost:mill-station",
-       "t": "**Mill Station Radar Base, for the health boost.** A gang operation in Grassrivers, north of Watson Bay, so you clear it for the checklist at the same time. In the lab, next to the medical chair, is the **Experimental Drug**: it raises maximum health for good. Bring a body vest and plenty of ammo, or save it for later if it's too much for you now. Palmer Fishing Warehouse is out on the water off Watson Bay, just south-west of here, so take it by boat on the same trip. [How to get in](/guides/stat-boosts/#mill-station).",
+       "t": "**Palmer Fishing Warehouse, then Mill Station Radar Base for the health boost.** Two gang operations by Watson Bay, best by boat straight from Key Lento. Palmer is first, on the southern tip of Bobcat Key: go in from the docks behind the northern building, everything is upstairs. [What to take](/guides/gang-operations/#palmer). Then carry on north past the town to the bridge and walk up to Mill Station. In the lab there, next to the medical chair, is the **Experimental Drug**: it raises maximum health for good. The guards wear armor, so bring a body vest and plenty of ammo. [How to get in](/guides/stat-boosts/#mill-station).",
        "hits": [
-        "gangop:other:mill-station-radar-base",
-        "gangop:polilla:palmer-fishing-warehouse"
+        "gangop:polilla:palmer-fishing-warehouse",
+        "gangop:other:mill-station-radar-base"
        ],
        "near": [
         "discovered-styles:watch-octane-elite"
        ]
+      },
+      {
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
+       "at": 14
       },
       {
        "c": "combat:headshots",

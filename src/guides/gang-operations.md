@@ -123,6 +123,22 @@ The motel is by the road on the edge of Grassrivers, and there's a waterway almo
 
 {% mshots "manatee-motel", "map|Manatee Motel on the map, with the waterway to the northwest", "laird|The Kingfishers Laird 350 in its case" %}
 
+<h2 id="palmer">Palmer Fishing Warehouse: everything upstairs</h2>
+
+La Polilla Negra's warehouse sits on the southern tip of **Bobcat Key**, across from Watson Bay. Come by boat to the docks behind the northern building: there's a guard on them, so deal with him from the water first. All three valuables are on the upper floor of that building:
+
+- The gold **La Polilla Negra KZ-59**, in a gun case by the window.
+- The **safe**, code **1886**.
+- The **Crowex Octane 'Elite'** watch, on the table with the lamp. It also counts as one of the [luxury watches](/collectibles/discovered-styles/).
+
+{% mshots "palmer", "map|Palmer Fishing Warehouse on Bobcat Key", "kz59|The gold KZ-59 in its case by the window" %}
+
+<h2 id="mill">Mill Station Radar Base: the lab in the ruin</h2>
+
+The old radar station stands by the road in Grassrivers, just north of the bridge from Watson Bay. The guards wear body armor, so aim for the head. Two valuables count: the **Hostile Super400** shotgun on a shelf in the storage room, and the cash in the **office safe**, which has no code; break it open. Don't leave without the **Experimental Drug** in the lab, a permanent health boost. [How to get in, step by step](/guides/stat-boosts/#mill-station).
+
+{% mshots "mill-station", "outside|The station seen from the road", "map|Mill Station on the map, north of Watson Bay", "indoor|Inside the building: we're in the storage room with the shotgun", "super400|The Hostile Super400 on the shelf" %}
+
 <h2 id="rewards">Trophy, cheat and 100%</h2>
 
 | What | Needs |
