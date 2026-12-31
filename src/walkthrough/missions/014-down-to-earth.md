@@ -16,6 +16,7 @@ objectives:
   - Drop the packages at the three spots
   - Hide what's left before the visitor arrives
 rewards:
+  - { label: Cash, value: "$500 through BuckMe" }
   - { label: Unlocked, value: "Combat focus, in the shootout" }
   - { label: Unlocked, value: "Meditation, with Lucia at the house" }
 sources:
@@ -30,9 +31,15 @@ It starts at Brian's marina in Key Lento and is mostly flying, with one fight in
 
 Brian puts Jason to work first. Clean the boat at the marina with the pressure washer until the job is done.
 
+{% mshots "down-to-earth", "map|Brian's marina, Key Lento", "boat|Pressure wash the whole hull" %}
+
+> **Tip:** Once Brian has sent you to the plane, step into his office first. *The Cowboy's Prayer is to Die Young* lies on the small round table by the armchair. The office was locked for us until this mission, and it closes for good later in the story.
+
 ## Fly to Bobcat Bay
 
 Board the seaplane and fly to Bobcat Bay to collect the package.
+
+{% mshots "down-to-earth", "seaplane|The seaplane at the marina", "landing|Coming in over the water at Bobcat Bay" %}
 
 ## The shootout
 
@@ -44,9 +51,13 @@ Things turn violent at the pickup. How you handle it feeds Jason's criminal prof
 
 On the way back there are three drop points for the package. Fly to each marker and let the drop happen.
 
+{% mshots "down-to-earth", "drop|Land next to the boat", "drop-2|Lucia handles the drop from the plane" %}
+
 ## Hide it
 
 Back at the house, hide the leftover package before the visitor arrives. Follow the marker to the hiding spot.
+
+{% mshots "down-to-earth", "hide|The hiding spot at the house" %}
 
 > **Spoiler:** The visitor is Lucia's parole officer.
 
@@ -55,3 +66,5 @@ Back at the house, hide the leftover package before the visitor arrives. Follow 
 Back at the house, Lucia asks on the balcony whether you want to meditate with her. It's optional. Say yes and the meditation itself happens down on the jetty; the mission ends at home once it's done. This is the first meditation in the game.
 
 > **Note:** This first meditation isn't needed for the [Positive Mental Attitude](/trophies/positive-mental-attitude/) trophy. If you skip it, Learn to Meditate Together comes up in Chapter 2 instead, and doing one of the two opens the other spots.
+
+{% mshots "down-to-earth", "meditate|Hold L2 and R2 to breathe in" %}
