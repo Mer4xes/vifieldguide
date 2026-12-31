@@ -150,9 +150,13 @@ Some time after you've left the first package at Donnie's trailer in Clean Up Af
 
 {% mshots "lost-drugs", "zone-1|Recreation Area on the map", "zone-2|Burned Houses on the map", "zone-3|Pelican Valley on the map", "zone-4|Thorpe Adventures on the map" %}
 
-{% mshots "lost-drugs", "dock|Recreation Area: the package on the pier", "south-house|Burned Houses: the south shore", "north-house|Burned Houses: the lone house on the north shore", "pool|Burned Houses: the paddling pool by the slide" %}
+{% mshots "lost-drugs", "tree|Recreation Area: shoot the package down from the tree", "dock|Recreation Area: the package on the pier", "south-house|Burned Houses: the south shore", "north-house|Burned Houses: the lone house on the north shore", "pool|Burned Houses: the paddling pool by the slide" %}
 
 {% mshots "lost-drugs", "pelican-1|Pelican Valley: the package on the rocks", "pelican-2|Pelican Valley: the package in the mud", "thorpe-outside|Thorpe Adventures: the torn-open package outside", "thorpe-inside|Thorpe Adventures: the half brick on the counter", "chest|The chest behind Donnie's trailer" %}
+
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "lost-drugs" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
 
 <h3 id="clock-out">Clock Out</h3>
 

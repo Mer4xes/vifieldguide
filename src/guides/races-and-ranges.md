@@ -166,6 +166,10 @@ jumpLabels: {"overview": "Checklist and trophies", "drones": "Drone races"}
 <p class="stunt-how">Leonida has 17 pool tables, but only seven have someone to play. Beat five of them for the checklist. The pool <a href="/guides/challenges/">challenges</a> (a winning streak and a triple bank shot) can be done along the way.</p>
 {% mshots "rusty-anchor", "map|The Rusty Anchor on the map", "pool|The opponent in The Rusty Anchor" %}
 {% mshots "skeeters", "map|Skeeter's on the map, on the south edge of Hamlet", "pool|The opponent and the tables in Skeeter's" %}
+
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "pool-skeeters" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
 <p class="stunt-how">Bring cash: with nothing in your pocket you have to find an ATM before you can play. If you lose, you can play again.</p>
 <div class="trophies chal-list">
 {%- for p in racesRanges.pool %}

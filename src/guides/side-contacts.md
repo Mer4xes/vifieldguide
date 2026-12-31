@@ -394,6 +394,10 @@ Cal is Jason's fishing buddy from Key Lento. It opens after [Feng Shui](/walkthr
 
 {% mshots "cal-bigger-fish", "spot|Cal's spot in Gambit Bay, northwest of Key Lento", "cast|Fishing from the bow with the anchor down", "catch|A stoplight parrotfish of 1.05 kg, big enough for Cal", "reply|The photo sent to Cal" %}
 
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "cal-fishing" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
+
 <ol class="strand">
 <li><div class="strand-h">Catch a Bigger Fish <span class="chip plain">Chapter 1 on</span> <span class="flag">Jason</span></div><span class="strand-pay">Focus boost + trophy</span><p>You need a boat. If Jason's own isn't at the house, take one: the docks by the Rusty Anchor usually have a couple of fishing boats tied up. Head to the marked spot, open the vehicle menu and drop the <b>anchor</b> so you stay put. Take the rod out of your weapon wheel (bottom-right slot), keep the basic <b>Small Saltwater Lure</b> on and cast. Cal wants a <b>stoplight parrotfish over 2 lbs</b>: anything smaller doesn't count, so keep casting until one bites. When you land one big enough, take a photo of the catch (X / A) and send it to Cal to win.</p></li>
 <li><div class="strand-h">Second round <span class="chip plain">After Day Release</span> <span class="flag">Jason</span></div><p>First buy the lure Cal asks for (Buy Fishing Lure). Then take a boat to his new spot in the <b>Leonida Straits</b>, anchor and fish until you land an <b>Atlantic spadefish heavier than 2.7 kg</b> (about 6 lbs), then take a photo of the catch and send it to Cal.</p></li>
@@ -443,7 +447,15 @@ Kirk is a cryptid hunter in the Mariana County swamps, chasing a creature he cal
 
 {% mshots "skunk-ape", "map|Search for the Skunk Ape on the map, near Pelican River", "truck|Kirk by his truck", "feeding|The feeding site in the middle of the circle", "marks|The marks on the tree", "effigy|The effigy at the edge of the woods" %}
 
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "kirk-ape" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
+
 {% mshots "tree-effigies", "map|The search area for the tree effigies", "spots|Our three, marked with green stars", "1-map|First: across the water from the research lab", "1|The first effigy", "2-map|Second: the island just north of Kirk's icon", "2|The second effigy", "3-map|Third: between the channels to the southeast", "3|The third effigy" %}
+
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "kirk-effigies" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
 
 <h2 id="billy">Billy and the Thrillbilly crew</h2>
 

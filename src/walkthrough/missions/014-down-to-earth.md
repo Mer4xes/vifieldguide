@@ -47,6 +47,8 @@ Things turn violent at the pickup. How you handle it feeds Jason's criminal prof
 
 > **Note:** This is where **combat focus** unlocks. Aim, then press **L3 and R3** together: time slows down and you can pick your shots. Before this fight, focus only highlights things when you're not aiming.
 
+{% mshots "down-to-earth", "focus|Combat focus: the screen loses its color and time slows down" %}
+
 ## Make the drops
 
 On the way back there are three drop points for the package. Fly to each marker and let the drop happen.

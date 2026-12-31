@@ -115,13 +115,21 @@ On the map the place shows up as *Strange Noises* before you've been inside. It'
 
 Before you've been there, the map only shows a **Robbery Opportunity** that Donnie mentioned. There's no road, so take a boat, and stock up on body armor and ammo first. Shoot the two guards by the water before you land, then clear the shacks. The one valuable that counts is the **Kingfishers W-22**, in an open gun case on the kitchen counter in the main shack. Pick it up and the operation is cleared.
 
-{% mshots "fishing-shacks", "map|The Kingfishers' island in Wetman Bay", "w22|The Kingfishers W-22 in its case in the kitchen" %}
+{% mshots "fishing-shacks", "map|The Kingfishers' island in Wetman Bay", "w22|The Kingfishers W-22 in its case in the kitchen", "boat|The island seen from the boat" %}
+
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "ops-kingfishers" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
 
 <h2 id="motel">Manatee Motel: the tiger and the sniper rifle</h2>
 
 The motel is by the road on the edge of Grassrivers, and there's a waterway almost up to the door if you come by boat. You may run into a **loose tiger** here early on. That's a one-time encounter and doesn't clear the place: once it's over, the motel is an ordinary hideout with guards. What you need is the **Kingfishers Laird 350**, a sniper rifle in an open gun case on the counter in the room with the sink. We never got the chance for [Headshots](/guides/challenges/) here, so don't count on it for that.
 
 {% mshots "manatee-motel", "map|Manatee Motel on the map, with the waterway to the northwest", "laird|The Kingfishers Laird 350 in its case" %}
+
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "ops-manatee" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
 
 <h2 id="palmer">Palmer Fishing Warehouse: everything upstairs</h2>
 
@@ -133,11 +141,19 @@ La Polilla Negra's warehouse sits on the southern tip of **Bobcat Key**, across 
 
 {% mshots "palmer", "map|Palmer Fishing Warehouse on Bobcat Key", "kz59|The gold KZ-59 in its case by the window" %}
 
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "ops-palmer" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
+
 <h2 id="mill">Mill Station Radar Base: the lab in the ruin</h2>
 
 The old radar station stands by the road in Grassrivers, just north of the bridge from Watson Bay. The guards wear body armor, so aim for the head. Two valuables count: the **Hostile Super400** shotgun on a shelf in the storage room, and the cash in the **office safe**, which has no code; break it open. Don't leave without the **Experimental Drug** in the lab, a permanent health boost. [How to get in, step by step](/guides/stat-boosts/#mill-station).
 
 {% mshots "mill-station", "outside|The station seen from the road", "map|Mill Station on the map, north of Watson Bay", "indoor|Inside the building: we're in the storage room with the shotgun", "super400|The Hostile Super400 on the shelf" %}
+
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "mill-station" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
 
 <h2 id="rewards">Trophy, cheat and 100%</h2>
 
