@@ -8,7 +8,7 @@ summary: Every mission in order, with the side jobs, limited-time missions, chal
 order: 2
 glow: gold
 spoilerFree: true
-updated: 2026-12-06
+updated: 2026-12-31
 facts:
   - { k: Playthroughs, v: "One", status: Reported }
   - { k: Mission replay, v: "None", status: Reported }
@@ -71,7 +71,7 @@ This is the whole game as one list. Missions are in story order, and around them
 <div class="route-legend">
 <p class="route-legend-h">How to read the route</p>
 <ul>
-<li>Go <b>top to bottom</b>. Each part is one stretch of the story; the chips under the bar show how much of each part you have ticked. <b>Next up</b> jumps to the first unticked row.</li>
+<li>Go <b>top to bottom</b>. Each part is one stretch of the story; the chips under the bar show how much of each part you have ticked. <b>Next up</b> jumps to the first unticked row, and <b>Our run</b> to where our own fresh playthrough has got to.</li>
 <li>Every row has a tag on the right: <span class="rt rt-mission">Mission</span> story mission, <span class="rt rt-limited">Limited</span> can be lost at a cut-off the row names, <span class="rt">Side job</span> optional job, <span class="rt rt-rob">Robbery</span> gang operations, stores and banks to rob, <span class="rt rt-challenge">Challenge</span> a checklist challenge, <span class="rt">Collect</span> a county's collectibles, <span class="rt rt-trophy">Trophy</span> a trophy to aim for, <span class="rt">Save</span> make a manual save here, <span class="rt">Heads-up</span> a note worth reading at that point, <span class="rt rt-bond">Together</span> a moment or scene for Jason and Lucia's <a href="/guides/relationship/">relationship</a>. It isn't part of the 100%, but the level helps decide the ending.</li>
 <li><b>Only the Limited rows are urgent.</b> Everything else can wait until free roam after the credits if you would rather play the story first. <b>Later: move to free roam</b> under a row puts it at the top of Free roam for you (in this browser), and <b>Back to</b> returns it.</li>
 <li>Open a <b>county row</b> to see its collectibles; "While you're here" lists the ones near where a job starts or ends, and "Rob while you're here" the gang operations, stores and banks to take on the same trip. Ticks are shared with the collectible pages. Under a mission or a Limited row, <b>Later: move this list to free roam</b> sends just the "While you're here" list there, so you can stay on the story and pick them up later.</li>
@@ -84,7 +84,7 @@ This is the whole game as one list. Missions are in story order, and around them
 > **Watch out:** Don't use cheats on this save. They switch off trophies and saving while active.
 
 <div class="route-bar">
-<div class="route-acts"><button type="button" class="fchip route-next" data-route-next>Next up ↓</button><button type="button" class="fchip" data-route-hide aria-pressed="false">Hide done</button></div>
+<div class="route-acts"><button type="button" class="fchip route-next" data-route-next>Next up ↓</button><button type="button" class="fchip" data-route-hide aria-pressed="false">Hide done</button>{% for p in route100.parts %}{% for g in p.groups %}{% for it in g.items %}{% if it.mark and it.at %}<a class="fchip route-here" href="#revised-end">Our run: mission {{ it.at }} ↓</a>{% endif %}{% endfor %}{% endfor %}{% endfor %}</div>
 <div class="route-jump">
 {%- for p in route100.parts %}<a class="chip plain" href="#{{ p.id }}">{{ p.title.split(":")[0] }} <i>0/0</i></a>{% endfor %}
 </div>

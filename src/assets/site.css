@@ -2099,3 +2099,8 @@ a.rshot{text-decoration:none}
 .ed-got{margin-top:auto;padding-top:12px;display:flex;gap:10px;align-items:center;cursor:pointer;font-weight:700;font-size:14px}
 .ed-got .cb{flex:none}
 .kcard:has(.ed-got .cb:checked){border-color:var(--cyan)}
+
+/* 100% route bar: how far our own run has got (Hauk, Dec 31) */
+.route-bar .route-here{border-color:rgba(255,178,77,.6);color:var(--gold);text-decoration:none}
+#revised-end{scroll-margin-top:calc(var(--nav-h) + 110px)}
+@media (max-width:560px){.route-acts{gap:6px}.route-acts .fchip{padding-left:9px;padding-right:9px;font-size:10.5px;letter-spacing:0;white-space:nowrap}}

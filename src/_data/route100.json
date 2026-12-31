@@ -236,6 +236,11 @@
        "n": "Kenton calls soon after with his first treasure dives. They take a while, so we leave them until after Clear Skies."
       },
       {
+       "k": "shirley-scooter",
+       "tag": "limited",
+       "t": "**Steal the Scooter.** Optional, and only exists in Chapter 1. It doesn't open straight after Get Shirley's Rum: Shirley gets back in touch later. For us it was there right after Island Dreams; otherwise it comes some days later, so check the map's Exploration list near Jason's house. [Step by step](/guides/optional-jobs/#steal-the-scooter)."
+      },
+      {
        "m": 10
       },
       {
@@ -268,21 +273,6 @@
        "m": 11
       },
       {
-       "m": 12,
-       "n": "Lucia calls about it while you're out, and if the day runs out she texts that it has to be done tomorrow, so do it before a long trip. Her call can also come later in the day, so Clean Up After Donnie can go first."
-      },
-      {
-       "k": "bond-buck-me",
-       "tag": "bond",
-       "t": "**Buck Me:** tell Lucia you have cash saved, and sit down with her on the couch afterwards.",
-       "miss": true
-      },
-      {
-       "k": "shirley-scooter",
-       "tag": "limited",
-       "t": "**Steal the Scooter.** Optional, and only exists in Chapter 1. It doesn't open straight after Get Shirley's Rum: Shirley gets back in touch later. It can be there right after Island Dreams, and otherwise some days later, so check the map's Exploration list near Jason's house. [Step by step](/guides/optional-jobs/#steal-the-scooter)."
-      },
-      {
        "m": 13,
        "near": [
         "waink-locations:landmark-badger",
@@ -296,6 +286,16 @@
        "n": "Ends at Donnie's trailer. On the way there Brian texts you to meet him at the marina: that's Down to Earth, so the rest can wait."
       },
       {
+       "m": 12,
+       "n": "Lucia calls about it while you're out. For us the call came after Clean Up After Donnie, while we picked up the collectibles above; if it comes earlier, the order doesn't matter. If the day runs out she texts that it has to be done tomorrow, so do it before a long trip."
+      },
+      {
+       "k": "bond-buck-me",
+       "tag": "bond",
+       "t": "**Buck Me:** tell Lucia you have cash saved, and sit down with her on the couch afterwards.",
+       "miss": true
+      },
+      {
        "k": "ops-exotic",
        "tag": "rob",
        "t": "**Your first gang operation: Exotic Animals Front.** All 39 gang operations count for the 100%, and one from each gang earns Pest Control, so we take them as we pass. An operation only counts once every key valuable is gone. Go in quietly where you can: it keeps your [criminal profile](/guides/criminal-profile/) clean for the ending. The cash you make is lost with Chapter 1, but the operation stays ticked. Talk to the parrot before you leave: it gives away [a second stash](/guides/gang-operations/#exotic). [How operations work](/guides/gang-operations/#how).",
@@ -306,6 +306,10 @@
       {
        "c": "combat:melee-combat",
        "n": "Fits right into Exotic Animals Front: we got it there."
+      },
+      {
+       "c": "shopping:well-armed",
+       "n": "Wait until Buck Me: any gun at $1,000 or more needs the bank account. Chapter 1 pays well, and cash you carry is lost in mission 20. Spend it on guns and gun upgrades at the five gun stores in Mariana County; a cheap finish on five longarms already covers that half of Stylishly Armed. [Gun stores](/guides/shops/#ammu-nation)."
       },
       {
        "k": "investigate-pilot",
@@ -325,8 +329,9 @@
        "tag": "side",
        "t": "**Find the Lost Drugs.** Optional, Jason. Cal texts a while after you've dropped the first package at Donnie's trailer: four search zones in the Mariana County swamps, then drop the packages at Donnie's trailer. In the Burned Houses zone, shoot the Cocaine Flamingo where the boat crew turns up. The Grassrivers Visitor Center is on the way, with a card on the roof and one by the lockers. [Step by step](/guides/optional-jobs/#lost-drugs).",
        "near": [
-        "cocaine-flamingos:gullet-box",
-        "cocaine-flamingos:gullet-water",
+        "waink-locations:sculpture-4",
+        "collectible-cards:ed-9",
+        "collectible-cards:swingers-christian-delgado",
         "waink-locations:curiosity-32",
         "cocaine-flamingos:grassrivers-burned-houses",
         "collectible-cards:pounders-19",
@@ -335,11 +340,10 @@
         "meteorites:wetman-bay-carcass",
         "waink-locations:curiosity-16",
         "collectible-cards:manatees-14",
-        "collectible-cards:hearts-10",
         "magazines-books-comics:foiled-grassrivers",
-        "waink-locations:sculpture-4",
-        "collectible-cards:ed-9",
-        "collectible-cards:swingers-christian-delgado"
+        "collectible-cards:hearts-10",
+        "cocaine-flamingos:gullet-box",
+        "cocaine-flamingos:gullet-water"
        ]
       },
       {
@@ -348,16 +352,12 @@
        "t": "**Search for the Skunk Ape (Kirk).** His flyers turn up after Clean Up After Donnie: outside the Ammu-Nation from Gear Up and on the notice board by the café at Kenton's marina. Night only, $500 or $1,000. [Kirk's strand](/guides/side-contacts/#kirk)."
       },
       {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them."
-      },
-      {
        "m": 14,
        "n": "Combat focus (aim, then L3 + R3) unlocks in this mission's shootout. Brian's office was locked for us until this mission: pick up the book there before you board the seaplane with Lucia.",
        "near": [
-        "magazines-books-comics:cowboys-prayer-kl",
-        "basketball-hoops:kl-sunset",
         "collectible-cards:flamingos-2",
-        "collectible-cards:hooker-drake-silver"
+        "basketball-hoops:kl-sunset",
+        "magazines-books-comics:cowboys-prayer-kl"
        ]
       },
       {
@@ -365,6 +365,10 @@
        "tag": "note",
        "t": "**The first meditation.** At the end of Down to Earth, Lucia asks on the balcony whether you want to meditate; say yes and it happens down on the jetty. It's optional and isn't needed for Positive Mental Attitude: skip it and Learn to Meditate Together comes up in Chapter 2 instead, which opens the other spots. The scene itself only plays in Chapter 1, so say yes if you want to see it.",
        "track": "col:meditation-spots:jasons-house"
+      },
+      {
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
+       "at": 14
       },
       {
        "k": "cal-fishing",
@@ -449,10 +453,11 @@
       {
        "k": "kenton-start",
        "tag": "side",
-       "t": "**Kenton's first dives, and his check-in.** He has been calling since Island Dreams (green KR icon in Key Lento). Take the last of the ten doubloons at Nuestra Señora del Ocio with the Sailboat Wreck a short swim away, then the sets at Nuestra Señora de la Noche and Nuestra Señora de la Ética Laxa, with the Fishing Vessel and the Private Jet close by. When he calls you to check in, visit his shop. **Do both before Tourist Trap:** he drops off the map when Chapter 1 ends, and his last job in Chapter 3 needs three sets and the check-in. Everything else under water can wait for [the sea block in Chapter 3](#sea-block). Hold on to the treasure and any meteorites and sell them when he's back, since cash beyond what Family Savings carries over is lost at the end of Chapter 1. [The sets and their pieces](/guides/side-contacts/#kenton-treasure).",
+       "t": "**Kenton's first dives, and his check-in.** He has been calling since Island Dreams (green KR icon in Key Lento). Take the last of the ten doubloons at Nuestra Señora del Ocio with the Sailboat Wreck a short swim away, then pick up the Drake card on the small island off the Key Lento coast on your way south to the sets at Nuestra Señora de la Noche and Nuestra Señora de la Ética Laxa, with the Fishing Vessel and the Private Jet close by. When he calls you to check in, visit his shop. **Do both before Tourist Trap:** he drops off the map when Chapter 1 ends, and his last job in Chapter 3 needs three sets and the check-in. Everything else under water can wait for [the sea block in Chapter 3](#sea-block). Hold on to the treasure and any meteorites and sell them when he's back, since cash beyond what Family Savings carries over is lost at the end of Chapter 1. [The sets and their pieces](/guides/side-contacts/#kenton-treasure).",
        "near": [
         "underwater-discoveries:sailboat",
         "meteorites:sailboat-wreck",
+        "collectible-cards:hooker-drake-silver",
         "underwater-discoveries:fishing-vessel",
         "meteorites:fishing-vessel",
         "underwater-discoveries:noche",
@@ -544,10 +549,6 @@
       },
       {
        "c": "fitness:foot-travel"
-      },
-      {
-       "c": "shopping:well-armed",
-       "n": "Chapter 1 pays well, and cash you carry is lost in mission 20. Spend it on guns and gun upgrades at the five gun stores in Mariana County; a cheap finish on five longarms already covers that half of Stylishly Armed. [Gun stores](/guides/shops/#ammu-nation)."
       },
       {
        "c": "shopping:vehicle-modder",

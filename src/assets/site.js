@@ -1262,7 +1262,7 @@ document.addEventListener("click", (e) => {
   const bar = document.querySelector(".route-bar");
   if (!bar) return;
   const K = "vfg.route.v1";
-  const chips = [...bar.querySelectorAll("a[href^='#']")];
+  const chips = [...bar.querySelectorAll(".route-jump a[href^='#']")];
   const ids = chips.map((c) => c.getAttribute("href").slice(1));
   // Rows can move between parts ("Later"), so the parts are read from the page again before each paint.
   let parts = {};
