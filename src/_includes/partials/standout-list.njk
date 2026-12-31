@@ -9,7 +9,8 @@
   {%- endif %}
   <div class="trophies chal-list so-list"{% if not slHead %} id="so-list"{% endif %}>
     {%- for v in s.items %}
-    <label class="tr" data-track-row for="so-{{ s.id }}-{{ v.id }}" data-tags="{{ s.id }} {{ v.r }}{% for t in v.t %} {{ t }}{% endfor %}" data-text="{{ v.n | lower }} {{ (v.a or '') | lower }} {{ s.n | lower }}"><input class="cb" type="checkbox" id="so-{{ s.id }}-{{ v.id }}" data-track="sto:{{ s.id }}:{{ v.id }}" aria-label="Mark {{ v.n }} found"><div class="body"><div class="name">{{ v.n }}{% for t in v.t %} <span class="need so-tag so-{{ t }}">{{ so.tags[t] }}</span>{% endfor %}</div><div class="desc">{% if v.a %}<b>{{ v.a }}.</b> {% endif %}{% if v.w %}{{ v.w | md | safe }}{% elif not v.a %}<span class="so-none">No spot listed yet.</span>{% endif %}</div></div></label>
+    <label class="tr" data-track-row for="so-{{ s.id }}-{{ v.id }}" data-tags="{{ s.id }} {{ v.r }}{% for t in v.t %} {{ t }}{% endfor %}" data-text="{{ v.n | lower }} {{ (v.a or '') | lower }} {{ s.n | lower }}"><input class="cb" type="checkbox" id="so-{{ s.id }}-{{ v.id }}" data-track="sto:{{ s.id }}:{{ v.id }}" aria-label="Mark {{ v.n }} found"><div class="body"><div class="name">{{ v.n }}{% for t in v.t %} <span class="need so-tag so-{{ t }}">{{ so.tags[t] }}</span>{% endfor %}</div><div class="desc">{% if v.a %}<b>{{ v.a }}.</b> {% endif %}{% if v.w %}{{ v.w | md | safe }}{% elif not v.a %}<span class="so-none">No spot listed yet.</span>{% endif %}</div></div></label>{% if stoShots[v.id] %}
+    <div class="shots n1" data-follow><figure><img src="{{ stoShots[v.id] }}" alt="{{ v.n }} in GTA 6" width="1280" height="720" loading="lazy" decoding="async" data-zoom="sto" data-credit="{{ v.n }} · Image: captured in-game"><figcaption>{{ v.n }}</figcaption></figure></div>{% endif %}
     {%- endfor %}
   </div>
   {%- if s.extra and s.extra.length %}

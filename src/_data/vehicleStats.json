@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-31",
  "about": "Base Model Stats from each vehicle's card in Progress › Vehicles (and the WAiNK scan card): five bars out of 10.",
  "noStats": [
   "watercraft",
@@ -96,7 +96,9 @@
   "coupes|Maibatsu Penumbra": {
    "s": 5.3,
    "a": 5.7,
-   "h": 4.2
+   "h": 4.2,
+   "o": 4.3,
+   "st": 3.0
   },
   "coupes|’97 Maibatsu Penumbra FF": {
    "s": 5.1,
@@ -108,7 +110,9 @@
   "coupes|’82 Imponte Ruiner": {
    "s": 4.5,
    "a": 4.6,
-   "h": 3.7
+   "h": 3.7,
+   "o": 4.1,
+   "st": 3.0
   },
   "coupes|Benefactor Schutzen": {
    "s": 6.7,
@@ -141,7 +145,9 @@
   "muscle|’55 Declasse Bobcat 500": {
    "s": 3.0,
    "a": 2.6,
-   "h": 3.1
+   "h": 3.1,
+   "o": 2.8,
+   "st": 3.0
   },
   "muscle|’72 Declasse Tulip": {
    "s": 5.1,
@@ -195,7 +201,9 @@
   "muscle|’59 Albany Devanity": {
    "s": 4.4,
    "a": 4.5,
-   "h": 3.2
+   "h": 3.2,
+   "o": 4.2,
+   "st": 3.0
   },
   "muscle|’70 Vapid Ganado": {
    "s": 4.7,
@@ -221,7 +229,9 @@
   "muscle|’50 Albany Hermes": {
    "s": 5.5,
    "a": 6.1,
-   "h": 3.8
+   "h": 3.8,
+   "o": 4.5,
+   "st": 3.0
   },
   "muscle|’77 Albany Manana": {
    "s": 3.7,
@@ -247,7 +257,9 @@
   "muscle|’56 Vapid Slamvan": {
    "s": 3.2,
    "a": 3.1,
-   "h": 3.2
+   "h": 3.2,
+   "o": 3.4,
+   "st": 3.0
   },
   "muscle|’68 Classique Stallion": {
    "s": 5.5,
@@ -259,7 +271,9 @@
   "muscle|’78 Declasse Tulip M-100": {
    "s": 3.7,
    "a": 3.7,
-   "h": 3.2
+   "h": 3.2,
+   "o": 3.8,
+   "st": 3.0
   },
   "muscle|’74 Declasse Vamos": {
    "s": 4.4,
@@ -271,12 +285,16 @@
   "muscle|Declasse Vigero ZX Convertible": {
    "s": 6.6,
    "a": 6.8,
-   "h": 5.4
+   "h": 5.4,
+   "o": 3.9,
+   "st": 3.0
   },
   "muscle|’67 Declasse Yosemite": {
    "s": 3.7,
    "a": 3.5,
-   "h": 3.4
+   "h": 3.4,
+   "o": 4.2,
+   "st": 3.0
   },
   "muscle|’55 Vapid Stanier": {
    "s": 3.9,
@@ -344,7 +362,9 @@
   "off-road|HVY Wastelander": {
    "s": 3.1,
    "a": 3.8,
-   "h": 2.6
+   "h": 2.6,
+   "o": 7.0,
+   "st": 3.5
   },
   "pickups|Bravado Bison": {
    "s": 4.2,
@@ -490,7 +510,8 @@
    "s": 5.2,
    "a": 5.4,
    "h": 4.3,
-   "st": 3.0
+   "st": 3.0,
+   "o": 4.5
   },
   "sedans|’19 Bravado Buffalo": {
    "s": 5.5,
@@ -523,7 +544,9 @@
   "sedans|BF Greta": {
    "s": 4.3,
    "a": 4.7,
-   "h": 4.1
+   "h": 4.1,
+   "o": 4.3,
+   "st": 3.0
   },
   "sedans|’92 Willard Grouse": {
    "s": 4.1,
@@ -556,7 +579,9 @@
   "sedans|Ocelot Jugular": {
    "s": 6.5,
    "a": 7.3,
-   "h": 5.8
+   "h": 5.8,
+   "o": 4.5,
+   "st": 3.0
   },
   "sedans|Vapid Lowline": {
    "s": 4.8,
@@ -589,7 +614,9 @@
   "sedans|Coil Raiden": {
    "s": 6.7,
    "a": 7.7,
-   "h": 4.7
+   "h": 4.7,
+   "o": 4.5,
+   "st": 3.0
   },
   "sedans|Benefactor Schafter S": {
    "s": 4.8,
@@ -615,7 +642,9 @@
   "sedans|Dinka Sugoi": {
    "s": 5.0,
    "a": 5.8,
-   "h": 4.3
+   "h": 4.3,
+   "o": 4.3,
+   "st": 3.0
   },
   "sedans|’61 Sirius Sungrazer": {
    "s": 3.6,
@@ -670,7 +699,8 @@
    "s": 7.7,
    "a": 8.0,
    "h": 7.6,
-   "st": 3.0
+   "st": 3.0,
+   "o": 3.6
   },
   "sports|’88 Pfister Comet": {
    "s": 6.1,
@@ -724,7 +754,9 @@
   "sports|’85 Übermacht Sentinel": {
    "s": 4.7,
    "a": 4.9,
-   "h": 4.2
+   "h": 4.2,
+   "o": 3.7,
+   "st": 3.0
   },
   "sports|Emperor Sultan": {
    "s": 4.9,
@@ -814,7 +846,8 @@
    "s": 5.3,
    "a": 6.5,
    "h": 5.1,
-   "st": 3.0
+   "st": 3.0,
+   "o": 4.5
   },
   "suvs|Gallivanter Baller": {
    "s": 5.1,
@@ -869,7 +902,8 @@
    "s": 4.0,
    "a": 4.5,
    "h": 3.8,
-   "o": 4.4
+   "o": 4.4,
+   "st": 3.0
   },
   "suvs|Bravado Gresley XT": {
    "s": 4.3,
@@ -881,7 +915,9 @@
   "suvs|’95 Annis Hellion": {
    "s": 3.1,
    "a": 3.4,
-   "h": 3.0
+   "h": 3.0,
+   "o": 6.7,
+   "st": 3.0
   },
   "suvs|Buckingham Jubilee": {
    "s": 5.4,
@@ -914,7 +950,9 @@
   "suvs|Vapid Montagne": {
    "s": 4.0,
    "a": 4.6,
-   "h": 4.0
+   "h": 4.0,
+   "o": 4.8,
+   "st": 3.0
   },
   "suvs|Vapid Montagne XL": {
    "s": 3.8,
@@ -961,7 +999,9 @@
   "vans|’98 Declasse Burrito": {
    "s": 3.4,
    "a": 3.8,
-   "h": 3.4
+   "h": 3.4,
+   "o": 3.3,
+   "st": 3.0
   },
   "vans|’78 Osprey Journey": {
    "s": 2.4,
@@ -1008,7 +1048,9 @@
   "vans|Benefactor Spritz": {
    "s": 2.3,
    "a": 2.2,
-   "h": 2.8
+   "h": 2.8,
+   "o": 2.7,
+   "st": 3.0
   },
   "vans|’95 Willard Trotter": {
    "s": 2.4,
@@ -1034,7 +1076,9 @@
   "vans|’79 Bravado Youga XL": {
    "s": 3.2,
    "a": 3.1,
-   "h": 3.2
+   "h": 3.2,
+   "o": 3.3,
+   "st": 3.0
   },
   "bikes|Principe Alvino V1": {
    "s": 6.9,
@@ -1074,7 +1118,9 @@
   "bikes|Nagasaki Carbon RS": {
    "s": 6.7,
    "a": 7.7,
-   "h": 7.6
+   "h": 7.6,
+   "o": 2.3,
+   "st": 4.0
   },
   "bikes|’72 Western Cliffhanger": {
    "s": 4.9,
@@ -1086,7 +1132,9 @@
   "bikes|Dinka Double-T": {
    "s": 6.3,
    "a": 7.9,
-   "h": 7.4
+   "h": 7.4,
+   "o": 2.3,
+   "st": 4.0
   },
   "bikes|Shift-E Fan-E": {
    "s": 0.7,
@@ -1096,7 +1144,9 @@
   "bikes|’72 Dinka Enduro": {
    "s": 3.9,
    "a": 5.7,
-   "h": 5.2
+   "h": 5.2,
+   "o": 7.6,
+   "st": 4.0
   },
   "bikes|Principe Esskey": {
    "s": 5.7,
@@ -1115,7 +1165,9 @@
   "bikes|Principe Lectro": {
    "s": 6.4,
    "a": 7.4,
-   "h": 7.5
+   "h": 7.5,
+   "o": 2.3,
+   "st": 4.0
   },
   "bikes|Maibatsu Manchez": {
    "s": 3.9,
@@ -1176,17 +1228,23 @@
   "bikes|Dinka Versus": {
    "s": 2.8,
    "a": 4.6,
-   "h": 3.3
+   "h": 3.3,
+   "o": 7.1,
+   "st": 4.0
   },
   "trucks|Cartright Biff": {
    "s": 2.2,
    "a": 1.7,
-   "h": 2.7
+   "h": 2.7,
+   "o": 2.7,
+   "st": 3.0
   },
   "trucks|Declasse D7700": {
    "s": 2.9,
    "a": 2.6,
-   "h": 2.7
+   "h": 2.7,
+   "o": 2.9,
+   "st": 3.0
   },
   "trucks|Vapid Guardian TX2": {
    "s": 2.6,
@@ -1205,7 +1263,9 @@
   "trucks|Maibatsu Iota": {
    "s": 2.6,
    "a": 2.2,
-   "h": 2.6
+   "h": 2.6,
+   "o": 3.0,
+   "st": 3.0
   },
   "trucks|Jobuilt MB2-10": {
    "s": 1.8,
@@ -1232,7 +1292,8 @@
    "s": 2.0,
    "a": 1.5,
    "h": 2.2,
-   "o": 2.5
+   "o": 2.5,
+   "st": 3.0
   },
   "trucks|Jobuilt Rubble": {
    "s": 2.4,
@@ -1244,7 +1305,9 @@
   "emergency|Interstate Ambulance": {
    "s": 2.8,
    "a": 2.3,
-   "h": 3.0
+   "h": 3.0,
+   "o": 2.8,
+   "st": 3.0
   },
   "emergency|Hauners Brigade": {
    "s": 1.6,
@@ -1271,7 +1334,8 @@
    "s": 2.4,
    "a": 1.4,
    "h": 2.9,
-   "o": 2.4
+   "o": 2.4,
+   "st": 4.2
   },
   "transport|Whiffler Airport Bus": {
    "s": 2.1,
@@ -1299,6 +1363,41 @@
    "a": 2.4,
    "h": 2.8,
    "o": 3.0,
+   "st": 3.0
+  },
+  "muscle|’72 Schyster Deviant": {
+   "s": 5.1,
+   "a": 5.2,
+   "h": 3.7,
+   "o": 4.5,
+   "st": 3.0
+  },
+  "sports|Reynolds Kit Car": {
+   "s": 6.0,
+   "a": 6.5,
+   "h": 5.5,
+   "o": 3.5,
+   "st": 3.0
+  },
+  "vans|Vapid Speedo": {
+   "s": 3.4,
+   "a": 3.6,
+   "h": 3.1,
+   "o": 3.6,
+   "st": 3.0
+  },
+  "trucks|’97 Interstate Benson": {
+   "s": 2.4,
+   "a": 1.7,
+   "h": 2.6,
+   "o": 2.5,
+   "st": 3.0
+  },
+  "emergency|Declasse Ambulance": {
+   "s": 3.0,
+   "a": 2.6,
+   "h": 2.9,
+   "o": 2.9,
    "st": 3.0
   }
  },
@@ -1372,7 +1471,8 @@
   "off-road|’77 BF Bandito": [
    {
     "t": "Buckskin Swamp, southeast Kelly County. One of Moses's cars.",
-    "u": "/guides/side-contacts/#moses"
+    "u": "/guides/side-contacts/#moses",
+    "map": "buckskin"
    }
   ],
   "muscle|’74 Declasse Vamos": [
@@ -1422,7 +1522,179 @@
     "t": "Police car park, Crosstown. On Randy's wish list.",
     "u": "/guides/side-contacts/#randy-list"
    }
+  ],
+  "muscle|’70 Vapid Ganado": [
+   {
+    "t": "Jason's own truck, at his house in Key Lento.",
+    "u": "/walkthrough/gone-fishing/",
+    "map": "jasons-house"
+   }
+  ],
+  "bikes|’72 Dinka Enduro": [
+   {
+    "t": "Under Jason's house in Key Lento (Ultimate Edition).",
+    "u": "/vehicles/#editions",
+    "map": "jasons-house"
+   }
+  ],
+  "bikes|Del Perro Scorcher": [
+   {
+    "t": "Leaning on the wall behind Jason's house, Key Lento.",
+    "map": "jasons-house"
+   }
+  ],
+  "bikes|Western Sovereign 107": [
+   {
+    "t": "Behind the locked gate of the Canoes and Kayaks rental, Key Lento."
+   }
+  ],
+  "watercraft|Seashark Hydroblast": [
+   {
+    "t": "On a trailer in the drive next to Jason's house, Key Lento.",
+    "map": "jasons-house"
+   }
+  ],
+  "watercraft|Crest Kayak": [
+   {
+    "t": "At the boat ramp by Jason's house, Key Lento (Ultimate Edition).",
+    "u": "/vehicles/#editions",
+    "map": "jasons-house"
+   }
+  ],
+  "watercraft|Bombora S23 CSS": [
+   {
+    "t": "Moored at the end of Jason's dock, Key Lento.",
+    "map": "jasons-house"
+   }
+  ],
+  "watercraft|Lure Predator L35P": [
+   {
+    "t": "The boat you drive in Gone Fishing, so everyone has it from the start.",
+    "u": "/walkthrough/gone-fishing/"
+   }
+  ],
+  "watercraft|Shitzu Squalo": [
+   {
+    "t": "A canal at Washington Beach from Chapter 4 (Ultimate Edition).",
+    "u": "/vehicles/#editions"
+   }
+  ],
+  "aircraft|Mammoth Dodo": [
+   {
+    "t": "You fly one in Gone Fishing. Brian keeps his at the marina in Key Lento.",
+    "u": "/walkthrough/gone-fishing/",
+    "map": "brians-marina"
+   }
+  ],
+  "pickups|Karin Contender": [
+   {
+    "t": "In the driveway next to Jason's house, Key Lento, most of the time.",
+    "map": "contender"
+   }
+  ],
+  "off-road|’67 Vapid Dominator Buggy": [
+   {
+    "t": "Chapter 2, after the dirt track race with Wyman (Ultimate Edition).",
+    "u": "/vehicles/#editions"
+   }
+  ],
+  "muscle|’55 Vapid Stanier": [
+   {
+    "t": "Shore Court garage by Ocean Beach (pre-order bonus).",
+    "u": "/vehicles/#editions"
+   }
+  ],
+  "super|’95 Grotti Cheetah": [
+   {
+    "t": "Garage under the Pegassi Residences, Vice City, in Chapter 5 (Ultimate Edition).",
+    "u": "/vehicles/#editions"
+   }
   ]
  },
- "sources": "Read Dec 18, 2026. Stats are shown only where at least two of these agree to the decimal: gta6bible.com/vehicles (all five stats, updated Dec 11), clutchbase.app/gta6/vehicles (all five), gamesdb.gg/gta-6/vehicles (Speed, Acceleration, Handling only). A car shows stats only when Speed, Acceleration and Asphalt Handling are agreed; Off-Road and Strength only when two agree. Cross-checks: allthings.how (Thrax 8.7/8.6, Emerus 8.3 + 8.4 handling, Vitello 8.2, Outlaw off-road 8.4, SFB 1000 7.1, Alvino V1 6.9) and Beebom (Hellfire 7.8, Comet S2 7.7) agree. gta6bible's Comet S2 (6.0/6.3/5.8) copies the Banshee and is outvoted by gamesdb + clutchbase (7.7/8.0/7.6). Left out where sources disagree or only one has the car: Deviant, Kit Car, Speedo, '70 Riata (speed/accel/handling), Benson ('95 in our list, '97 in sources), '29 Impaler (sources have '20 only), Declasse Ambulance, several off-road/strength values (see the merge report in the session). Aircraft, boats, utility, military and industrial vehicles have no stat bars in the game (gamesdb). Top speeds in mph/km/h on other sites are estimates and are not used. Spots: Randy's wish list, Moses's cars and Wyman's collection from our own side-contacts and classic-cars pages."
+ "sources": "Read Dec 18, 2026. Stats are shown only where at least two of these agree to the decimal: gta6bible.com/vehicles (all five stats, updated Dec 11), clutchbase.app/gta6/vehicles (all five), gamesdb.gg/gta-6/vehicles (Speed, Acceleration, Handling only). A car shows stats only when Speed, Acceleration and Asphalt Handling are agreed; Off-Road and Strength only when two agree. Cross-checks: allthings.how (Thrax 8.7/8.6, Emerus 8.3 + 8.4 handling, Vitello 8.2, Outlaw off-road 8.4, SFB 1000 7.1, Alvino V1 6.9) and Beebom (Hellfire 7.8, Comet S2 7.7) agree. gta6bible's Comet S2 (6.0/6.3/5.8) copies the Banshee and is outvoted by gamesdb + clutchbase (7.7/8.0/7.6). Left out where sources disagree or only one has the car: Deviant, Kit Car, Speedo, '70 Riata (speed/accel/handling), Benson ('95 in our list, '97 in sources), '29 Impaler (sources have '20 only), Declasse Ambulance, several off-road/strength values (see the merge report in the session). Aircraft, boats, utility, military and industrial vehicles have no stat bars in the game (gamesdb). Top speeds in mph/km/h on other sites are estimates and are not used. Spots: Randy's wish list, Moses's cars and Wyman's collection from our own side-contacts and classic-cars pages. Dec 31, 2026: filled the gaps (40 rows) from maggta.com/gta-6-vehicle-stats and gta6info.com/pages/gta-6-car-stats.html, with gta6bible.com as third: only values two of them give to the decimal. That settles Benson, Deviant, Kit Car, Speedo and Declasse Ambulance. Still out: '29 Impaler (every stat list calls it '20: 4.6/5.3/3.9/4.3/3.0; Hauk can read the year in Progress), Fan-E off-road/strength (one list), bicycles, Taxi, Garda, Seacab (no stats anywhere). Spots at Jason's house: Hauk's own captures (Dec 28) plus GTABase. `maps` = Hauk's own map captures, `official` = Rockstar image per vehicle, `shown` = caption when the photo shows a Standout.",
+ "maps": {
+  "jasons-house": {
+   "n": "Jason's house, Key Lento",
+   "img": "veh/map/jasons-house.webp"
+  },
+  "contender": {
+   "n": "Driveway next to Jason's house, Key Lento",
+   "img": "veh/map/contender.webp"
+  },
+  "brians-marina": {
+   "n": "Brian's marina, Key Lento",
+   "img": "col/magazines-books-comics/cowboys-prayer-kl-map.webp"
+  },
+  "mile-zero": {
+   "n": "Mile Zero Air Station",
+   "img": "col/meteorites/mile-zero-north-map.webp"
+  },
+  "wild-hog": {
+   "n": "Wild Hog Airfield, Wild Hog Point",
+   "img": "col/collectible-cards/nine-34-map.webp"
+  },
+  "buckskin": {
+   "n": "Buckskin Swamp, southeast Kelly County",
+   "img": "col/meditation-spots/swamp-1-map.webp"
+  }
+ },
+ "classMaps": {
+  "military": [
+   {
+    "m": "mile-zero",
+    "t": "The base south of Key Lento, right next to Southwind."
+   }
+  ],
+  "aircraft": [
+   {
+    "m": "brians-marina",
+    "t": "Brian's seaplane sits by the marina in Key Lento."
+   },
+   {
+    "m": "wild-hog",
+    "t": "One of the airstrips to check for planes."
+   }
+  ],
+  "watercraft": [
+   {
+    "m": "jasons-house",
+    "t": "Three boats in one spot: Jason's dock, the boat ramp and the trailer next door."
+   }
+  ]
+ },
+ "official": {
+  "bikes|’72 Dinka Enduro": "ue-safehouse-vehicles-02",
+  "watercraft|Crest Kayak": "ue-safehouse-vehicles-03",
+  "watercraft|Shitzu Squalo": "ue-squalo-01",
+  "off-road|’67 Vapid Dominator Buggy": "ue-vapid-buggy-01",
+  "muscle|’67 Sirius Transgressor": "ue-wyman-car-collection-02",
+  "suvs|’70 Vapid Riata": "ue-wyman-car-collection-03",
+  "sports|Reynolds Kit Car": "ue-wyman-car-collection-05",
+  "muscle|’72 Schyster Deviant": "ue-wyman-car-collection-06",
+  "muscle|’55 Vapid Stanier": "vvc-vapid-stanier-01",
+  "super|’95 Grotti Cheetah": "ue-grotti-cheetah-01"
+ },
+ "shown": {
+  "coupes|’82 Imponte Ruiner": "Shown: the Turbo Ruiner Standout",
+  "coupes|’32 Vapid Hustler": "Shown: the Driveshaft Hustler Standout"
+ },
+ "alias": {
+  "coupes|’32 Vapid Hustler": "sto/driveshaft-hustler.webp"
+ },
+ "covers": {
+  "coupes": "uebermacht-apoc",
+  "muscle": "77-imponte-phoenix",
+  "off-road": "67-vapid-dominator-buggy",
+  "pickups": "vapid-sandking-xt",
+  "sedans": "obey-tailgater-s",
+  "sports": "pfister-comet-s2",
+  "super": "95-grotti-cheetah",
+  "suvs": "uebermacht-rebla-gts",
+  "vans": "83-willard-moocher",
+  "bikes": "maibatsu-manchez",
+  "watercraft": "nagasaki-tao",
+  "aircraft": "mammoth-dodo",
+  "trucks": "cartright-hauler",
+  "industrial": "b3000-excavator"
+ }
 }

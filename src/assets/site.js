@@ -1717,6 +1717,24 @@ document.addEventListener("click", (e) => {
   btns.forEach(function (b) { b.addEventListener("click", function () { sortBy(b.getAttribute("data-vsort")); }); });
 })();
 
+/* ----- vehicle class pages: sort the cards by a stat, or back to the game's Progress order (Dec 31) ----- */
+(function () {
+  var grid = document.querySelector("[data-vgrid]");
+  if (!grid) return;
+  var cards = Array.prototype.slice.call(grid.children);
+  var btns = Array.prototype.slice.call(document.querySelectorAll("[data-vgsort]"));
+  var val = function (c, k) { var n = parseFloat(c.getAttribute("data-" + k)); return isNaN(n) ? -1 : n; };
+  btns.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var k = b.getAttribute("data-vgsort");
+      var list = k ? cards.slice().sort(function (x, y) { return val(y, k) - val(x, k); }) : cards;
+      list.forEach(function (c) { grid.appendChild(c); });
+      grid.setAttribute("data-sorted", k);
+      btns.forEach(function (o) { o.classList.toggle("is-on", o === b); o.setAttribute("aria-pressed", String(o === b)); });
+    });
+  });
+})();
+
 /* ----- Installable + offline (Dec 19). Registers /sw.js (see src/sw.njk) and runs /app/:
    the install button, and "Save the guide", which copies every page (and, if asked, every picture)
    into the same caches the service worker reads. vfg.offline.v1 = {build, at, pages, img} is a

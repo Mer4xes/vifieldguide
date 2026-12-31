@@ -11,6 +11,13 @@
  "entries": [
   {
    "date": "2026-12-31",
+   "kind": "guide",
+   "title": "The vehicle guide, rebuilt with photos, stats and maps",
+   "text": "Every vehicle now has its own card: a photo where we have one, stat bars for speed, acceleration, handling, off-road and strength, and a map for the ones with a fixed spot. Each class page shows its best cars first and can be sorted by any stat. Your ticks are untouched.",
+   "url": "/vehicles/"
+  },
+  {
+   "date": "2026-12-31",
    "kind": "route",
    "title": "The Kingfishers now come after Down to Earth",
    "text": "The three Kingfisher hideouts in Grassrivers have moved a little later in Chapter 1. Down to Earth unlocks combat focus, and with it the fights are easier and the Headshots, Speed Kills and Gunslinger goals fit in the same trip.",

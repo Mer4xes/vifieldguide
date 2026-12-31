@@ -42,7 +42,7 @@ faq:
     <h2 class="sec-h">The best in each stat</h2>
     <div class="vs-picks">
       {%- for p in V.picks %}{% if p.r %}
-      <a class="vs-pick" href="#v-{{ p.r.cls }}-{{ p.r.name | replace('’','') | slugify }}"><span class="lab">{{ p.t }}</span><b>{{ p.r.name }}</b><span class="num">{{ lab[p.k] }} {{ p.r[p.k] }}{% if p.k == "total" %} / 50{% endif %} · {{ p.r.clsName }}</span></a>
+      {% set im = vehCards.photos[p.r.cls + "|" + p.r.name] %}<a class="vs-pick" href="#v-{{ p.r.cls }}-{{ p.r.name | replace('’','') | slugify }}">{% if im %}<img src="{{ im.thumb }}" alt="" width="640" height="360" loading="lazy" decoding="async">{% endif %}<span class="lab">{{ p.t }}</span><b>{{ p.r.name }}</b><span class="num">{{ lab[p.k] }} {{ p.r[p.k] }}{% if p.k == "total" %} / 50{% endif %} · {{ p.r.clsName }}</span></a>
       {%- endif %}{% endfor %}
     </div>
     <p class="lede">The stats are the <b>Base Model Stats</b> on each vehicle's card in <b>Progress › Vehicles</b> (or after a WAiNK scan): five bars out of 10, before any upgrades. <b>Overall</b> is all five added up (out of 50), so it rewards an all-rounder rather than a pure racer.</p>
@@ -75,13 +75,13 @@ faq:
           {%- for r in V.rows %}
           {%- set vid = r.name | replace('’','') | slugify %}
           <tr id="v-{{ r.cls }}-{{ vid }}" data-track-row data-tags="{{ r.cls }}" data-text="{{ r.name | lower }} {{ r.clsName | lower }}"{% for k in ["s","a","h","o","st","total"] %} data-{{ k }}="{{ r[k] if r[k] != null else -1 }}"{% endfor %}>
-            <th scope="row"><label class="vs-name"><input class="cb" type="checkbox" data-track="veh:{{ r.cls }}:{{ vid }}" aria-label="Mark {{ r.name }} found"><span>{{ r.name }}</span></label></th>
+            <th scope="row"><label class="vs-name"><input class="cb" type="checkbox" data-track="veh:{{ r.cls }}:{{ vid }}" aria-label="Mark {{ r.name }} found">{% set im = vehCards.photos[r.cls + "|" + r.name] %}{% if im %}<img class="vs-th" src="{{ im.thumb }}" data-full="{{ im.full }}" alt="{{ r.name }} in GTA 6" width="640" height="360" loading="lazy" decoding="async" data-zoom="vs" data-credit="{{ r.name }} · {{ im.credit }}">{% else %}<i class="vs-th" aria-hidden="true"></i>{% endif %}<span>{{ r.name }}</span></label></th>
             <td class="vs-cls"><a href="{{ r.url }}">{{ r.clsName }}</a></td>
             {%- for k in ["s","a","h","o","st"] %}
             <td class="vs-n">{% if r[k] != null %}<span class="vs-bar" style="--v:{{ r[k] * 10 }}%">{{ r[k] if r[k] % 1 else r[k] + ".0" }}</span>{% else %}<span class="vs-none">–</span>{% endif %}</td>
             {%- endfor %}
             <td class="vs-n vs-tot">{{ r.total if r.total != null else "–" }}</td>
-            <td class="vs-where">{% if r.spots.length %}{% for sp in r.spots %}<a href="{{ sp.u }}">{{ sp.t }}</a>{% endfor %}{% else %}<span class="vs-traffic">Traffic</span>{% endif %}</td>
+            <td class="vs-where">{% if r.spots.length %}{% for sp in r.spots %}{% if sp.u %}<a href="{{ sp.u }}">{{ sp.t }}</a>{% else %}<span class="vs-spot">{{ sp.t }}</span>{% endif %}{% endfor %}{% else %}<span class="vs-traffic">Traffic</span>{% endif %}</td>
           </tr>
           {%- endfor %}
         </tbody>

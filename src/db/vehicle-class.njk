@@ -13,12 +13,14 @@
     crumbParent: () => ({ label: "Vehicles", url: "/vehicles/" }),
     title: (data) => `All ${data.c.count} ${data.c.n}`,
     seoTitle: (data) => `GTA 6 All ${data.c.n} (${data.c.count}): Full List and Checklist`,
-    description: (data) => `Every ${data.c.n.toLowerCase()} in GTA 6: all ${data.c.count} in the order of the game's Progress menu, where to find them, how to add them to your Progress and a checklist that saves on your device.`,
+    description: (data) => `Every ${data.c.n.toLowerCase()} in GTA 6: all ${data.c.count} in Progress order, with photos, stats, maps for the ones with a fixed spot and a checklist that saves on your device.`,
     updated: (data) => data.vehicleList.updated,
   },
 }
 ---
 {%- set vl = vehicleList %}
+{%- include "partials/veh-icons.njk" %}
+{%- set cards = vehCards.classes[c.id] %}
 {%- set lc = c.n | lower %}
 {%- set gap = c.count - c.items.length %}
 {%- set where = {
@@ -35,7 +37,7 @@
     <p class="tagline">{% if c.lede %}{{ c.lede | md | striptags }}{% else %}All {{ c.count }} {{ lc }} in GTA 6.{% endif %}</p>
     <dl class="meta">
       <div><dt>In this class</dt><dd>{{ c.count }}</dd></div>
-      <div><dt>Named here</dt><dd>{{ c.items.length }}</dd></div>
+      {% if vehStats.perClass[c.id] %}<div><dt>With stats</dt><dd>{{ vehStats.perClass[c.id].n }}</dd></div>{% endif %}
       <div><dt>100% needs</dt><dd>{{ vl.need }} of {{ vl.total }}</dd></div>
     </dl>
     <div class="progress" data-progress-in="#vc-list">
@@ -51,25 +53,36 @@
     <h2 class="sec-h">All {{ c.count }} {{ lc }} in Progress order</h2>
     <p class="lede">The list follows the game's own <b>Progress › Vehicles</b> menu. Tick each one as you scan or drive it. Your ticks are the same ones as on the <a href="/vehicles/#v-{{ c.id }}">full vehicle checklist</a>, so they show up there too.</p>
     {%- set pc = vehStats.perClass[c.id] %}
-    {%- if pc %}
-    <p class="vc-stats">Fastest {{ lc }}: {% for r in pc.fastest %}<b>{{ r.name }}</b> ({{ r.s }}){{ ", " if not loop.last }}{% endfor %}.{% if pc.quickest %} Quickest off the line: <b>{{ pc.quickest.name }}</b> ({{ pc.quickest.a }}).{% endif %}{% if pc.handling %} Best handling: <b>{{ pc.handling.name }}</b> ({{ pc.handling.h }}).{% endif %} <a href="/vehicles/stats/">All {{ pc.n }} with stats, sortable →</a></p>
-    {%- endif %}
-    <div class="filters" data-filter-group="vc" role="group" aria-label="Filter {{ lc }}">
-      <button type="button" class="fchip is-on" data-filter="*" aria-pressed="true">All · {{ c.items.length }}</button>
-      <button type="button" class="fchip" data-filter="todo" aria-pressed="false">Not found yet</button>
+    {%- if pc and pc.n > 3 %}
+    <div class="vs-picks five">
+      {%- for p in [["Fastest", pc.fastest[0], "s"], ["Quickest off the line", pc.quickest, "a"], ["Best handling", pc.handling, "h"], ["Best off-road", pc.offroad, "o"], ["Best all-round", pc.overall, "total"]] %}{% if p[1] %}{% set im = vehCards.photos[c.id + "|" + p[1].name] %}
+      <a class="vs-pick" href="#vc-{{ c.id }}-{{ p[1].name | replace('’','') | slugify }}">{% if im %}<img src="{{ im.thumb }}" alt="" width="640" height="360" loading="lazy" decoding="async">{% endif %}<span class="lab">{{ p[0] }}</span><b>{{ p[1].name }}</b><span class="num">{{ p[1][p[2]] }}{{ " / 50" if p[2] == "total" else " / 10" }}</span></a>
+      {%- endif %}{% endfor %}
     </div>
-    <div class="wpn-grid" id="vc-list" data-filter-list="vc">
-      {%- for v in c.items %}
-      {%- set vid = v | replace("’", "") | slugify %}
-      <label class="tr wpn" data-track-row for="vc-{{ c.id }}-{{ vid }}" data-tags="{{ c.id }}" data-text="{{ v | lower }}"><input class="cb" type="checkbox" id="vc-{{ c.id }}-{{ vid }}" data-track="veh:{{ c.id }}:{{ vid }}" aria-label="Mark {{ v }} found"><div class="body"><div class="name">{{ v }}</div>{% set st = vehStats.byKey[c.id + "|" + v] %}{% if st %}<div class="vc-st">Spd {{ st.s }} · Acc {{ st.a }} · Hdl {{ st.h }}{% if st.o != null %} · Off {{ st.o }}{% endif %}</div>{% endif %}</div></label>
+    {%- elif not pc %}
+    <p class="vc-stats">The game gives {{ lc }} no stat bars, so there are none here either.</p>
+    {%- endif %}
+    <div class="vc-tools">
+      <div class="filters" data-filter-group="vc" role="group" aria-label="Filter {{ lc }}">
+        <button type="button" class="fchip is-on" data-filter="*" aria-pressed="true">All · {{ c.items.length }}</button>
+        <button type="button" class="fchip" data-filter="todo" aria-pressed="false">Not found yet</button>
+      </div>
+      {%- if pc and pc.n > 3 %}
+      <div class="vs-sort" role="group" aria-label="Sort {{ lc }}">
+        <span class="lab">Sort</span>
+        <button type="button" class="fchip is-on" data-vgsort="" aria-pressed="true">Progress order</button>
+        {%- for x in [["s","Speed"],["a","Acceleration"],["h","Handling"],["o","Off-road"],["total","Overall"]] %}
+        <button type="button" class="fchip" data-vgsort="{{ x[0] }}" aria-pressed="false">{{ x[1] }}</button>
+        {%- endfor %}
+      </div>
+      {%- endif %}
+    </div>
+    <div class="vgrid" id="vc-list" data-filter-list="vc" data-vgrid>
+      {%- for v in cards.items %}
+      {%- set vc = { pre: "vc-" + c.id, tags: c.id, text: v.name | lower } %}
+      {%- include "partials/veh-card.njk" %}
       {%- endfor %}
     </div>
-        {%- set vshots = [] %}{% for v in c.items %}{% set vid = v | replace("’", "") | slugify %}{% if vehShots[vid] %}{% set vshots = (vshots.push({ n: v, src: vehShots[vid] }), vshots) %}{% endif %}{% endfor %}
-        {%- if vshots.length %}
-        <div class="shots veh-shots">
-          {%- for vs in vshots %}<figure><img src="{{ vs.src }}" alt="{{ vs.n }} in GTA 6" loading="lazy" decoding="async" width="640" height="360" data-zoom="veh-{{ c.id }}" data-credit="Image: captured in-game"><figcaption>{{ vs.n }}</figcaption></figure>{% endfor %}
-        </div>
-        {%- endif %}
     <p class="nomatch" data-nomatch="vc" hidden>You've found every one listed here.</p>
     {%- if gap > 0 %}<p class="veh-gap">{{ gap }} more in this class {{ "isn't" if gap == 1 else "aren't" }} named on this page yet. {{ "It goes" if gap == 1 else "They go" }} in as soon as we have {{ "it" if gap == 1 else "them" }}.</p>{% endif %}
     <button class="reset" type="button" data-reset="veh:{{ c.id }}:">Reset this class</button>
@@ -80,6 +93,13 @@
   <div class="wrap">
     <p class="kicker">Where to look</p>
     <h2 class="sec-h">Finding {{ lc }}</h2>
+    {%- if cards.maps.length %}
+    <div class="vmaps">
+      {%- for m in cards.maps %}
+      <figure><img src="{{ m.full }}" alt="Map: {{ m.n }}" width="1280" height="720" loading="lazy" decoding="async" data-zoom="vmaps" data-credit="Map: {{ m.n }} · Image: captured in-game"><figcaption><b>{{ m.n }}</b> {{ m.t }}</figcaption></figure>
+      {%- endfor %}
+    </div>
+    {%- endif %}
     <ul class="howlist">
       <li>{{ where[c.group] }}</li>
       <li><b>Scan, don't steal.</b> A vehicle counts once you've driven it or scanned it with WAiNK. Hold <b>D-pad Up</b> to open the scanner, aim and press <b>R1 / RB</b>. More in <a href="/guides/activities-and-collectibles/#study-and-scan">study and scan</a>.</li>
@@ -93,13 +113,12 @@
   <div class="wrap">
     <p class="kicker">Other classes</p>
     <h2 class="sec-h sm">Every vehicle class</h2>
-    <div class="kguides vc-classes">
-      {%- for o in vl.classes %}{% if o.id != c.id %}
-      {%- if o.items.length %}
-      <a class="kguide" href="/vehicles/{{ o.n | lower | slugify }}/"><b>{{ o.n }}</b><span>{{ o.count }} in the class</span></a>
-      {%- else %}
-      <a class="kguide" href="/vehicles/#v-{{ o.id }}"><b>{{ o.n }}</b><span>{{ o.count }} in the class · names to come</span></a>
-      {%- endif %}
+    <div class="vtiles">
+      {%- for o in vl.classes %}{% if o.id != c.id %}{% set oc = vehCards.classes[o.id] %}
+      <a class="vtile{% if oc.cover %} has-img{% endif %}" href="/vehicles/{{ o.n | lower | slugify }}/" data-progress="veh:{{ o.id }}:" data-total="{{ o.items.length }}">
+        {%- if oc.cover %}<img src="{{ oc.cover.thumb }}" alt="" width="640" height="360" loading="lazy" decoding="async">{% else %}<svg class="vcard-ph" aria-hidden="true"><use href="#vi-{{ { utility:"lift", emergency:"siren", military:"tank", transport:"bus" }[o.id] or "low" }}"/></svg>{% endif %}
+        <span class="vtile-b"><b>{{ o.n }}</b><span class="pct"><span data-done>0</span>/{{ o.items.length }}</span><span class="bar"><i></i></span></span>
+      </a>
       {%- endif %}{% endfor %}
     </div>
   </div>

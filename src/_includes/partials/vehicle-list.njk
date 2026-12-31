@@ -1,22 +1,47 @@
 {%- set vl = vehicleList %}
+{%- include "partials/veh-icons.njk" %}
 {%- set listed = 0 %}{% for c in vl.classes %}{% set listed = listed + c.items.length %}{% endfor %}
 <section class="sec" id="base-models">
   <div class="wrap">
     <p class="kicker">Base models</p>
     <h2 class="sec-h">All {{ vl.total }} base models, by class</h2>
     <p class="lede">GTA 6 has {{ vl.all }} vehicles: {{ vl.total }} <b>base models</b>, the everyday versions that drive around Leonida, and {{ vl.standouts }} one-off <a href="#standouts">Standout vehicles</a>. <b>100% needs any {{ vl.need }}</b> of the base models, and <a href="/trophies/whip-it-good/">Whip It Good</a> unlocks at {{ vl.trophy }}. Tick each one as you find it; the lists follow the order of the game's own <b>Progress › Vehicles</b> menu.</p>
-    <p class="wpn-lede"><a href="/vehicles/stats/"><b>Vehicle stats: speed, acceleration and handling for {{ vehStats.counts.withStats }} cars and bikes, sortable →</b></a></p>
-
-    <div class="chal-cats wpn-cats veh-cats">
-      <a class="chal-cat" href="#base-models" data-progress="veh:" data-total="{{ vl.need }}"><span class="lab">Toward 100%</span><span class="pct"><span data-done>0</span>/{{ vl.need }}</span><span class="bar"><i></i></span></a>
-      {%- for c in vl.classes %}{% if c.items.length %}
-      <a class="chal-cat" href="#v-{{ c.id }}" data-progress="veh:{{ c.id }}:" data-total="{{ c.items.length }}"><span class="lab">{{ c.n }}</span><span class="pct"><span data-done>0</span>/{{ c.items.length }}</span><span class="bar"><i></i></span></a>
-      {%- endif %}{% endfor %}
+    <div class="progress" data-progress="veh:" data-total="{{ vl.need }}">
+      <div class="row"><span class="lab">Toward 100%</span><span class="pct"><span data-done>0</span> / {{ vl.need }} · <span data-pct>0%</span></span></div>
+      <div class="bar"><i></i></div>
     </div>
 
+    <div class="vtiles">
+      {%- for c in vl.classes %}{% set cc = vehCards.classes[c.id] %}
+      <a class="vtile{% if cc.cover %} has-img{% endif %}" href="/vehicles/{{ c.n | lower | slugify }}/" data-progress="veh:{{ c.id }}:" data-total="{{ c.items.length }}">
+        {%- if cc.cover %}<img src="{{ cc.cover.thumb }}" alt="" width="640" height="360" loading="lazy" decoding="async">{% else %}<svg class="vcard-ph" aria-hidden="true"><use href="#vi-{{ { utility:"lift", emergency:"siren", military:"tank", transport:"bus" }[c.id] or "low" }}"/></svg>{% endif %}
+        <span class="vtile-b"><b>{{ c.n }}</b><span class="pct"><span data-done>0</span>/{{ c.items.length }}</span><span class="bar"><i></i></span></span>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="best">
+  <div class="wrap">
+    <p class="kicker">Stats</p>
+    <h2 class="sec-h">The best in each stat</h2>
+    <div class="vs-picks">
+      {%- for p in vehStats.picks %}{% if p.r %}{% set im = vehCards.photos[p.r.cls + "|" + p.r.name] %}
+      <a class="vs-pick" href="/vehicles/stats/#v-{{ p.r.cls }}-{{ p.r.name | replace('’','') | slugify }}">{% if im %}<img src="{{ im.thumb }}" alt="" width="640" height="360" loading="lazy" decoding="async">{% endif %}<span class="lab">{{ p.t }}</span><b>{{ p.r.name }}</b><span class="num">{{ p.r[p.k] }}{{ " / 50" if p.k == "total" else " / 10" }}</span></a>
+      {%- endif %}{% endfor %}
+    </div>
+    <p class="wpn-lede"><a href="/vehicles/stats/"><b>All {{ vehStats.counts.withStats }} vehicles with stats in one sortable table →</b></a></p>
+  </div>
+</section>
+
+<section class="sec" id="all">
+  <div class="wrap">
+    <p class="kicker">Checklist</p>
+    <h2 class="sec-h">Every base model</h2>
     <div class="wpn-how">
       <p><b>Scan, don't steal.</b> A vehicle counts once you've driven it or scanned it with WAiNK. Hold <b>D-pad Up</b> to open the scanner, aim and press <b>R1 / RB</b>; it works on passing traffic, parked cars, boats and aircraft. <a href="/guides/activities-and-collectibles/#study-and-scan">More on scanning</a>.</p>
-      <p><b>Where to look.</b> Base models spawn at random in traffic, so keep scanning as you play. Helicopters sit on Vice City rooftops marked <b>H</b> on the map, planes at airstrips and Vice City International Airport, boats at the Vice City harbor, and military vehicles at Mile Zero Air Station south of Key Lento. Work trucks and machines show up at building sites and in industrial areas.</p>
+      <p><b>Where to look.</b> Most base models spawn at random in traffic. Where one has a fixed spot, it's on the card, with a map when we have one. Aircraft, boats and military vehicles have their own places: see the maps on the <a href="/vehicles/aircraft/#where">aircraft</a>, <a href="/vehicles/watercraft/#where">watercraft</a> and <a href="/vehicles/military/#where">military</a> pages.</p>
       <p><b>Keeping one.</b> Stealing, registering and storing cars are in the <a href="/guides/cars/">cars guide</a>; parking spaces are in <a href="/guides/garages/">garages</a>.</p>
     </div>
 
@@ -26,6 +51,8 @@
       <div class="filters" data-filter-group="veh" role="group" aria-label="Filter vehicles">
         <button type="button" class="fchip is-on" data-filter="*" aria-pressed="true">All</button>
         <button type="button" class="fchip" data-filter="todo" aria-pressed="false">Not found yet</button>
+        <button type="button" class="fchip" data-filter="spot" aria-pressed="false">Fixed spot</button>
+        <button type="button" class="fchip" data-filter="photo" aria-pressed="false">With photo <small>{{ vehCards.photoCount }}</small></button>
         {%- for g in vl.groups %}
         <button type="button" class="fchip" data-filter="{{ g.id }}" aria-pressed="false">{{ g.n }} <small>{{ g.count }}</small></button>
         {%- endfor %}
@@ -38,18 +65,12 @@
       <div class="wpn-class" data-filter-parent>
         <h3 class="chal-h" id="v-{{ c.id }}">{{ c.n }} <small class="wpn-n">{{ c.count }}</small><a class="vc-link" href="/vehicles/{{ c.n | lower | slugify }}/">Class page →</a></h3>
         {%- if c.lede %}<p class="wpn-lede">{{ c.lede | md | safe }}</p>{% endif %}
-        <div class="wpn-grid">
-          {%- for v in c.items %}
-          {%- set vid = v | replace("’", "") | slugify %}
-          <label class="tr wpn" data-track-row for="veh-{{ c.id }}-{{ vid }}" data-tags="{{ c.id }} {{ c.group }}" data-text="{{ v | lower }} {{ c.n | lower }}"><input class="cb" type="checkbox" id="veh-{{ c.id }}-{{ vid }}" data-track="veh:{{ c.id }}:{{ vid }}" aria-label="Mark {{ v }} found"><div class="body"><div class="name">{{ v }}</div></div></label>
+        <div class="vgrid compact">
+          {%- for v in vehCards.classes[c.id].items %}
+          {%- set vc = { pre: "veh-" + c.id, tags: c.id + " " + c.group, text: (v.name + " " + c.n) | lower } %}
+          {%- include "partials/veh-card.njk" %}
           {%- endfor %}
         </div>
-        {%- set vshots = [] %}{% for v in c.items %}{% set vid = v | replace("’", "") | slugify %}{% if vehShots[vid] %}{% set vshots = (vshots.push({ n: v, src: vehShots[vid] }), vshots) %}{% endif %}{% endfor %}
-        {%- if vshots.length %}
-        <div class="shots veh-shots">
-          {%- for vs in vshots %}<figure><img src="{{ vs.src }}" alt="{{ vs.n }} in GTA 6" loading="lazy" decoding="async" width="640" height="360" data-zoom="veh-{{ c.id }}" data-credit="Image: captured in-game"><figcaption>{{ vs.n }}</figcaption></figure>{% endfor %}
-        </div>
-        {%- endif %}
         {%- if c.items.length < c.count %}<p class="veh-gap">{{ c.count - c.items.length }} more in this class {{ "isn't" if (c.count - c.items.length) == 1 else "aren't" }} named on this page yet.</p>{% endif %}
       </div>
       {%- endif %}

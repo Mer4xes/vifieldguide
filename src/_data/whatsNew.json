@@ -1,13 +1,22 @@
 [
   {
+    "date": "2026-12-31",
+    "tag": "New",
+    "title": "The vehicle guide, rebuilt",
+    "text": "A card for all 277 vehicles, with photos, stat bars and maps, sortable by class.",
+    "url": "/vehicles/",
+    "img": "/assets/img/full/ue-vapid-buggy-01.webp",
+    "pos": "38% 50%",
+    "cta": "See the vehicles"
+  },
+  {
     "date": "2026-12-30",
     "tag": "New",
     "title": "Videos from our own playthrough",
     "text": "40 videos in 4K: the first 13 missions, side jobs, a gang operation, random events and every collectible run so far.",
     "url": "/videos/",
     "img": "/assets/img/full/leonida-keys-04.webp",
-    "pos": "50% 50%",
-    "cta": "Watch the videos"
+    "pos": "50% 50%"
   },
   {
     "date": "2026-12-30",
@@ -61,42 +70,6 @@
     "text": "What to have ready before the last two missions. No spoilers unless you tap.",
     "url": "/guides/endings/",
     "img": "/assets/img/full/feat-switch.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-12-20",
-    "tag": "New guide",
-    "title": "What the devil icons mean",
-    "text": "The five criminal profile levels, and the way back to Professional.",
-    "url": "/guides/criminal-profile/",
-    "img": "/assets/img/full/art-jl-robbery.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-12-20",
-    "tag": "New tool",
-    "title": "Tenebrae Lux code calculator",
-    "text": "Every puzzle in the game on your TV, and your own phone code.",
-    "url": "/guides/tenebrae-lux/",
-    "img": "/assets/img/full/leonida-keys-07.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-12-19",
-    "tag": "New",
-    "title": "Install the guide, use it offline",
-    "text": "Put the guide on your home screen and save it for the times you have no connection.",
-    "url": "/app/",
-    "img": "/assets/img/full/feat-phone.webp",
-    "pos": "50% 50%"
-  },
-  {
-    "date": "2026-12-19",
-    "tag": "Complete",
-    "title": "All 130 unique weapons",
-    "text": "Every gold gun with its location, price and code, and the ten you can miss.",
-    "url": "/guides/unique-weapons/",
-    "img": "/assets/img/full/ue-weapon-variants-01.webp",
     "pos": "50% 50%"
   }
 ]
