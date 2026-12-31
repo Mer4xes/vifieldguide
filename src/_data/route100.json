@@ -456,10 +456,6 @@
        "track": "col:meditation-spots:jasons-house"
       },
       {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
-       "at": 14
-      },
-      {
        "k": "cal-fishing",
        "tag": "collect",
        "t": "**Cal's fishing challenge.** Cal texts you around the time Lucia is ready to be picked up, and it stays on the map: his spot is north of Key Lento in the Shoeless Keys, a long boat ride from home, so we took it after Down to Earth. Land a stoplight parrotfish over 2 lbs for Baited My Tackle and a Focus boost. [Cal's challenge](/guides/side-contacts/#cal).",
@@ -468,22 +464,25 @@
        ]
       },
       {
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
+       "at": 14
+      },
+      {
+       "k": "ops-kingfishers",
+       "tag": "rob",
+       "t": "**The Kingfishers' two open hideouts in Grassrivers.** Down to Earth has just given you combat focus, so now is the time. Stock up before you set out: body armor, snacks for your health and ammo for a rifle and a handgun. Take the boat to Fishing Shacks first, do the tree effigies below, then finish at Manatee Motel on the east side of the same swamp. There are plenty of enemies for Speed Kills, Headshots and Gunslinger. Sunrise RV Park, the gang's third hideout, stays shut until Chapter 2, so it comes later on the route.",
+       "hits": [
+        "gangop:kingfishers:fishing-shacks",
+        "gangop:kingfishers:manatee-motel"
+       ]
+      },
+      {
        "c": "survival:angler"
       },
       {
        "k": "kirk-effigies",
        "tag": "side",
-       "t": "**Search for Tree Effigies (Kirk).** He texts soon after the first job, the same night for us. Three effigies in the swamp, any time of day. [Kirk's strand](/guides/side-contacts/#kirk)."
-      },
-      {
-       "k": "ops-kingfishers",
-       "tag": "rob",
-       "t": "**The Kingfishers' three hideouts in Grassrivers.** Down to Earth has just given you combat focus, so now is the time, and the tree effigies bring you back to the same swamps: Manatee Motel first, then Sunrise RV Park, and the boat to Fishing Shacks. They're well guarded, so buy armor and ammo in Hamlet first. That's the whole gang, with plenty of enemies for the three rows below.",
-       "hits": [
-        "gangop:kingfishers:manatee-motel",
-        "gangop:kingfishers:sunrise-rv-park",
-        "gangop:kingfishers:fishing-shacks"
-       ]
+       "t": "**Search for Tree Effigies (Kirk).** He texts soon after the first job, the same night for us. There are more than three effigies in the swamp, but any three finish the job, at any time of day. [Kirk's strand](/guides/side-contacts/#kirk)."
       },
       {
        "c": "combat:speed-kills"
@@ -2232,11 +2231,12 @@
       {
        "k": "rob-mariana",
        "tag": "rob",
-       "t": "**Robbery round 1: Mariana County, on the same trip as Kenton's last job.** Hamlet is on the way down: clear M7's junkyard there now that Randy's wish list is open, because his **Bravado Gauntlet Hellfire** waits inside the same guarded yard, next to the gang's own car (drive that out too, it counts as a valuable). Body vest and a rifle, it's busy. Key Lento is where Kenton is, and then it's west by way of Watson Bay to Capri and the weed farm near Tola Bay. The next mission often needs you to have been out of the city, so this trip takes care of that too.",
+       "t": "**Robbery round 1: Mariana County, on the same trip as Kenton's last job.** Hamlet is on the way down: clear M7's junkyard there now that Randy's wish list is open, because his **Bravado Gauntlet Hellfire** waits inside the same guarded yard, next to the gang's own car (drive that out too, it counts as a valuable). Body vest and a rifle, it's busy. Then clear **Sunrise RV Park** in Grassrivers on the way south, the Kingfishers' last hideout. Key Lento is where Kenton is, and then it's west by way of Watson Bay to Capri and the weed farm near Tola Bay. The next mission often needs you to have been out of the city, so this trip takes care of that too.",
        "hits": [
         "gangop:m7:m7-compound",
         "rob:sng:hamlet-pawn",
         "rob:pay:quick-buck-hamlet",
+        "gangop:kingfishers:sunrise-rv-park",
         "rob:pay:payline-loans-247",
         "rob:bank:b01",
         "rob:sng:the-sirens-chest",
