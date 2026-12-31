@@ -12,6 +12,13 @@
   {
    "date": "2026-12-31",
    "kind": "guide",
+   "title": "Edition extras: when and where",
+   "text": "Every Ultimate Edition and Vintage Vice City Pack item now says which chapter it turns up in and where to find it, with a tick to mark it collected. Two of them only work in Chapter 1, and the 100% route now warns you before that chapter ends.",
+   "url": "/guides/launch-guide/#editions"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "guide",
    "title": "The vehicle guide, rebuilt with photos, stats and maps",
    "text": "Every vehicle now has its own card: a photo where we have one, stat bars for speed, acceleration, handling, off-road and strength, and a map for the ones with a fixed spot. Each class page shows its best cars first and can be sorted by any stat. Your ticks are untouched.",
    "url": "/vehicles/"

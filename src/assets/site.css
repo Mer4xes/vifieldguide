@@ -2092,3 +2092,10 @@ a.rshot{text-decoration:none}
 .vmaps,.vc-stats{margin-top:18px}
 .vs-name i.vs-th{background:none}
 @media (max-width:560px){.vgrid:not(.compact) .vcard:not(.has-img) .vcard-img{aspect-ratio:16/5}.vgrid:not(.compact) .vcard:not(.has-img) .vcard-ph{top:18%;height:64%}}
+
+/* Edition cards: when and where + Got it (Dec 31) */
+.kbody .ed-when{font-size:14px;color:#ddd3e4;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.ed-ch{display:inline-block;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);background:var(--gold,#f5c84b);border-radius:6px;padding:2px 7px;margin-right:4px;vertical-align:1px}
+.ed-got{margin-top:auto;padding-top:12px;display:flex;gap:10px;align-items:center;cursor:pointer;font-weight:700;font-size:14px}
+.ed-got .cb{flex:none}
+.kcard:has(.ed-got .cb:checked){border-color:var(--cyan)}

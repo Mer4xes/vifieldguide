@@ -568,6 +568,11 @@
      "h": "Part C: point of no return",
      "items": [
       {
+       "k": "ue-ch1",
+       "tag": "limited",
+       "t": "**Ultimate Edition only: two Chapter 1 extras.** Fit the Ganado Retro Build to Jason's pickup at Coastal Auto Care in Key Lento (Pro Builds / Full Kits) before Tourist Trap; it can't be fitted after Chapter 1. Jason's Dinka Enduro and Crest Kayak at his house can only be used in Chapter 1 too. [Every edition item](/guides/launch-guide/#editions)."
+      },
+      {
        "k": "save-ch1",
        "tag": "save",
        "t": "**Manual save in a slot of its own**, before you talk to Lucia to start Tourist Trap (on the beach in the daytime, or at home). Keep it. [How saving works](/guides/beginner-tips/#saving)."

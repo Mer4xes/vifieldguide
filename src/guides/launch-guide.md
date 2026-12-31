@@ -14,8 +14,12 @@ faq:
     a: "$79.99 for the Standard Edition and $99.99 for the Ultimate Edition. Standard owners can buy the Ultimate Edition Upgrade later."
   - q: "What is in the GTA 6 Ultimate Edition?"
     a: "The full game plus extra vehicles, weapons, looks, shops and side content that unlock as you move through the chapters. The [full list](#editions) is on this page."
+  - q: "When do the GTA 6 Ultimate Edition items unlock?"
+    a: "Most of them in Chapter 1: Jason's pistol, the four Ultimate-only shops, the Goodtime Gear at The Wonder Whale and the PTT Youngin$ raid. The revolvers, Lucia's pistol, the Dominator buggy and Wyman's cars follow in Chapter 2, the Vice City Style looks and the Shitzu Squalo in Chapter 4, and the Grotti Cheetah in Chapter 5. [Every item with its place](#editions)."
+  - q: "Can you miss Ultimate Edition items in GTA 6?"
+    a: "Two of them are Chapter 1 only: the Ganado Retro Build, fitted at Coastal Auto Care in Key Lento, and Jason's Dinka Enduro and Crest Kayak at his house. The rest stay available once they unlock."
   - q: "What is in the Vintage Vice City Pack?"
-    a: "A '55 Vapid Stanier with a garage near Ocean Beach, retro outfits and hairstyles for Jason and Lucia, and a tropical weapon pattern. It came with any copy bought before November 20, 2026."
+    a: "A '55 Vapid Stanier with a garage near Ocean Beach, retro outfits and hairstyles for Jason and Lucia, and a tropical weapon pattern. It came with any copy bought before November 20, 2026. It opens in Chapter 3: collect the Stanier outside the Ocean View Hotel in Ocean Beach first, then the looks and the pattern unlock."
   - q: "How big is the GTA 6 download?"
     a: "Up to 212 GB, depending on your console."
   - q: "Does the boxed version have a disc?"
@@ -29,7 +33,7 @@ faq:
   - q: "Where are the GTA 6 patch notes?"
     a: "Every update since release, with what it fixes and how big it is, is on our [patch notes page](/guides/patch-notes/)."
 spoilerFree: true
-updated: 2026-12-17
+updated: 2026-12-31
 facts:
   - { k: Released, v: "Nov 19, 2026", status: Confirmed }
   - { k: Platforms, v: "PS5, Xbox Series X|S", status: Confirmed }
@@ -38,9 +42,13 @@ facts:
   - { k: Ultimate Edition, v: "$99.99", status: Confirmed }
 tldr:
   - "Two editions: **Standard ($79.99)** is the full game, **Ultimate ($99.99)** adds vehicles, weapons, looks, shops and side content through the story. Standard owners can **upgrade later**."
-  - "The **Vintage Vice City Pack** came with any copy bought before November 20, 2026."
+  - "Each edition item below shows **when and where** it turns up. Use the **Ganado Retro Build** and Jason's **Enduro and Kayak** in Chapter 1: after that they're gone."
+  - "The **Vintage Vice City Pack** came with any copy bought before November 20, 2026, and opens in Chapter 3."
   - "The download is **up to 212 GB**, and the boxed version is a download code, not a disc."
 sources:
+  - label: "GamesRadar+: All GTA 6 Ultimate Edition benefits and their locations in-game"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/"
+    note: "Updated Dec 22, 2026. Trusted. When and where for every edition item, with KeenGamer, Dot Esports and VGC as cross-checks (details in editionItems.json src)."
   - label: "Rockstar Support: GTA VI regional pre-load and release times on PS5 and Xbox Series X|S"
     url: "https://support.rockstargames.com/articles/29jV3Cv2cCgvwM1XgtMO5o/grand-theft-auto-vi-regional-pre-load-and-release-times-on-playstation-5-and-xbox-series-x-or-s"
     note: "Midnight local time in all regions, both consoles. Updated Nov 3, 2026."
@@ -109,6 +117,7 @@ Edition items unlock as you move through the chapters, and most of them wait in 
 
 - **Weapons** sit in the weapon locker at any Ammu-Nation. See [unique weapons](/guides/unique-weapons/).
 - **Garages** that come with an edition have their own car, a weapon locker and a stash for fencing. See [garages](/guides/garages/).
+- **Two things are Chapter 1 only:** the Ganado Retro Build and Jason's Enduro and Kayak. Each card in [the edition list](#editions) says when and where its item turns up.
 - **Wyman's Classic Cars** is the Ultimate Edition's car-restoring side job. See [the full guide](/guides/classic-cars/).
 - **Ultimate-only shops** are marked in the [shop locations](/guides/shops/) list.
 

@@ -20,12 +20,12 @@
   <div class="wrap">
     <p class="kicker">Ultimate Edition</p>
     <h2 class="sec-h sm">What the extra $20 gets you</h2>
-    <p class="lede">New items unlock as you progress through each chapter. Shops marked "Ultimate only" stay closed without it.</p>
+    <p class="lede">New items unlock as you progress through each chapter. Each card says when and where it turns up, and "Got it" saves your tick in this browser. Shops marked "Ultimate only" stay closed without it. Two things only work in Chapter 1: the Ganado Retro Build and Jason's Enduro and Kayak.</p>
     <div class="kcards">
       {%- for c in editionItems.ultimate %}
       <article class="kcard has-img">
         <img src="/assets/img/ed/{{ c.img }}.webp" data-full="/assets/img/full/{{ c.img }}.webp" data-zoom="ultimate" alt="{{ c.t }}, Ultimate Edition" width="800" height="450" loading="lazy">
-        <div class="kbody"><p class="pin">{{ c.tag }}</p><h3>{% if c.u %}<a href="{{ c.u }}">{{ c.t }}</a>{% else %}{{ c.t }}{% endif %}</h3><p>{{ c.d }}</p></div>
+        <div class="kbody"><p class="pin">{{ c.tag }}</p><h3>{% if c.u %}<a href="{{ c.u }}">{{ c.t }}</a>{% else %}{{ c.t }}{% endif %}</h3><p>{{ c.d }}</p>{% if c.ch %}<p class="ed-when"><span class="ed-ch">{{ c.ch }}</span> {{ c.w }}{% if c.l %} <a href="{{ c.l }}">More →</a>{% endif %}</p>{% endif %}<label class="ed-got"><input class="cb" type="checkbox" data-track="edition:{{ c.id }}" aria-label="Mark {{ c.t }} collected"> Got it</label></div>
       </article>
       {%- endfor %}
     </div>
@@ -36,12 +36,12 @@
   <div class="wrap">
     <p class="kicker">Pre-order bonus</p>
     <h2 class="sec-h sm">Vintage Vice City Pack</h2>
-    <p class="lede">Came with every edition bought before November 20, 2026. A nod to 2002's Vice City.</p>
+    <p class="lede">Came with every edition bought before November 20, 2026. A nod to 2002's Vice City. Nothing in it shows up before Chapter 3, and the car comes first.</p>
     <div class="kcards">
       {%- for c in editionItems.vintage %}
       <article class="kcard has-img">
         <img src="/assets/img/ed/{{ c.img }}.webp" data-full="/assets/img/full/{{ c.img }}.webp" data-zoom="vintage" alt="{{ c.t }}, Vintage Vice City Pack" width="800" height="450" loading="lazy">
-        <div class="kbody"><p class="pin">{{ c.tag }}</p><h3>{% if c.u %}<a href="{{ c.u }}">{{ c.t }}</a>{% else %}{{ c.t }}{% endif %}</h3><p>{{ c.d }}</p></div>
+        <div class="kbody"><p class="pin">{{ c.tag }}</p><h3>{% if c.u %}<a href="{{ c.u }}">{{ c.t }}</a>{% else %}{{ c.t }}{% endif %}</h3><p>{{ c.d }}</p>{% if c.ch %}<p class="ed-when"><span class="ed-ch">{{ c.ch }}</span> {{ c.w }}{% if c.l %} <a href="{{ c.l }}">More →</a>{% endif %}</p>{% endif %}<label class="ed-got"><input class="cb" type="checkbox" data-track="edition:{{ c.id }}" aria-label="Mark {{ c.t }} collected"> Got it</label></div>
       </article>
       {%- endfor %}
     </div>
