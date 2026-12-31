@@ -521,22 +521,20 @@
        "m": 15,
        "near": [
         "cocaine-flamingos:abismo-bridge-shore",
-        "collectible-cards:hearts-monalisa-gold",
         "waink-locations:curiosity-23",
         "meteorites:abismo-key-carcass",
-        "waink-locations:landmark-9",
         "collectible-cards:ed-femi-bronze",
+        "waink-locations:landmark-9",
         "collectible-cards:flamingos-8",
         "discovered-styles:pop-star",
-        "waink-locations:curiosity-4",
         "collectible-cards:immigrantasma-abismo",
-        "magazines-books-comics:orca-southwind",
-        "magazines-books-comics:remote-strike-southwind",
-        "collectible-cards:pounders-goldbart-silver",
-        "basketball-hoops:mar-yellow-beach-house",
-        "basketball-hoops:mar-blue-beach-house",
         "cocaine-flamingos:goose-key-shed",
         "cocaine-flamingos:goose-key-pool",
+        "magazines-books-comics:orca-southwind",
+        "magazines-books-comics:remote-strike-southwind",
+        "basketball-hoops:mar-yellow-beach-house",
+        "collectible-cards:pounders-goldbart-silver",
+        "basketball-hoops:mar-blue-beach-house",
         "waink-locations:curiosity-25",
         "meteorites:goose-key-carcass",
         "waink-locations:curiosity-8",
@@ -544,14 +542,15 @@
         "discovered-styles:freedom-raft",
         "cocaine-flamingos:permit-keys-beach-party",
         "waink-locations:curiosity-30",
-        "collectible-cards:nine-jesenia"
+        "collectible-cards:nine-jesenia",
+        "waink-locations:curiosity-4"
        ],
-       "n": "Drive there over Abismo Key and Maroon Key: their collectibles are first in the list below."
+       "n": "Drive there over Abismo Key and Maroon Key: their collectibles are first in the list below. The last seven, around Permit Keys, need a boat from the docks in Southwind."
       },
       {
        "k": "kenton-start",
        "tag": "side",
-       "t": "**Kenton's first dives, and his check-in.** He has been calling since Island Dreams (green KR icon in Key Lento). Take the last of the ten doubloons at Nuestra Señora del Ocio with the Sailboat Wreck a short swim away, then pick up the Drake card on the small island off the Key Lento coast on your way south to the sets at Nuestra Señora de la Noche and Nuestra Señora de la Ética Laxa, with the Fishing Vessel and the Private Jet close by. When he calls you to check in, visit his shop. **Do both before Tourist Trap:** he drops off the map when Chapter 1 ends, and his last job in Chapter 3 needs three sets and the check-in. Everything else under water can wait for [the sea block in Chapter 3](#sea-block). Hold on to the treasure and any meteorites and sell them when he's back, since cash beyond what Family Savings carries over is lost at the end of Chapter 1. [The sets and their pieces](/guides/side-contacts/#kenton-treasure).",
+       "t": "**Kenton's first dives, and his check-in.** He has been calling since Island Dreams (green KR icon in Key Lento). Take the last of the ten doubloons at Nuestra Señora del Ocio with the Sailboat Wreck a short swim away, then pick up the Drake card on the small island off the Key Lento coast on your way south to the sets at Nuestra Señora de la Noche and Nuestra Señora de la Ética Laxa, with the Fishing Vessel and the Private Jet close by. The MonaLi$a card is on the small island next to the jet. When he calls you to check in, visit his shop. **Do both before Tourist Trap:** he drops off the map when Chapter 1 ends, and his last job in Chapter 3 needs three sets and the check-in. Everything else under water can wait for [the sea block in Chapter 3](#sea-block). Hold on to the treasure and any meteorites and sell them when he's back, since cash beyond what Family Savings carries over is lost at the end of Chapter 1. [The sets and their pieces](/guides/side-contacts/#kenton-treasure).",
        "near": [
         "underwater-discoveries:sailboat",
         "meteorites:sailboat-wreck",
@@ -561,7 +560,8 @@
         "underwater-discoveries:noche",
         "underwater-discoveries:etica-laxa",
         "underwater-discoveries:private-jet",
-        "meteorites:private-jet"
+        "meteorites:private-jet",
+        "collectible-cards:hearts-monalisa-gold"
        ]
       },
       {
