@@ -4,7 +4,7 @@ chapter: Chapter 1
 protagonist: jason
 difficulty: 2
 summary: Fly cover for another plane, then a deal goes bad. A flying job that ends with a gunfight and a chase on a bike.
-updated: 2026-12-06
+updated: 2027-01-01
 objectives:
   - Take off in the seaplane from Southwind
   - Protect Pete's plane
@@ -18,11 +18,15 @@ sources:
   - { label: "nettoge (Japanese)", url: "https://nettoge.com/gta6-mission-clear-skies/", note: "Mission notes from launch-day streams. Nov 18, 2026." }
 ---
 
-The job starts in Southwind with Jason at the controls of the seaplane again.
+The job starts at Donnie's marker on the waterfront in Southwind, with Jason at the controls of the seaplane again.
+
+{% mshots "clear-skies", "map|Donnie's marker in Southwind" %}
 
 ## Take off
 
 Get the seaplane into the air from Southwind.
+
+{% mshots "clear-skies", "takeoff|Take off on the water by Southwind" %}
 
 ## Protect Pete's plane
 
@@ -34,6 +38,10 @@ Land and go to the meeting. It is a trap: bikers are waiting, and you have to sh
 
 > **Spoiler:** The bikers grab Donnie, and Jason has to go in after him.
 
+{% mshots "clear-skies", "meeting|The meeting at the hangar" %}
+
 ## Catch up on a bike
 
 Get on a bike and chase down the others to finish. The story carries on straight into **Building a Life** without a break, and the day ends back home, putting a coffee table together with Lucia.
+
+{% mshots "clear-skies", "bike|Take one of the bikes, a Western Sovereign 107", "runway|Stay right behind on the runway", "table|Building a Life: the coffee table", "table-2|Put it together with Lucia" %}

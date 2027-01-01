@@ -528,7 +528,7 @@
       {
        "k": "sweep-abismo",
        "tag": "collect",
-       "t": "**Abismo Key, Goose Key and the Permit Keys.** One long round before Clear Skies: drive over Abismo Key and Maroon Key to Goose Key, then take a boat around the Permit Keys for the rest, from the Fingerpost on. It took us about 40 minutes.",
+       "t": "**Abismo Key, Goose Key and the Permit Keys.** One long round before Clear Skies: drive over Abismo Key and Maroon Key to Goose Key, then take a boat around the Permit Keys for the rest, from the Fingerpost on. It took us about 40 minutes. On the way over Saltrock Bridge, take both [stunt jumps](/guides/stunts/), Saltrock Bridge East and West.",
        "near": [
         "cocaine-flamingos:abismo-bridge-shore",
         "waink-locations:curiosity-23",
@@ -563,11 +563,12 @@
        "track": "uw:find:assassin-nipper-38"
       },
       {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
-       "at": 14
+       "m": 15,
+       "n": "Starts at Donnie's marker in Southwind, right by where the boat round above ends. The seaplane waits at the dock."
       },
       {
-       "m": 15
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
+       "at": 15
       },
       {
        "k": "kenton-start",
