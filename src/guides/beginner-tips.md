@@ -9,7 +9,7 @@ order: 2
 glow: cyan
 image: /assets/img/full/feat-heat.webp
 spoilerFree: true
-updated: 2026-12-17
+updated: 2027-01-01
 facts:
   - { k: Manual save, v: "Pause > Game > Save Game", status: Reported }
   - { k: Mission replay, v: "None", status: Reported }
@@ -32,6 +32,8 @@ tips:
   - { title: Let the index find things, text: "Open the map, press right on the D-pad and the index lists every store, activity and job you've found, sorted by type." }
   - { title: Switch characters early, text: "Once Coffee Break is done you can switch between Jason and Lucia whenever you're in free roam. Splitting up is also one way to lose the police." }
 faq:
+  - q: "Which buildings can you go into in GTA 6?"
+    a: "The ones drawn in a darker blue on the map. Inside you can find cash, drugs, food and drink, unique weapons or collectibles."
   - q: "How do you save in GTA 6?"
     a: "Pause the game (Options on PS5, Menu on Xbox), open **Game** and pick **Save Game**, then choose a slot. It works anywhere in free roam. Saving is greyed out while a mission is running. The game also keeps one autosave, which each new autosave replaces."
   - q: "Does GTA 6 autosave?"
@@ -61,6 +63,9 @@ faq:
   - q: "How do you open the map index in GTA 6?"
     a: "Press the touchpad for the map, then right on the D-pad. The index groups everything you've found: Personal, Story, Robberies, Activities, Exploration, Vehicles, Weapons, Style and Food."
 sources:
+  - label: "GamesRadar+: 19 things you missed in GTA 6"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-things-you-missed/"
+    note: "Read Jan 1, 2027 (updated Dec 8, 2026). Trusted. Used for 'Out and about on foot': dark blue buildings enterable, gold icon = unique weapon back from lockers, Focus colours before a robbery, shoot an ATM, pet treats (pack of 10, convenience store, L2/LT feed, throw at dogs), tiredness edge + bed, rest (hold Circle/B, L3 Classic), talk to police at one star, police car trunks (small wanted level if seen), camera at an arrest, crash loot, switch leads after grabbing cash, partner may pick a worse fence, first-person phone view (Settings > Camera > Comfort), Snapmatic Set Destination. Left out: flipping NPCs off (not useful), selfies and gym as a couple (already on relationship/fitness)."
   - label: "PowerPyx: GTA 6 How to Save"
     url: "https://www.powerpyx.com/gta-6-how-to-save/"
     note: "Read Nov 26, 2026 via ?p=370484 (published/modified Nov 18). Trusted. Pause (Options/Menu) > Game > Save Game, anywhere in free roam; 15 manual slots; one autosave slot; no mission replay at launch; saving usually greyed out during missions; loading an older manual save overwrites the autosave."
@@ -230,7 +235,7 @@ Small habits and settings that the game doesn't spell out, grouped by when they 
 
 - **Bubble colours tell you what a job is.** A pink bubble with a black letter is a story mission. A black bubble with a pink letter is an optional job that can wait. Small purple icons are little side tasks.
 - **Filter the map.** On the map, press **down** and **right** on the D-pad to narrow it to one category and then one subcategory.
-- **Check Snapmatic and the News app now and then.** Some posts and articles mark a point of interest on your map, and a few of them start side content, like the [1010 murals](/collectibles/1010-murals/).
+- **Check Snapmatic and the News app now and then.** Some posts and articles mark a point of interest on your map, and a few of them start side content, like the [1010 murals](/collectibles/1010-murals/). To head somewhere a Snapmatic post shows, press **Square** (**X**) on the post and choose **Set Destination**.
 - **The quickest way to clear the fog** from the map is to fly over it. Uncovering the whole of Leonida from the air takes about two to three hours.
 - **Turn on every notification** in the UI settings. Then the game tells you when you've picked up a collectible and when something you did changed your [criminal profile](#criminal-profile).
 
@@ -242,9 +247,26 @@ Small habits and settings that the game doesn't spell out, grouped by when they 
 - **On a bad chase, swap to a fast sports bike.** At four stars or more, the train tracks in south-west Vice City and in north Ambrosia are a good escape line. Shoot down the helicopters, then get a respray at a Pay 'n' Spray.
 - **Cover your face from the item wheel.** A bandana, glasses or a hat makes you harder to recognise, and holding **Circle** (**B**) in a parked car ducks you down out of sight.
 
+<h3 id="on-foot">Out and about on foot</h3>
+
+- **Dark blue buildings on the map can be entered.** Inside there may be cash, drugs, things to eat, [unique weapons](/guides/unique-weapons/) or collectibles. In people's homes, watch out for anyone who sees you.
+- **A gold icon means a unique weapon.** Once you've picked it up it stays yours: take it out again from any weapon locker.
+- **Look before you rob.** Switch on Focus inside a shop first: security shows up in blue, the person who knows the safe code in green, and hidden guns as red dots.
+- **An ATM pays out if you shoot it.** For the bigger version, see [ATM theft](/guides/robberies/#atm).
+- **Carry pet treats.** Convenience store cashiers sell them in packs of 10. Hold **L2** (**LT**) by a cat or dog to feed it, or throw one at a dog from a distance to stop it barking or going for you.
+- **A darkening edge around the screen means you're tired.** Go to bed to clear it.
+- **Take a breather.** Hold **Circle** (**B**) on foot, or **L3** on the Classic layout, and your lead leans on a wall or a fence, or sits down on the beach.
+- **At one star, try talking.** Focus on the officer with **L2** (**LT**) and you can often calm things down before they get worse.
+- **Police car trunks hold gear.** Creep up on an empty police car, or one at an arrest, and open the trunk for guns, armour and healing items. If you're seen, you get a small wanted level.
+- **Film an arrest.** Point your camera at officers making an arrest and they may give up and leave. The person they let go thanks you with a useful tip.
+- **Check crash sites.** Crashed cars and planes often have something to loot. If drugs are involved, a gang tends to turn up for them, and the police after that.
+- **In a big robbery, split the work.** Let one lead grab the cash, then switch to the other: if the first one goes down, the money isn't lost.
+- **Handing the loot to your partner** saves you a trip to the fence, but they won't always choose the one that pays best. [Fences](/guides/fences/) lists who pays what.
+
 <h3 id="settings">Settings worth a look</h3>
 
 - **Finding it too hard?** *Settings > Gameplay* has options for reduced vehicle damage and reduced combat damage. Both make the game a lot more forgiving.
+- **The phone covers half the screen?** Under *Settings > Camera > Comfort* you can switch the phone view to first person.
 - **Nights are very dark.** Sleep through them at home, or raise the brightness under *Settings > Display > Brightness Calibration*.
 
 <h3 id="cars-and-shopping">Cars and shopping</h3>
