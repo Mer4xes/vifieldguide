@@ -526,6 +526,18 @@
        "n": "We did it at Three Sheets Liquor in Key Lento: 13 Pindayho six-packs from the fridge, $260. Any [convenience store](/guides/shops/#convenience-stores) or [liquor store](/guides/shops/#liquor-stores) counts."
       },
       {
+       "c": "fitness:foot-travel",
+       "n": "Comes by itself while you collect on foot. We had it before the end of Chapter 1."
+      },
+      {
+       "c": "exploration:encyclopedia",
+       "n": "Comes by itself if you scan and study as you go. We had it before the end of Chapter 1."
+      },
+      {
+       "c": "survival:alligator-kills",
+       "n": "We had it before the end of Chapter 1."
+      },
+      {
        "k": "sweep-abismo",
        "tag": "collect",
        "t": "**Abismo Key, Goose Key and the Permit Keys.** One long round before Clear Skies: drive over Abismo Key and Maroon Key to Goose Key, then take a boat around the Permit Keys for the rest, from the Fingerpost on. It took us about 40 minutes. On the way over Saltrock Bridge, take both [stunt jumps](/guides/stunts/), Saltrock Bridge East and West.",
@@ -696,9 +708,6 @@
       },
       {
        "c": "combat:explosive-combat"
-      },
-      {
-       "c": "fitness:foot-travel"
       },
       {
        "m": 19
@@ -972,10 +981,6 @@
       },
       {
        "c": "criminal:mugging-spree"
-      },
-      {
-       "c": "exploration:encyclopedia",
-       "n": "Should arrive on its own around here if you scan and study as you go."
       },
       {
        "k": "bond-breakfast",
@@ -3491,9 +3496,6 @@
        "tag": "trophy",
        "t": "**Baited My Tackle:** beat Cal in his fishing challenge (a stoplight parrotfish over 2 lbs in Gambit Bay), if you skipped it in Chapter 1. [Cal's challenge](/guides/side-contacts/#cal).",
        "guide": "/guides/side-contacts/#cal"
-      },
-      {
-       "c": "survival:alligator-kills"
       },
       {
        "c": "survival:hunting-spree",
