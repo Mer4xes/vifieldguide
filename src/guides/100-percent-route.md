@@ -62,6 +62,21 @@ sources:
 
 This is the whole game as one list. Missions are in story order, and around them sit the side jobs, the limited-time missions, the [challenges](/guides/challenges/) and the [collectibles](/collectibles/#by-area) of the county you are in at that point. Open a county to see every mapped card, WAiNK scan, hoop, flamingo, magazine and meditation spot there, with where to find it. After the credits comes the free roam clean-up. Ticks are saved in this browser ([move them to another device](/progress/)) and shared with the walkthrough, the challenge list, the trophy list, the collectible checklists and the [100% checklist](/guides/100-percent-checklist/). Only want the things that can slip away? They are on one page in [Missables](/guides/missables/).
 
+{%- if runProgress %}
+<div class="run-prog">
+<p class="run-prog-h">Our playthrough so far</p>
+<div class="run-row"><span>Whole 100% run</span><b>about {{ runProgress.total }}%</b></div>
+<div class="bar" role="img" aria-label="About {{ runProgress.total }} percent of the 100% run done"><i style="width:{{ runProgress.total }}%"></i></div>
+<div class="run-row run-story"><span>Story</span><b>{{ runProgress.story }}%</b></div>
+<div class="bar run-story" role="img" aria-label="{{ runProgress.story }} percent of the story done"><i style="width:{{ runProgress.story }}%"></i></div>
+<details><summary>What the estimate is made of</summary>
+<p>The story figure is the one the game shows. The whole run is our own estimate: the story counts for a third, and the other 34 items on the <a href="/guides/100-percent-checklist/">100% checklist</a> share the rest, each measured against the number 100% needs. {{ runProgress.notStarted }} of them haven't been started yet.</p>
+<ul>{% for i in runProgress.items %}<li><span>{{ i.name }}</span> <b>{{ i.done }} / {{ i.need }}</b></li>{% endfor %}</ul>
+</details>
+<p class="run-prog-f"><a href="#revised-end">See where we are on the route ↓</a></p>
+</div>
+{%- endif %}
+
 <div class="route-wip" role="note">
 <p class="route-wip-h">Work in progress: the route is being rebuilt</p>
 <p>This route is not finished yet. Right now I'm playing the game again from a fresh save, with new capture gear that makes this run much faster than the last one, logging where every mission starts and ends and when each side job and activity opens, so the order can be made as efficient as possible. Expect rows to move and new stops to appear as the run goes on. <a href="#revised-end">See how far the revised run has got</a>.</p>

@@ -2109,3 +2109,22 @@ a.rshot{text-decoration:none}
 .track li.rextra{border-style:dashed;border-color:rgba(159,180,255,.35);background:transparent}
 .route-hide-extras .rextra{display:none}
 .route-acts{overflow-x:auto;scrollbar-width:none}.route-acts::-webkit-scrollbar{display:none}.route-acts>*{flex:none}
+
+/* Our playthrough so far: progress estimate at the top of the 100% route (Jan 1) */
+.run-prog{margin:22px 0 18px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03)}
+.run-prog-h{margin:0 0 10px;font-family:var(--mono);font-size:12.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--gold);font-weight:700}
+.run-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 6px;font-weight:600}
+.run-row b{font-family:var(--mono);color:var(--gold);font-variant-numeric:tabular-nums}
+.run-prog .bar{height:10px;border-radius:99px;background:rgba(255,255,255,.09);overflow:hidden;margin:0 0 12px}
+.run-prog .bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#ff2e88,var(--gold))}
+.run-row.run-story{font-size:14px;color:var(--muted)}
+.run-row.run-story b{color:var(--cyan)}
+.run-prog .bar.run-story{height:6px}
+.run-prog .bar.run-story i{background:var(--cyan)}
+.run-prog summary{cursor:pointer;font-size:14px;color:var(--muted)}
+.run-prog details p{margin:10px 0;font-size:14.5px;line-height:1.5}
+.run-prog details ul{list-style:none;margin:0 0 6px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 22px}
+.run-prog details li{display:flex;justify-content:space-between;gap:10px;margin:0;padding:4px 0;border-bottom:1px solid var(--line);font-size:14px}
+.run-prog details li::before{content:none}
+.run-prog details li b{font-family:var(--mono);font-size:13px;white-space:nowrap}
+.run-prog-f{margin:10px 0 0;font-size:14.5px}

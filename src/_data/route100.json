@@ -568,7 +568,21 @@
       },
       {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
-       "at": 15
+       "at": 15,
+       "run": {
+        "story": 16.8,
+        "done": {
+         "optional-tasks-completed": 8,
+         "base-model-vehicles": 43,
+         "standard-issue-weapons": 11,
+         "animals": 20,
+         "video-games-played": 4,
+         "pool-opponents-defeated": 2,
+         "race-challenge-gold-medals": 1,
+         "stunts-completed": 4,
+         "narcotics-fenced": 4400
+        }
+       }
       },
       {
        "k": "kenton-start",

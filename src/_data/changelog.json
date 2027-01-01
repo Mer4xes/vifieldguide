@@ -10,6 +10,13 @@
  },
  "entries": [
   {
+   "date": "2027-01-01",
+   "kind": "route",
+   "title": "How far has our own run got?",
+   "text": "The 100% route now opens with a progress bar for our playthrough: an estimate for the whole 100% run next to the story figure from the game. Open it to see what the estimate is made of.",
+   "url": "/guides/100-percent-route/"
+  },
+  {
    "date": "2026-12-31",
    "kind": "route",
    "title": "Optional extras from our own run",
