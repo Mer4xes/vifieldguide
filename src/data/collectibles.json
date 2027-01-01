@@ -8491,18 +8491,18 @@
       "route": false,
       "seoTitle": "GTA 6 Meteorites: Locations, the Burg Safe Code and Who Buys Them",
       "description": "Where to find meteorites in GTA 6: one in each of the five Burg underwater facilities, the 80085 safe, loose ones around the Keys and at the Sands of Time retirement home, what they sell for ($50), how the Locate Underwater Meteorite entry starts and who buys them.",
-      "desc": "Chunks of space rock you pick up and sell for $50 each. Every Burg underwater facility has one, more lie around the Keys, and a retirement home in Leonard County has a few of its own.",
+      "desc": "Chunks of space rock you pick up and sell for $50 each. They don't count toward 100%. Every Burg underwater facility has one, more lie around the Keys, and a retirement home in Leonard County has a few of its own.",
       "unit": "meteorites",
       "updated": "2026-12-26",
       "note": "This list is still growing: there are more meteorites out on the islands and wrecks than the ones written up here.",
       "how": [
+        "**Meteorites don't count toward 100%.** Pick up the ones that lie next to something else you're after, and leave the rest unless you want the cash.",
         "A meteorite is a pick-up, like a doubloon: walk or swim up to it and take it. Each one sells for **$50**. **Kenton buys them** at Island Dreams in Key Lento, the same place you sell his treasure, and pawn shops take them too (under Collectible Items).",
         "**Burg and the meteorites go together.** Burg's five research stations on the sea floor each have a meteorite inside, and Burg Facility 1 has a second one in the water beneath it.",
         "A Burg facility sits under a **yellow platform** out in the water. Dive under the platform and swim up through the hatch beside the Do Not Enter sign. Some are deep, so put scuba gear on first.",
         "Reading the computer in the facility east of Key Lento (Burg Facility 5) puts **Locate Underwater Meteorite** in your Exploration log and gives you the code for the safe in Burg Facility 1: **80085**. Taking the meteorite from that safe finishes the entry.",
         "Each Burg facility is also an [underwater discovery](/collectibles/underwater-discoveries/), so you tick those off on the same dives.",
-        "More lie in the flooded caves of **Selkie Hole** under Emerald Springs (Kelly County) and around the **Sands of Time** retirement home in Vinewood Beach, where the story behind them gets strange. [The Sands of Time](/guides/mysteries/#sands-of-time).",
-        "Meteorites aren't on the 100% checklist."
+        "More lie in the flooded caves of **Selkie Hole** under Emerald Springs (Kelly County) and around the **Sands of Time** retirement home in Vinewood Beach, where the story behind them gets strange. [The Sands of Time](/guides/mysteries/#sands-of-time)."
       ],
       "faq": [
         {

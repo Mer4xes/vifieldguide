@@ -526,11 +526,9 @@
        "n": "We did it at Three Sheets Liquor in Key Lento: 13 Pindayho six-packs from the fridge, $260. Any [convenience store](/guides/shops/#convenience-stores) or [liquor store](/guides/shops/#liquor-stores) counts."
       },
       {
-       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
-       "at": 14
-      },
-      {
-       "m": 15,
+       "k": "sweep-abismo",
+       "tag": "collect",
+       "t": "**Abismo Key, Goose Key and the Permit Keys.** One long round before Clear Skies: drive over Abismo Key and Maroon Key to Goose Key, then take a boat around the Permit Keys for the rest, from the Fingerpost on. It took us about 40 minutes.",
        "near": [
         "cocaine-flamingos:abismo-bridge-shore",
         "waink-locations:curiosity-23",
@@ -538,26 +536,38 @@
         "collectible-cards:ed-femi-bronze",
         "waink-locations:landmark-9",
         "collectible-cards:flamingos-8",
-        "discovered-styles:pop-star",
         "collectible-cards:immigrantasma-abismo",
+        "discovered-styles:pop-star",
         "cocaine-flamingos:goose-key-shed",
         "cocaine-flamingos:goose-key-pool",
-        "magazines-books-comics:orca-southwind",
-        "magazines-books-comics:remote-strike-southwind",
-        "basketball-hoops:mar-yellow-beach-house",
-        "collectible-cards:pounders-goldbart-silver",
+        "magazines-books-comics:remote-strike-goose",
         "basketball-hoops:mar-blue-beach-house",
+        "collectible-cards:pounders-goldbart-silver",
+        "basketball-hoops:mar-yellow-beach-house",
         "waink-locations:curiosity-25",
         "meteorites:goose-key-carcass",
+        "waink-locations:curiosity-30",
         "waink-locations:curiosity-8",
         "collectible-cards:hearts-pricilla-pace",
         "discovered-styles:freedom-raft",
         "cocaine-flamingos:permit-keys-beach-party",
-        "waink-locations:curiosity-30",
         "collectible-cards:nine-jesenia",
-        "waink-locations:curiosity-4"
-       ],
-       "n": "Drive there over Abismo Key and Maroon Key: their collectibles are first in the list below. The last seven, around Permit Keys, need a boat from the docks in Southwind."
+        "waink-locations:curiosity-4",
+        "meteorites:derelict-spy-vessel"
+       ]
+      },
+      {
+       "k": "x-assassin-nipper",
+       "tag": "extra",
+       "t": "**The Assassin Nipper .38.** While you're at the Derelict Spy Vessel: use focus to find the hidden hatch in the wrecked boat and take the silenced pistol out of it. [Unique weapons](/guides/unique-weapons/#assassin-nipper-38).",
+       "track": "uw:find:assassin-nipper-38"
+      },
+      {
+       "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
+       "at": 14
+      },
+      {
+       "m": 15
       },
       {
        "k": "kenton-start",

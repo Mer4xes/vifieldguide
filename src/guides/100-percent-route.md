@@ -8,7 +8,7 @@ summary: Every mission in order, with the side jobs, limited-time missions, chal
 order: 2
 glow: gold
 spoilerFree: true
-updated: 2026-12-31
+updated: 2027-01-01
 facts:
   - { k: Playthroughs, v: "One", status: Reported }
   - { k: Mission replay, v: "None", status: Reported }
@@ -161,7 +161,7 @@ This is the whole game as one list. Missions are in story order, and around them
 {%- if it.near %}
 <ul class="track">
 {%- for i in db.collectibles | routeNear(it.near) %}
-<li data-track-row data-kind="{{ i.type }}"{% if i.box %} data-box="{{ i.id }}"{% endif %}{% if i.missable %} data-miss{% endif %}><label><input class="cb" type="checkbox" data-track="col:{{ i.type }}:{{ i.id }}" data-route-dup aria-label="Mark {{ i.name }} found"><span class="txt"><b>{{ i.name }}</b> <span class="rarea-kind">{{ i.typeName }}{% if i.set and i.set != i.typeName %} · {{ i.set }}{% endif %} · {{ i.area }}</span>{% if i.box %} <span class="boxtag">Random box</span>{% endif %}<small>{{ i.where | md | safe }}</small></span></label>{% if i.shots %}<button type="button" class="rshot" data-shots="{% for sh in i.shots %}{{ sh.src }}{% if not loop.last %}|{% endif %}{% endfor %}" data-name="{{ i.name }}" aria-label="Show photos of {{ i.name }}" title="Photos">📷<span>{{ i.shots.length }}</span></button>{% endif %}</li>
+<li data-track-row data-kind="{{ i.type }}"{% if i.box %} data-box="{{ i.id }}"{% endif %}{% if i.missable %} data-miss{% endif %}><label><input class="cb" type="checkbox" data-track="col:{{ i.type }}:{{ i.id }}" data-route-dup aria-label="Mark {{ i.name }} found"><span class="txt"><b>{{ i.name }}</b> <span class="rarea-kind">{{ i.typeName }}{% if i.set and i.set != i.typeName %} · {{ i.set }}{% endif %} · {{ i.area }}{% if i.type == "meteorites" %} · not needed for 100%{% endif %}</span>{% if i.box %} <span class="boxtag">Random box</span>{% endif %}<small>{{ i.where | md | safe }}</small></span></label>{% if i.shots %}<button type="button" class="rshot" data-shots="{% for sh in i.shots %}{{ sh.src }}{% if not loop.last %}|{% endif %}{% endfor %}" data-name="{{ i.name }}" aria-label="Show photos of {{ i.name }}" title="Photos">📷<span>{{ i.shots.length }}</span></button>{% endif %}</li>
 {%- endfor %}
 </ul>
 {%- endif %}</li>
