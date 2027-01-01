@@ -11,6 +11,13 @@
  "entries": [
   {
    "date": "2027-01-01",
+   "kind": "tools",
+   "title": "Melee weapons are on the weapon checklist",
+   "text": "All nine melee weapons can now be ticked off on the weapons page, so the list covers every standard weapon that counts toward the 50 you need.",
+   "url": "/weapons/#w-melee"
+  },
+  {
+   "date": "2027-01-01",
    "kind": "route",
    "title": "How far has our own run got?",
    "text": "The 100% route now opens with a progress bar for our playthrough: an estimate for the whole 100% run next to the story figure from the game. Open it to see what the estimate is made of.",

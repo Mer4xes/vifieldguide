@@ -47,7 +47,6 @@
       {%- endfor %}
     </div>
     <p class="nomatch" data-nomatch="wpn" hidden>Nothing left for that filter.</p>
-    <p class="wpn-melee">The {{ wl.melee }} melee weapons count toward the {{ wl.total }} as well; they are not listed here yet.</p>
     <button class="reset" type="button" data-reset="wpn:">Reset this list</button>
     <p class="lede" style="margin-top:22px">Ticking 50 here doesn't tick the line on the <a href="/guides/100-percent-checklist/">100% checklist</a>; do that once the game's own counter shows it. The <a href="/guides/100-percent-route/">100% route</a> has the same line.</p>
     {%- if wl.updated %}<p class="stamp">Last updated {{ wl.updated | niceDate }}</p>{% endif %}

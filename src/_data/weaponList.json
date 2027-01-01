@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2027-01-01",
   "total": 66,
   "need": 50,
   "melee": 9,
@@ -118,6 +118,22 @@
         "Molotov",
         "Sticky Bomb"
       ]
+    },
+    {
+      "id": "melee",
+      "n": "Melee",
+      "lede": "Nine melee weapons. They count toward the 50 just like the guns, so pick up the ones you come across.",
+      "items": [
+        "Baseball Bat",
+        "Brass Knuckles",
+        "Hammer",
+        "Golf Club",
+        "Knife",
+        "Heavy-Duty Blade",
+        "Wrench",
+        "Pool Cue",
+        "Switchblade"
+      ]
     }
   ],
   "faq": [
@@ -167,6 +183,11 @@
       "label": "PowerPyx: GTA 6 All Ammu-Nation Gun Stores Locations",
       "url": "https://www.powerpyx.com/?p=371141",
       "note": "Read Nov 21, 2026. Expanded stores carry LMGs, snipers and grenade/rocket launchers; 6 of the 24 stores are Expanded."
+    },
+    {
+      "label": "Hauk's own game (Progress > Weapons > Melee)",
+      "url": "",
+      "note": "Jan 1, 2027: he has Baseball Bat, Hammer, Heavy-Duty Blade, Knife and Pool Cue, the same names as PowerPyx's list of nine, which settles the earlier disagreement. PowerPyx's nine are used."
     }
   ]
 }
