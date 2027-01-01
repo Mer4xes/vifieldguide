@@ -64,7 +64,7 @@ sources:
     note: "Dec 4, 2026, second save: a yellow box next to the two men fishing by the Marshland Boat Ride in the animal park."
   - label: "Hauk's own play"
     url: ""
-    note: "Dec 31, 2026, own captures: Tiger Grouper post and map entry. Dec 30, 2026, own captures: Hogfish, Common Snook, Redfin Pickerel, Bluegill and Northern Red Snapper posts with their map entries. Dec 29, 2026, own captures: the Snapmatic posts for Red Lionfish and Black Drum with their map entries. Dec 1-2, 2026, new save: reading Off the Hook marked five fishing spots (Great Barracuda, Mahi-Mahi, Yellowfin Tuna, Candy Fish, Atlantic Tarpon); studying animals in the Marshland Animal Park enclosures counted in the animal log."
+    note: "Jan 1, 2027, own captures: Leonida Gar post and map entry. Dec 31, 2026, own captures: Tiger Grouper post and map entry. Dec 30, 2026, own captures: Hogfish, Common Snook, Redfin Pickerel, Bluegill and Northern Red Snapper posts with their map entries. Dec 29, 2026, own captures: the Snapmatic posts for Red Lionfish and Black Drum with their map entries. Dec 1-2, 2026, new save: reading Off the Hook marked five fishing spots (Great Barracuda, Mahi-Mahi, Yellowfin Tuna, Candy Fish, Atlantic Tarpon); studying animals in the Marshland Animal Park enclosures counted in the animal log."
   - label: "GamesRadar: Full GTA 6 animals list and how to add them to your collection"
     url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/"
     note: "Updated Nov 23, 2026, read Nov 23. Trusted. Pause > Progress > Animals; 255 total by category: Hunting 61, Fishing 35, Mammals 18, Cats & Dogs 34, Reptiles & Amphibians 6, Birds 60, Aquatic 18, Other 23. Study: aim (hold L2/LT) at an animal, Study prompt if not collected, hold R1/RB until meter fills, binoculars work at range; name appears and it is logged. Friendly animals can be petted after study. Rare/Discoverable/Legendary categories mentioned without detail (not used)."
@@ -166,22 +166,23 @@ In free roam every fish goes **back in the water**. You can't keep, cook or sell
 
 <h3 id="snapmatic-spots">Fishing spots from Snapmatic</h3>
 
-Eight more spots go on your map when you read posts in the **Snapmatic** app on your phone. You find them afterwards in the map menu under **Activities › Fishing Spots**. A padlock means you don't own the right lure yet.
+Nine more spots go on your map when you read posts in the **Snapmatic** app on your phone. You find them afterwards in the map menu under **Activities › Fishing Spots**. A padlock means you don't own the right lure yet.
 
 | Post | Fish | Lure it needs |
 |---|---|---|
 | **@FISSSSHTASH**, Bobcat Bight | Red Lionfish | Medium saltwater lure |
 | **@offthehook_magazine**, Okchiloha Bay | Black Drum | Large saltwater lure |
 | **@offthehook_magazine**, Draper Bay | Tiger Grouper | Medium saltwater lure |
+| **@offthehook_magazine**, Grassrivers | Leonida Gar | Medium freshwater lure |
 | **@FISSSSHTASH**, Leonida Straits | Hogfish | Medium saltwater lure |
 | **@Catfishing**, Waxman Island | Common Snook | Medium saltwater lure |
 | **@FISSSSHTASH**, Buckskin Swamp | Redfin Pickerel | Small freshwater lure |
 | **@Catfishing**, Nehrling River | Bluegill | Small freshwater lure |
 | **@Catfishing**, Leonida Bay | Northern Red Snapper | Medium saltwater lure |
 
-The posts turn up over time, so look through the app now and then. You can have the first seven before Lucia comes home in Chapter 1; Tiger Grouper came later for us, after Down to Earth.
+The posts turn up over time, so look through the app now and then. You can have the other seven before Lucia comes home in Chapter 1; Tiger Grouper came later for us, after Down to Earth, and Leonida Gar after Clear Skies.
 
-{% mshots "snapmatic-spots", "lionfish-post|The @FISSSSHTASH post", "lionfish-map|Red Lionfish in the map menu", "drum-post|The @offthehook_magazine post", "drum-map|Black Drum in the map menu", "hogfish-post|Hogfish, the post", "hogfish-map|Hogfish, the spot", "snook-post|Common Snook, the post", "snook-map|Common Snook, the spot", "pickerel-post|Redfin Pickerel, the post", "pickerel-map|Redfin Pickerel, the spot", "bluegill-post|Bluegill, the post", "bluegill-map|Bluegill, the spot", "snapper-post|Northern Red Snapper, the post", "snapper-map|Northern Red Snapper, the spot", "grouper-post|Tiger Grouper, the post", "grouper-map|Tiger Grouper, the spot off Port Gellhorn" %}
+{% mshots "snapmatic-spots", "lionfish-post|The @FISSSSHTASH post", "lionfish-map|Red Lionfish in the map menu", "drum-post|The @offthehook_magazine post", "drum-map|Black Drum in the map menu", "hogfish-post|Hogfish, the post", "hogfish-map|Hogfish, the spot", "snook-post|Common Snook, the post", "snook-map|Common Snook, the spot", "pickerel-post|Redfin Pickerel, the post", "pickerel-map|Redfin Pickerel, the spot", "bluegill-post|Bluegill, the post", "bluegill-map|Bluegill, the spot", "snapper-post|Northern Red Snapper, the post", "snapper-map|Northern Red Snapper, the spot", "grouper-post|Tiger Grouper, the post", "grouper-map|Tiger Grouper, the spot off Port Gellhorn", "gar-post|Leonida Gar, the post", "gar-map|Leonida Gar, the spot west of Hamlet" %}
 
 <h3 id="candy-fish">The Candy Fish and the Candy Cane Lure</h3>
 

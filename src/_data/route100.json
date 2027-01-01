@@ -579,6 +579,23 @@
        "n": "Starts at Donnie's marker in Southwind, right by where the boat round above ends. The seaplane waits at the dock."
       },
       {
+       "k": "kenton-start",
+       "tag": "side",
+       "t": "**Kenton's first dives.** He has been calling since Island Dreams (green KR icon in Key Lento). Take a boat and go out in the morning: the whole round took us six in-game hours. Take the last of the ten doubloons at Nuestra Señora del Ocio with the Sailboat Wreck a short swim away, then pick up the Drake card on the small island off the Key Lento coast on your way south to the sets at Nuestra Señora de la Noche and Nuestra Señora de la Ética Laxa, with the Fishing Vessel and the Private Jet close by. The MonaLi$a card is on the small island next to the jet. **Do this before Tourist Trap:** Kenton drops off the map when Chapter 1 ends, and his last job in Chapter 3 needs three sets. Everything else under water can wait for [the sea block in Chapter 3](#sea-block). Hold on to the treasure and any meteorites and sell them when he's back, since cash beyond what Family Savings carries over is lost at the end of Chapter 1. [The sets and their pieces](/guides/side-contacts/#kenton-treasure).",
+       "near": [
+        "underwater-discoveries:sailboat",
+        "meteorites:sailboat-wreck",
+        "collectible-cards:hooker-drake-silver",
+        "underwater-discoveries:noche",
+        "underwater-discoveries:fishing-vessel",
+        "meteorites:fishing-vessel",
+        "underwater-discoveries:etica-laxa",
+        "underwater-discoveries:private-jet",
+        "meteorites:private-jet",
+        "collectible-cards:hearts-monalisa-gold"
+       ]
+      },
+      {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
        "at": 15,
        "run": {
@@ -592,26 +609,15 @@
          "pool-opponents-defeated": 2,
          "race-challenge-gold-medals": 1,
          "stunts-completed": 4,
-         "narcotics-fenced": 4400
+         "narcotics-fenced": 4400,
+         "kenton-sets-completed": 3
         }
        }
       },
       {
-       "k": "kenton-start",
+       "k": "kenton-checkin",
        "tag": "side",
-       "t": "**Kenton's first dives, and his check-in.** He has been calling since Island Dreams (green KR icon in Key Lento). Take the last of the ten doubloons at Nuestra Señora del Ocio with the Sailboat Wreck a short swim away, then pick up the Drake card on the small island off the Key Lento coast on your way south to the sets at Nuestra Señora de la Noche and Nuestra Señora de la Ética Laxa, with the Fishing Vessel and the Private Jet close by. The MonaLi$a card is on the small island next to the jet. When he calls you to check in, visit his shop. **Do both before Tourist Trap:** he drops off the map when Chapter 1 ends, and his last job in Chapter 3 needs three sets and the check-in. Everything else under water can wait for [the sea block in Chapter 3](#sea-block). Hold on to the treasure and any meteorites and sell them when he's back, since cash beyond what Family Savings carries over is lost at the end of Chapter 1. [The sets and their pieces](/guides/side-contacts/#kenton-treasure).",
-       "near": [
-        "underwater-discoveries:sailboat",
-        "meteorites:sailboat-wreck",
-        "collectible-cards:hooker-drake-silver",
-        "underwater-discoveries:fishing-vessel",
-        "meteorites:fishing-vessel",
-        "underwater-discoveries:noche",
-        "underwater-discoveries:etica-laxa",
-        "underwater-discoveries:private-jet",
-        "meteorites:private-jet",
-        "collectible-cards:hearts-monalisa-gold"
-       ]
+       "t": "**Check in with Kenton.** Once the third set is done he gets in touch and asks Jason to stop by his shop in Key Lento. It's one short scene, but **do it before Tourist Trap:** his last job in Chapter 3 needs it. [Kenton's jobs](/guides/side-contacts/#kenton-jobs)."
       },
       {
        "k": "bond-day-release",

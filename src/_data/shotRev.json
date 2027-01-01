@@ -333,5 +333,20 @@
  "col/waink-locations/curiosity-8-place.webp": "0101b",
  "col/waink-locations/landmark-9-map.webp": "0101b",
  "col/waink-locations/landmark-9-place.webp": "0101b",
- "veh/western-sovereign-107.webp": "0101c"
+ "veh/western-sovereign-107.webp": "0101c",
+ "col/underwater-discoveries/sailboat-map.webp": "0101d",
+ "col/collectible-cards/hooker-drake-silver-map.webp": "0101d",
+ "col/collectible-cards/hooker-drake-silver-place.webp": "0101d",
+ "col/collectible-cards/hooker-drake-silver-close.webp": "0101d",
+ "col/underwater-discoveries/noche-map.webp": "0101d",
+ "col/underwater-discoveries/noche-place.webp": "0101d",
+ "col/underwater-discoveries/fishing-vessel-map.webp": "0101d",
+ "col/underwater-discoveries/fishing-vessel-place.webp": "0101d",
+ "col/underwater-discoveries/etica-laxa-map.webp": "0101d",
+ "col/underwater-discoveries/etica-laxa-place.webp": "0101d",
+ "col/underwater-discoveries/private-jet-map.webp": "0101d",
+ "col/underwater-discoveries/private-jet-place.webp": "0101d",
+ "col/collectible-cards/hearts-monalisa-gold-map.webp": "0101d",
+ "col/collectible-cards/hearts-monalisa-gold-place.webp": "0101d",
+ "col/collectible-cards/hearts-monalisa-gold-close.webp": "0101d"
 }
