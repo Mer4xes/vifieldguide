@@ -596,6 +596,16 @@
        ]
       },
       {
+       "k": "kenton-checkin",
+       "tag": "side",
+       "t": "**Check in with Kenton.** Once the third set is done he gets in touch and asks Jason to stop by his shop in Key Lento. It's one short scene, but **do it before Tourist Trap:** his last job in Chapter 3 needs it. [Kenton's jobs](/guides/side-contacts/#kenton-jobs)."
+      },
+      {
+       "k": "x-kenton-sale",
+       "tag": "extra",
+       "t": "**Sold the finds to Kenton.** We cashed in at the check-in instead of waiting: two full sets for $2,400, the doubloons for $200 and the meteorites for $300, $2,900 in all. He pays a finder's fee now and a bonus if he finds the right buyer. Spend it before the chapter ends. [How Kenton pays](/guides/side-contacts/#kenton-treasure)."
+      },
+      {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
        "at": 15,
        "run": {
@@ -610,14 +620,9 @@
          "race-challenge-gold-medals": 1,
          "stunts-completed": 4,
          "narcotics-fenced": 4400,
-         "kenton-sets-completed": 3
+         "kenton-sets-completed": 2
         }
        }
-      },
-      {
-       "k": "kenton-checkin",
-       "tag": "side",
-       "t": "**Check in with Kenton.** Once the third set is done he gets in touch and asks Jason to stop by his shop in Key Lento. It's one short scene, but **do it before Tourist Trap:** his last job in Chapter 3 needs it. [Kenton's jobs](/guides/side-contacts/#kenton-jobs)."
       },
       {
        "k": "bond-day-release",

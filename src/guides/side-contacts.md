@@ -706,6 +706,10 @@ The first wreck, **Nuestra Señora Del Ocio**, is part of Island Dreams: pick up
 
 > **Note:** Kenton doesn't open all seven at once. The first ones appear soon after Island Dreams, sometimes not until the next in-game day. Clear them and he calls you to **check in with him** at his shop. That leads to three more sites, which show up shortly after the visit. Consider holding on to the treasure until he's back later in the story: cash beyond what Family Savings carries over is lost at the end of Chapter 1. The seventh opens after his job in Chapter 3.
 
+Selling straight away works too, as long as you spend the money before the chapter ends. The first two full sets brought us $2,400 at the check-in, plus $200 for the doubloons and $300 for the meteorites we had picked up. Hover over Kenton's icon on the map to see what your stash is worth before you go.
+
+{% mshots "kenton-shop", "map|Kenton's shop in Key Lento, with the value of the stash" %}
+
 > **Tip:** Short on time in Chapter 1? Clear the first sites and do the check-in before **Tourist Trap**, since Kenton leaves the map when the chapter ends and his last job builds on both. The other sets can wait until he's back in Chapter 3, where the [100% route](/guides/100-percent-route/#sea-block) takes them together with the other wrecks.
 
 <h3 id="kenton-jobs">Kenton's jobs</h3>
