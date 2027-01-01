@@ -706,7 +706,7 @@ The first wreck, **Nuestra Señora Del Ocio**, is part of Island Dreams: pick up
 
 > **Note:** Kenton doesn't open all seven at once. The first ones appear soon after Island Dreams, sometimes not until the next in-game day. Clear them and he calls you to **check in with him** at his shop. That leads to three more sites, which show up shortly after the visit. Consider holding on to the treasure until he's back later in the story: cash beyond what Family Savings carries over is lost at the end of Chapter 1. The seventh opens after his job in Chapter 3.
 
-Selling straight away works too, as long as you spend the money before the chapter ends. The first two full sets brought us $2,400 at the check-in, plus $200 for the doubloons and $300 for the meteorites we had picked up. Hover over Kenton's icon on the map to see what your stash is worth before you go.
+Selling straight away works too, as long as you spend the money before the chapter ends. The first two full sets brought us $2,400 on the spot, plus $200 for the doubloons and $300 for the meteorites we had picked up. Hover over Kenton's icon on the map to see what your stash is worth before you go.
 
 {% mshots "kenton-shop", "map|Kenton's shop in Key Lento, with the value of the stash" %}
 
@@ -715,7 +715,7 @@ Selling straight away works too, as long as you spend the money before the chapt
 <h3 id="kenton-jobs">Kenton's jobs</h3>
 
 <ol class="strand">
-<li><div class="strand-h">Check in with Kenton <span class="chip plain">Chapter 1</span> <span class="flag">Jason</span></div><span class="strand-pay">3 more sites</span><p>Once you've finished the first three sets, Kenton asks Jason to stop by his shop in Key Lento. It's a short scene and nothing more; shortly after, he gets back in touch and marks the next three dive sites.</p></li>
+<li><div class="strand-h">Check in with Kenton <span class="chip plain">Chapter 1</span> <span class="flag">Jason</span></div><span class="strand-pay">3 more sites</span><p>Clear the first wrecks and sell Kenton what you found. A little later he asks Jason to stop by his shop in Key Lento again. It's a short scene and nothing more; shortly after, he gets back in touch and marks the next three dive sites.</p></li>
 <li id="kenton-last"><div class="strand-h">His last job <span class="chip plain">Chapter 3</span> <span class="flag">Jason</span></div><span class="strand-pay">Trophy + 7th site</span><p>Kenton isn't around in Chapter 2. Some way into Chapter 3 he contacts Jason again; go to his shop in Key Lento to start. You need at least three sets done and the check-in above. Most of it is underwater, and on the ship you start without your own guns. Finishing it earns <b>This Was No Boat Accident</b> and opens the seventh treasure set.</p>
 <details class="spoiler"><summary><span class="sp-tag">Spoiler</span><span class="sp-what">Step by step</span><span class="sp-hint">Tap to reveal</span></summary><div class="sp-body"><ol>
 <li>Take Kenton's boat out toward Gambit Bay. About halfway the job moves on by itself, and Jason spots a cargo ship through binoculars. The boat pulls up alongside; climb the ladder.</li>
