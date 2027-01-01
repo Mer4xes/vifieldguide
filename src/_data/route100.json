@@ -611,6 +611,11 @@
        "t": "**Eight new guns at [Big Shots](/shops/#shop-big-shots) in Hamlet, $15,250.** Each one is a new model for the weapon checklist, and cash doesn't follow you out of Chapter 1: Wortham WCR1 ($600), Shrewsbury Hobo ($1,325), Mason & Keen Longshot ($1,425) and Shortstraw ($1,625), Girardi AZ1200 ($2,300) and Verro ($2,700), Hillinger M306 ($2,375) and ADB FRA ($2,900). That took us from 24 to 32 of the 50 you need."
       },
       {
+       "k": "drone-hamlet",
+       "tag": "side",
+       "t": "**Top Fun drones in Hamlet.** The spot opened for us when we drove up to Big Shots, and all 42 drone trials count toward 100%, so take the three here while you're in town: Deep Roots (par 1:31), Power Station South (par 1:26) and Power Station North, where any finish counts. Expect a good few restarts. [All 42 with par times](/guides/races-and-ranges/#drones)."
+      },
+      {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
        "at": 15,
        "run": {
@@ -625,7 +630,8 @@
          "race-challenge-gold-medals": 1,
          "stunts-completed": 4,
          "narcotics-fenced": 4400,
-         "kenton-sets-completed": 2
+         "kenton-sets-completed": 2,
+         "drone-time-trials-completed": 3
         }
        }
       },
