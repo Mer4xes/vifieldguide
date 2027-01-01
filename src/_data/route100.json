@@ -606,6 +606,11 @@
        "t": "**Check in with Kenton.** Sell him the finds from the first wrecks, and the next in-game morning he texts and asks Jason to come back to his shop in Key Lento. It's one short scene, but **do it before Tourist Trap:** his last job in Chapter 3 needs it. [Kenton's jobs](/guides/side-contacts/#kenton-jobs)."
       },
       {
+       "k": "x-guns-2",
+       "tag": "extra",
+       "t": "**Eight new guns at [Big Shots](/shops/#shop-big-shots) in Hamlet, $15,250.** Each one is a new model for the weapon checklist, and cash doesn't follow you out of Chapter 1: Wortham WCR1 ($600), Shrewsbury Hobo ($1,325), Mason & Keen Longshot ($1,425) and Shortstraw ($1,625), Girardi AZ1200 ($2,300) and Verro ($2,700), Hillinger M306 ($2,375) and ADB FRA ($2,900). That took us from 24 to 32 of the 50 you need."
+      },
+      {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
        "at": 15,
        "run": {
@@ -613,7 +618,7 @@
         "done": {
          "optional-tasks-completed": 8,
          "base-model-vehicles": 137,
-         "standard-issue-weapons": 24,
+         "standard-issue-weapons": 32,
          "animals": 43,
          "video-games-played": 4,
          "pool-opponents-defeated": 2,
