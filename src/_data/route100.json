@@ -659,7 +659,7 @@
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
        "at": 16,
        "run": {
-        "story": 16.8,
+        "story": 17.8,
         "done": {
          "optional-tasks-completed": 9,
          "base-model-vehicles": 137,
