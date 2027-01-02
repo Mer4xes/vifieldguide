@@ -94,6 +94,11 @@ jumpLabels: {"overview": "Checklist and trophies", "drones": "Drone races"}
 <label class="tr" data-track-row for="rr-d-{{ t.id }}" data-tags="drone" data-text="{{ (t.name + ' ' + l.n + ' drone') | lower }}"><input class="cb" type="checkbox" id="rr-d-{{ t.id }}" data-track="rr:drone:{{ t.id }}"><div class="body"><div class="name">{{ loop.index }}. {{ t.name }}</div>{% if t.third %}<div class="desc">Any finish counts.</div>{% endif %}</div><div class="side"><span class="need">Par {{ t.par }}</span></div></label>
 {%- endfor %}
 </div>
+{%- if l.id == "hamlet" %}
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "drone-hamlet" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
+{%- endif %}
 </div>
 {%- endfor %}
 </div>

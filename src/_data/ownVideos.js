@@ -7,7 +7,7 @@
 //   parts = [seconds, label, then the item keys ("<type>:<id>") when the part shows our collectibles]
 // Collectible rows get a "Video" link that starts at the right second (db.js -> i.video -> partials/shots.njk).
 const S = "/assets/img/shots/";
-const C = "collectible-cards:", H = "basketball-hoops:", F = "cocaine-flamingos:", W = "waink-locations:", M = "magazines-books-comics:", D = "discovered-styles:";
+const C = "collectible-cards:", H = "basketball-hoops:", F = "cocaine-flamingos:", W = "waink-locations:", M = "magazines-books-comics:", D = "discovered-styles:", U = "underwater-discoveries:";
 const s = (x) => x.split(":").reduce((a, b) => a * 60 + +b, 0);
 const p = (...rows) => rows.map(([at, label, ...keys]) => ({ at, sec: s(at), label, keys }));
 const date = "2026-12-30";
@@ -130,6 +130,12 @@ const items = [
     parts: p(["0:00", "Abismo Key flamingo", F + "abismo-bridge-shore"], ["0:38", "Abismo Key Carcass", W + "curiosity-23"], ["0:57", "Femi-Nemesis (Bronze)", C + "ed-femi-bronze"], ["1:26", "Thicc Herbie", W + "landmark-9"], ["1:46", "Angel Cienfuegos (Pink)", C + "flamingos-8"], ["2:25", "Immigrantasma (Red)", C + "immigrantasma-abismo"], ["2:57", "Pop Star", D + "pop-star"], ["3:19", "Saltrock Bridge stunt jumps"], ["3:55", "Goose Key flamingo 1", F + "goose-key-shed"], ["4:27", "Goose Key flamingo 2", F + "goose-key-pool"], ["4:53", "Remote Strike", M + "remote-strike-goose"], ["5:31", "Cangrejo St hoop", H + "mar-blue-beach-house"], ["6:00", "Maximus Goldbart (Silver)", C + "pounders-goldbart-silver"], ["6:26", "Yellow house hoop", H + "mar-yellow-beach-house"], ["6:58", "Goose Key Carcass", W + "curiosity-25"], ["7:26", "Boat to the Permit Keys"], ["8:03", "Fingerpost", W + "curiosity-30"], ["8:15", "Beach Party Site", W + "curiosity-8"], ["8:29", "Pricilla Pace (Silver)", C + "hearts-pricilla-pace"], ["8:41", "The Freedom Raft", D + "freedom-raft"], ["8:58", "Beach Party flamingo", F + "permit-keys-beach-party"], ["9:17", "Jesenia (Silver)", C + "nine-jesenia"], ["9:57", "Derelict Spy Vessel", W + "curiosity-4"], ["10:21", "Assassin Nipper .38"]) },
   { id: "X9FRofQJQl4", date: "2027-01-01", mission: "clear-skies", t: "Clear Skies and Building a Life", len: "21:51", poster: "mission/clear-skies-takeoff.webp",
     parts: p(["0:00", "Where to start"], ["0:30", "Talk to Brian"], ["4:24", "Take off"], ["5:42", "Escort Pilot Pete"], ["7:22", "The next airstrip"], ["8:30", "The meeting"], ["11:00", "The shootout"], ["13:40", "Hold them off"], ["14:26", "Catch the plane"], ["14:54", "The way home"], ["16:22", "Building a Life"]) },
+  { id: "@side-kenton-first-dives", date: "2027-01-02", county: "mariana-county", job: "kenton-start", t: "Kenton's first dives: two treasure sets, wrecks and cards", len: "13:27", poster: "col/underwater-discoveries/noche-place.webp",
+    parts: p(["0:00", "Nuestra Señora del Ocio", U + "ocio"], ["1:09", "Sailboat Wreck", U + "sailboat"], ["2:01", "Drake (Silver)", C + "hooker-drake-silver"], ["3:04", "Nuestra Señora de la Noche", U + "noche"], ["6:00", "Sir Todd Bancroft"], ["7:19", "Sunken Fishing Vessel", U + "fishing-vessel"], ["8:23", "Nuestra Señora de la Ética Laxa", U + "etica-laxa"], ["11:13", "Downed Private Jet", U + "private-jet"], ["12:27", "MonaLi$a (Gold)", C + "hearts-monalisa-gold"]) },
+  { id: "@side-kenton-checkin", date: "2027-01-02", job: "kenton-checkin", t: "Check in with Kenton", len: "5:15", poster: "mission/kenton-shop-front.webp",
+    parts: p(["0:00", "Sell the treasure"], ["1:35", "Kenton texts the next morning"], ["2:17", "Check in with Kenton"]) },
+  { id: "@race-hamlet-drone", date: "2027-01-02", job: "drone-hamlet", t: "Hamlet drone trials: all three under par", len: "5:59", poster: "route/drone-hamlet-place.webp",
+    parts: p(["0:00", "Where to start"], ["0:23", "Deep Roots"], ["2:00", "Power Station South"], ["3:36", "Power Station North"]) },
 ].filter((v) => v.id[0] !== "@").map((v) => ({ date, ...v, poster: S + v.poster }));
 
 export default items;

@@ -710,6 +710,10 @@ Selling straight away works too, as long as you spend the money before the chapt
 
 {% mshots "kenton-shop", "map|Kenton's shop in Key Lento, with the value of the stash" %}
 
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "kenton-start" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
+
 > **Tip:** Short on time in Chapter 1? Clear the first sites and do the check-in before **Tourist Trap**, since Kenton leaves the map when the chapter ends and his last job builds on both. The other sets can wait until he's back in Chapter 3, where the [100% route](/guides/100-percent-route/#sea-block) takes them together with the other wrecks.
 
 <h3 id="kenton-jobs">Kenton's jobs</h3>
@@ -726,6 +730,10 @@ Selling straight away works too, as long as you spend the money before the chapt
 <li>At the wall marked D, turn left and use the door. Clear the room, reach Kenton and follow him to the exit, then hold the swim button to surface. A scene takes you back to dry land.</li>
 </ol></div></details></li>
 </ol>
+
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "kenton-checkin" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
 
 <div class="pnr">
 <label class="tr" data-track-row for="kenton-job-last"><input class="cb" type="checkbox" id="kenton-job-last" data-track="kentonjob:last"><div class="body"><div class="name">Kenton's last job done</div><div class="desc">Shared with the 100% route.</div></div></label>
