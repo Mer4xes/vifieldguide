@@ -200,10 +200,10 @@ Brian has news: Donnie sank his boat off **Corsair Key** with drugs still on boa
 <li><b>Head for the pink search area</b> by boat.</li>
 <li><b>Dive in its south-east part.</b> The sunken boat is lying on the seabed.</li>
 <li><b>Open the compartment</b> at the back of the wreck and take the bag.</li>
-<li><b>Take it to Brian's lockup.</b> He pays <b>$1,200</b>, and the job is done.</li>
+<li><b>Take it to Brian's lockup.</b> The bag is worth <b>$1,200</b>. The money doesn't come on the spot but turns up in BuckMe later.</li>
 </ol>
 
-{% mshots "donnie-drugs", "map|The search area off Corsair Key" %}
+{% mshots "donnie-drugs", "map|Donnie's Lost Drugs, off Corsair Key", "area|The pink search area up close", "wreck|The sunken boat", "lockup|Selling the bag at Brian's lockup" %}
 
 > **Tip:** Diving here is good practice for [Kenton's treasure sets](/guides/side-contacts/#kenton-treasure), which are all in Mariana County waters too.
 

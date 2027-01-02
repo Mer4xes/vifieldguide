@@ -137,7 +137,7 @@ You start with two lures: a **Small Saltwater Lure** for the sea, docks and coas
 - **Chuck's Tackle & Shot** in Key Lento, Mariana County. It's the Ammu-Nation you visit in [Gear Up](/walkthrough/gear-up/), so you know the way from the first chapter.
 - **Other gun shops that stock fishing gear.** See every Ammu-Nation by county in [shop locations](/guides/shops/#ammu-nation).
 
-The **Catch of the Day** challenge wants three fish on every type of lure in a single day, so buy the full set before you try it.
+The **Catch of the Day** challenge wants three fish on every type of lure in a single day, so buy the full set before you try it. Chuck's doesn't have everything from the start: late in Chapter 1 the Medium Freshwater Lure was still sold out there.
 
 <h3 id="controls">Controls</h3>
 

@@ -392,7 +392,7 @@ These **don't count**, even where they have a trophy of their own: Cal, Shirley,
 
 Cal is Jason's fishing buddy from Key Lento. It opens after [Feng Shui](/walkthrough/feng-shui/) in Chapter 1 with a text from Cal around the time Lucia is ready to be picked up for [Coming Home](/walkthrough/coming-home/): Cal dares Jason to land a bigger fish than his at a spot out in **Gambit Bay**, Mariana County. It's for **Jason**, and beating Cal the first time earns **Baited My Tackle** and a boost to Focus. It doesn't stop there: after [Day Release](/walkthrough/day-release/) Cal sends Jason to buy a new lure, and the second round is out in the **Leonida Straits**.
 
-{% mshots "cal-bigger-fish", "spot|Cal's spot in Gambit Bay, northwest of Key Lento", "cast|Fishing from the bow with the anchor down", "catch|A stoplight parrotfish of 1.05 kg, big enough for Cal", "reply|The photo sent to Cal" %}
+{% mshots "cal-bigger-fish", "spot|Cal's spot in Gambit Bay, northwest of Key Lento", "cast|Fishing from the bow with the anchor down", "catch|A stoplight parrotfish of 1.05 kg, big enough for Cal", "reply|The photo sent to Cal", "spot2|The second spot, in the Leonida Straits" %}
 
 <div class="vids own-vids">
 {%- for v in ownVideos %}{% if v.job == "cal-fishing" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
@@ -400,7 +400,7 @@ Cal is Jason's fishing buddy from Key Lento. It opens after [Feng Shui](/walkthr
 
 <ol class="strand">
 <li><div class="strand-h">Catch a Bigger Fish <span class="chip plain">Chapter 1 on</span> <span class="flag">Jason</span></div><span class="strand-pay">Focus boost + trophy</span><p>You need a boat. If Jason's own isn't at the house, take one: the docks by the Rusty Anchor usually have a couple of fishing boats tied up. Head to the marked spot, open the vehicle menu and drop the <b>anchor</b> so you stay put. Take the rod out of your weapon wheel (bottom-right slot), keep the basic <b>Small Saltwater Lure</b> on and cast. Cal wants a <b>stoplight parrotfish over 2 lbs</b>: anything smaller doesn't count, so keep casting until one bites. When you land one big enough, take a photo of the catch (X / A) and send it to Cal to win.</p></li>
-<li><div class="strand-h">Second round <span class="chip plain">After Day Release</span> <span class="flag">Jason</span></div><p>First buy the lure Cal asks for (Buy Fishing Lure). Then take a boat to his new spot in the <b>Leonida Straits</b>, anchor and fish until you land an <b>Atlantic spadefish heavier than 2.7 kg</b> (about 6 lbs), then take a photo of the catch and send it to Cal.</p></li>
+<li><div class="strand-h">Second round <span class="chip plain">After Day Release</span> <span class="flag">Jason</span></div><p>First buy the lure Cal asks for, a <b>Medium Saltwater Lure</b>, at Chuck's Tackle &amp; Shot in Key Lento. The challenge sits on the map under <b>Activities › Catch a Bigger Fish</b>. Then take a boat to his new spot in the <b>Leonida Straits</b>, anchor and fish until you land an <b>Atlantic spadefish heavier than 2.7 kg</b> (about 6 lbs), then take a photo of the catch and send it to Cal.</p></li>
 </ol>
 
 <h2 id="merle">Dr. Merle and The Final Flush</h2>

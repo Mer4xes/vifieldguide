@@ -670,12 +670,17 @@
        "m": 17
       },
       {
+       "k": "donnie-drugs",
+       "tag": "limited",
+       "t": "**Donnie's Lost Drugs.** Optional, Jason, after Swamped. Take a boat out to the pink search area off Corsair Key, dive to Donnie's sunken boat and bring the bag to Brian's lockup for $1,200. **Chapter 1 only:** once Tourist Trap starts, the job is gone. [Step by step](/guides/optional-jobs/#donnie-drugs)."
+      },
+      {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
        "at": 17,
        "run": {
         "story": 17.8,
         "done": {
-         "optional-tasks-completed": 9,
+         "optional-tasks-completed": 10,
          "base-model-vehicles": 137,
          "standard-issue-weapons": 32,
          "animals": 44,
@@ -690,14 +695,9 @@
        }
       },
       {
-       "k": "donnie-drugs",
-       "tag": "limited",
-       "t": "**Donnie's Lost Drugs.** Optional, Jason, after Swamped. Take a boat out to the pink search area off Corsair Key, dive to Donnie's sunken boat and bring the bag to Brian's lockup for $1,200. **Chapter 1 only:** once Tourist Trap starts, the job is gone. [Step by step](/guides/optional-jobs/#donnie-drugs)."
-      },
-      {
        "k": "cal-fishing-2",
        "tag": "side",
-       "t": "**Cal's second fishing round.** After Day Release, buy the lure Cal asks for (Buy Fishing Lure), then catch an Atlantic spadefish heavier than 2.7 kg (about 6 lbs) at his spot in the Leonida Straits, and send Cal a photo of it. [Cal's challenge](/guides/side-contacts/#cal)."
+       "t": "**Cal's second fishing round.** After Day Release, buy the **Medium Saltwater Lure** at Chuck's, then catch an Atlantic spadefish heavier than 2.7 kg (about 6 lbs) at his spot in the Leonida Straits, and send Cal a photo of it. [Cal's challenge](/guides/side-contacts/#cal)."
       },
       {
        "c": "survival:angler",
