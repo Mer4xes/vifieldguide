@@ -719,9 +719,15 @@
        ]
       },
       {
+       "k": "x-wonder-whale",
+       "tag": "extra",
+       "t": "**The bros on the Wonder Whale.** Three tourists on the whale statue in Key Lento wanted a picture, so we took it and told them to keep going. No reward, but stay for the ending. [Random events](/guides/random-events/).",
+       "track": "revent:wonder-whale"
+      },
+      {
        "k": "x-hamlet-storage",
        "tag": "extra",
-       "t": "**Screams from the storage building in Hamlet.** A random event near the pawn shop. We went in and took the **Marabunta Grande Hobo**, a unique sawed-off, from the weapon case in the side office. It's only there while the event is running. [What to do](/guides/random-events/).",
+       "t": "**Screams from the storage building in Hamlet.** A random event near the pawn shop. We went in and took the **Marabunta Grande Hobo**, a unique sawed-off, from the open weapon case next to the TV, plus about $550 in cash, and untied the manager. The gun is only there while the event is running. [What to do](/guides/random-events/).",
        "track": "uw:side:marabunta-grande-hobo"
       },
       {
