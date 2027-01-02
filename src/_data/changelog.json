@@ -10,6 +10,13 @@
  },
  "entries": [
   {
+   "date": "2027-01-02",
+   "kind": "route",
+   "title": "Watch the 100% route in order",
+   "text": "All our videos now sit in one YouTube playlist that follows the route, so you can go straight to the next stop. Stops without a video are still only in the checklist.",
+   "url": "/guides/100-percent-route/"
+  },
+  {
    "date": "2027-01-01",
    "kind": "tools",
    "title": "Melee weapons are on the weapon checklist",

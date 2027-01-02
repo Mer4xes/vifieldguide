@@ -74,6 +74,7 @@ This is the whole game as one list. Missions are in story order, and around them
 <ul>{% for i in runProgress.items %}<li><span>{{ i.name }}</span> <b>{{ i.done }} / {{ i.need }}</b></li>{% endfor %}</ul>
 </details>
 <p class="run-prog-f"><a href="#revised-end">See where we are on the route ↓</a></p>
+<p class="run-prog-f"><a href="https://www.youtube.com/playlist?list=PLYBaaqiKjdoU" target="_blank" rel="noopener">▶ Watch the route in order on YouTube</a><br>Every video we have made so far, in the order of this page. Stops without a video are only listed here.</p>
 </div>
 {%- endif %}
 
