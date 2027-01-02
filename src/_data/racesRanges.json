@@ -152,6 +152,7 @@
   {
    "id": "downtown",
    "n": "Downtown",
+   "note": "You can put this spot on the map before the story takes you to Vice City: it showed up for us in Chapter 1 when we flew a helicopter over Downtown.",
    "trials": [
     {
      "id": "downtown-1",
