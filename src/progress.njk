@@ -8,7 +8,7 @@ description: "How saving works on The VI Field Guide, and how to carry your tick
 summary: Everything you tick is saved in the browser you ticked it in. To see it on your phone, tablet or another computer, copy a code here and paste it there. It takes about a minute and needs no account.
 glow: cyan
 hideRating: true
-updated: 2026-12-04
+updated: 2027-01-02
 faq:
   - q: Why don't my ticks show up on my other device?
     a: Without an account the guide can't know that your phone and your computer belong to the same person, so each browser keeps its own copy until you bring the code across. A [free account](/account/) does it for you automatically.
@@ -20,6 +20,8 @@ faq:
     a: Any way you would send yourself a line of text - a note app that syncs, an email or a message to yourself. The code is long, so use the Copy button rather than typing it.
   - q: What does the code contain?
     a: Your ticks, counters, the rows you moved on the 100% route and your spoiler setting. Nothing about you, and it is never sent to us.
+  - q: How do I start over from scratch?
+    a: Use **Start over** further down this page. Type RESET and press the button, and every tick, counter, moved route row and yellow box pick in this browser is cleared. Your settings (spoilers, Hide done) stay. The page keeps a backup of what it cleared, so **Bring it back** undoes it. Logged in to an account, the account is cleared too, on every device.
   - q: Will clearing my browser data remove my progress?
     a: Yes. Clearing site data, or using a private window, wipes what the browser saved. A code kept in a note is a simple backup - paste it back in and everything returns.
 ---
@@ -51,6 +53,21 @@ faq:
     <li><b>It is a copy, not a live sync.</b> Do it again whenever you want the other device to catch up.</li>
     <li><b>Nothing leaves your browser.</b> The code is your progress written out as text. This way uses no account and no server.</li>
   </ul>
+</div>
+
+<div class="xfer reset" id="start-over" data-startover>
+  <h2>Start over</h2>
+  <p>Starting a new save? This clears every tick, counter, moved route row and yellow box pick in this browser, so every checklist on the site starts empty. Your settings stay as they are.</p>
+  <ul>
+    <li><b>You can undo it.</b> The page keeps a copy of what it cleared in this browser, and <b>Bring it back</b> restores it.</li>
+    <li><b>Logged in?</b> Your account is cleared as well, and your other devices follow the next time they open the guide.</li>
+    <li>Want a copy to keep somewhere else first? Copy the code at the top of this page.</li>
+  </ul>
+  <p><label for="reset-word">Type <b>RESET</b> to confirm</label></p>
+  <p class="reset-row"><input id="reset-word" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" data-startover-word aria-describedby="reset-msg">
+  <button type="button" class="btn danger" data-startover-go disabled>Clear all my progress</button></p>
+  <p data-startover-undo-wrap hidden><button type="button" class="btn" data-startover-undo>Bring it back</button> <span class="reset-when" data-startover-when></span></p>
+  <p class="xfer-msg" id="reset-msg" data-startover-msg role="status" aria-live="polite"></p>
 </div>
 
 <h2 id="faq">Questions</h2>

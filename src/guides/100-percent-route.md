@@ -60,7 +60,7 @@ sources:
     note: "Trophy targets. Nov 18, 2026."
 ---
 
-This is the whole game as one list. Missions are in story order, and around them sit the side jobs, the limited-time missions, the [challenges](/guides/challenges/) and the [collectibles](/collectibles/#by-area) of the county you are in at that point. Open a county to see every mapped card, WAiNK scan, hoop, flamingo, magazine and meditation spot there, with where to find it. After the credits comes the free roam clean-up. Ticks are saved in this browser ([move them to another device](/progress/)) and shared with the walkthrough, the challenge list, the trophy list, the collectible checklists and the [100% checklist](/guides/100-percent-checklist/). Only want the things that can slip away? They are on one page in [Missables](/guides/missables/).
+This is the whole game as one list. Missions are in story order, and around them sit the side jobs, the limited-time missions, the [challenges](/guides/challenges/) and the [collectibles](/collectibles/#by-area) of the county you are in at that point. Open a county to see every mapped card, WAiNK scan, hoop, flamingo, magazine and meditation spot there, with where to find it. After the credits comes the free roam clean-up. Ticks are saved in this browser ([move them to another device](/progress/), or [start over](/progress/#start-over) for a new save) and shared with the walkthrough, the challenge list, the trophy list, the collectible checklists and the [100% checklist](/guides/100-percent-checklist/). Only want the things that can slip away? They are on one page in [Missables](/guides/missables/).
 
 {%- if runProgress %}
 <div class="run-prog">

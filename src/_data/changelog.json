@@ -11,6 +11,13 @@
  "entries": [
   {
    "date": "2027-01-02",
+   "kind": "site",
+   "title": "Start over with a clean slate",
+   "text": "Starting a new save? The Save your progress page now has a Start over button that clears every tick and counter in one go. It keeps a copy, so you can bring everything back if you change your mind.",
+   "url": "/progress/#start-over"
+  },
+  {
+   "date": "2027-01-02",
    "kind": "tools",
    "title": "The real car behind every vehicle",
    "text": "Each card in the vehicle guide now shows the real make and model it is based on. A new page lists them all in one table you can search by GTA name or real name, with every car brand next to its real counterpart.",

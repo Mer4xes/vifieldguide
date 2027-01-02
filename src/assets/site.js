@@ -1485,6 +1485,60 @@ document.addEventListener("click", (e) => {
   build();
 })();
 
+// /progress/ "Start over" (Jan 2, reader request): clears ticks, counters, moved route rows and box picks in
+// this browser (and the account, through the sync block above). Preferences (vfg.prefs.v1, vfg.route.v1) stay.
+// The cleared values go to vfg.reset.v1 first (not progress, in no KEYS list), so "Bring it back" can undo it.
+(() => {
+  const box = document.querySelector("[data-startover]");
+  if (!box) return;
+  const CLEAR = ["vfg.progress.v1", "vfg.counts.v1", "vfg.boxes.v1", "vfg.moved.v1"], BK = "vfg.reset.v1";
+  const word = box.querySelector("[data-startover-word]"), go = box.querySelector("[data-startover-go]");
+  const wrap = box.querySelector("[data-startover-undo-wrap]"), when = box.querySelector("[data-startover-when]");
+  const msg = box.querySelector("[data-startover-msg]");
+  const say = (t, bad) => { msg.textContent = t; msg.classList.toggle("bad", !!bad); };
+  const backup = () => { try { const b = JSON.parse(localStorage.getItem(BK) || "null"); return b && b.data ? b : null; } catch (e) { return null; } };
+  const show = () => {
+    const b = backup();
+    wrap.hidden = !b;
+    if (b) when.textContent = "Cleared " + new Date(b.at).toLocaleString();
+  };
+  word.addEventListener("input", () => { go.disabled = word.value.trim().toUpperCase() !== "RESET"; });
+  go.addEventListener("click", () => {
+    if (word.value.trim().toUpperCase() !== "RESET") return;
+    try {
+      const data = {};
+      CLEAR.forEach((k) => { const v = localStorage.getItem(k); if (v != null) data[k] = v; });
+      if (!Object.keys(data).length) return say("There was nothing to clear in this browser.");
+      localStorage.setItem(BK, JSON.stringify({ at: Date.now(), data }));
+      CLEAR.forEach((k) => localStorage.removeItem(k));
+      word.value = ""; go.disabled = true;
+      say("Done. Every checklist starts empty now.");
+      show();
+    } catch (e) { say("This browser wouldn't save the change (private mode or storage is full).", true); }
+  });
+  box.querySelector("[data-startover-undo]").addEventListener("click", () => {
+    const b = backup();
+    if (!b) return show();
+    try {
+      // Put back what was cleared, keeping anything ticked since (a tick stays ticked, counters keep the higher number).
+      const o = (s) => { try { const v = JSON.parse(s || "{}"); return v && typeof v === "object" ? v : {}; } catch (e) { return {}; } };
+      CLEAR.forEach((k) => {
+        if (b.data[k] == null) return;
+        const now = o(localStorage.getItem(k)), old = o(b.data[k]);
+        Object.keys(old).forEach((x) => {
+          if (k === "vfg.counts.v1") now[x] = Math.max(now[x] | 0, old[x] | 0);
+          else if (!now[x]) now[x] = old[x];
+        });
+        localStorage.setItem(k, JSON.stringify(now));
+      });
+      localStorage.removeItem(BK);
+      say("Your progress is back.");
+      show();
+    } catch (e) { say("This browser wouldn't save the change (private mode or storage is full).", true); }
+  });
+  show();
+})();
+
 // Progress saved on www.vifieldguide.com before www began redirecting here (Nov 29): fetch it once
 // from the /carry/ bridge on www and merge it in. Same site, so the browser shares www's storage with the iframe.
 (() => {
