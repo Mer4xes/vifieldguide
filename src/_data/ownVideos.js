@@ -148,6 +148,22 @@ const items = [
     parts: p(["0:00", "Where to start"], ["0:36", "Talk to Brian"], ["2:20", "The drive"], ["7:48", "The camp"], ["10:12", "Fight your way out"], ["11:49", "The helicopter"], ["13:09", "Clear the camp from the air"], ["14:23", "Chase the boat"], ["18:10", "Back home"], ["19:01", "The timed choice"]) },
   { id: "FpQNQ5i2KwI", date: "2027-01-02", job: "donnie-drugs", t: "Donnie's Lost Drugs", len: "3:09", poster: "mission/donnie-drugs-wreck.webp",
     parts: p(["0:00", "Where to go"], ["0:13", "The dive"], ["0:38", "Donnie's sunken boat"], ["1:35", "To Brian's lockup"], ["2:14", "Sell the bag"]) },
+  { id: "@cal-fishing-2", date: "2027-01-02", job: "cal-fishing", t: "Cal's second fishing round", len: "1:37", poster: "mission/cal-bigger-fish-catch2.webp",
+    parts: p(["0:00", "Where to go"], ["0:13", "Anchor and cast"], ["0:50", "The catch"], ["1:15", "Send the photo to Cal"]) },
+  { id: "@random-finbuster", date: "2027-01-02", event: "finbuster", t: "Larry Fry and the Finbuster", len: "7:04", poster: "mission/random-finbuster-boat.webp",
+    parts: p(["0:00", "Larry shows up"], ["1:38", "Try the Finbuster"], ["3:04", "Get it back"], ["4:40", "The Coast Guard"], ["5:08", "What to answer"], ["6:36", "The reward"]) },
+  { id: "@challenge-stylishly-armed", date: "2027-01-02", chal: "shopping:stylishly-armed", t: "Stylishly Armed in one visit", len: "4:08", poster: "mission/stylishly-armed-wrap.webp",
+    parts: p(["0:00", "Where to go"], ["0:15", "Five sidearms"], ["1:44", "Five longarms"], ["4:02", "Challenge complete"]) },
+  { id: "@18-don-gone", date: "2027-01-02", mission: "don-gone", t: "Don Gone", len: "7:21", poster: "mission/don-gone-start.webp",
+    parts: p(["0:00", "Where to start"], ["1:00", "Inside Donnie's trailer"], ["1:36", "Pack his things"], ["2:02", "Donnie's Aviators (missable)"], ["2:59", "The photo with the stash"], ["3:36", "Trouble outside"], ["4:06", "The revolver in the trunk (missable)"], ["4:51", "Where to take the car"], ["5:57", "Get rid of the car"], ["6:45", "Brian calls"]) },
+  { id: "@side-donnies-stash", date: "2027-01-02", mission: "don-gone", t: "Donnie's stash", len: "0:59", poster: "mission/don-gone-stash.webp",
+    parts: p(["0:00", "Where it is"], ["0:20", "Up to the loft"], ["0:34", "The stash"]) },
+  { id: "@samle-riquezas", date: "2027-01-02", county: "mariana-county", t: "Riquezas Keys: two cards, a flamingo and the radome", len: "4:00", poster: "col/waink-locations/landmark-10-place.webp",
+    parts: p(["0:00", "Riquezas Keys Radome", W + "landmark-10"], ["0:38", "Cocaine Flamingo in D-207", F + "riquezas-radome"], ["1:30", "Noah Marcus (Gold)", C + "penetrators-marcus-gold"], ["2:38", "Beverly (Gold)", C + "hooker-beverly-gold"]) },
+  { id: "@random-wonder-whale", date: "2027-01-02", event: "wonder-whale", t: "The bros on the Wonder Whale", len: "2:28", poster: "mission/wonder-whale-bros.webp",
+    parts: p(["0:00", "The Wonder Whale"], ["0:34", "The first picture"], ["1:12", "One more"], ["2:14", "The man with the harpoon"]) },
+  { id: "@random-hamlet-storage", date: "2027-01-02", event: "hamlet-storage", t: "The storage building in Hamlet", len: "1:40", poster: "mission/hamlet-storage-case.webp",
+    parts: p(["0:00", "Follow the screams"], ["0:19", "Inside the storage building"], ["0:30", "The Marabunta Grande Hobo"], ["0:54", "Save the manager"]) },
 ].filter((v) => v.id[0] !== "@").map((v) => ({ date, ...v, poster: S + v.poster }));
 
 export default items;
