@@ -695,8 +695,32 @@
        "t": "**Two more guns at [Chuck's](/shops/#shop-chucks):** the Shrewsbury Drifter ($1,150) and Wortham W-14 ($1,400). We also needed the money off the account: Kirk's last job can pay $10,000, and BuckMe holds $15,000 at most in Chapter 1."
       },
       {
+       "m": 18
+      },
+      {
+       "k": "donnie-38",
+       "tag": "limited",
+       "t": "**Take Donnie's H&L .38** from the trunk before you get rid of his car. It is a unique revolver, one of the ten [unique weapons](/guides/unique-weapons/) you can miss."
+      },
+      {
+       "k": "donnie-aviators",
+       "tag": "limited",
+       "t": "**Donnie's Aviator sunglasses**, on the shelf by the bedroom door in his trailer. Put them on and keep them in your outfit until you can save them at a wardrobe. [Don Gone](/walkthrough/don-gone/#step-2)."
+      },
+      {
+       "k": "donnie-stash",
+       "tag": "side",
+       "t": "**Donnie's stash.** The photo on the back of his flight schedule points to a hangar in Southwind, across from Mile Zero Air Station. The bag is in the loft at the back; fence it for cash. The Riquezas Keys are a short boat ride from here. [Where to look](/walkthrough/don-gone/#step-6).",
+       "near": [
+        "waink-locations:landmark-10",
+        "cocaine-flamingos:riquezas-radome",
+        "collectible-cards:penetrators-marcus-gold",
+        "collectible-cards:hooker-beverly-gold"
+       ]
+      },
+      {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
-       "at": 17,
+       "at": 18,
        "run": {
         "story": 17.8,
         "done": {
@@ -719,30 +743,6 @@
        "tag": "side",
        "t": "**Help Kirk Find Mr. Mangrove.** Kirk's last job can come up as soon as Day Release is done. Meet him at Cottonmouth Lake at night; you get the Mister Mangrove Laird 350 in the helicopter, and one ending pays $10,000, sent through BuckMe. The account holds $15,000 at most in Chapter 1, so go in with $5,000 or less on it, and spend it before Tourist Trap. Finishing it completes his strand for Strangers & Freaks. [Kirk's strand](/guides/side-contacts/#kirk).",
        "track": "sf:kirk"
-      },
-      {
-       "m": 18
-      },
-      {
-       "k": "donnie-38",
-       "tag": "limited",
-       "t": "**Take Donnie's H&L .38** from the trunk before you get rid of his car. It is a unique revolver, one of the ten [unique weapons](/guides/unique-weapons/) you can miss."
-      },
-      {
-       "k": "donnie-aviators",
-       "tag": "limited",
-       "t": "**Donnie's Aviator sunglasses**, on the shelf by the bedroom door in his trailer. Put them on and keep them in your outfit until you can save them at a wardrobe. [Don Gone](/walkthrough/don-gone/#step-2)."
-      },
-      {
-       "k": "donnie-stash",
-       "tag": "side",
-       "t": "**Donnie's stash.** The photo on the back of his flight schedule points to a hangar in Southwind, across from Mile Zero Air Station. The bag is in the loft at the back; fence it for cash. The Riquezas Keys are a short boat ride from here. [Where to look](/walkthrough/don-gone/#step-6).",
-       "near": [
-        "cocaine-flamingos:riquezas-radome",
-        "collectible-cards:penetrators-marcus-gold",
-        "waink-locations:landmark-10",
-        "collectible-cards:hooker-beverly-gold"
-       ]
       },
       {
        "c": "combat:explosive-combat"

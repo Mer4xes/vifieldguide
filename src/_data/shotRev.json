@@ -350,5 +350,16 @@
  "col/collectible-cards/hearts-monalisa-gold-place.webp": "0101d",
  "col/collectible-cards/hearts-monalisa-gold-close.webp": "0101d",
  "veh/pfister-astron.webp": "0102",
- "veh/rugger-rhode.webp": "0102"
+ "veh/rugger-rhode.webp": "0102",
+ "col/waink-locations/landmark-10-map.webp": "0102c",
+ "col/waink-locations/landmark-10-place.webp": "0102c",
+ "col/cocaine-flamingos/riquezas-radome-map.webp": "0102c",
+ "col/cocaine-flamingos/riquezas-radome-indoor.webp": "0102c",
+ "col/cocaine-flamingos/riquezas-radome-place.webp": "0102c",
+ "col/collectible-cards/penetrators-marcus-gold-map.webp": "0102c",
+ "col/collectible-cards/penetrators-marcus-gold-place.webp": "0102c",
+ "col/collectible-cards/penetrators-marcus-gold-close.webp": "0102c",
+ "col/collectible-cards/hooker-beverly-gold-map.webp": "0102c",
+ "col/collectible-cards/hooker-beverly-gold-place.webp": "0102c",
+ "col/collectible-cards/hooker-beverly-gold-close.webp": "0102c"
 }
