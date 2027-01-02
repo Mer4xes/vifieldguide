@@ -388,7 +388,7 @@
       },
       {
        "c": "shopping:well-armed",
-       "n": "Wait until Buck Me: any gun at $1,000 or more needs the bank account. Chapter 1 pays well, and cash you carry is lost in mission 20. Spend it on guns and gun upgrades at the five gun stores in Mariana County; a cheap finish on five longarms already covers that half of Stylishly Armed. [Gun stores](/guides/shops/#ammu-nation)."
+       "n": "Wait until Buck Me: any gun at $1,000 or more needs the bank account. Chapter 1 pays well, and cash you carry is lost in mission 20. Spend it on guns and gun upgrades at the five gun stores in Mariana County; keep about $1,000 for Stylishly Armed, which you can finish before the chapter ends. [Gun stores](/guides/shops/#ammu-nation)."
       },
       {
        "k": "x-guns",
@@ -684,6 +684,15 @@
        "tag": "extra",
        "t": "**Larry Fry and the Finbuster.** He came over in his boat while we were fishing at Cal's spot, with a gadget to sell. We answered I'll talk, Lie and Algae Bloom when the Coast Guard came, and got no stars. [What to do](/guides/random-events/).",
        "track": "revent:finbuster"
+      },
+      {
+       "c": "shopping:stylishly-armed",
+       "n": "Done in one visit to [Chuck's](/shops/#shop-chucks) in Key Lento: a wrap each on the Duke 1922, Girardi ES9, Klose K17, Scorpio Nipper .38 and Wortham WCR1, and on the Duke 556, Moreland 850, Laird 350, Mediator and Gorse 425. The ten wraps cost about $425. You need the WCR1 first: it opens after you buy more guns. One-of-a-kind variants can't be modified, so use the standard models."
+      },
+      {
+       "k": "x-guns-3",
+       "tag": "extra",
+       "t": "**Two more guns at [Chuck's](/shops/#shop-chucks):** the Shrewsbury Drifter ($1,150) and Wortham W-14 ($1,400). We also needed the money off the account: Kirk's last job can pay $10,000, and BuckMe holds $15,000 at most in Chapter 1."
       },
       {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
@@ -2614,10 +2623,6 @@
       {
        "c": "shopping:well-dressed",
        "n": "[All 67 clothing stores by county](/guides/shops/#clothing-stores)."
-      },
-      {
-       "c": "shopping:stylishly-armed",
-       "n": "Ammu-Nation only sells three sidearms in Chapter 1, so only the five longarms can be done there. The sidearm half has to wait until more pistols are on sale."
       },
       {
        "k": "t-treat",
