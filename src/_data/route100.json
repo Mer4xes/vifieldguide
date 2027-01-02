@@ -622,8 +622,27 @@
        "track": "revent:stuck-van"
       },
       {
+       "k": "bond-day-release",
+       "tag": "bond",
+       "t": "**Day Release:** ride the jet ski together, take the photo at the bow of the yacht, and hold hands both outside NINE1NINE and on the balcony.",
+       "miss": true
+      },
+      {
+       "m": 16
+      },
+      {
+       "k": "lucia-sunglasses",
+       "tag": "limited",
+       "t": "**Lucia's sunglasses**, during Day Release: on the yacht's middle deck, before you go down to Mattia, talk to the two guests at the railing at the top of the stairs. They give her the sunglasses for free; once you find Mattia they're gone. [Where exactly](/walkthrough/day-release/#step-4)."
+      },
+      {
+       "k": "x-gold-dress",
+       "tag": "extra",
+       "t": "**The gold dress.** When Kat let Lucia pick one of her dresses on the yacht, we went for the gold sequin one. It stays in her wardrobe."
+      },
+      {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
-       "at": 15,
+       "at": 16,
        "run": {
         "story": 16.8,
         "done": {
@@ -640,20 +659,6 @@
          "drone-time-trials-completed": 3
         }
        }
-      },
-      {
-       "k": "bond-day-release",
-       "tag": "bond",
-       "t": "**Day Release:** ride the jet ski together, take the photo at the bow of the yacht, and hold hands both outside NINE1NINE and on the balcony.",
-       "miss": true
-      },
-      {
-       "m": 16
-      },
-      {
-       "k": "lucia-sunglasses",
-       "tag": "limited",
-       "t": "**Lucia's sunglasses**, during Day Release: on the yacht's middle deck, before you go down to Mattia, talk to the two guests at the railing at the top of the stairs. They give her the sunglasses for free; once you find Mattia they're gone. [Where exactly](/walkthrough/day-release/#step-4)."
       },
       {
        "k": "clock-out",

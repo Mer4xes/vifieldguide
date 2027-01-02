@@ -5,7 +5,7 @@ protagonist: both
 region: vice-city
 difficulty: 1
 summary: Jason and Lucia take a day off with Mattia and Kat. A yacht, a jet ski race and the first night out in Vice City.
-updated: 2026-12-25
+updated: 2027-01-02
 missables:
   - "**Lucia's sunglasses.** A couple at the railing by the stairs down on the yacht's middle deck gives them to her for free. They are only there while you look for Mattia."
 objectives:
@@ -33,29 +33,39 @@ Mostly a fun one, and the first time the story takes you up to Vice City. You pl
 
 ## The bar in Key Lento
 
-The day starts at the bar in Key Lento. Get a drink to set things off.
+Meet Mattia and Kat at **The Rusty Anchor** in Key Lento. Order any drink at the bar to set things off.
+
+{% mshots "day-release", "map|Meet Mattia and Kat at The Rusty Anchor", "bar|Order a drink at the bar" %}
 
 ## Out to the yacht
 
 Take the boat out to the yacht.
 
+{% mshots "day-release", "yacht|The yacht, straight ahead" %}
+
 > **Spoiler:** On the way, Lucia's ankle monitor comes off.
 
 ## Jet skis and champagne
 
-There is a jet ski race, then a bit of fun shooting champagne bottles.
+There is a jet ski race first. You get to pick who rides with whom: choose **Jason** instead of Solo and the two of them go together. After that comes a bit of fun shooting champagne bottles.
 
 ## Find Mattia
 
-Kat lets Lucia pick one of her dresses for the night. Whichever one you choose stays unlocked for Lucia for good; the others can be bought in shops later.
+Kat lets Lucia pick one of her dresses for the night. Whichever one you choose stays unlocked for Lucia for good; the others can be bought in shops later. We took the gold one.
+
+{% mshots "day-release", "dress|The gold sequin dress" %}
 
 Then look around the yacht for Mattia to move the day along. Before you go down to him, take a detour: on the **middle deck**, head towards the bow. Two guests stand at the railing at the top of the stairs going down. Talk to them and they give Lucia a pair of expensive sunglasses for free.
+
+{% mshots "day-release", "couple|The two guests by the railing: use the Stranger prompt", "sunglasses|Lucia with the free sunglasses" %}
 
 > **Missable:** The couple is only there while you look for Mattia. Once you find him, the sunglasses are gone for good.
 
 ## Vice City at night
 
-The party moves to a club in Vice City.
+The party moves to the NINE1NINE club in Vice City. A Hold Hands prompt comes up outside.
+
+{% mshots "day-release", "nine1nine|Outside NINE1NINE" %}
 
 ## Out of the hotel
 
