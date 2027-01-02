@@ -203,6 +203,8 @@ Brian has news: Donnie sank his boat off **Corsair Key** with drugs still on boa
 <li><b>Take it to Brian's lockup.</b> He pays <b>$1,200</b>, and the job is done.</li>
 </ol>
 
+{% mshots "donnie-drugs", "map|The search area off Corsair Key" %}
+
 > **Tip:** Diving here is good practice for [Kenton's treasure sets](/guides/side-contacts/#kenton-treasure), which are all in Mariana County waters too.
 
 <h2 id="chapter-2">Chapter 2 jobs, step by step</h2>

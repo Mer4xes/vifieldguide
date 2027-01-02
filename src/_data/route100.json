@@ -651,13 +651,27 @@
        "t": "**Ring the Bell!** Optional, Jason. On the drive to the marina for Swamped, Cal texts that he's going to The Rusty Anchor: go there before you meet Brian, drink with him, choose Give Ride Home and help him up his stairs. Afterwards the White Rusty Anchor T-Shirt and the Honey cap are free at the bar's merch counter; once Swamped starts, the job is gone for good. [Step by step](/guides/optional-jobs/#ring-the-bell)."
       },
       {
+       "k": "x-rusty-merch",
+       "tag": "extra",
+       "t": "**Free clothes at The Rusty Anchor.** After Ring the Bell! we picked up the white Rusty Anchor T-Shirt and the Honey cap at the merch counter, both free. The Aquamarine T-Shirt costs $40, so we left it."
+      },
+      {
        "k": "donnie-sell",
        "tag": "limited",
        "t": "**Sell your narcotics at Donnie's drop** behind his trailer in Key Lento before Swamped. It pays more than Brian's lockup and stops buying once Swamped is over. [Fences](/guides/fences/)."
       },
       {
+       "k": "bond-swamped",
+       "tag": "bond",
+       "t": "**Swamped, back home:** tell Lucia about Brian's retirement when the prompt comes up. It's timed. Keep quiet and she finds out in Recalibration, and the relationship drops.",
+       "miss": true
+      },
+      {
+       "m": 17
+      },
+      {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
-       "at": 16,
+       "at": 17,
        "run": {
         "story": 17.8,
         "done": {
@@ -674,26 +688,6 @@
          "drone-time-trials-completed": 3
         }
        }
-      },
-      {
-       "k": "bond-swamped",
-       "tag": "bond",
-       "t": "**Swamped, back home:** tell Lucia about Brian's retirement when the prompt comes up. It's timed. Keep quiet and she finds out in Recalibration, and the relationship drops.",
-       "miss": true
-      },
-      {
-       "c": "combat:headshots",
-       "n": "The shootout in Clear Skies and the camp in Swamped are the next good chances: go in with a full Focus bar. We tried at Manatee Motel, Palmer and Mill Station first and never got four in one go."
-      },
-      {
-       "k": "t-gunslinger",
-       "track": "trophy:gunslinger",
-       "tag": "trophy",
-       "t": "**Gunslinger:** take down 5 enemies in one use of combat focus. Easiest at a [gang operation](/guides/gang-operations/) with a full Focus bar and an assault rifle, or a grenade launcher into a tight group.",
-       "guide": "/trophies/gunslinger/"
-      },
-      {
-       "m": 17
       },
       {
        "k": "donnie-drugs",
@@ -970,6 +964,17 @@
         "gangop:kolts:stash-house",
         "gangop:kolts:la-cascara-motel"
        ]
+      },
+      {
+       "c": "combat:headshots",
+       "n": "Three hideouts in a row with plenty of guards: fill up your Focus before each one and wait until four stand close together. In Chapter 1 we tried at Manatee Motel, Palmer, Mill Station and in Swamped, and there were never enough of them in one place."
+      },
+      {
+       "k": "t-gunslinger",
+       "track": "trophy:gunslinger",
+       "tag": "trophy",
+       "t": "**Gunslinger:** take down 5 enemies in one use of combat focus. Easiest at a [gang operation](/guides/gang-operations/) with a full Focus bar and an assault rifle, or a grenade launcher into a tight group.",
+       "guide": "/trophies/gunslinger/"
       },
       {
        "k": "tourist-miller",

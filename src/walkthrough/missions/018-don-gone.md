@@ -31,6 +31,8 @@ A short clean-up job at Donnie's trailer in Key Lento. The only thing that matte
 
 Go into Donnie's trailer and pick up his bag.
 
+{% mshots "don-gone", "map|Donnie's trailer in Key Lento" %}
+
 ## Pack his things
 
 There are six items to collect around the trailer. Use focus mode (L3 and R3 together) to highlight what you still need.
