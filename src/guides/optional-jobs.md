@@ -28,7 +28,7 @@ faq:
   - q: "Why don't I get Bad Driver! in GTA 6?"
     a: "Because you got the Perfect Heist in The Cartel Heist at the end of Chapter 3. The job only exists if the alarm went off and Felipe left the crew behind. You're not missing anything for 100%."
   - q: "How do you get the Rusty Anchor shirt in GTA 6?"
-    a: "Do Ring the Bell!. After Day Release, Cal texts Jason on the way to the marina for Swamped: go to The Rusty Anchor before you meet Brian, have a drink with him, choose Give Ride Home and help him up the stairs at his house. The White Rusty Anchor T-Shirt and the Rusty Anchor Cap then go on sale at the bar. Skip it and they never do."
+    a: "Do Ring the Bell!. After Day Release, Cal texts Jason on the way to the marina for Swamped: go to The Rusty Anchor before you meet Brian, have a drink with him, choose Give Ride Home and help him up the stairs at his house. The White Rusty Anchor T-Shirt and the Rusty Anchor Cap are then free at the merch counter in the bar. Skip it and you never get them."
   - q: "How do you find the lost drugs in GTA 6?"
     a: "Some time after Clean Up After Donnie, Cal calls Jason about more of Donnie's packages lost in the Mariana County swamps. Search the four marked zones (Recreation Area, Burned Houses, Pelican Valley and Thorpe Adventures) for beeping packages with a flashing yellow light, then drop the haul at Donnie's trailer. The packages at Thorpe Adventures have been taken: kill the two men in the shed for the half brick instead."
   - q: "Where is Donnie's sunken boat in GTA 6?"
@@ -170,6 +170,8 @@ Some time after Day Release, during the day, Lucia calls to say her shift ended 
 <li><b>Drive her home.</b> Take her back to the house. She gets out on her own, and things between the two of them improve.</li>
 </ol>
 
+{% mshots "clock-out", "map|Clock Out on the map: pick her up before 4 PM" %}
+
 <h3 id="ring-the-bell">Ring the Bell!</h3>
 
 **Jason · Key Lento · after [Day Release](/walkthrough/day-release/) · missable**
@@ -182,7 +184,9 @@ On the drive to the marina to meet Brian for [Swamped](/walkthrough/swamped/), C
 <li><b>Get him home.</b> Follow him outside, help him into the car, drive to his house and help him up the stairs. That finishes it.</li>
 </ol>
 
-The reward is clothing rather than cash: the **White Rusty Anchor T-Shirt** and the **Rusty Anchor Cap** go on sale at the bar. Skip the job and they can never be bought.
+The reward is clothing rather than cash: the **Rusty Anchor T-Shirt in White** and the **Rusty Anchor Cap in Honey** are **free** at the merch counter in the bar, marked as a wet T-shirt contest prize. Go back and pick them up. The Aquamarine T-shirt next to them costs $40. Skip the job and you never get the two free ones.
+
+{% mshots "ring-the-bell", "map|Cal at The Rusty Anchor", "cal|Cal at the back bar", "house|Cal's house, where the ride ends", "shirt|The white T-shirt: free", "cap|The Honey cap: free" %}
 
 <h3 id="donnie-drugs">Donnie's Lost Drugs</h3>
 

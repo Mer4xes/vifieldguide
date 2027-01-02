@@ -641,12 +641,27 @@
        "t": "**The gold dress.** When Kat let Lucia pick one of her dresses on the yacht, we went for the gold sequin one. It stays in her wardrobe."
       },
       {
+       "k": "clock-out",
+       "tag": "limited",
+       "t": "**Clock Out.** Optional, Jason. Lucia calls after Day Release, during the day: accept, and get to the Key Lento Community Center in a car before 4 PM, or it fails. The call doesn't come in every game. [Step by step](/guides/optional-jobs/#clock-out)."
+      },
+      {
+       "k": "ring-the-bell",
+       "tag": "limited",
+       "t": "**Ring the Bell!** Optional, Jason. On the drive to the marina for Swamped, Cal texts that he's going to The Rusty Anchor: go there before you meet Brian, drink with him, choose Give Ride Home and help him up his stairs. Afterwards the White Rusty Anchor T-Shirt and the Honey cap are free at the bar's merch counter; once Swamped starts, the job is gone for good. [Step by step](/guides/optional-jobs/#ring-the-bell)."
+      },
+      {
+       "k": "donnie-sell",
+       "tag": "limited",
+       "t": "**Sell your narcotics at Donnie's drop** behind his trailer in Key Lento before Swamped. It pays more than Brian's lockup and stops buying once Swamped is over. [Fences](/guides/fences/)."
+      },
+      {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
        "at": 16,
        "run": {
         "story": 16.8,
         "done": {
-         "optional-tasks-completed": 8,
+         "optional-tasks-completed": 9,
          "base-model-vehicles": 137,
          "standard-issue-weapons": 32,
          "animals": 44,
@@ -659,21 +674,6 @@
          "drone-time-trials-completed": 3
         }
        }
-      },
-      {
-       "k": "clock-out",
-       "tag": "limited",
-       "t": "**Clock Out.** Optional, Jason. Lucia calls after Day Release, during the day: accept, and get to the Key Lento Community Center in a car before 4 PM, or it fails. The call doesn't come in every game. [Step by step](/guides/optional-jobs/#clock-out)."
-      },
-      {
-       "k": "ring-the-bell",
-       "tag": "limited",
-       "t": "**Ring the Bell!** Optional, Jason. On the drive to the marina for Swamped, Cal texts that he's going to The Rusty Anchor: go there before you meet Brian, drink with him, choose Give Ride Home and help him up his stairs. It unlocks the White Rusty Anchor T-Shirt and Cap for sale at the bar; once Swamped starts, both are gone for good. [Step by step](/guides/optional-jobs/#ring-the-bell)."
-      },
-      {
-       "k": "donnie-sell",
-       "tag": "limited",
-       "t": "**Sell your narcotics at Donnie's drop** behind his trailer in Key Lento before Swamped. It pays more than Brian's lockup and stops buying once Swamped is over. [Fences](/guides/fences/)."
       },
       {
        "k": "bond-swamped",
