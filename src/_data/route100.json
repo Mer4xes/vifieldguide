@@ -810,7 +810,8 @@
        "miss": true
       },
       {
-       "m": 24
+       "m": 24,
+       "n": "Do it straight away. Start Slam Dunk first and the police find the ambulance: the mission is gone for good."
       },
       {
        "m": 25
@@ -2509,7 +2510,7 @@
       },
       {
        "m": 41,
-       "n": "Listed as Meet Mia, Lucia only. It opens when Mia **calls**, many in-game days after Mami Knows Best; the text she sends earlier isn't it. Not there yet? Carry on and come back."
+       "n": "Number 41 in the game's list, but it only opens when Mia **calls** Lucia, many in-game days after Mami Knows Best; the text she sends earlier isn't it. In our run the call came right after Cooties, so it sits here. Listed as Meet Mia, Lucia only."
       },
       {
        "k": "dodos-twin",
