@@ -172,6 +172,10 @@ Some time after Day Release, during the day, Lucia calls to say her shift ended 
 
 {% mshots "clock-out", "map|Clock Out on the map: pick her up before 4 PM" %}
 
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "clock-out" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
+
 <h3 id="ring-the-bell">Ring the Bell!</h3>
 
 **Jason · Key Lento · after [Day Release](/walkthrough/day-release/) · missable**
@@ -187,6 +191,10 @@ On the drive to the marina to meet Brian for [Swamped](/walkthrough/swamped/), C
 The reward is clothing rather than cash: the **Rusty Anchor T-Shirt in White** and the **Rusty Anchor Cap in Honey** are **free** at the merch counter in the bar, marked as a wet T-shirt contest prize. Go back and pick them up. The Aquamarine T-shirt next to them costs $40. Skip the job and you never get the two free ones.
 
 {% mshots "ring-the-bell", "map|Cal at The Rusty Anchor", "cal|Cal at the back bar", "house|Cal's house, where the ride ends", "shirt|The white T-shirt: free", "cap|The Honey cap: free" %}
+
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "ring-the-bell" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
 
 <h3 id="donnie-drugs">Donnie's Lost Drugs</h3>
 
@@ -206,6 +214,10 @@ Brian has news: Donnie sank his boat off **Corsair Key** with drugs still on boa
 {% mshots "donnie-drugs", "map|Donnie's Lost Drugs, off Corsair Key", "area|The pink search area up close", "wreck|The sunken boat", "lockup|Selling the bag at Brian's lockup" %}
 
 > **Tip:** Diving here is good practice for [Kenton's treasure sets](/guides/side-contacts/#kenton-treasure), which are all in Mariana County waters too.
+
+<div class="vids own-vids">
+{%- for v in ownVideos %}{% if v.job == "donnie-drugs" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
+</div>
 
 <h2 id="chapter-2">Chapter 2 jobs, step by step</h2>
 

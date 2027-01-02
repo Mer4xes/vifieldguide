@@ -138,6 +138,16 @@ const items = [
     parts: p(["0:00", "Where to start"], ["0:23", "Deep Roots"], ["2:00", "Power Station South"], ["3:36", "Power Station North"]) },
   { id: "p_lWRrXqxko", date: "2027-01-02", event: "stuck-van", t: "Random event: the van in the mud", len: "1:37", poster: "mission/random-van-push.webp",
     parts: p(["0:00", "The van in the mud"], ["0:18", "Push it free"], ["0:46", "The reward"], ["1:05", "Open the back doors"]) },
+  { id: "O4ZpwXZUBQ0", date: "2027-01-02", mission: "day-release", t: "Day Release", len: "29:58", poster: "mission/day-release-yacht.webp",
+    parts: p(["0:00", "Where to start"], ["1:13", "Order a drink"], ["4:08", "The boat to the yacht"], ["8:58", "The jet ski race"], ["11:52", "Shoot the bottles"], ["13:12", "Pick a dress"], ["14:31", "The free sunglasses (missable)"], ["16:21", "Selfie at the bow"], ["17:31", "Find Mattia"], ["18:24", "The drive to the club"], ["21:28", "NINE1NINE"], ["23:39", "Dance with Jason"], ["24:44", "The hotel"], ["25:22", "Find Jason"], ["27:26", "The next morning"], ["29:18", "Back in Key Lento"]) },
+  { id: "07k5YImxhp4", date: "2027-01-02", job: "clock-out", t: "Clock Out: pick Lucia up from work", len: "2:57", poster: "mission/clock-out-map.webp",
+    parts: p(["0:00", "Lucia calls"], ["0:12", "Where to go"], ["1:15", "Pick her up"], ["1:38", "Drive her home"]) },
+  { id: "iu13_MoHhuI", date: "2027-01-02", job: "ring-the-bell", t: "Ring the Bell!: drinks with Cal", len: "8:19", poster: "mission/ring-the-bell-cal.webp",
+    parts: p(["0:00", "Cal's text"], ["1:10", "Find Cal at the bar"], ["3:47", "He has had enough"], ["4:32", "Give Ride Home"], ["6:35", "Drive him home"], ["8:00", "Cal's house"]) },
+  { id: "kjl_LHimoxc", date: "2027-01-02", mission: "swamped", t: "Swamped", len: "20:10", poster: "mission/swamped-camp.webp",
+    parts: p(["0:00", "Where to start"], ["0:36", "Talk to Brian"], ["2:20", "The drive"], ["7:48", "The camp"], ["10:12", "Fight your way out"], ["11:49", "The helicopter"], ["13:09", "Clear the camp from the air"], ["14:23", "Chase the boat"], ["18:10", "Back home"], ["19:01", "The timed choice"]) },
+  { id: "FpQNQ5i2KwI", date: "2027-01-02", job: "donnie-drugs", t: "Donnie's Lost Drugs", len: "3:09", poster: "mission/donnie-drugs-wreck.webp",
+    parts: p(["0:00", "Where to go"], ["0:13", "The dive"], ["0:38", "Donnie's sunken boat"], ["1:35", "To Brian's lockup"], ["2:14", "Sell the bag"]) },
 ].filter((v) => v.id[0] !== "@").map((v) => ({ date, ...v, poster: S + v.poster }));
 
 export default items;
