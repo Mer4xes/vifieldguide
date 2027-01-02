@@ -616,6 +616,12 @@
        "t": "**Top Fun drones in Hamlet.** The spot opened for us when we drove up to Big Shots, and all 42 drone trials count toward 100%, so take the three here while you're in town: Deep Roots (par 1:31), Power Station South (par 1:26) and Power Station North (par 2:04, but any finish counts). The van is east of the highway by the water, entry is $250 and the three pay $5,250 in all. Expect a good few restarts. [All 42 with par times](/guides/races-and-ranges/#drones)."
       },
       {
+       "k": "x-tiger-van",
+       "tag": "extra",
+       "t": "**The van in the mud.** We pushed it free, took the $200 and then opened the back doors. A Bengal Tiger jumped out, and through the binoculars it counted for the animal log. [What to do](/guides/random-events/).",
+       "track": "revent:stuck-van"
+      },
+      {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
        "at": 15,
        "run": {
@@ -624,7 +630,7 @@
          "optional-tasks-completed": 8,
          "base-model-vehicles": 137,
          "standard-issue-weapons": 32,
-         "animals": 43,
+         "animals": 44,
          "video-games-played": 4,
          "pool-opponents-defeated": 2,
          "race-challenge-gold-medals": 1,

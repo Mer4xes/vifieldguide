@@ -132,10 +132,12 @@ const items = [
     parts: p(["0:00", "Where to start"], ["0:30", "Talk to Brian"], ["4:24", "Take off"], ["5:42", "Escort Pilot Pete"], ["7:22", "The next airstrip"], ["8:30", "The meeting"], ["11:00", "The shootout"], ["13:40", "Hold them off"], ["14:26", "Catch the plane"], ["14:54", "The way home"], ["16:22", "Building a Life"]) },
   { id: "@side-kenton-first-dives", date: "2027-01-02", county: "mariana-county", job: "kenton-start", t: "Kenton's first dives: two treasure sets, wrecks and cards", len: "13:27", poster: "col/underwater-discoveries/noche-place.webp",
     parts: p(["0:00", "Nuestra Señora del Ocio", U + "ocio"], ["1:09", "Sailboat Wreck", U + "sailboat"], ["2:01", "Drake (Silver)", C + "hooker-drake-silver"], ["3:04", "Nuestra Señora de la Noche", U + "noche"], ["6:00", "Sir Todd Bancroft"], ["7:19", "Sunken Fishing Vessel", U + "fishing-vessel"], ["8:23", "Nuestra Señora de la Ética Laxa", U + "etica-laxa"], ["11:13", "Downed Private Jet", U + "private-jet"], ["12:27", "MonaLi$a (Gold)", C + "hearts-monalisa-gold"]) },
-  { id: "@side-kenton-checkin", date: "2027-01-02", job: "kenton-checkin", t: "Check in with Kenton", len: "5:15", poster: "mission/kenton-shop-front.webp",
+  { id: "cmlaH82yXvA", date: "2027-01-02", job: "kenton-checkin", t: "Check in with Kenton", len: "5:15", poster: "mission/kenton-shop-front.webp",
     parts: p(["0:00", "Sell the treasure"], ["1:35", "Kenton texts the next morning"], ["2:17", "Check in with Kenton"]) },
-  { id: "@race-hamlet-drone", date: "2027-01-02", job: "drone-hamlet", t: "Hamlet drone trials: all three under par", len: "5:59", poster: "route/drone-hamlet-place.webp",
+  { id: "1djx8H65aLs", date: "2027-01-02", job: "drone-hamlet", t: "Hamlet drone trials: all three under par", len: "5:59", poster: "route/drone-hamlet-place.webp",
     parts: p(["0:00", "Where to start"], ["0:23", "Deep Roots"], ["2:00", "Power Station South"], ["3:36", "Power Station North"]) },
+  { id: "@random-tiger-van", date: "2027-01-02", event: "stuck-van", t: "Random event: the van in the mud", len: "1:37", poster: "mission/random-van-push.webp",
+    parts: p(["0:00", "The van in the mud"], ["0:18", "Push it free"], ["0:46", "The reward"], ["1:05", "Open the back doors"]) },
 ].filter((v) => v.id[0] !== "@").map((v) => ({ date, ...v, poster: S + v.poster }));
 
 export default items;
