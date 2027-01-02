@@ -31,7 +31,7 @@
       <a class="vs-pick" href="/vehicles/stats/#v-{{ p.r.cls }}-{{ p.r.name | replace('’','') | slugify }}">{% if im %}<img src="{{ im.thumb }}" alt="" width="640" height="360" loading="lazy" decoding="async">{% endif %}<span class="lab">{{ p.t }}</span><b>{{ p.r.name }}</b><span class="num">{{ p.r[p.k] }}{{ " / 50" if p.k == "total" else " / 10" }}</span></a>
       {%- endif %}{% endfor %}
     </div>
-    <p class="wpn-lede"><a href="/vehicles/stats/"><b>All {{ vehStats.counts.withStats }} vehicles with stats in one sortable table →</b></a></p>
+    <p class="wpn-lede"><a href="/vehicles/stats/"><b>All {{ vehStats.counts.withStats }} vehicles with stats in one sortable table →</b></a> &nbsp; <a href="/vehicles/real-cars/"><b>Which real car is each one? →</b></a></p>
   </div>
 </section>
 

@@ -5,6 +5,7 @@ import vehStats from "./vehStats.js";
 // the class pages and the stats table. Joins vehicleList.json + vehicleStats.json + Hauk's own shots.
 //   photo: src/assets/img/shots/veh/<id>.webp (card size in veh/thumb/), else `official` (Rockstar image in img/ed + img/full),
 //          else `alias` (a Standout of the same model); `shown` = caption when the photo isn't the plain base model.
+//   real:  real-world make (m) and model (t) from vehicleReal.json (Hauk, Jan 2); shown on every card and on /vehicles/real-cars/.
 //   map:   `spots[].map` / `classMaps[].m` point at `maps` (Hauk's own map captures; crop in veh/map/<key>-thumb.webp).
 const read = (f) => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), "utf8"));
 const IMG = new URL("../assets/img/", import.meta.url);
@@ -15,6 +16,8 @@ const vid = (n) => n.replace(/’/g, "").replace(/Ü/g, "Ue").replace(/ü/g, "ue
 export default function () {
   const vl = read("./vehicleList.json");
   const vs = read("./vehicleStats.json");
+  const real = read("./vehicleReal.json").cars;
+  const realUsed = new Set();
   const shots = vehShots();
   const V = vehStats();
   const map = (k) => {
@@ -45,8 +48,10 @@ export default function () {
       const badges = !pc || pc.n < 4 ? [] : [["fastest", "Fastest"], ["quickest", "Quickest"], ["handling", "Best handling"], ["offroad", "Best off-road"]]
         .filter(([k]) => best(k === "fastest" ? pc.fastest[0] : pc[k]) === name).map((x) => x[1]);
       const st = V.byKey[key] || null;
+      const rl = real[key] || null;
+      if (rl) realUsed.add(key);
       return {
-        name, id, key, cls: c.id, img, badges, st,
+        name, id, key, cls: c.id, clsName: c.n, img, badges, st, real: rl, realText: rl ? [rl.m, rl.t].filter(Boolean).join(" ") : "",
         bars: st ? V.stats.filter((s) => typeof st[s.k] === "number").map((s) => ({ ...s, v: st[s.k], t: st[s.k].toFixed(1) })) : [],
         spots: (vs.spots[key] || []).map((s) => ({ ...s, map: s.map ? map(s.map) : null })),
       };
@@ -58,6 +63,7 @@ export default function () {
       maps: (vs.classMaps[c.id] || []).map((m) => ({ ...map(m.m), t: m.t })),
     });
   }
+  for (const k of Object.keys(real)) if (!realUsed.has(k)) throw new Error("vehicleReal: no vehicle called " + k);
   for (const id of Object.keys(shots)) if (!used.has(id)) throw new Error("shots/veh: no vehicle has the id " + id);
   return { classes, photos, photoCount };
 }

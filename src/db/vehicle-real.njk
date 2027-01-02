@@ -1,0 +1,88 @@
+---
+layout: layouts/base.njk
+permalink: vehicles/real-cars/
+title: Real-life cars
+seoTitle: "GTA 6 Cars in Real Life: The Real Make and Model of Every Vehicle"
+description: "Which real car is each GTA 6 vehicle based on? The real make and model behind every base model, from cars and bikes to boats, aircraft and trucks, plus all GTA 6 car brands and their real counterparts."
+eleventyComputed:
+  crumbParent:
+    label: Vehicles
+    url: /vehicles/
+  updated: "{{ vehicleReal.updated }}"
+faq:
+  - q: Are there real cars in GTA 6?
+    a: "No licensed ones. Every brand in the game is made up, but the cars are modelled closely on real ones: a Vapid is a Ford, a Declasse is a Chevrolet and a Pfister is a Porsche."
+  - q: What is Jason's car in GTA 6 in real life?
+    a: "Jason's '70 Vapid Ganado is a 1970 Ford Ranchero."
+  - q: What is the Grotti Cheetah in real life?
+    a: "The '95 Grotti Cheetah is a Ferrari Testarossa."
+  - q: Which GTA 6 car is a Lamborghini?
+    a: "Pegassi is Lamborghini. The Tempesta is a Huracán, the Vitello an Aventador SV, the '96 Infernus a Diablo and the Toros an Urus."
+  - q: Which GTA 6 car is a Nissan Skyline?
+    a: "The '90 Annis Elegy is a Nissan Skyline GT-R, the R32."
+---
+{%- set R = vehicleReal %}
+<header class="mast" style="--glow:var(--violet)">
+  <div class="wrap">
+    <p class="kicker">Vehicles · Real life</p>
+    <h1>Real-life cars</h1>
+    <p class="tagline">The real make and model behind every GTA 6 vehicle. Search by either name: type Mustang to find the Dominators, or Ganado to find the Ranchero.</p>
+  </div>
+</header>
+
+<section class="sec" id="table">
+  <div class="wrap">
+    <p class="kicker">Full list</p>
+    <h2 class="sec-h">Every vehicle and its real counterpart</h2>
+    <p class="lede">The game never uses a real brand, so this is the vehicle each one is closest to. Some mix parts of two models, and custom builds and everyday machines only have a type.</p>
+    <div class="filters" data-filter-group="vr" role="group" aria-label="Filter by class">
+      <button type="button" class="fchip is-on" data-filter="*" aria-pressed="true">All</button>
+      {%- for c in vehicleList.classes %}
+      <button type="button" class="fchip" data-filter="{{ c.id }}" aria-pressed="false">{{ c.n }}</button>
+      {%- endfor %}
+    </div>
+    <div class="vs-tools"><input class="search" type="search" data-search="vr" placeholder="Search a GTA or real name" aria-label="Search a vehicle by its GTA or real name"></div>
+    <div class="vs-wrap">
+      <table class="vs-table vr-table">
+        <thead><tr><th scope="col">In GTA 6</th><th scope="col">Real make</th><th scope="col">Real model or type</th><th scope="col" class="vs-cls">Class</th></tr></thead>
+        <tbody data-filter-list="vr">
+          {%- for c in vehicleList.classes %}{% for v in vehCards.classes[c.id].items %}{% if v.real %}
+          <tr id="r-{{ c.id }}-{{ v.id }}" data-track-row data-tags="{{ c.id }}" data-text="{{ v.name | lower }} {{ v.realText | lower }} {{ c.n | lower }}">
+            <th scope="row"><label class="vs-name"><input class="cb" type="checkbox" data-track="veh:{{ c.id }}:{{ v.id }}" aria-label="Mark {{ v.name }} found">{% if v.img %}<img class="vs-th" src="{{ v.img.thumb }}" data-full="{{ v.img.full }}" alt="{{ v.name }} in GTA 6" width="640" height="360" loading="lazy" decoding="async" data-zoom="vr" data-credit="{{ v.name }} · {{ v.realText }} · {{ v.img.credit }}">{% else %}<i class="vs-th" aria-hidden="true"></i>{% endif %}<span>{{ v.name }}</span></label></th>
+            <td class="vr-m">{{ v.real.m or "–" }}</td>
+            <td class="vr-t">{{ v.real.t }}</td>
+            <td class="vs-cls"><a href="/vehicles/{{ c.n | lower | slugify }}/">{{ c.n }}</a></td>
+          </tr>
+          {%- endif %}{% endfor %}{% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="nomatch" data-nomatch="vr" hidden>No vehicle matches that search.</p>
+    <p class="vs-note">Ticking a vehicle here ticks it on the <a href="/vehicles/">vehicle checklist</a> too.</p>
+  </div>
+</section>
+
+<section class="sec" id="brands">
+  <div class="wrap">
+    <p class="kicker">Brands</p>
+    <h2 class="sec-h">GTA 6 car brands and the real ones</h2>
+    <p class="lede">Most brands stick to one real maker, with a few exceptions: some Vapid vans are Chevrolets, and the Declasse Mamba GT is a Shelby.</p>
+    <dl class="vr-brands">
+      {%- for b in R.brands %}<div><dt>{{ b.g }}</dt><dd>{{ b.r }}</dd></div>{% endfor %}
+    </dl>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap">
+    <p class="kicker">FAQ</p>
+    <h2 class="sec-h">Quick answers</h2>
+    <div class="faq">
+      {%- for q in faq %}
+      <details{% if loop.first %} open{% endif %}><summary>{{ q.q }}</summary><div>{{ q.a | md | safe }}</div></details>
+      {%- endfor %}
+    </div>
+    <p class="stamp">Last updated {{ R.updated | niceDate }}</p>
+  </div>
+</section>
+<script type="application/ld+json">{{ faq | faqld | safe }}</script>

@@ -1,12 +1,13 @@
 {#- One vehicle card (Dec 31). Expects `v` (from vehCards), `vc` = {pre: id prefix, tags, text}. Ticks: veh:<class>:<id>. -#}
 {%- set shape = { coupes:"low", sports:"low", super:"low", muscle:"low", sedans:"sedan", suvs:"suv", pickups:"pickup", "off-road":"buggy", vans:"van", bikes:"bike", watercraft:"boat", aircraft:"plane", trucks:"truck", utility:"lift", emergency:"siren", military:"tank", industrial:"digger", transport:"bus" } %}
-<article class="vcard{% if v.img %} has-img{% endif %}" id="{{ vc.pre }}-{{ v.id }}" data-track-row data-tags="{{ vc.tags }}{% if v.img %} photo{% endif %}{% if v.spots.length %} spot{% endif %}" data-text="{{ vc.text }}"{% if v.st %}{% for k in ["s","a","h","o","st","total"] %}{% if v.st[k] != null %} data-{{ k }}="{{ v.st[k] }}"{% endif %}{% endfor %}{% endif %}>
+<article class="vcard{% if v.img %} has-img{% endif %}" id="{{ vc.pre }}-{{ v.id }}" data-track-row data-tags="{{ vc.tags }}{% if v.img %} photo{% endif %}{% if v.spots.length %} spot{% endif %}" data-text="{{ vc.text }}{% if v.real %} {{ v.realText | lower }}{% endif %}"{% if v.st %}{% for k in ["s","a","h","o","st","total"] %}{% if v.st[k] != null %} data-{{ k }}="{{ v.st[k] }}"{% endif %}{% endfor %}{% endif %}>
   <div class="vcard-img">
     {%- if v.img %}<img src="{{ v.img.thumb }}" data-full="{{ v.img.full }}" alt="{{ v.name }} in GTA 6" width="640" height="360" loading="lazy" decoding="async" data-zoom="veh-{{ v.cls }}" data-credit="{{ v.name }} · {% if v.img.shown %}{{ v.img.shown }} · {% endif %}{{ v.img.credit }}">{% if v.img.shown %}<span class="vcard-shown">{{ v.img.shown }}</span>{% endif %}
     {%- else %}<svg class="vcard-ph" aria-hidden="true"><use href="#vi-{{ shape[v.cls] }}"/></svg>{% endif %}
   </div>
   <div class="vcard-b">
     <label class="vcard-n"><input class="cb" type="checkbox" data-track="veh:{{ v.cls }}:{{ v.id }}" aria-label="Mark {{ v.name }} found"><span class="name">{{ v.name }}</span></label>
+    {%- if v.real %}<p class="vcard-real"><span>Real life</span>{% if v.real.m %}<b>{{ v.real.m }}</b> {% endif %}{{ v.real.t }}</p>{% endif %}
     {%- if v.badges.length %}<p class="vcard-tags">{% for b in v.badges %}<span>{{ b }}</span>{% endfor %}</p>{% endif %}
     {%- if v.bars.length %}
     <dl class="vcard-st">{% for s in v.bars %}<div class="st-{{ s.k }}"><dt>{{ s.n }}</dt><dd><i style="--v:{{ s.v * 10 }}%"></i><b>{{ s.t }}</b></dd></div>{% endfor %}</dl>

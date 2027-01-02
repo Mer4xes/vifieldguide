@@ -1,0 +1,1235 @@
+{
+ "updated": "2027-01-02",
+ "about": "Real-world make (m) and model (t) each base model is closest to. No m = only a type (custom builds and generic machines). Left out: nothing agrees on it yet. Keys as in vehicleList.json.",
+ "sources": [
+  "gtapoint.com/gta-6-cars-real-life-counterparts (307 vehicles)",
+  "atlasgta6.com/vehicles/real-life (marks single source / 2+ / disputed)",
+  "thebestmods.com/gta-6/cars-vs-real-life",
+  "gta6wikidb.com/guides/gta-6-real-life-cars",
+  "vice-city.app/vehicles",
+  "gta-hub.eu/en/gta6/cars",
+  "Jalopnik (Extended Look cars)",
+  "Supercar Blondie (Nov 19)",
+  "Game Rant and SVG: 36 car brands",
+  "Read Jan 2, 2027. A make and model goes in when two lists agree (many share GTABase as origin); where they disagree the entry names both or only the type. Schafter S follows Jalopnik + thebestmods (E-Class W213; others say C-Class). Primo: Seville vs Bonneville, both named. Speeder 700 GT (Frauscher 1017 GT), Scorcher, Aerobike, APC, Brigade, Lifta and Furrow have one source only: type given."
+ ],
+ "brands": [
+  {
+   "g": "Albany",
+   "r": "Cadillac"
+  },
+  {
+   "g": "Annis",
+   "r": "Nissan"
+  },
+  {
+   "g": "Ascot",
+   "r": "Bentley"
+  },
+  {
+   "g": "Benefactor",
+   "r": "Mercedes-Benz"
+  },
+  {
+   "g": "BF",
+   "r": "Volkswagen"
+  },
+  {
+   "g": "Bravado",
+   "r": "Dodge and Ram"
+  },
+  {
+   "g": "Brute",
+   "r": "Chevrolet and GMC vans"
+  },
+  {
+   "g": "Buckingham",
+   "r": "Rolls-Royce"
+  },
+  {
+   "g": "Canis",
+   "r": "Jeep"
+  },
+  {
+   "g": "Coil",
+   "r": "Tesla"
+  },
+  {
+   "g": "Declasse",
+   "r": "Chevrolet"
+  },
+  {
+   "g": "Dinka",
+   "r": "Honda"
+  },
+  {
+   "g": "Dundreary",
+   "r": "Lincoln"
+  },
+  {
+   "g": "Emperor",
+   "r": "Lexus"
+  },
+  {
+   "g": "Fathom",
+   "r": "Infiniti"
+  },
+  {
+   "g": "Gallivanter",
+   "r": "Land Rover"
+  },
+  {
+   "g": "Granforma",
+   "r": "Italdesign"
+  },
+  {
+   "g": "Grotti",
+   "r": "Ferrari"
+  },
+  {
+   "g": "Imponte",
+   "r": "Pontiac"
+  },
+  {
+   "g": "Invetero",
+   "r": "Chevrolet Corvette"
+  },
+  {
+   "g": "Karin",
+   "r": "Toyota"
+  },
+  {
+   "g": "Maibatsu",
+   "r": "Mitsubishi"
+  },
+  {
+   "g": "Mammoth",
+   "r": "Hummer"
+  },
+  {
+   "g": "Obey",
+   "r": "Audi"
+  },
+  {
+   "g": "Ocelot",
+   "r": "Jaguar"
+  },
+  {
+   "g": "Pegassi",
+   "r": "Lamborghini"
+  },
+  {
+   "g": "Pfister",
+   "r": "Porsche"
+  },
+  {
+   "g": "Piccia",
+   "r": "Pininfarina"
+  },
+  {
+   "g": "Progen",
+   "r": "McLaren"
+  },
+  {
+   "g": "Reynolds",
+   "r": "Kellison"
+  },
+  {
+   "g": "Schyster",
+   "r": "Chrysler"
+  },
+  {
+   "g": "Sirius",
+   "r": "Mercury"
+  },
+  {
+   "g": "Truffade",
+   "r": "Bugatti"
+  },
+  {
+   "g": "Übermacht",
+   "r": "BMW"
+  },
+  {
+   "g": "Vapid",
+   "r": "Ford"
+  },
+  {
+   "g": "Willard",
+   "r": "Buick"
+  },
+  {
+   "g": "Principe",
+   "r": "Ducati (bikes)"
+  },
+  {
+   "g": "Western",
+   "r": "Harley-Davidson (bikes)"
+  }
+ ],
+ "cars": {
+  "coupes|Declasse Akane": {
+   "m": "Chevrolet",
+   "t": "Sonic"
+  },
+  "coupes|Übermacht Apoc": {
+   "m": "BMW",
+   "t": "M6 Convertible (2000s)"
+  },
+  "coupes|’93 Dundreary Arcturus": {
+   "m": "Lincoln",
+   "t": "Mark VIII"
+  },
+  "coupes|’85 Dinka Blista": {
+   "m": "Honda",
+   "t": "CR-X (1st generation)"
+  },
+  "coupes|Übermacht Cypher": {
+   "m": "BMW",
+   "t": "M2 (F87)"
+  },
+  "coupes|Obey 8F Drafter": {
+   "m": "Audi",
+   "t": "RS 5 Coupe"
+  },
+  "coupes|’90 Annis Elegy": {
+   "m": "Nissan",
+   "t": "Skyline GT-R (R32)"
+  },
+  "coupes|Fathom FR36": {
+   "m": "Infiniti",
+   "t": "G35 Coupe"
+  },
+  "coupes|’85 Karin Futo": {
+   "m": "Toyota",
+   "t": "Corolla Levin (AE86)"
+  },
+  "coupes|’32 Vapid Hustler": {
+   "m": "Ford",
+   "t": "1932 Coupe"
+  },
+  "coupes|’90 Willard Lasso": {
+   "m": "Buick",
+   "t": "Reatta Convertible"
+  },
+  "coupes|Ascot Paragon": {
+   "m": "Bentley",
+   "t": "Continental GT (3rd generation)"
+  },
+  "coupes|Maibatsu Penumbra": {
+   "m": "Mitsubishi",
+   "t": "Eclipse (4th generation)"
+  },
+  "coupes|’97 Maibatsu Penumbra FF": {
+   "m": "Mitsubishi",
+   "t": "Eclipse (2nd generation)"
+  },
+  "coupes|’82 Imponte Ruiner": {
+   "m": "Pontiac",
+   "t": "Firebird Trans Am (3rd generation)"
+  },
+  "coupes|Benefactor Schutzen": {
+   "m": "Mercedes-Maybach",
+   "t": "Vision 6 Cabriolet concept"
+  },
+  "coupes|Emperor Vectre": {
+   "m": "Lexus",
+   "t": "RC F"
+  },
+  "coupes|Buckingham Windsor Drop": {
+   "m": "Rolls-Royce",
+   "t": "Dawn"
+  },
+  "muscle|’65 Albany Buccaneer": {
+   "m": "Buick",
+   "t": "Riviera (1963-65)"
+  },
+  "muscle|’55 Declasse Bobcat 500": {
+   "m": "Chevrolet",
+   "t": "Task Force pickup (1955)"
+  },
+  "muscle|’72 Declasse Tulip": {
+   "m": "Chevrolet",
+   "t": "Chevelle Malibu (1972)"
+  },
+  "muscle|’65 Dundreary Chino": {
+   "m": "Lincoln",
+   "t": "Continental (1965)"
+  },
+  "muscle|’64 Invetero Coquette": {
+   "m": "Chevrolet",
+   "t": "Corvette (C2)"
+  },
+  "muscle|Vapid Dominator": {
+   "m": "Ford",
+   "t": "Mustang (2010s)"
+  },
+  "muscle|Vapid Dominator ASP": {
+   "m": "Ford",
+   "t": "Mustang SVT Cobra R (2000)"
+  },
+  "muscle|Vapid Dominator GT": {
+   "m": "Ford",
+   "t": "Mustang GT Convertible (2018-23)"
+  },
+  "muscle|’65 Vapid Dominator": {
+   "m": "Ford",
+   "t": "Mustang (1st generation)"
+  },
+  "muscle|’59 Albany Devanity": {
+   "m": "Cadillac",
+   "t": "Eldorado and Series 62 (1959)"
+  },
+  "muscle|’70 Vapid Ganado": {
+   "m": "Ford",
+   "t": "Ranchero (1970)"
+  },
+  "muscle|Bravado Gauntlet Hellfire": {
+   "m": "Dodge",
+   "t": "Challenger SRT Demon"
+  },
+  "muscle|’69 Bravado Gauntlet Custom": {
+   "m": "Dodge",
+   "t": "Challenger (1st generation)"
+  },
+  "muscle|’50 Albany Hermes": {
+   "m": "Mercury",
+   "t": "Eight (1949)"
+  },
+  "muscle|’77 Albany Manana": {
+   "m": "Buick, Cadillac",
+   "t": "LeSabre and Eldorado (1970s)"
+  },
+  "muscle|’77 Imponte Phoenix": {
+   "m": "Pontiac",
+   "t": "Firebird (2nd generation)"
+  },
+  "muscle|’72 Declasse Picador": {
+   "m": "Chevrolet",
+   "t": "El Camino"
+  },
+  "muscle|’56 Vapid Slamvan": {
+   "m": "Ford",
+   "t": "F-100 (1953-56)"
+  },
+  "muscle|’68 Classique Stallion": {
+   "m": "Oldsmobile",
+   "t": "Cutlass"
+  },
+  "muscle|’78 Declasse Tulip M-100": {
+   "m": "Chevrolet",
+   "t": "Malibu (4th generation)"
+  },
+  "muscle|’74 Declasse Vamos": {
+   "m": "Chevrolet",
+   "t": "Nova"
+  },
+  "muscle|Declasse Vigero ZX Convertible": {
+   "m": "Chevrolet",
+   "t": "Camaro Convertible (6th generation)"
+  },
+  "muscle|’67 Declasse Yosemite": {
+   "m": "Chevrolet",
+   "t": "C10 (1967)"
+  },
+  "muscle|’55 Vapid Stanier": {
+   "m": "Ford",
+   "t": "Fairlane Crown Victoria (1955)"
+  },
+  "muscle|’72 Schyster Deviant": {
+   "m": "AMC",
+   "t": "Javelin (1972)"
+  },
+  "muscle|’67 Sirius Transgressor": {
+   "m": "Mercury",
+   "t": "Cougar"
+  },
+  "off-road|’77 BF Bandito": {
+   "m": "Volkswagen",
+   "t": "Dune buggy"
+  },
+  "off-road|’67 Vapid Dominator Buggy": {
+   "m": "Ford",
+   "t": "Mustang (1967), cut into a buggy"
+  },
+  "off-road|MER-CAN Blast": {
+   "m": "Polaris",
+   "t": "Ranger"
+  },
+  "off-road|’73 BF Injection": {
+   "m": "Volkswagen",
+   "t": "Beetle \"Baja Bug\""
+  },
+  "off-road|Vapid Marshall": {
+   "m": "Ford",
+   "t": "Super Duty monster truck"
+  },
+  "off-road|Mer-CAN Outlaw": {
+   "m": "Can-Am",
+   "t": "Maverick X3"
+  },
+  "off-road|Bravado Swamp Blaster": {
+   "t": "Florida swamp buggy"
+  },
+  "off-road|HVY Wastelander": {
+   "t": "The \"Mongo\" truck from Fast Five"
+  },
+  "pickups|Bravado Bison": {
+   "m": "Ram",
+   "t": "1500 (4th generation)"
+  },
+  "pickups|Bravado Bison 1800": {
+   "m": "Ram",
+   "t": "1500 (5th generation)"
+  },
+  "pickups|Bravado Bison 3800": {
+   "m": "Ram",
+   "t": "3500 Heavy Duty"
+  },
+  "pickups|’95 Bravado Bison 900": {
+   "m": "Dodge",
+   "t": "Ram (2nd generation)"
+  },
+  "pickups|’84 Declasse Bobcat XL": {
+   "m": "Chevrolet",
+   "t": "C/K (1980s square body)"
+  },
+  "pickups|Vapid Caracara 4×4": {
+   "m": "Ford",
+   "t": "F-150 Raptor (2nd generation)"
+  },
+  "pickups|Karin Contender": {
+   "m": "Toyota",
+   "t": "Tundra (2nd generation)"
+  },
+  "pickups|Vapid Montagne Pickup": {
+   "m": "Ford",
+   "t": "Explorer Sport Trac"
+  },
+  "pickups|’86 Declasse Rancher": {
+   "m": "Chevrolet",
+   "t": "C/K and Suburban (1980s)"
+  },
+  "pickups|’84 Karin Rebel": {
+   "m": "Toyota",
+   "t": "Hilux (1980s)"
+  },
+  "pickups|Vapid Reclaimer": {
+   "m": "Ford",
+   "t": "Ranger (2019-23)"
+  },
+  "pickups|’70 Vapid Reclaimer": {
+   "m": "Ford",
+   "t": "F-Series (1970s)"
+  },
+  "pickups|Vapid Riata": {
+   "m": "Ford",
+   "t": "Bronco (Bronco6G concept)"
+  },
+  "pickups|Vapid Sandking XL": {
+   "m": "Ford",
+   "t": "Super Duty (3rd generation)"
+  },
+  "pickups|Vapid Sandking XT": {
+   "m": "Ford",
+   "t": "Super Duty (4th generation)"
+  },
+  "pickups|’81 Declasse Walton": {
+   "m": "Chevrolet",
+   "t": "S-10"
+  },
+  "pickups|Declasse Yosemite 1500": {
+   "m": "Chevrolet",
+   "t": "Silverado 1500 (1st generation)"
+  },
+  "sedans|Obey Animus": {
+   "m": "Audi",
+   "t": "A7 and RS 7 (2nd generation)"
+  },
+  "sedans|Karin Asterope GZ": {
+   "m": "Toyota",
+   "t": "Camry (XV30)"
+  },
+  "sedans|Bravado Bogan": {
+   "m": "Dodge",
+   "t": "Stratus (2nd generation)"
+  },
+  "sedans|’07 Bravado Buffalo": {
+   "m": "Dodge",
+   "t": "Charger (2006)"
+  },
+  "sedans|’19 Bravado Buffalo": {
+   "m": "Dodge",
+   "t": "Charger (2015 on)"
+  },
+  "sedans|Dinka Chavos XS": {
+   "m": "Honda",
+   "t": "Accord (10th generation)"
+  },
+  "sedans|’85 Albany Emperor": {
+   "m": "Cadillac",
+   "t": "Sedan de Ville and Brougham"
+  },
+  "sedans|’98 Karin Feroci": {
+   "m": "Lexus",
+   "t": "GS 300 (1st generation)"
+  },
+  "sedans|BF Greta": {
+   "m": "Volkswagen",
+   "t": "Jetta"
+  },
+  "sedans|’92 Willard Grouse": {
+   "m": "Buick",
+   "t": "Skylark (6th generation)"
+  },
+  "sedans|’80 Declasse Impaler": {
+   "m": "Chevrolet",
+   "t": "Impala (6th generation)"
+  },
+  "sedans|’29 Declasse Impaler": {
+   "m": "Chevrolet",
+   "t": "Impala (10th generation)"
+  },
+  "sedans|’95 Declasse Impaler SZ": {
+   "m": "Chevrolet",
+   "t": "Impala SS (1994-96)"
+  },
+  "sedans|Karin Intruder": {
+   "m": "Infiniti",
+   "t": "Q45"
+  },
+  "sedans|Ocelot Jugular": {
+   "m": "Jaguar",
+   "t": "XE SV Project 8"
+  },
+  "sedans|Vapid Lowline": {
+   "m": "Ford",
+   "t": "Taurus (2013-19)"
+  },
+  "sedans|’71 Declasse Parkland": {
+   "m": "Buick",
+   "t": "Estate wagon (1971-76)"
+  },
+  "sedans|Schyster PMP 700": {
+   "m": "Chrysler",
+   "t": "300 (2nd generation)"
+  },
+  "sedans|Albany Primo": {
+   "m": "Cadillac, Pontiac",
+   "t": "Seville and Bonneville"
+  },
+  "sedans|Coil Raiden": {
+   "m": "Tesla",
+   "t": "Model S"
+  },
+  "sedans|Benefactor Schafter S": {
+   "m": "Mercedes-AMG",
+   "t": "E 63 S (W213)"
+  },
+  "sedans|’98 Vapid Stanier": {
+   "m": "Ford",
+   "t": "Crown Victoria (1990s)"
+  },
+  "sedans|Vapid Stanier G2": {
+   "m": "Ford",
+   "t": "Crown Victoria (1998-2011)"
+  },
+  "sedans|Dinka Sugoi": {
+   "m": "Honda",
+   "t": "Civic Type R (FK8)"
+  },
+  "sedans|’61 Sirius Sungrazer": {
+   "m": "Mercury",
+   "t": "Comet (1960-61)"
+  },
+  "sedans|Obey Tailgater S": {
+   "m": "Audi",
+   "t": "RS 3 Sedan"
+  },
+  "sedans|Willard Transient": {
+   "m": "Buick",
+   "t": "Regal (6th generation)"
+  },
+  "sedans|Albany V-STR": {
+   "m": "Cadillac",
+   "t": "CTS-V (3rd generation)"
+  },
+  "sedans|’85 Schyster Woodland": {
+   "m": "Chrysler",
+   "t": "LeBaron Town & Country wagon"
+  },
+  "sports|Bravado Banshee": {
+   "m": "Dodge",
+   "t": "Viper"
+  },
+  "sports|Grotti Carbonizzare": {
+   "m": "Ferrari",
+   "t": "California and Portofino"
+  },
+  "sports|Pfister Comet S2": {
+   "m": "Porsche",
+   "t": "911 (992)"
+  },
+  "sports|’88 Pfister Comet": {
+   "m": "Porsche",
+   "t": "911 (930), RWB style"
+  },
+  "sports|Invetero Coquette": {
+   "m": "Chevrolet",
+   "t": "Corvette (C7)"
+  },
+  "sports|Invetero Coquette D10": {
+   "m": "Chevrolet",
+   "t": "Corvette (C8)"
+  },
+  "sports|Pfister Growler": {
+   "m": "Porsche",
+   "t": "718 Cayman"
+  },
+  "sports|’64 Declasse Mamba GT": {
+   "m": "Shelby",
+   "t": "Daytona Coupe"
+  },
+  "sports|Pfister Neon": {
+   "m": "Porsche",
+   "t": "Taycan"
+  },
+  "sports|Benefactor Schafter V12": {
+   "m": "Mercedes-AMG",
+   "t": "E 63 (W212)"
+  },
+  "sports|’85 Übermacht Sentinel": {
+   "m": "BMW",
+   "t": "M3 (E30)"
+  },
+  "sports|Emperor Sultan": {
+   "m": "Lexus",
+   "t": "IS 300 (1st generation)"
+  },
+  "sports|Reynolds Kit Car": {
+   "m": "Kellison",
+   "t": "J4"
+  },
+  "super|’95 Grotti Cheetah": {
+   "m": "Ferrari",
+   "t": "Testarossa"
+  },
+  "super|Progen Emerus": {
+   "m": "McLaren",
+   "t": "Senna"
+  },
+  "super|Piccia Furia": {
+   "m": "Pininfarina",
+   "t": "Battista"
+  },
+  "super|’96 Pegassi Infernus": {
+   "m": "Lamborghini",
+   "t": "Diablo"
+  },
+  "super|Grotti Itali RSX": {
+   "m": "Ferrari",
+   "t": "SF90 Stradale"
+  },
+  "super|Pegassi Tempesta": {
+   "m": "Lamborghini",
+   "t": "Huracán"
+  },
+  "super|Truffade Thrax": {
+   "m": "Bugatti",
+   "t": "Divo"
+  },
+  "super|Pegassi Vitello": {
+   "m": "Lamborghini",
+   "t": "Aventador SV"
+  },
+  "super|Granforma Zorrusso": {
+   "m": "Italdesign",
+   "t": "Zerouno"
+  },
+  "suvs|Vapid Aleutian": {
+   "m": "Ford",
+   "t": "Expedition (4th generation)"
+  },
+  "suvs|Karin Allander": {
+   "m": "Toyota",
+   "t": "RAV4 (5th generation)"
+  },
+  "suvs|Pfister Astron": {
+   "m": "Porsche",
+   "t": "Macan"
+  },
+  "suvs|Gallivanter Baller": {
+   "m": "Land Rover",
+   "t": "Range Rover Sport"
+  },
+  "suvs|Gallivanter Baller ST-D": {
+   "m": "Land Rover",
+   "t": "Range Rover (L460)"
+  },
+  "suvs|Albany Cavalcade XL": {
+   "m": "Cadillac",
+   "t": "Escalade-V (2023)"
+  },
+  "suvs|’82 Canis Crawler": {
+   "m": "Jeep",
+   "t": "Scrambler (CJ-8)"
+  },
+  "suvs|Bravado Dorado": {
+   "m": "Dodge",
+   "t": "Durango (1st generation)"
+  },
+  "suvs|Benefactor Dubsta": {
+   "m": "Mercedes-Benz",
+   "t": "G-Class"
+  },
+  "suvs|Declasse Granger": {
+   "m": "Chevrolet",
+   "t": "Suburban"
+  },
+  "suvs|Declasse Granger 3600LX": {
+   "m": "Chevrolet",
+   "t": "Suburban (2015-20)"
+  },
+  "suvs|Bravado Gresley XT": {
+   "m": "Dodge",
+   "t": "Durango (3rd generation)"
+  },
+  "suvs|’95 Annis Hellion": {
+   "m": "Nissan",
+   "t": "Patrol (Y60)"
+  },
+  "suvs|Buckingham Jubilee": {
+   "m": "Rolls-Royce",
+   "t": "Cullinan"
+  },
+  "suvs|Canis Kamacho": {
+   "m": "Jeep",
+   "t": "Crew Chief 715 concept"
+  },
+  "suvs|Dundreary Landstalker XL": {
+   "m": "Lincoln",
+   "t": "Navigator (4th generation)"
+  },
+  "suvs|Canis Mesa": {
+   "m": "Jeep",
+   "t": "Wrangler"
+  },
+  "suvs|Vapid Montagne": {
+   "m": "Ford",
+   "t": "Explorer (6th generation)"
+  },
+  "suvs|Vapid Montagne XL": {
+   "m": "Ford",
+   "t": "Explorer (2nd generation)"
+  },
+  "suvs|Übermacht Rebla GTS": {
+   "m": "BMW",
+   "t": "X5 (4th generation)"
+  },
+  "suvs|Pegassi Toros": {
+   "m": "Lamborghini",
+   "t": "Urus"
+  },
+  "suvs|Benefactor XLS": {
+   "m": "Mercedes-Benz",
+   "t": "GL-Class"
+  },
+  "suvs|’70 Vapid Riata": {
+   "m": "Ford",
+   "t": "Bronco (1st generation)"
+  },
+  "vans|Brute Boxville": {
+   "m": "GMC",
+   "t": "Step Van"
+  },
+  "vans|’98 Declasse Burrito": {
+   "m": "Chevrolet",
+   "t": "Express (1996-2002)"
+  },
+  "vans|’78 Osprey Journey": {
+   "m": "Fleetwood",
+   "t": "Pace Arrow (1979-81)"
+  },
+  "vans|’83 Willard Moocher": {
+   "m": "Fleetwood",
+   "t": "Southwind (1985)"
+  },
+  "vans|Vapid Rumpo": {
+   "m": "Ford",
+   "t": "E-Series"
+  },
+  "vans|Vapid Shifter": {
+   "m": "Ford",
+   "t": "Transit (4th generation)"
+  },
+  "vans|Vapid Shuttle": {
+   "m": "Ford",
+   "t": "Transit (4th generation)"
+  },
+  "vans|Bravado Sojourn": {
+   "m": "Dodge",
+   "t": "Grand Caravan"
+  },
+  "vans|Vapid Speedo": {
+   "m": "Chevrolet",
+   "t": "Express (2003 on)"
+  },
+  "vans|Benefactor Spritz": {
+   "m": "Mercedes-Benz",
+   "t": "Sprinter (2nd generation)"
+  },
+  "vans|’95 Willard Trotter": {
+   "m": "Rexhall",
+   "t": "Rose Air"
+  },
+  "vans|Karin Vivanite": {
+   "m": "Toyota",
+   "t": "Sienna (4th generation)"
+  },
+  "vans|’74 Bravado Youga": {
+   "m": "Ford",
+   "t": "Econoline (2nd generation)"
+  },
+  "vans|’79 Bravado Youga XL": {
+   "m": "Dodge",
+   "t": "Ram Van"
+  },
+  "bikes|Endurex Aerobike": {
+   "t": "Aero road bike"
+  },
+  "bikes|Principe Alvino V1": {
+   "m": "Ducati",
+   "t": "Panigale V2"
+  },
+  "bikes|Western Zombie Bobber": {
+   "m": "Harley-Davidson",
+   "t": "Fat Bob and Iron 883, bobber style"
+  },
+  "bikes|Maibatsu Boomazoom": {
+   "m": "Pride",
+   "t": "Maxima mobility scooter"
+  },
+  "bikes|LCC Avarus": {
+   "t": "Custom rigid chopper"
+  },
+  "bikes|Tuff BMX": {
+   "t": "BMX bike"
+  },
+  "bikes|Nagasaki Carbon RS": {
+   "m": "Ducati",
+   "t": "1199 Panigale"
+  },
+  "bikes|’72 Western Cliffhanger": {
+   "m": "Harley-Davidson",
+   "t": "XR-750"
+  },
+  "bikes|Walter Cruiser": {
+   "t": "Beach cruiser"
+  },
+  "bikes|Dinka Double-T": {
+   "m": "Honda",
+   "t": "CBR"
+  },
+  "bikes|Shift-E Fan-E": {
+   "m": "Bird",
+   "t": "One e-scooter"
+  },
+  "bikes|’72 Dinka Enduro": {
+   "m": "Honda",
+   "t": "XL350"
+  },
+  "bikes|Del Perro Erode": {
+   "m": "Crestline",
+   "t": "RS 75/50 EEB"
+  },
+  "bikes|Principe Esskey": {
+   "m": "Ducati",
+   "t": "Scrambler"
+  },
+  "bikes|Übermacht FCR 1000": {
+   "m": "BMW",
+   "t": "R 100"
+  },
+  "bikes|Principe Lectro": {
+   "m": "Ducati",
+   "t": "Streetfighter S"
+  },
+  "bikes|Walter Lombike": {
+   "m": "Citi Bike",
+   "t": "Miami e-bike"
+  },
+  "bikes|Maibatsu Manchez": {
+   "m": "KTM",
+   "t": "500 cc dirt bike"
+  },
+  "bikes|Western Nightblade": {
+   "m": "Harley-Davidson",
+   "t": "Night Rod Special"
+  },
+  "bikes|Nagasaki Nimbe": {
+   "m": "Yamaha",
+   "t": "Zuma 125 (BWs 125)"
+  },
+  "bikes|Taci Ragno": {
+   "m": "Vespa",
+   "t": "LX and GTS"
+  },
+  "bikes|Maibatsu Sanchez": {
+   "m": "Yamaha",
+   "t": "YZ450F"
+  },
+  "bikes|Del Perro Scorcher": {
+   "t": "Mountain bike"
+  },
+  "bikes|Nagasaki SFB 1000": {
+   "m": "Suzuki",
+   "t": "GSX-R1000"
+  },
+  "bikes|Western Sovereign 107": {
+   "m": "Harley-Davidson",
+   "t": "Road King"
+  },
+  "bikes|Nagasaki Street Blazer": {
+   "m": "Yamaha",
+   "t": "YFZ450"
+  },
+  "bikes|Dinka Versus": {
+   "m": "Polaris",
+   "t": "Sportsman 570"
+  },
+  "watercraft|Airgator Airboat 09": {
+   "m": "Diamondback",
+   "t": "Airboat"
+  },
+  "watercraft|Seashark Azure": {
+   "m": "Sea-Doo",
+   "t": "Spark"
+  },
+  "watercraft|Blade 500": {
+   "m": "Skater",
+   "t": "388"
+  },
+  "watercraft|Calder CB69": {
+   "m": "Horizon",
+   "t": "PC60 power catamaran"
+  },
+  "watercraft|Clario": {
+   "m": "Cigarette",
+   "t": "38 Top Gun"
+  },
+  "watercraft|Dingus Como": {
+   "t": "Rigid inflatable boat (RIB)"
+  },
+  "watercraft|Rugger Cretacean": {
+   "t": "82-foot shrimp trawler"
+  },
+  "watercraft|Calder Dibnah": {
+   "m": "Azimut",
+   "t": "85"
+  },
+  "watercraft|Hulls Flatdeck": {
+   "t": "Ro-ro barge"
+  },
+  "watercraft|Rugger Fortune": {
+   "t": "82-foot shrimp trawler"
+  },
+  "watercraft|Rugger Hemming": {
+   "m": "Steiger Craft",
+   "t": "31 Miami"
+  },
+  "watercraft|Seashark Hydroblast": {
+   "m": "Sea-Doo",
+   "t": "RXT"
+  },
+  "watercraft|Crest Kayak": {
+   "m": "Crescent",
+   "t": "Kayak"
+  },
+  "watercraft|Calder Marquis": {
+   "t": "Sailing yacht"
+  },
+  "watercraft|Dingus Nepa": {
+   "m": "Highfield",
+   "t": "Sport 900"
+  },
+  "watercraft|Hulls Pontoon": {
+   "t": "Pontoon boat"
+  },
+  "watercraft|Lure Predator L20S": {
+   "t": "Center console skiff"
+  },
+  "watercraft|Lure Predator L35P": {
+   "m": "Contender",
+   "t": "25T"
+  },
+  "watercraft|Rugger Rhode": {
+   "m": "Contender",
+   "t": "39ST"
+  },
+  "watercraft|Bombora S23 CSS": {
+   "m": "Contender",
+   "t": "25 Bay"
+  },
+  "watercraft|Hulls Sea Enchantress": {
+   "m": "Newton",
+   "t": "36 Dive Special"
+  },
+  "watercraft|Seashark Sedna": {
+   "m": "Sea-Doo",
+   "t": "RXT-X 300"
+  },
+  "watercraft|Calder Shasa": {
+   "m": "Sea Ray",
+   "t": "350 Sundancer"
+  },
+  "watercraft|Speeder 700 GT": {
+   "t": "Wooden-deck day cruiser"
+  },
+  "watercraft|Shitzu Squalo": {
+   "m": "Chris-Craft",
+   "t": "Stinger 390X"
+  },
+  "watercraft|Nagasaki Tao": {
+   "m": "Crownline",
+   "t": "275 SS"
+  },
+  "watercraft|Calder Torlan": {
+   "m": "Azimut",
+   "t": "Atlantis 45"
+  },
+  "watercraft|Calder Yakuruna": {
+   "m": "Riva",
+   "t": "86 Domino"
+  },
+  "aircraft|Bottcher 015A": {
+   "m": "Boeing",
+   "t": "767"
+  },
+  "aircraft|Bottcher 020": {
+   "m": "Boeing",
+   "t": "747"
+  },
+  "aircraft|Decker Crake": {
+   "m": "Eurocopter",
+   "t": "EC135"
+  },
+  "aircraft|Mammoth Dodo": {
+   "m": "de Havilland Canada",
+   "t": "DHC-2 Beaver"
+  },
+  "aircraft|Bottcher Duster": {
+   "m": "Stearman",
+   "t": "Model 75"
+  },
+  "aircraft|Lapwing Mallard": {
+   "m": "Extra",
+   "t": "EA-300"
+  },
+  "aircraft|Lapwing Mammatus": {
+   "m": "Cessna",
+   "t": "172 Skyhawk"
+  },
+  "aircraft|Buckingham Maverick": {
+   "m": "Bell",
+   "t": "206L LongRanger"
+  },
+  "aircraft|Lapwing Nimbus": {
+   "m": "Cessna",
+   "t": "Citation X"
+  },
+  "aircraft|Nagasaki Sea Sparrow": {
+   "m": "Sikorsky",
+   "t": "S-300"
+  },
+  "aircraft|Buckingham Shamal": {
+   "m": "Learjet",
+   "t": "45"
+  },
+  "aircraft|Lapwing Streamer 216-C": {
+   "m": "de Havilland Canada",
+   "t": "DHC-6 Twin Otter"
+  },
+  "aircraft|Buckingham Supervolito": {
+   "m": "Eurocopter",
+   "t": "EC145"
+  },
+  "aircraft|Buckingham Swift": {
+   "m": "AgustaWestland",
+   "t": "AW109"
+  },
+  "aircraft|Buckingham Volatus": {
+   "m": "Airbus",
+   "t": "H160"
+  },
+  "trucks|’97 Interstate Benson": {
+   "m": "International",
+   "t": "4700"
+  },
+  "trucks|Cartright Biff": {
+   "m": "Kenworth",
+   "t": "T800"
+  },
+  "trucks|Declasse D7700": {
+   "m": "Chevrolet",
+   "t": "Kodiak (GMC TopKick)"
+  },
+  "trucks|Vapid Guardian TX2": {
+   "m": "Ford",
+   "t": "F-Series Super Duty"
+  },
+  "trucks|Cartright Hauler": {
+   "m": "Freightliner",
+   "t": "FLA"
+  },
+  "trucks|Maibatsu Iota": {
+   "m": "Isuzu",
+   "t": "Elf"
+  },
+  "trucks|Jobuilt MB2-10": {
+   "m": "Freightliner",
+   "t": "M2"
+  },
+  "trucks|Maibatsu Mule": {
+   "m": "Mitsubishi Fuso",
+   "t": "Canter (7th generation)"
+  },
+  "trucks|MTL Packer": {
+   "m": "International",
+   "t": "9200 (1994)"
+  },
+  "trucks|’81 Jobuilt Phantom Custom": {
+   "m": "GMC",
+   "t": "General (1984)"
+  },
+  "trucks|Jobuilt Rubble": {
+   "m": "Peterbilt",
+   "t": "359 dump truck"
+  },
+  "utility|HVY Airtug": {
+   "m": "Clark",
+   "t": "CT30 tug"
+  },
+  "utility|Maibatsu Caddy": {
+   "m": "Club Car",
+   "t": "Precedent golf cart"
+  },
+  "utility|’82 Maibatsu Caddy": {
+   "m": "Club Car",
+   "t": "DS golf cart"
+  },
+  "utility|Lifta": {
+   "t": "Forklift"
+  },
+  "utility|Brute Ripley": {
+   "m": "Schopf",
+   "t": "F300 pushback tractor"
+  },
+  "utility|Brute Taco Van": {
+   "t": "Taco truck"
+  },
+  "utility|TH42 Telehandler": {
+   "t": "Telehandler"
+  },
+  "utility|’80 Interstate Yankee": {
+   "m": "International",
+   "t": "S-Series (1980s)"
+  },
+  "emergency|Declasse Ambulance": {
+   "m": "Chevrolet",
+   "t": "Express 3500 ambulance"
+  },
+  "emergency|Interstate Ambulance": {
+   "m": "Chevrolet",
+   "t": "Express 3500 ambulance"
+  },
+  "emergency|Hauners Brigade": {
+   "t": "Mine-resistant armored truck (MRAP)"
+  },
+  "emergency|MTL Pumper": {
+   "m": "Pierce",
+   "t": "Arrow XT (2012)"
+  },
+  "emergency|Dingus Garda": {
+   "m": "SAFE Boats",
+   "t": "Defender-class response boat"
+  },
+  "emergency|Brute Police Riot": {
+   "m": "Lenco",
+   "t": "BEAR"
+  },
+  "emergency|’99 Interstate Stockade": {
+   "m": "International",
+   "t": "4700 armored truck"
+  },
+  "military|Hauners APC": {
+   "t": "Eight-wheeled armored carrier"
+  },
+  "military|Bottcher Buzzard": {
+   "m": "MD Helicopters",
+   "t": "MH-6 Little Bird"
+  },
+  "military|Hauners Cargobob": {
+   "m": "Sikorsky",
+   "t": "CH-53K King Stallion"
+  },
+  "military|Hauners P-996 Lazer": {
+   "m": "General Dynamics",
+   "t": "F-16 Fighting Falcon"
+  },
+  "military|’92 Mammoth Patriot": {
+   "m": "Hummer",
+   "t": "H1"
+  },
+  "military|Hauners Rhino Tank": {
+   "t": "M1 Abrams and Leopard 2"
+  },
+  "military|Buckingham Valkyrie": {
+   "m": "Bell",
+   "t": "UH-1Y Venom"
+  },
+  "industrial|HVY Bulldozer": {
+   "m": "Caterpillar",
+   "t": "963D"
+  },
+  "industrial|MTL CR5013": {
+   "m": "American",
+   "t": "9299 crawler crane"
+  },
+  "industrial|Dump": {
+   "m": "Caterpillar",
+   "t": "789C"
+  },
+  "industrial|B3000 Excavator": {
+   "t": "Tracked excavator"
+  },
+  "industrial|Stanley Furrow TC 2350": {
+   "t": "Farm tractor"
+  },
+  "industrial|’99 Jack Sheepe Fieldmaster": {
+   "m": "John Deere",
+   "t": "7810"
+  },
+  "transport|Whiffler Airport Bus": {
+   "t": "Airport apron bus"
+  },
+  "transport|Whiffler Bus": {
+   "m": "New Flyer",
+   "t": "Xcelsior"
+  },
+  "transport|Whiffler Dashound": {
+   "m": "MCI",
+   "t": "E-series coach"
+  },
+  "transport|Brute Rental Bus": {
+   "m": "Chevrolet",
+   "t": "Express shuttle bus (1996-2002)"
+  },
+  "transport|Hulls Seacab": {
+   "t": "Water taxi"
+  },
+  "transport|Taxi": {
+   "m": "Ford",
+   "t": "Crown Victoria taxi"
+  }
+ }
+}

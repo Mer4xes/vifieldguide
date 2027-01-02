@@ -2128,3 +2128,15 @@ a.rshot{text-decoration:none}
 .run-prog details li::before{content:none}
 .run-prog details li b{font-family:var(--mono);font-size:13px;white-space:nowrap}
 .run-prog-f{margin:10px 0 0;font-size:14.5px}
+
+/* real-world make and model (Jan 2) */
+.vcard-real{margin:-3px 0 0;font-size:13.5px;line-height:1.35;color:var(--muted)}
+.vcard-real span{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan)}
+.vcard-real b{color:var(--fg);font-weight:600}
+.compact .vcard-real{font-size:12.5px}.compact .vcard-real span{display:none}
+.vr-table .vr-m{font-weight:600;color:var(--fg);white-space:nowrap}
+.vr-table .vr-t{color:var(--muted)}
+.vr-brands{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:8px;margin:18px 0 0}
+.vr-brands div{display:flex;justify-content:space-between;gap:12px;align-items:baseline;border:1px solid var(--line);border-radius:10px;padding:9px 12px;background:var(--surface)}
+.vr-brands dt{font-weight:700}.vr-brands dd{margin:0;text-align:right;color:var(--muted);font-size:13.5px}
+@media (max-width:760px){.vs-table.vr-table{min-width:0;width:100%;table-layout:fixed}.vs-table.vr-table .vs-cls{display:none}.vs-table.vr-table th,.vs-table.vr-table td{white-space:normal;overflow-wrap:anywhere;padding-left:8px;padding-right:8px;font-size:13px;width:auto;min-width:0}.vs-table.vr-table th:first-child{width:43%}.vs-table.vr-table th:nth-child(2){width:25%}}

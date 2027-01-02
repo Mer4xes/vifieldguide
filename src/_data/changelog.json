@@ -11,6 +11,13 @@
  "entries": [
   {
    "date": "2027-01-02",
+   "kind": "tools",
+   "title": "The real car behind every vehicle",
+   "text": "Each card in the vehicle guide now shows the real make and model it is based on. A new page lists them all in one table you can search by GTA name or real name, with every car brand next to its real counterpart.",
+   "url": "/vehicles/real-cars/"
+  },
+  {
+   "date": "2027-01-02",
    "kind": "guide",
    "title": "Three more easter eggs",
    "text": "The easter eggs guide now covers the clown in the Ocean Beach elevator, Dexter's apartment with its rooftop kit and boat, and the egg at the top of the Bluegrass mast. The checklist has nine secrets now.",
