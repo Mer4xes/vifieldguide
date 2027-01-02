@@ -65,4 +65,9 @@ D={
 62:('p',1.1,.5,.4,'side','SIDE JOB','CHECK IN','WITH KENTON'),
 63:('v:race-hamlet-drone@18.5',1.0,.5,.45,'race','RACE','HAMLET','DRONES'),
 64:('v:random encounter tiger van@75.25',1.0,.5,.4,'event','RANDOM EVENT','TIGER IN','THE VAN'),
+65:('m:day-release-yacht',1.1,.5,.45,M,'MISSION 16','DAY','RELEASE'),
+66:('v:side-clock-out@104',1.1,.5,.5,'side','SIDE JOB','CLOCK','OUT'),
+67:('m:ring-the-bell-cal',1.1,.5,.45,'side','SIDE JOB','RING THE','BELL!'),
+68:('v:17-swamped@905',1.05,.5,.5,M,'MISSION 17','SWAMPED',''),
+69:('m:donnie-drugs-wreck',1.1,.5,.5,'side','SIDE JOB',"DONNIE'S",'LOST DRUGS'),
 }
