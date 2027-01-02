@@ -675,6 +675,17 @@
        "t": "**Donnie's Lost Drugs.** Optional, Jason, after Swamped. Take a boat out to the pink search area off Corsair Key, dive to Donnie's sunken boat and bring the bag to Brian's lockup for $1,200. **Chapter 1 only:** once Tourist Trap starts, the job is gone. [Step by step](/guides/optional-jobs/#donnie-drugs)."
       },
       {
+       "k": "cal-fishing-2",
+       "tag": "side",
+       "t": "**Cal's second fishing round.** After Day Release, buy the **Medium Saltwater Lure** at Chuck's, then catch an Atlantic spadefish heavier than 2.7 kg (about 6 lbs) at his spot in the Leonida Straits, and send Cal a photo of it. [Cal's challenge](/guides/side-contacts/#cal)."
+      },
+      {
+       "k": "x-finbuster",
+       "tag": "extra",
+       "t": "**Larry Fry and the Finbuster.** He came over in his boat while we were fishing at Cal's spot, with a gadget to sell. Know your answers for the Coast Guard before you say yes to the test. [What to do](/guides/random-events/).",
+       "track": "revent:finbuster"
+      },
+      {
        "mark": "Everything above this line has been checked in a fresh playthrough. Rows below it are still the earlier route: the order and timings may change as the run reaches them.",
        "at": 17,
        "run": {
@@ -695,18 +706,9 @@
        }
       },
       {
-       "k": "cal-fishing-2",
-       "tag": "side",
-       "t": "**Cal's second fishing round.** After Day Release, buy the **Medium Saltwater Lure** at Chuck's, then catch an Atlantic spadefish heavier than 2.7 kg (about 6 lbs) at his spot in the Leonida Straits, and send Cal a photo of it. [Cal's challenge](/guides/side-contacts/#cal)."
-      },
-      {
-       "c": "survival:angler",
-       "n": "Do it on the same trip, now that you own more than the two starter lures. We tried it earlier with the small freshwater lure at one spot and got the same fish for ten minutes."
-      },
-      {
        "k": "kirk",
        "tag": "side",
-       "t": "**Help Kirk Find Mr. Mangrove.** Kirk's last job can come up as soon as Day Release is done. Meet him at Cottonmouth Lake at night; you get the Mister Mangrove Laird 350 in the helicopter, and one ending pays $10,000, so spend it before Tourist Trap. Finishing it completes his strand for Strangers & Freaks. [Kirk's strand](/guides/side-contacts/#kirk).",
+       "t": "**Help Kirk Find Mr. Mangrove.** Kirk's last job can come up as soon as Day Release is done. Meet him at Cottonmouth Lake at night; you get the Mister Mangrove Laird 350 in the helicopter, and one ending pays $10,000, sent through BuckMe. The account holds $15,000 at most in Chapter 1, so go in with $5,000 or less on it, and spend it before Tourist Trap. Finishing it completes his strand for Strangers & Freaks. [Kirk's strand](/guides/side-contacts/#kirk).",
        "track": "sf:kirk"
       },
       {
@@ -3521,6 +3523,10 @@
     {
      "h": "D4: fishing and hunting",
      "items": [
+      {
+       "c": "survival:angler",
+       "n": "Do it when you own all four lures, just before Catch of the Day. We tried twice in Chapter 1, with only the small and medium ones, and kept getting the same fish."
+      },
       {
        "c": "survival:catch-of-the-day",
        "n": "Buy every lure type first. [Fishing and hunting](/guides/fishing-and-hunting/#lures)."

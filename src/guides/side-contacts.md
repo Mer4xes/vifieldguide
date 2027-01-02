@@ -392,7 +392,7 @@ These **don't count**, even where they have a trophy of their own: Cal, Shirley,
 
 Cal is Jason's fishing buddy from Key Lento. It opens after [Feng Shui](/walkthrough/feng-shui/) in Chapter 1 with a text from Cal around the time Lucia is ready to be picked up for [Coming Home](/walkthrough/coming-home/): Cal dares Jason to land a bigger fish than his at a spot out in **Gambit Bay**, Mariana County. It's for **Jason**, and beating Cal the first time earns **Baited My Tackle** and a boost to Focus. It doesn't stop there: after [Day Release](/walkthrough/day-release/) Cal sends Jason to buy a new lure, and the second round is out in the **Leonida Straits**.
 
-{% mshots "cal-bigger-fish", "spot|Cal's spot in Gambit Bay, northwest of Key Lento", "cast|Fishing from the bow with the anchor down", "catch|A stoplight parrotfish of 1.05 kg, big enough for Cal", "reply|The photo sent to Cal", "spot2|The second spot, in the Leonida Straits" %}
+{% mshots "cal-bigger-fish", "spot|Cal's spot in Gambit Bay, northwest of Key Lento", "cast|Fishing from the bow with the anchor down", "catch|A stoplight parrotfish of 1.05 kg, big enough for Cal", "reply|The photo sent to Cal", "map2|The second spot, in the Leonida Straits", "cast2|Fishing with the Medium Saltwater Lure", "catch2|An Atlantic spadefish of 3.21 kg, big enough for Cal" %}
 
 <div class="vids own-vids">
 {%- for v in ownVideos %}{% if v.job == "cal-fishing" %}{% set ov %}{% include "partials/own-video.njk" %}{% endset %}{{ ov | replace("\n", "") | safe }}{% endif %}{% endfor %}
