@@ -136,7 +136,7 @@ const items = [
     parts: p(["0:00", "Sell the treasure"], ["1:35", "Kenton texts the next morning"], ["2:17", "Check in with Kenton"]) },
   { id: "1djx8H65aLs", date: "2027-01-02", job: "drone-hamlet", t: "Hamlet drone trials: all three under par", len: "5:59", poster: "route/drone-hamlet-place.webp",
     parts: p(["0:00", "Where to start"], ["0:23", "Deep Roots"], ["2:00", "Power Station South"], ["3:36", "Power Station North"]) },
-  { id: "@random-tiger-van", date: "2027-01-02", event: "stuck-van", t: "Random event: the van in the mud", len: "1:37", poster: "mission/random-van-push.webp",
+  { id: "p_lWRrXqxko", date: "2027-01-02", event: "stuck-van", t: "Random event: the van in the mud", len: "1:37", poster: "mission/random-van-push.webp",
     parts: p(["0:00", "The van in the mud"], ["0:18", "Push it free"], ["0:46", "The reward"], ["1:05", "Open the back doors"]) },
 ].filter((v) => v.id[0] !== "@").map((v) => ({ date, ...v, poster: S + v.poster }));
 
